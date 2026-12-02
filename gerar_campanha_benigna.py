@@ -25,6 +25,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent          # .../attackzoo-sbseg26
 OUT_NAME = "benign_135"
 WARMUP, ATTACK, COOLDOWN = 10, 20, 10           # timing declarado na proposta
+
+# --dns-exposto (Etapa 2 do FP institucional; protocolo/criterio_fp_institucional.md, Adendo A):
+# resolvedor local na docker0 + servidores com o resolvedor de um pod Kubernetes + DNS na captura.
+# Sem a opcao, o comportamento e o da campanha do B8 (inalterado).
+DNS_EXPOSTO = False
+OUT_NAME_DNS = "benign_135_dns"
+RESOLVER = "benign-dns-resolver"
+POD_SEARCH = ["default.svc.cluster.local", "svc.cluster.local", "cluster.local"]
+RESOLVER_CMD = ("apk add -q dnsmasq >/dev/null 2>&1; exec dnsmasq -k --no-resolv --no-hosts --log-queries "
+                "--synth-domain=lab.local,172.17.0.0/16 --local=/cluster.local/ --address=/#/10.99.99.99")
+resolver_ip = ""
 SSH_PASS = "0cGSCgtThAm3bDng8LjIm7t2"
 
 # perfis de carga legitima (NAO niveis de ataque): nome, count, interval_s
@@ -64,7 +75,12 @@ def server_name(svc): return f"benign-srv-{svc}"
 def start_server(svc, cfg, dry):
     name = server_name(svc)
     sh(["docker", "rm", "-f", name])
-    cmd = ["docker", "run", "-d", "--rm", "--name", name, f"{cfg['img']}:latest", *cfg["extra"]]
+    dns_flags = []
+    if DNS_EXPOSTO:  # resolvedor de pod: nameserver local + busca + ndots:5
+        dns_flags = ["--dns", resolver_ip or "RESOLVER_IP", "--dns-option", "ndots:5"]
+        for d in POD_SEARCH:
+            dns_flags += ["--dns-search", d]
+    cmd = ["docker", "run", "-d", "--rm", "--name", name, *dns_flags, f"{cfg['img']}:latest", *cfg["extra"]]
     if dry:
         print("  [server]", " ".join(cmd)); return "DRYRUN_IP"
     sh(cmd)
@@ -107,7 +123,8 @@ def run_experiment(svc, cfg, profile, count, interval, ip, runs, dry):
             "--attack-id", cfg["label"], "--out", OUT_NAME, "--service", svc,
             "--levels", profile, "--runs", str(runs),
             "--warmup", str(WARMUP), "--attack", str(ATTACK), "--cooldown", str(COOLDOWN),
-            "--iface", "docker0", "--bpf", f"{cfg['bpf']} and host {ip}",
+            "--iface", "docker0",
+            "--bpf", (f"({cfg['bpf']} or port 53) and host {ip}" if DNS_EXPOSTO else f"{cfg['bpf']} and host {ip}"),
             "--probes", "", "--host", ip, "--port", str(cfg["port"]),
             "--attack-start-hook", hook, "--attack-stop-hook", "true"]
     if dry:
@@ -136,6 +153,11 @@ def postprocess(svc, cfg, dry):
         d["condition"] = "benign_control"
         d["provenance"] = "benign_probe_or_client"
         d["benign_label_source_attack_id"] = cfg["label"]  # rastreabilidade
+        if DNS_EXPOSTO:
+            d["dns_exposto"] = {"resolver": "dnsmasq local (sem upstream)", "resolver_cmd": RESOLVER_CMD,
+                                "server_resolv": {"search": POD_SEARCH, "ndots": 5},
+                                "bpf": f"({cfg['bpf']} or port 53) and host <servidor>",
+                                "protocolo": "protocolo/criterio_fp_institucional.md (Adendo A)"}
         d.pop("attack_id", None)
         if d.get("pcap"):  # corrige o caminho do pcap apos o rename <label>-><svc>
             d["pcap"] = d["pcap"].replace(f"/{cfg['label']}/", f"/{svc}/")
@@ -148,7 +170,30 @@ def main(argv=None):
     ap.add_argument("--only", help="apenas este servico (ex.: coap)")
     ap.add_argument("--runs", type=int, default=5)
     ap.add_argument("--profiles", help="subset de perfis, ex.: baixo,medio")
+    ap.add_argument("--dns-exposto", action="store_true",
+                    help="Etapa 2 FP institucional: resolvedor local + resolvedor de pod + DNS na captura")
     a = ap.parse_args(argv)
+
+    global DNS_EXPOSTO, OUT_NAME, resolver_ip
+    if a.dns_exposto:
+        DNS_EXPOSTO, OUT_NAME = True, OUT_NAME_DNS
+        sh(["docker", "rm", "-f", RESOLVER])
+        rcmd = ["docker", "run", "-d", "--rm", "--name", RESOLVER, "--cap-add", "NET_ADMIN", "alpine:latest",
+                "sh", "-c", RESOLVER_CMD]
+        if a.dry_run:
+            print("  [resolver]", " ".join(rcmd)); resolver_ip = "RESOLVER_IP"
+        else:
+            sh(rcmd)
+            for _ in range(90):
+                resolver_ip = sh(["docker", "inspect", "-f", "{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}",
+                                  RESOLVER]).stdout.strip()
+                up = sh(["docker", "exec", RESOLVER, "sh", "-c", "pidof dnsmasq"]).stdout.strip()
+                if resolver_ip and up:
+                    break
+                time.sleep(1)
+            if not (resolver_ip and up):
+                print("ERRO: resolvedor nao subiu"); sh(["docker", "rm", "-f", RESOLVER]); return 1
+            print(f"Resolvedor local {RESOLVER} em {resolver_ip}")
 
     svcs = [a.only] if a.only else list(SERVICES)
     wanted = a.profiles.split(",") if a.profiles else None
@@ -169,6 +214,8 @@ def main(argv=None):
         finally:
             stop_server(svc, a.dry_run)
         postprocess(svc, cfg, a.dry_run)
+    if DNS_EXPOSTO and not a.dry_run:
+        sh(["docker", "rm", "-f", RESOLVER])
     print("\nConcluido." if not a.dry_run else "\nDry-run concluido.")
     return 0
 
