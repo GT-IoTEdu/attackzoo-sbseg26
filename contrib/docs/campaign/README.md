@@ -6,7 +6,7 @@ This folder documents the published full campaign `all_5runs_4levels` in one fil
 - Raw PCAP captures in the Figshare archive: **0**
 - Original full-campaign captures before dataset packaging: **1200**
 - Original capture volume before dataset packaging: **672.1 GB**
-- Resulting datasets: **225.4 GB**
+- Resulting datasets: **220.4 GB**
 - [High-compressed single-file](https://doi.org/10.6084/m9.figshare.33023765) : **16.9 GB**
 
 >[!IMPORTANT]
