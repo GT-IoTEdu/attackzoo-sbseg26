@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-iot-xrce-entity-flood
+  namespace: attackzoo-portability
+  labels: {app: attack-iot-xrce-entity-flood, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-iot-xrce-entity-flood, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-xrce-dds-entity-flood:latest
+          imagePullPolicy: Never
+          args:
+            - "10.244.0.26"
+            - "8888"

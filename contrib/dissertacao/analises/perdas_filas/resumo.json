@@ -1,0 +1,133 @@
+{
+  "capturas": 1080,
+  "excluidas": [
+    "dos_icmp_flood",
+    "iot_xrce_dds_udp_dos",
+    "iot_zenoh_pico_fragments_reassembly",
+    "iot_zenoh_pico_memory_exhaustion",
+    "net_ipv6_ns_flood",
+    "net_ipv6_ra_flood"
+  ],
+  "por_nivel_fase": {
+    "L0/attack": {
+      "pacotes_tcp": 293478,
+      "lacunas_lost_segment": 117,
+      "lacunas_ack_lost": 10,
+      "fracao_lacunas": 0.000433,
+      "retransmissoes": 36369,
+      "capturas_com_lacuna": "15/270",
+      "rtt_handshake_ms_mediana_das_medianas": 0.0181,
+      "rtt_handshake_ms_max_dos_p99": 0.244
+    },
+    "L0/cooldown": {
+      "pacotes_tcp": 144847,
+      "lacunas_lost_segment": 84,
+      "lacunas_ack_lost": 0,
+      "fracao_lacunas": 0.00058,
+      "retransmissoes": 17892,
+      "capturas_com_lacuna": "9/270",
+      "rtt_handshake_ms_mediana_das_medianas": 0.0181,
+      "rtt_handshake_ms_max_dos_p99": 16.363
+    },
+    "L0/warmup": {
+      "pacotes_tcp": 140119,
+      "lacunas_lost_segment": 132,
+      "lacunas_ack_lost": 18,
+      "fracao_lacunas": 0.001071,
+      "retransmissoes": 17470,
+      "capturas_com_lacuna": "22/270",
+      "rtt_handshake_ms_mediana_das_medianas": 0.018,
+      "rtt_handshake_ms_max_dos_p99": 20.362
+    },
+    "L1/attack": {
+      "pacotes_tcp": 41117848,
+      "lacunas_lost_segment": 2083858,
+      "lacunas_ack_lost": 204,
+      "fracao_lacunas": 0.050685,
+      "retransmissoes": 10435733,
+      "capturas_com_lacuna": "32/270",
+      "rtt_handshake_ms_mediana_das_medianas": 0.015,
+      "rtt_handshake_ms_max_dos_p99": 0.206
+    },
+    "L1/cooldown": {
+      "pacotes_tcp": 352754,
+      "lacunas_lost_segment": 3232,
+      "lacunas_ack_lost": 0,
+      "fracao_lacunas": 0.009162,
+      "retransmissoes": 75274,
+      "capturas_com_lacuna": "18/270",
+      "rtt_handshake_ms_mediana_das_medianas": 0.0181,
+      "rtt_handshake_ms_max_dos_p99": 16.064
+    },
+    "L1/warmup": {
+      "pacotes_tcp": 138937,
+      "lacunas_lost_segment": 115,
+      "lacunas_ack_lost": 17,
+      "fracao_lacunas": 0.00095,
+      "retransmissoes": 17280,
+      "capturas_com_lacuna": "22/270",
+      "rtt_handshake_ms_mediana_das_medianas": 0.0181,
+      "rtt_handshake_ms_max_dos_p99": 10.437
+    },
+    "L2/attack": {
+      "pacotes_tcp": 42726362,
+      "lacunas_lost_segment": 2109302,
+      "lacunas_ack_lost": 22,
+      "fracao_lacunas": 0.049368,
+      "retransmissoes": 11030978,
+      "capturas_com_lacuna": "34/270",
+      "rtt_handshake_ms_mediana_das_medianas": 0.015,
+      "rtt_handshake_ms_max_dos_p99": 16.031
+    },
+    "L2/cooldown": {
+      "pacotes_tcp": 404760,
+      "lacunas_lost_segment": 4205,
+      "lacunas_ack_lost": 0,
+      "fracao_lacunas": 0.010389,
+      "retransmissoes": 92371,
+      "capturas_com_lacuna": "15/270",
+      "rtt_handshake_ms_mediana_das_medianas": 0.0181,
+      "rtt_handshake_ms_max_dos_p99": 16.64
+    },
+    "L2/warmup": {
+      "pacotes_tcp": 142917,
+      "lacunas_lost_segment": 111,
+      "lacunas_ack_lost": 10,
+      "fracao_lacunas": 0.000847,
+      "retransmissoes": 17370,
+      "capturas_com_lacuna": "16/270",
+      "rtt_handshake_ms_mediana_das_medianas": 0.0181,
+      "rtt_handshake_ms_max_dos_p99": 210.19
+    },
+    "L3/attack": {
+      "pacotes_tcp": 42073637,
+      "lacunas_lost_segment": 2086273,
+      "lacunas_ack_lost": 25,
+      "fracao_lacunas": 0.049587,
+      "retransmissoes": 11069416,
+      "capturas_com_lacuna": "34/270",
+      "rtt_handshake_ms_mediana_das_medianas": 0.015,
+      "rtt_handshake_ms_max_dos_p99": 0.782
+    },
+    "L3/cooldown": {
+      "pacotes_tcp": 394737,
+      "lacunas_lost_segment": 3949,
+      "lacunas_ack_lost": 0,
+      "fracao_lacunas": 0.010004,
+      "retransmissoes": 91029,
+      "capturas_com_lacuna": "17/270",
+      "rtt_handshake_ms_mediana_das_medianas": 0.018,
+      "rtt_handshake_ms_max_dos_p99": 18.855
+    },
+    "L3/warmup": {
+      "pacotes_tcp": 139518,
+      "lacunas_lost_segment": 129,
+      "lacunas_ack_lost": 14,
+      "fracao_lacunas": 0.001025,
+      "retransmissoes": 17359,
+      "capturas_com_lacuna": "20/270",
+      "rtt_handshake_ms_mediana_das_medianas": 0.018,
+      "rtt_handshake_ms_max_dos_p99": 10.273
+    }
+  }
+}

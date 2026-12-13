@@ -1,0 +1,299 @@
+Experiment:
+  name: atackzoo
+  topology:
+    links:
+      - id: reactflow__edge-attack-ssh-bruteforce-6-aspnet-rest-example-nginx-0
+        source: attack-ssh-bruteforce
+        target: aspnet-rest-example-nginx
+        interaction: attack
+      - id: attack
+        source: attack-icmp-tunnel
+        target: aspnet-rest-example-nginx
+        interaction: network
+      - id: attack
+        source: attack-web-simple-scanner
+        target: aspnet-rest-example-nginx
+        interaction: network
+      - id: attack
+        source: attack-dos-http-simple
+        target: aspnet-rest-example-nginx
+        interaction: network
+      - id: attack
+        source: attack-mqtt-publisher
+        target: aspnet-rest-example-nginx
+        interaction: network
+      - id: attack
+        source: attack-arp-spoof
+        target: aspnet-rest-example-nginx
+        interaction: network
+      - id: attack
+        source: attack-arp-scan
+        target: aspnet-rest-example-nginx
+        interaction: network
+  nodeactors:
+    - name: aspnet-rest-example-nginx
+      replicas: 1
+      containers:
+        - name: aspnet-rest-example-nginx
+          image: ghcr.io/brunomeyer/aspnet-rest-example-nginx:latest
+          command:
+            - sleep
+          args:
+            - INF
+          securityContext:
+            privileged: true
+      icon: https://img.icons8.com/fluency/48/000000/browser-window.png
+      region: ids-go
+    - name: attack-arp-scan
+      replicas: 1
+      containers:
+        - name: attack-arp-scan
+          image: ghcr.io/brunomeyer/attack-arp-scan:latest
+          command:
+            - sleep
+          args:
+            - INF
+          securityContext:
+            privileged: true
+      icon: https://img.icons8.com/fluency/48/000000/hacker.png
+      region: ids-go
+    - name: attack-arp-spoof
+      replicas: 1
+      containers:
+        - name: attack-arp-spoof
+          image: ghcr.io/brunomeyer/attack-arp-spoof:latest
+          command:
+            - sleep
+          args:
+            - INF
+          securityContext:
+            privileged: true
+      icon: https://img.icons8.com/fluency/48/000000/hacker.png
+      region: ids-go
+    - name: attack-dos-http-simple
+      replicas: 1
+      containers:
+        - name: attack-dos-http-simple
+          image: ghcr.io/brunomeyer/attack-dos-http-simple:latest
+          command:
+            - sleep
+          args:
+            - INF
+          securityContext:
+            privileged: true
+      icon: https://img.icons8.com/fluency/48/000000/hacker.png
+      region: ids-go
+    - name: attack-icmp-tunnel
+      replicas: 1
+      containers:
+        - name: attack-icmp-tunnel
+          image: ghcr.io/brunomeyer/attack-icmp-tunnel:latest
+          command:
+            - sleep
+          args:
+            - INF
+          securityContext:
+            privileged: true
+      icon: https://img.icons8.com/fluency/48/000000/hacker.png
+      region: ids-go
+    - name: attack-mqtt-publisher
+      replicas: 1
+      containers:
+        - name: attack-mqtt-publisher
+          image: ghcr.io/brunomeyer/attack-mqtt-publisher:latest
+          command:
+            - sleep
+          args:
+            - INF
+          securityContext:
+            privileged: true
+      icon: https://img.icons8.com/fluency/48/000000/hacker.png
+      region: ids-go
+    - name: attack-ssh-bruteforce
+      replicas: 1
+      containers:
+        - name: attack-ssh-bruteforce
+          image: ghcr.io/brunomeyer/attack-ssh-bruteforce:latest
+          command:
+            - sleep
+          args:
+            - INF
+          securityContext:
+            privileged: true
+      icon: https://img.icons8.com/fluency/48/000000/hacker.png
+      region: ids-go
+    - name: attack-web-simple-scanner
+      replicas: 1
+      containers:
+        - name: attack-web-simple-scanner
+          image: ghcr.io/brunomeyer/attack-web-simple-scanner:latest
+          command:
+            - sleep
+          args:
+            - INF
+          securityContext:
+            privileged: true
+      icon: https://img.icons8.com/fluency/48/000000/hacker.png
+      region: ids-go
+  drawing:
+    nodes:
+      - id: aspnet-rest-example-nginx-0
+        label: aspnet-rest-example-nginx
+        position:
+          x: 1583.0190632452266
+          'y': 144.6950021888647
+        data:
+          label: aspnet-rest-example-nginx
+          actor:
+            - name: aspnet-rest-example-nginx
+              image: ghcr.io/brunomeyer/aspnet-rest-example-nginx:latest
+              command:
+                - sleep
+              args:
+                - INF
+              securityContext:
+                privileged: true
+          replicas: 1
+          region: ids-go
+          icon: https://img.icons8.com/fluency/48/000000/browser-window.png
+          nodeType: custom
+      - id: attack-arp-scan-1
+        label: attack-arp-scan
+        position:
+          x: 1243.716868721437
+          'y': 491.4724620025951
+        data:
+          label: attack-arp-scan
+          actor:
+            - name: attack-arp-scan
+              image: ghcr.io/brunomeyer/attack-arp-scan:latest
+              command:
+                - sleep
+              args:
+                - INF
+              securityContext:
+                privileged: true
+          replicas: 1
+          region: ids-go
+          icon: https://img.icons8.com/fluency/48/000000/hacker.png
+          nodeType: custom
+      - id: attack-arp-spoof-2
+        label: attack-arp-spoof
+        position:
+          x: 1237.4245150265463
+          'y': 391.9917636520229
+        data:
+          label: attack-arp-spoof
+          actor:
+            - name: attack-arp-spoof
+              image: ghcr.io/brunomeyer/attack-arp-spoof:latest
+              command:
+                - sleep
+              args:
+                - INF
+              securityContext:
+                privileged: true
+          replicas: 1
+          region: ids-go
+          icon: https://img.icons8.com/fluency/48/000000/hacker.png
+          nodeType: custom
+      - id: attack-dos-http-simple-3
+        label: attack-dos-http-simple
+        position:
+          x: 1058.1321613316554
+          'y': 75.78362431273843
+        data:
+          label: attack-dos-http-simple
+          actor:
+            - name: attack-dos-http-simple
+              image: ghcr.io/brunomeyer/attack-dos-http-simple:latest
+              command:
+                - sleep
+              args:
+                - INF
+              securityContext:
+                privileged: true
+          replicas: 1
+          region: ids-go
+          icon: https://img.icons8.com/fluency/48/000000/hacker.png
+          nodeType: custom
+      - id: attack-icmp-tunnel-4
+        label: attack-icmp-tunnel
+        position:
+          x: 1166.7626010390532
+          'y': -220.37423213119882
+        data:
+          label: attack-icmp-tunnel
+          actor:
+            - name: attack-icmp-tunnel
+              image: ghcr.io/brunomeyer/attack-icmp-tunnel:latest
+              command:
+                - sleep
+              args:
+                - INF
+              securityContext:
+                privileged: true
+          replicas: 1
+          region: ids-go
+          icon: https://img.icons8.com/fluency/48/000000/hacker.png
+          nodeType: custom
+      - id: attack-mqtt-publisher-5
+        label: attack-mqtt-publisher
+        position:
+          x: 1075.1905593141144
+          'y': 242.0023359192985
+        data:
+          label: attack-mqtt-publisher
+          actor:
+            - name: attack-mqtt-publisher
+              image: ghcr.io/brunomeyer/attack-mqtt-publisher:latest
+              command:
+                - sleep
+              args:
+                - INF
+              securityContext:
+                privileged: true
+          replicas: 1
+          region: ids-go
+          icon: https://img.icons8.com/fluency/48/000000/hacker.png
+          nodeType: custom
+      - id: attack-ssh-bruteforce-6
+        label: attack-ssh-bruteforce
+        position:
+          x: 1167.675929503283
+          'y': -334.169015921299
+        data:
+          label: attack-ssh-bruteforce
+          actor:
+            - name: attack-ssh-bruteforce
+              image: ghcr.io/brunomeyer/attack-ssh-bruteforce:latest
+              command:
+                - sleep
+              args:
+                - INF
+              securityContext:
+                privileged: true
+          replicas: 1
+          region: ids-go
+          icon: https://img.icons8.com/fluency/48/000000/hacker.png
+          nodeType: custom
+      - id: attack-web-simple-scanner-7
+        label: attack-web-simple-scanner
+        position:
+          x: 1056.9321370794821
+          'y': -23.874094930641945
+        data:
+          label: attack-web-simple-scanner
+          actor:
+            - name: attack-web-simple-scanner
+              image: ghcr.io/brunomeyer/attack-web-simple-scanner:latest
+              command:
+                - sleep
+              args:
+                - INF
+              securityContext:
+                privileged: true
+          replicas: 1
+          region: ids-go
+          icon: https://img.icons8.com/fluency/48/000000/hacker.png
+          nodeType: custom

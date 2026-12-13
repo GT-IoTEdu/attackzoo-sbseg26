@@ -1,0 +1,52 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: target-mqtt-broker
+  namespace: attackzoo-portability
+  labels:
+    app: target-mqtt-broker
+    role: target
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: target-mqtt-broker
+  template:
+    metadata:
+      labels:
+        app: target-mqtt-broker
+        role: target
+    spec:
+      containers:
+        - name: target
+          image: server-mqtt-broker:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 1883
+        - name: capture
+          image: capture-sidecar:latest
+          imagePullPolicy: Never
+          env:
+            - name: CAPTURE_FILE
+              value: "iot_mqtt_bruteforce.pcap"
+          securityContext:
+            capabilities:
+              add: ["NET_RAW", "NET_ADMIN"]
+          volumeMounts:
+            - name: captures
+              mountPath: /captures
+      volumes:
+        - name: captures
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: target-mqtt-broker
+  namespace: attackzoo-portability
+spec:
+  selector:
+    app: target-mqtt-broker
+  ports:
+    - port: 1883
+      targetPort: 1883

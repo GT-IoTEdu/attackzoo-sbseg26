@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-iot-mqtt-lwt-abuse
+  namespace: attackzoo-portability
+  labels: {app: attack-iot-mqtt-lwt-abuse, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-iot-mqtt-lwt-abuse, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-mqtt-lwt-abuse:latest
+          imagePullPolicy: Never
+          args:
+            - "target-mqtt-broker.attackzoo-portability.svc.cluster.local"
+            - "1883"

@@ -1,0 +1,39 @@
+# Ataque (equivalente ao container attack-syn-flood do AttackZoo).
+# entrypoint.sh do container espera: arg1=TARGET, arg2=PORT (default 8080),
+# e as variaveis de intensidade DURATION_S/COUNT/RATE_PPS/DELAY_MS/
+# PAYLOAD_SIZE -- exatamente o mesmo contrato usado na execucao Docker
+# atual (ver docker/attackers/syn-flood/entrypoint.sh no repo attackzoo-
+# sbseg26). O alvo aqui e o nome DNS do Service, nao um IP fixo.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-dos-syn-flood
+  namespace: attackzoo-portability
+  labels:
+    app: attack-dos-syn-flood
+    role: attacker
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels:
+        app: attack-dos-syn-flood
+        role: attacker
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-syn-flood:latest
+          imagePullPolicy: Never
+          args:
+            - "target-http-server.attackzoo-portability.svc.cluster.local"
+            - "80"
+          env:
+            - name: DURATION_S
+              value: "6"
+            - name: RATE_PPS
+              value: "0"
+            - name: DELAY_MS
+              value: "0"
+            - name: PAYLOAD_SIZE
+              value: "0"

@@ -1,0 +1,134 @@
+# PASSO 2 — cenário completo (versão corrigida de ../imagens_portadas/exemplo-experimento.yaml):
+# alvo DVWA + cliente benigno + atacante dos_http_simple, três regiões distintas.
+# Correções em relação ao exemplo original:
+#   * persistent_volume_path em TODOS os node-actors (antes só no alvo -> as
+#     capturas do cliente e do atacante não seriam coletadas);
+#   * access.log do Apache reapontado para /app/results (sed no envvars);
+#   * regiões distintas (antes tudo em ids-go).
+#
+# Linha do tempo (t=0 no fim do warm-up):
+#   0-240 s  cliente benigno (GETs a cada 1-5 s)
+#   90-120 s ataque (TIME_WAIT_START=90, TIMEOUT_CMD=30)
+# Tempo de Execução sugerido na UI: 300 s.
+Experiment:
+  name: az-02-cenario-web-dvwa
+  topology:
+    links:
+      - id: link-atacante-alvo
+        source: web-target
+        target: web-attacker
+        interaction: network
+      - id: link-cliente-alvo
+        source: web-target
+        target: web-client
+        interaction: network
+  nodeactors:
+    - name: web-target
+      replicas: 1
+      region: ids-go
+      persistent_volume_path:
+        - /app/results/
+      containers:
+        - name: server
+          image: docker.io/leftredshift/server-web-dvwa:v0.1
+          imagePullPolicy: Always
+          command:
+            - bash
+            - -c
+          args:
+            - "sed -i 's#^export APACHE_LOG_DIR=.*#export APACHE_LOG_DIR=/app/results#' /etc/apache2/envvars && exec /usr/local/bin/start-dvwa.sh"
+          securityContext:
+            privileged: true
+          ports:
+            - containerPort: 80
+          env:
+            - name: ENABLE_CAPTURE
+              value: "true"
+            # Cluster real (24/11/2026): não há net1; o tráfego por nome passa pela eth0
+            # (Calico). Capturar só nela dá enquadramento Ethernet (com "any" seria SLL v1).
+            - name: CAPTURE_IFACE
+              value: eth0
+            - name: CAPTURE_FILE
+              value: target.pcapng
+            - name: DVWA_AUTO_SETUP
+              value: "true"
+    - name: web-client
+      replicas: 1
+      region: ids-mg
+      persistent_volume_path:
+        - /app/results/
+      containers:
+        - name: client
+          image: docker.io/leftredshift/client-web-benign:v0.1
+          imagePullPolicy: Always
+          command:
+            - /entry.sh
+          args:
+            - benign-web-client.sh
+          securityContext:
+            privileged: true
+          env:
+            - name: SERVER_NA_NAME
+              value: web-target
+            - name: ADD_SERVER_IP_TO_COMMAND
+              value: "true"
+            - name: TIME_WAIT_START
+              value: "0"
+            - name: TIMEOUT_CMD
+              value: "240"
+            - name: TARGET_PORT
+              value: "80"
+            - name: MIN_SLEEP
+              value: "1"
+            - name: MAX_SLEEP
+              value: "5"
+            - name: ENABLE_CAPTURE
+              value: "true"
+            # Cluster real (24/11/2026): não há net1; o tráfego por nome passa pela eth0
+            # (Calico). Capturar só nela dá enquadramento Ethernet (com "any" seria SLL v1).
+            - name: CAPTURE_IFACE
+              value: eth0
+            - name: CAPTURE_FILE
+              value: client.pcapng
+    - name: web-attacker
+      replicas: 1
+      region: ids-rs
+      persistent_volume_path:
+        - /app/results/
+      containers:
+        - name: attacker
+          image: docker.io/leftredshift/attacker-web-dos:v0.1
+          imagePullPolicy: Always
+          command:
+            - /entry.sh
+          args:
+            - web-dos.sh
+          securityContext:
+            privileged: true
+          env:
+            - name: SERVER_NA_NAME
+              value: web-target
+            - name: ADD_SERVER_IP_TO_COMMAND
+              value: "true"
+            - name: TIME_WAIT_START
+              value: "90"
+            - name: TIMEOUT_CMD
+              value: "30"
+            - name: TARGET_PORT
+              value: "80"
+            - name: COUNT
+              value: "300"
+            - name: CONCURRENCY
+              value: "10"
+            - name: DELAY_MS
+              value: "100"
+            - name: PAYLOAD_SIZE
+              value: "16"
+            - name: ENABLE_CAPTURE
+              value: "true"
+            # Cluster real (24/11/2026): não há net1; o tráfego por nome passa pela eth0
+            # (Calico). Capturar só nela dá enquadramento Ethernet (com "any" seria SLL v1).
+            - name: CAPTURE_IFACE
+              value: eth0
+            - name: CAPTURE_FILE
+              value: attacker.pcapng

@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-web-idor-url-parameter
+  namespace: attackzoo-portability
+  labels: {app: attack-web-idor-url-parameter, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-web-idor-url-parameter, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-idor-url-parameter:latest
+          imagePullPolicy: Never
+          args:
+            - "target-http-server.attackzoo-portability.svc.cluster.local"
+            - "80"

@@ -1,0 +1,22 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-recon-ping-sweep-l2
+  namespace: attackzoo-portability
+  labels: {app: attack-recon-ping-sweep-l2, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-recon-ping-sweep-l2, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-ping-sweep:latest
+          imagePullPolicy: Never
+          securityContext:
+            capabilities:
+              add: ["NET_RAW"]
+          args:
+            - "10.244.0.0/24"

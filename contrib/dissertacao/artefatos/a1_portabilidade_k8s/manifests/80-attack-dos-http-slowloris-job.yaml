@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-dos-http-slowloris
+  namespace: attackzoo-portability
+  labels: {app: attack-dos-http-slowloris, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-dos-http-slowloris, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-dos-http-slowloris:latest
+          imagePullPolicy: Never
+          args:
+            - "target-http-server.attackzoo-portability.svc.cluster.local"
+            - "80"

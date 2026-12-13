@@ -1,0 +1,27 @@
+# Metadado: alvo web mínimo (apoio) — sem origem direta no attackzoo
+id: server-web-simple
+name: Minimal Web Target (Apache+PHP sobre mentored-base)
+role: target-server
+origin_attackzoo: "-"
+description: Alvo web enxuto (página simples) para smoke-test de rede/captura, sem as vulnerabilidades do DVWA.
+service: HTTP (Apache + PHP, página estática/dinâmica simples)
+protocols: [http]
+internal_ports: [80/tcp]
+
+image: docker.io/leftredshift/server-web-simple
+tags: [latest, v0.1]
+base: mentored-base (+ mentored-base-utils)
+
+command: [/usr/local/bin/start-web-target.sh]
+startup_env:
+  ENABLE_CAPTURE: "true"
+  CAPTURE_FILE: "target.pcapng"
+
+related_attacks: [dos_http_simple]
+benign_clients: [client-web-benign]
+observability:
+- tráfego HTTP em PCAP (/app/results)
+- logs do Apache
+notes:
+- Use o server-web-dvwa quando precisar de superfície de ataque web real.
+- Sobe muito mais rápido (sem MariaDB) — bom para validar rede/captura.

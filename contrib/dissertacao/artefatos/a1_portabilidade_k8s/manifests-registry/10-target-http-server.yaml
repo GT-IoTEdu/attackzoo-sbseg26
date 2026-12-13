@@ -1,0 +1,59 @@
+# Alvo (equivalente ao container server-http-server do AttackZoo)
+# + sidecar de captura no mesmo Pod (compartilha o namespace de rede,
+# portanto ve o mesmo trafico que chega/sai do container "target" -- e a
+# implementacao concreta da "captura por contêiner auxiliar" prevista na
+# Secao 6.4.2 do texto, substituindo o tcpdump-no-host-sobre-docker0 usado
+# hoje na composicao Docker, que nao existe em Kubernetes).
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: target-http-server
+  namespace: leonardobitzki
+  labels:
+    app: target-http-server
+    role: target
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: target-http-server
+  template:
+    metadata:
+      labels:
+        app: target-http-server
+        role: target
+    spec:
+      shareProcessNamespace: false
+      containers:
+        - name: target
+          image: docker.io/leftredshift/server-http-server:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 80
+        - name: capture
+          image: docker.io/leftredshift/capture-sidecar:latest
+          imagePullPolicy: Always
+          env:
+            - name: CAPTURE_FILE
+              value: "dos_syn_flood.pcap"
+          securityContext:
+            capabilities:
+              add: ["NET_RAW", "NET_ADMIN"]
+          volumeMounts:
+            - name: captures
+              mountPath: /captures
+      volumes:
+        - name: captures
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: target-http-server
+  namespace: leonardobitzki
+spec:
+  selector:
+    app: target-http-server
+  ports:
+    - port: 80
+      targetPort: 80

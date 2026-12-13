@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-recon-smb-enum
+  namespace: leonardobitzki
+  labels: {app: attack-recon-smb-enum, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-recon-smb-enum, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-smb-enumerating:latest
+          imagePullPolicy: Always
+          args:
+            - "-A"
+            - "target-smb-server.attackzoo-portability.svc.cluster.local"

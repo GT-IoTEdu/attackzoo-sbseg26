@@ -1,0 +1,49 @@
+# Metadado migrado: attackzoo -> MENTORED
+# Origem: attackzoo-sbseg26/docker/attackers/dos-http-simple/attack.yaml
+id: dos_http_simple
+name: DoS HTTP Simple
+role: attacker
+origin_attackzoo: attackers/dos-http-simple
+description: DoS de aplicação HTTP simples (flood de GETs com caminhos aleatórios).
+
+# Rastreabilidade (preservada do attackzoo)
+category: 6) Denial of Service and Impact
+subcategory: 6.2 Application-layer DoS
+mitre:
+- https://attack.mitre.org/tactics/TA0040/
+- https://attack.mitre.org/techniques/T1499/
+- https://attack.mitre.org/techniques/T1499/002/
+
+# Imagem no MENTORED
+image: docker.io/leftredshift/attacker-web-dos
+tags: [latest, v0.1]
+base: mentored-base (+ mentored-base-utils)
+
+# Execução no MENTORED (orquestrada pelo /entry.sh)
+command: [/entry.sh]
+args: [web-dos.sh]
+target_resolution:
+  via: SERVER_NA_NAME                 # node-actor alvo, resolvido via /etc/hosts
+  append_flag: ADD_SERVER_IP_TO_COMMAND=true
+
+# Mapeamento de parâmetros attackzoo -> variáveis de ambiente MENTORED
+param_mapping:
+  target_ip:    SERVER_NA_NAME        # era arg posicional; agora nome do node-actor
+  target_port:  TARGET_PORT           # default 80 (attackzoo usava 8080)
+  count:        COUNT                 # default 200
+  concurrency:  CONCURRENCY           # default 50
+  delay_ms:     DELAY_MS              # default 100
+  duration_s:   DURATION_S            # default 0 (0 = sem limite por duração)
+  payload_size: PAYLOAD_SIZE          # default 16
+
+# Variáveis de orquestração do MENTORED (não existiam no attackzoo)
+orchestration_env:
+  TIME_WAIT_START: "30"               # entra após ruído benigno
+  TIMEOUT_CMD: "10"                   # janela curta de ataque
+  ENABLE_CAPTURE: "true"              # captura própria (requer privileged)
+  KILL_POD_AFTER_COMMAND: "false"
+
+target_services: [server-web-dvwa, server-web-simple]
+observability:
+- tráfego HTTP de ataque em PCAP (/app/results)
+- marcações attack-*/attack-stop-* no registry (mentored-registry-action)

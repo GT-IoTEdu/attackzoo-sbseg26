@@ -1,0 +1,21 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-dos-fin-flood
+  namespace: attackzoo-portability
+  labels: {app: attack-dos-fin-flood, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-dos-fin-flood, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-fin-flood:latest
+          imagePullPolicy: Never
+          args: ["target-http-server.attackzoo-portability.svc.cluster.local", "80"]
+          env:
+            - {name: DURATION_S, value: "5"}
+            - {name: COUNT, value: "0"}

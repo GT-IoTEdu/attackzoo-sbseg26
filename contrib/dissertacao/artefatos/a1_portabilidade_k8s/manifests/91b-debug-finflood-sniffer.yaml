@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: debug-finflood-sniffer
+  namespace: attackzoo-portability
+  labels: {role: attacker}
+spec:
+  restartPolicy: Never
+  containers:
+    - name: attack
+      image: attack-fin-flood:latest
+      imagePullPolicy: Never
+      command: ["sleep", "3600"]
+    - name: sniffer
+      image: capture-sidecar:latest
+      imagePullPolicy: Never
+      command: ["tcpdump", "-i", "eth0", "-nn", "-c", "5"]
+      securityContext:
+        capabilities: {add: ["NET_RAW", "NET_ADMIN"]}

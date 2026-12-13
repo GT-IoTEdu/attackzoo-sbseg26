@@ -1,0 +1,19 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-recon-port-scanner-tcp
+  namespace: leonardobitzki
+  labels: {app: attack-recon-port-scanner-tcp, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-recon-port-scanner-tcp, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-port-scanner-tcp:latest
+          imagePullPolicy: Always
+          args:
+            - "target-http-server.attackzoo-portability.svc.cluster.local"

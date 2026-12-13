@@ -1,0 +1,74 @@
+# PASSO 0 — sanity check do pipeline do portal, SEM ataque e SEM imagem própria.
+# Valida: login -> projeto -> nova definição (upload) -> nova execução (cluster +
+# regiões compatíveis) -> warm-up -> terminal web -> download do .tar.gz.
+# Também registra o layout de rede real dos pods (interfaces, /etc/hosts, IP_LIST),
+# que define como os próximos experimentos devem resolver o alvo e capturar.
+#
+# Tempo de Execução sugerido na UI: 120 s.
+# Regiões: são EXEMPLOS (vistas nos YAMLs oficiais de out/2026). Se a tela "Nova
+# Execução" mostrar "Nós ausentes", troque pelas regiões listadas como disponíveis.
+Experiment:
+  name: az-00-conectividade
+  topology:
+    links:
+      - id: link-origem-alvo
+        source: node-alvo
+        target: node-origem
+        interaction: network
+  nodeactors:
+    - name: node-alvo
+      replicas: 1
+      region: ids-go
+      persistent_volume_path:
+        - /app/results/
+      containers:
+        - name: node
+          image: ghcr.io/khalilsantana/mentored-base-utils:latest
+          imagePullPolicy: Always
+          command:
+            - /entry.sh
+          # O entry.sh PUBLICADO nesta imagem (22/11/2026, digest sha256:d7af67c8...) executa
+          # o comando como argv, SEM eval, e encerra o dumpcap quando o comando termina.
+          # Por isso: `bash -c "..."` para encadear comandos, terminando em `exec sleep
+          # infinity` para a captura do alvo seguir até o fim da execução (/MENTORED_STOP).
+          args:
+            - bash
+            - -c
+            - "ip -br addr > /app/results/ifaces.txt; cp /etc/hosts /app/results/hosts; exec sleep infinity"
+          securityContext:
+            privileged: true
+          env:
+            - name: SERVER_NA_NAME
+              value: node-alvo
+            - name: ENABLE_CAPTURE
+              value: "true"
+            - name: CAPTURE_FILE
+              value: alvo.pcapng
+    - name: node-origem
+      replicas: 1
+      region: ids-rs
+      persistent_volume_path:
+        - /app/results/
+      containers:
+        - name: node
+          image: ghcr.io/khalilsantana/mentored-base-utils:latest
+          imagePullPolicy: Always
+          command:
+            - /entry.sh
+          # Dois pings: (1) pelo nome, via /etc/hosts montado pelo entry.sh;
+          # (2) pelo IP do enlace VXLAN (vx1-*) que a plataforma cria para cada link da topologia
+          # (execução 451: não existe net1; nomes -> eth0/Calico; vx1-* = L2 ponto a ponto /30).
+          # Crases (e não $(...)) para evitar a expansão $(VAR) do Kubernetes.
+          args:
+            - bash
+            - -c
+            - "ip -br addr > /app/results/ifaces.txt; cp /etc/hosts /app/results/hosts; ping -c 20 node-alvo > /app/results/ping_por_nome.txt 2>&1; ping -c 20 `jq -r '.\"node-alvo\"[0][] | select(.[2] | startswith(\"vx\")) | .[0]' /MENTORED_IP_LIST.json` > /app/results/ping_vxlan.txt 2>&1"
+          securityContext:
+            privileged: true
+          env:
+            - name: SERVER_NA_NAME
+              value: node-alvo
+            - name: ENABLE_CAPTURE
+              value: "true"
+            - name: CAPTURE_FILE
+              value: origem.pcapng

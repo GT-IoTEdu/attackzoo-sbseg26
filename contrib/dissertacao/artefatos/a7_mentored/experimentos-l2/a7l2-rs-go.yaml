@@ -1,0 +1,1530 @@
+# TF-A2b — camada 2 no MENTORED pelo enlace VXLAN da topologia (ids-rs -> ids-go).
+# GERADO por a7l2_gerar_yamls.py — não editar à mão. Tempo de Execução na UI: 240 s (último ataque termina em t0+225 s).
+# Teto de saída do atacante: 10 Mbit/s. Janelas (s após t0): net_arp_spoof@20+20, net_cdp_table_flood@45+20, net_dhcp_starvation@70+20, net_ipv6_mld_flood@95+20, net_ipv6_ns_flood@120+20, net_ipv6_ra_flood@145+20, net_stp_conf_flood@170+20, net_stp_tcn_flood@195+20
+Experiment:
+  name: a7l2-rs-go
+  topology:
+    links:
+    - id: l2-arp
+      source: atk-arp
+      target: alvo-arp
+      interaction: network
+    - id: l2-cdp
+      source: atk-cdp
+      target: alvo-cdp
+      interaction: network
+    - id: l2-dhcp
+      source: atk-dhcp
+      target: alvo-dhcp
+      interaction: network
+    - id: l2-mld
+      source: atk-mld
+      target: alvo-mld
+      interaction: network
+    - id: l2-ns
+      source: atk-ns
+      target: alvo-ns
+      interaction: network
+    - id: l2-ra
+      source: atk-ra
+      target: alvo-ra
+      interaction: network
+    - id: l2-stpconf
+      source: atk-stpconf
+      target: alvo-stpconf
+      interaction: network
+    - id: l2-stptcn
+      source: atk-stptcn
+      target: alvo-stptcn
+      interaction: network
+  nodeactors:
+  - name: alvo-arp
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-http-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |-
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        mkdir -p /app/results; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-arp.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=alvo cap=0 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "alvo-arp" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "atk-arp" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "atk-arp" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "alvo" = atacante ] && [ 0 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 0mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: atk-arp
+    replicas: 1
+    region: ids-rs
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-arp-spoof:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; M=/app/results/a7_marcas.txt
+        if grep -q '^inicio' $M 2>/dev/null; then echo "[a7] ataque ja executado neste pod; nao repete"; while :; do sleep 3600; done; fi
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        T=`tr -d ' \t\r\n' < /MENTORED_IP_LIST.json | sed -n 's/.*"alvo-arp":\[\[\["\([0-9.]*\)".*/\1/p'`
+        if [ -e /sys/class/net/enlace-ok ]; then IP=`awk '/32 host LOCAL/{print p} {p=$2}' /proc/net/fib_trie | grep -v '^127\.' | grep -v '^10\.50\.' | head -1`; o=${IP##*.}; b=$((o / 4 * 4)); if [ $o -eq $((b + 1)) ]; then T=${IP%.*}.$((b + 2)); else T=${IP%.*}.$((b + 1)); fi; N=${IP%.*}.$b/30; else N=`echo $T | sed 's|[0-9]*$|0/24|'`; fi
+        S=`expr $R + 20`
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+        A=`date +%s`; D=`expr $A - $S`
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A net_arp_spoof atraso=$D alvo=$T" >> $M; echo "[a7] PULADO net_arp_spoof atraso=$D alvo=$T"; while :; do sleep 3600; done; fi
+        echo "inicio $A net_arp_spoof alvo=$T" >> $M; echo "[a7] inicio $A net_arp_spoof alvo=$T"
+        timeout -k 5 20 /tmp/arpspoof/entrypoint.sh $T $N; RC=$?
+        echo "fim `date +%s` net_arp_spoof rc=$RC" >> $M; echo "[a7] fim net_arp_spoof rc=$RC"
+        while :; do sleep 3600; done
+      env: []
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=atacante cap=10 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "atk-arp" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "alvo-arp" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "alvo-arp" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "atacante" = atacante ] && [ 10 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 10mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: alvo-cdp
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-http-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |-
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        mkdir -p /app/results; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-cdp.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=alvo cap=0 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "alvo-cdp" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "atk-cdp" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "atk-cdp" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "alvo" = atacante ] && [ 0 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 0mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: atk-cdp
+    replicas: 1
+    region: ids-rs
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-cdp-table-flood:v0.2
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; M=/app/results/a7_marcas.txt
+        if grep -q '^inicio' $M 2>/dev/null; then echo "[a7] ataque ja executado neste pod; nao repete"; while :; do sleep 3600; done; fi
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        T=`tr -d ' \t\r\n' < /MENTORED_IP_LIST.json | sed -n 's/.*"alvo-cdp":\[\[\["\([0-9.]*\)".*/\1/p'`
+        if [ -e /sys/class/net/enlace-ok ]; then IP=`awk '/32 host LOCAL/{print p} {p=$2}' /proc/net/fib_trie | grep -v '^127\.' | grep -v '^10\.50\.' | head -1`; o=${IP##*.}; b=$((o / 4 * 4)); if [ $o -eq $((b + 1)) ]; then T=${IP%.*}.$((b + 2)); else T=${IP%.*}.$((b + 1)); fi; N=${IP%.*}.$b/30; else N=`echo $T | sed 's|[0-9]*$|0/24|'`; fi
+        S=`expr $R + 45`
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+        A=`date +%s`; D=`expr $A - $S`
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A net_cdp_table_flood atraso=$D alvo=$T" >> $M; echo "[a7] PULADO net_cdp_table_flood atraso=$D alvo=$T"; while :; do sleep 3600; done; fi
+        echo "inicio $A net_cdp_table_flood alvo=$T" >> $M; echo "[a7] inicio $A net_cdp_table_flood alvo=$T"
+        timeout -k 5 20 /tmp/entrypoint.sh; RC=$?
+        echo "fim `date +%s` net_cdp_table_flood rc=$RC" >> $M; echo "[a7] fim net_cdp_table_flood rc=$RC"
+        while :; do sleep 3600; done
+      env:
+      - name: DURATION_S
+        value: '10'
+      - name: ACTIVE_S
+        value: '5'
+      - name: NICE_LEVEL
+        value: '10'
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=atacante cap=10 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "atk-cdp" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "alvo-cdp" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "alvo-cdp" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "atacante" = atacante ] && [ 10 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 10mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: alvo-dhcp
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-http-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |-
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        mkdir -p /app/results; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-dhcp.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=alvo cap=0 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "alvo-dhcp" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "atk-dhcp" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "atk-dhcp" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "alvo" = atacante ] && [ 0 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 0mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: atk-dhcp
+    replicas: 1
+    region: ids-rs
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-dhcp-starvation:v0.2
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; M=/app/results/a7_marcas.txt
+        if grep -q '^inicio' $M 2>/dev/null; then echo "[a7] ataque ja executado neste pod; nao repete"; while :; do sleep 3600; done; fi
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        T=`tr -d ' \t\r\n' < /MENTORED_IP_LIST.json | sed -n 's/.*"alvo-dhcp":\[\[\["\([0-9.]*\)".*/\1/p'`
+        if [ -e /sys/class/net/enlace-ok ]; then IP=`awk '/32 host LOCAL/{print p} {p=$2}' /proc/net/fib_trie | grep -v '^127\.' | grep -v '^10\.50\.' | head -1`; o=${IP##*.}; b=$((o / 4 * 4)); if [ $o -eq $((b + 1)) ]; then T=${IP%.*}.$((b + 2)); else T=${IP%.*}.$((b + 1)); fi; N=${IP%.*}.$b/30; else N=`echo $T | sed 's|[0-9]*$|0/24|'`; fi
+        S=`expr $R + 70`
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+        A=`date +%s`; D=`expr $A - $S`
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A net_dhcp_starvation atraso=$D alvo=$T" >> $M; echo "[a7] PULADO net_dhcp_starvation atraso=$D alvo=$T"; while :; do sleep 3600; done; fi
+        echo "inicio $A net_dhcp_starvation alvo=$T" >> $M; echo "[a7] inicio $A net_dhcp_starvation alvo=$T"
+        timeout -k 5 20 /tmp/entrypoint.sh; RC=$?
+        echo "fim `date +%s` net_dhcp_starvation rc=$RC" >> $M; echo "[a7] fim net_dhcp_starvation rc=$RC"
+        while :; do sleep 3600; done
+      env:
+      - name: DURATION_S
+        value: '10'
+      - name: ACTIVE_S
+        value: '5'
+      - name: NICE_LEVEL
+        value: '10'
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=atacante cap=10 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "atk-dhcp" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "alvo-dhcp" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "alvo-dhcp" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "atacante" = atacante ] && [ 10 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 10mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: alvo-mld
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-http-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |-
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        mkdir -p /app/results; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-mld.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=alvo cap=0 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "alvo-mld" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "atk-mld" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "atk-mld" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "alvo" = atacante ] && [ 0 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 0mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: atk-mld
+    replicas: 1
+    region: ids-rs
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-ipv6-mld-flood:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; M=/app/results/a7_marcas.txt
+        if grep -q '^inicio' $M 2>/dev/null; then echo "[a7] ataque ja executado neste pod; nao repete"; while :; do sleep 3600; done; fi
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        T=`tr -d ' \t\r\n' < /MENTORED_IP_LIST.json | sed -n 's/.*"alvo-mld":\[\[\["\([0-9.]*\)".*/\1/p'`
+        if [ -e /sys/class/net/enlace-ok ]; then IP=`awk '/32 host LOCAL/{print p} {p=$2}' /proc/net/fib_trie | grep -v '^127\.' | grep -v '^10\.50\.' | head -1`; o=${IP##*.}; b=$((o / 4 * 4)); if [ $o -eq $((b + 1)) ]; then T=${IP%.*}.$((b + 2)); else T=${IP%.*}.$((b + 1)); fi; N=${IP%.*}.$b/30; else N=`echo $T | sed 's|[0-9]*$|0/24|'`; fi
+        S=`expr $R + 95`
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+        A=`date +%s`; D=`expr $A - $S`
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A net_ipv6_mld_flood atraso=$D alvo=$T" >> $M; echo "[a7] PULADO net_ipv6_mld_flood atraso=$D alvo=$T"; while :; do sleep 3600; done; fi
+        echo "inicio $A net_ipv6_mld_flood alvo=$T" >> $M; echo "[a7] inicio $A net_ipv6_mld_flood alvo=$T"
+        timeout -k 5 20 /tmp/entrypoint.sh; RC=$?
+        echo "fim `date +%s` net_ipv6_mld_flood rc=$RC" >> $M; echo "[a7] fim net_ipv6_mld_flood rc=$RC"
+        while :; do sleep 3600; done
+      env:
+      - name: DURATION_S
+        value: '10'
+      - name: ACTIVE_S
+        value: '5'
+      - name: NICE_LEVEL
+        value: '10'
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=atacante cap=10 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "atk-mld" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "alvo-mld" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "alvo-mld" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "atacante" = atacante ] && [ 10 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 10mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: alvo-ns
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-http-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |-
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        mkdir -p /app/results; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-ns.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=alvo cap=0 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "alvo-ns" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "atk-ns" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "atk-ns" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "alvo" = atacante ] && [ 0 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 0mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: atk-ns
+    replicas: 1
+    region: ids-rs
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-ipv6-ns-flood:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; M=/app/results/a7_marcas.txt
+        if grep -q '^inicio' $M 2>/dev/null; then echo "[a7] ataque ja executado neste pod; nao repete"; while :; do sleep 3600; done; fi
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        T=`tr -d ' \t\r\n' < /MENTORED_IP_LIST.json | sed -n 's/.*"alvo-ns":\[\[\["\([0-9.]*\)".*/\1/p'`
+        if [ -e /sys/class/net/enlace-ok ]; then IP=`awk '/32 host LOCAL/{print p} {p=$2}' /proc/net/fib_trie | grep -v '^127\.' | grep -v '^10\.50\.' | head -1`; o=${IP##*.}; b=$((o / 4 * 4)); if [ $o -eq $((b + 1)) ]; then T=${IP%.*}.$((b + 2)); else T=${IP%.*}.$((b + 1)); fi; N=${IP%.*}.$b/30; else N=`echo $T | sed 's|[0-9]*$|0/24|'`; fi
+        S=`expr $R + 120`
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+        A=`date +%s`; D=`expr $A - $S`
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A net_ipv6_ns_flood atraso=$D alvo=$T" >> $M; echo "[a7] PULADO net_ipv6_ns_flood atraso=$D alvo=$T"; while :; do sleep 3600; done; fi
+        echo "inicio $A net_ipv6_ns_flood alvo=$T" >> $M; echo "[a7] inicio $A net_ipv6_ns_flood alvo=$T"
+        timeout -k 5 20 /tmp/entrypoint.sh; RC=$?
+        echo "fim `date +%s` net_ipv6_ns_flood rc=$RC" >> $M; echo "[a7] fim net_ipv6_ns_flood rc=$RC"
+        while :; do sleep 3600; done
+      env:
+      - name: DURATION_S
+        value: '10'
+      - name: ACTIVE_S
+        value: '5'
+      - name: NICE_LEVEL
+        value: '10'
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=atacante cap=10 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "atk-ns" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "alvo-ns" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "alvo-ns" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "atacante" = atacante ] && [ 10 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 10mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: alvo-ra
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-http-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |-
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        mkdir -p /app/results; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-ra.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=alvo cap=0 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "alvo-ra" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "atk-ra" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "atk-ra" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "alvo" = atacante ] && [ 0 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 0mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: atk-ra
+    replicas: 1
+    region: ids-rs
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-ipv6-ra-flood:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; M=/app/results/a7_marcas.txt
+        if grep -q '^inicio' $M 2>/dev/null; then echo "[a7] ataque ja executado neste pod; nao repete"; while :; do sleep 3600; done; fi
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        T=`tr -d ' \t\r\n' < /MENTORED_IP_LIST.json | sed -n 's/.*"alvo-ra":\[\[\["\([0-9.]*\)".*/\1/p'`
+        if [ -e /sys/class/net/enlace-ok ]; then IP=`awk '/32 host LOCAL/{print p} {p=$2}' /proc/net/fib_trie | grep -v '^127\.' | grep -v '^10\.50\.' | head -1`; o=${IP##*.}; b=$((o / 4 * 4)); if [ $o -eq $((b + 1)) ]; then T=${IP%.*}.$((b + 2)); else T=${IP%.*}.$((b + 1)); fi; N=${IP%.*}.$b/30; else N=`echo $T | sed 's|[0-9]*$|0/24|'`; fi
+        S=`expr $R + 145`
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+        A=`date +%s`; D=`expr $A - $S`
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A net_ipv6_ra_flood atraso=$D alvo=$T" >> $M; echo "[a7] PULADO net_ipv6_ra_flood atraso=$D alvo=$T"; while :; do sleep 3600; done; fi
+        echo "inicio $A net_ipv6_ra_flood alvo=$T" >> $M; echo "[a7] inicio $A net_ipv6_ra_flood alvo=$T"
+        timeout -k 5 20 /tmp/entrypoint.sh; RC=$?
+        echo "fim `date +%s` net_ipv6_ra_flood rc=$RC" >> $M; echo "[a7] fim net_ipv6_ra_flood rc=$RC"
+        while :; do sleep 3600; done
+      env:
+      - name: DURATION_S
+        value: '10'
+      - name: ACTIVE_S
+        value: '5'
+      - name: NICE_LEVEL
+        value: '10'
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=atacante cap=10 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "atk-ra" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "alvo-ra" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "alvo-ra" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "atacante" = atacante ] && [ 10 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 10mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: alvo-stpconf
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-http-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |-
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        mkdir -p /app/results; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-stpconf.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=alvo cap=0 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "alvo-stpconf" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "atk-stpconf" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "atk-stpconf" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "alvo" = atacante ] && [ 0 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 0mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: atk-stpconf
+    replicas: 1
+    region: ids-rs
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-stp-conf-flood:v0.2
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; M=/app/results/a7_marcas.txt
+        if grep -q '^inicio' $M 2>/dev/null; then echo "[a7] ataque ja executado neste pod; nao repete"; while :; do sleep 3600; done; fi
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        T=`tr -d ' \t\r\n' < /MENTORED_IP_LIST.json | sed -n 's/.*"alvo-stpconf":\[\[\["\([0-9.]*\)".*/\1/p'`
+        if [ -e /sys/class/net/enlace-ok ]; then IP=`awk '/32 host LOCAL/{print p} {p=$2}' /proc/net/fib_trie | grep -v '^127\.' | grep -v '^10\.50\.' | head -1`; o=${IP##*.}; b=$((o / 4 * 4)); if [ $o -eq $((b + 1)) ]; then T=${IP%.*}.$((b + 2)); else T=${IP%.*}.$((b + 1)); fi; N=${IP%.*}.$b/30; else N=`echo $T | sed 's|[0-9]*$|0/24|'`; fi
+        S=`expr $R + 170`
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+        A=`date +%s`; D=`expr $A - $S`
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A net_stp_conf_flood atraso=$D alvo=$T" >> $M; echo "[a7] PULADO net_stp_conf_flood atraso=$D alvo=$T"; while :; do sleep 3600; done; fi
+        echo "inicio $A net_stp_conf_flood alvo=$T" >> $M; echo "[a7] inicio $A net_stp_conf_flood alvo=$T"
+        timeout -k 5 20 /tmp/entrypoint.sh; RC=$?
+        echo "fim `date +%s` net_stp_conf_flood rc=$RC" >> $M; echo "[a7] fim net_stp_conf_flood rc=$RC"
+        while :; do sleep 3600; done
+      env:
+      - name: DURATION_S
+        value: '10'
+      - name: ACTIVE_S
+        value: '5'
+      - name: NICE_LEVEL
+        value: '10'
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=atacante cap=10 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "atk-stpconf" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "alvo-stpconf" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "alvo-stpconf" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "atacante" = atacante ] && [ 10 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 10mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: alvo-stptcn
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-http-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |-
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        mkdir -p /app/results; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-stptcn.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=alvo cap=0 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "alvo-stptcn" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "atk-stptcn" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "atk-stptcn" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "alvo" = atacante ] && [ 0 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 0mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi
+  - name: atk-stptcn
+    replicas: 1
+    region: ids-rs
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-stp-tcn-flood:v0.2
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; M=/app/results/a7_marcas.txt
+        if grep -q '^inicio' $M 2>/dev/null; then echo "[a7] ataque ja executado neste pod; nao repete"; while :; do sleep 3600; done; fi
+        mkdir -p /app/results; while [ ! -e /sys/class/net/enlace-ok ] && [ ! -e /sys/class/net/enlace-sem ]; do sleep 1; done; echo "enlace `ls /sys/class/net | grep '^enlace-'`" >> /app/results/a7_marcas.txt
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        T=`tr -d ' \t\r\n' < /MENTORED_IP_LIST.json | sed -n 's/.*"alvo-stptcn":\[\[\["\([0-9.]*\)".*/\1/p'`
+        if [ -e /sys/class/net/enlace-ok ]; then IP=`awk '/32 host LOCAL/{print p} {p=$2}' /proc/net/fib_trie | grep -v '^127\.' | grep -v '^10\.50\.' | head -1`; o=${IP##*.}; b=$((o / 4 * 4)); if [ $o -eq $((b + 1)) ]; then T=${IP%.*}.$((b + 2)); else T=${IP%.*}.$((b + 1)); fi; N=${IP%.*}.$b/30; else N=`echo $T | sed 's|[0-9]*$|0/24|'`; fi
+        S=`expr $R + 195`
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+        A=`date +%s`; D=`expr $A - $S`
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A net_stp_tcn_flood atraso=$D alvo=$T" >> $M; echo "[a7] PULADO net_stp_tcn_flood atraso=$D alvo=$T"; while :; do sleep 3600; done; fi
+        echo "inicio $A net_stp_tcn_flood alvo=$T" >> $M; echo "[a7] inicio $A net_stp_tcn_flood alvo=$T"
+        timeout -k 5 20 /tmp/entrypoint.sh; RC=$?
+        echo "fim `date +%s` net_stp_tcn_flood rc=$RC" >> $M; echo "[a7] fim net_stp_tcn_flood rc=$RC"
+        while :; do sleep 3600; done
+      env:
+      - name: DURATION_S
+        value: '10'
+      - name: ACTIVE_S
+        value: '5'
+      - name: NICE_LEVEL
+        value: '10'
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: enlace
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; L=/app/results/enlace.txt
+        echo "[enlace] papel=atacante cap=10 kernel=`uname -r`" | tee -a $L
+        while [ ! -s /MENTORED_IP_LIST.json ] || [ ! -s /MENTORED_READY ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        J=/MENTORED_IP_LIST.json
+        ME=`jq -r --arg n "atk-stptcn" '.[$n][0][] | select(.[2]|startswith("vx")) | "\(.[0])/\(.[1])"' $J 2>/dev/null | head -1`
+        PIP=`jq -r --arg n "alvo-stptcn" '.[$n][0][] | select(.[2]=="eth0") | .[0]' $J 2>/dev/null | head -1`
+        POV=`jq -r --arg n "alvo-stptcn" '.[$n][0][] | select(.[2]|startswith("vx")) | .[0]' $J 2>/dev/null | head -1`
+        echo "[enlace] IP_LIST: proprio=$ME par_calico=$PIP par_enlace=$POV" >> $L
+        # interface vxN-* da plataforma (N = posição do link na topologia): só registrada e removida
+        while :; do
+          V=`ls /sys/class/net | grep '^vx[0-9]*-' | head -1`; [ -n "$V" ] && break
+          [ `date +%s` -gt `expr $R + 15` ] && break; sleep 1
+        done
+        for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do
+          echo "[enlace] plataforma: $v `ip -d -o link show $v | grep -o 'vxlan id [0-9]*.*dstport [0-9]*'`" >> $L
+        done
+        if [ -n "$ME" ] && [ -n "$PIP" ]; then
+          for v in `ls /sys/class/net | grep '^vx[0-9]*-'`; do ip link del "$v"; done
+          ip link set eth0 down; ip link set eth0 name cal0; ip link set cal0 up
+          ip route replace 169.254.1.1 dev cal0 scope link; ip route replace default via 169.254.1.1 dev cal0
+          ip link add eth0 type vxlan id 99 remote "$PIP" dstport 9999 dev cal0
+          ip link set eth0 mtu 1400; ip addr add "$ME" dev eth0; ip link set eth0 up
+          M=enlace-ok; echo "[enlace] VXLAN ponto a ponto id 99 remote $PIP dstport 9999 ($ME)" | tee -a $L
+        else
+          M=enlace-sem; echo "[enlace] sem endereço de enlace no MENTORED_IP_LIST; eth0 mantida" | tee -a $L
+        fi
+        if [ "atacante" = atacante ] && [ 10 -gt 0 ]; then tc qdisc replace dev eth0 root tbf rate 10mbit burst 32kbit latency 400ms; fi
+        ip link add $M type dummy
+        date +%s >> $L; ip -d -o link >> $L 2>&1; ip -o addr >> $L 2>&1; ip route >> $L 2>&1; tc -s qdisc show dev eth0 >> $L 2>&1
+        if [ "$M" = enlace-ok ] && [ -n "$POV" ]; then
+          while [ `date +%s` -lt `expr $R + 16` ]; do sleep 1; done  # as duas pontas prontas
+          echo "[enlace] par no enlace: $POV (`date +%s`)" >> $L; ping -c 5 -W 2 $POV >> $L 2>&1; ip -d -o link show eth0 >> $L 2>&1
+        fi
+        while :; do sleep 3600; done
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 250m
+          memory: 128Mi

@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-iot-zenoh-proto-fuzzer
+  namespace: attackzoo-portability
+  labels: {app: attack-iot-zenoh-proto-fuzzer, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-iot-zenoh-proto-fuzzer, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-zenoh-pico-proto-fuzzer:latest
+          imagePullPolicy: Never
+          args:
+            - "10.108.196.80"
+            - "7447"

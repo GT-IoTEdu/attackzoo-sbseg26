@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-iot-xrce-malformed-inject
+  namespace: attackzoo-portability
+  labels: {app: attack-iot-xrce-malformed-inject, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-iot-xrce-malformed-inject, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-xrce-dds-malformed-inject:latest
+          imagePullPolicy: Never
+          args:
+            - "10.244.0.7"
+            - "8888"

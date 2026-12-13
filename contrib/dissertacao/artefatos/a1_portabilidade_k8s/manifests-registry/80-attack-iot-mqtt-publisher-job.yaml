@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-iot-mqtt-publisher
+  namespace: leonardobitzki
+  labels: {app: attack-iot-mqtt-publisher, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-iot-mqtt-publisher, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-mqtt-publisher:latest
+          imagePullPolicy: Always
+          args:
+            - "target-mqtt-broker.attackzoo-portability.svc.cluster.local"
+            - "1883"

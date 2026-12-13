@@ -1,0 +1,7 @@
+modo,rep,dados_cli_pod_atk,dados_srv_pod_atk,ack_puro_cli_pod_atk,ack_puro_srv_pod_atk,dados_cli_alvo,dados_srv_alvo,ack_puro_cli_alvo,ack_puro_srv_alvo,ss_amostras,ss_qack,ss_ato,kernel,generic-receive-offload,generic-segmentation-offload,tcp-segmentation-offload,rotas_quickack
+padrao,r1,22026,22026,15376,4998,22026,22026,15376,4998,211,0,40,5.4.0-216-generic,on,on,on,0
+padrao,r2,22026,22026,16360,5087,22026,22026,16360,5087,212,0,40,5.4.0-216-generic,on,on,on,0
+padrao,r3,22026,22026,14877,5121,22026,22026,14877,5121,212,0,40,5.4.0-216-generic,on,on,on,0
+quickack,r1,22026,22026,23008,4896,22026,22026,23008,4896,211,0,40,5.4.0-216-generic,on,on,on,2
+quickack,r2,22026,22026,23008,4979,22026,22026,23008,4979,211,0,40,5.4.0-216-generic,on,on,on,2
+quickack,r3,22026,22026,23008,4967,22026,22026,23008,4967,212,0,40,5.4.0-216-generic,on,on,on,2

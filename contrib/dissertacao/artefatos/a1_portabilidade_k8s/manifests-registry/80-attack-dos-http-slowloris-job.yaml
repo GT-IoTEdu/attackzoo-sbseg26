@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-dos-http-slowloris
+  namespace: leonardobitzki
+  labels: {app: attack-dos-http-slowloris, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-dos-http-slowloris, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-dos-http-slowloris:latest
+          imagePullPolicy: Always
+          args:
+            - "target-http-server.attackzoo-portability.svc.cluster.local"
+            - "80"

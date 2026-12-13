@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-bf-telnet
+  namespace: attackzoo-portability
+  labels: {app: attack-bf-telnet, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-bf-telnet, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-telnet-bruteforce:latest
+          imagePullPolicy: Never
+          args:
+            - "target-telnet-server.attackzoo-portability.svc.cluster.local"
+            - "23"

@@ -1,0 +1,55 @@
+# Alvo para o teste de validação com ataque SEM spoofing (bf_ssh), para
+# comparar com o comportamento dos floods (Achados 1-4). Mesmo padrão do
+# alvo HTTP: sidecar de captura com NET_RAW/NET_ADMIN no mesmo Pod.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: target-ssh-server
+  namespace: leonardobitzki
+  labels:
+    app: target-ssh-server
+    role: target
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: target-ssh-server
+  template:
+    metadata:
+      labels:
+        app: target-ssh-server
+        role: target
+    spec:
+      containers:
+        - name: target
+          image: docker.io/leftredshift/server-ssh-server:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 22
+        - name: capture
+          image: docker.io/leftredshift/capture-sidecar:latest
+          imagePullPolicy: Always
+          env:
+            - name: CAPTURE_FILE
+              value: "bf_ssh.pcap"
+          securityContext:
+            capabilities:
+              add: ["NET_RAW", "NET_ADMIN"]
+          volumeMounts:
+            - name: captures
+              mountPath: /captures
+      volumes:
+        - name: captures
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: target-ssh-server
+  namespace: leonardobitzki
+spec:
+  selector:
+    app: target-ssh-server
+  ports:
+    - port: 22
+      targetPort: 22

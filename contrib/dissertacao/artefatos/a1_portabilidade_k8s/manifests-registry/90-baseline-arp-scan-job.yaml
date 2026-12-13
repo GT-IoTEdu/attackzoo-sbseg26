@@ -1,0 +1,18 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-recon-arp-scan-baseline
+  namespace: leonardobitzki
+  labels: {app: attack-recon-arp-scan-baseline, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-recon-arp-scan-baseline, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-arp-scan:latest
+          imagePullPolicy: Always
+          args: ["10.244.0.0/24"]

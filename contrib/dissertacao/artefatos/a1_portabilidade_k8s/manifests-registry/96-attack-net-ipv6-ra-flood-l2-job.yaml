@@ -1,0 +1,17 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-net-ipv6-ra-flood-l2
+  namespace: leonardobitzki
+  labels: {app: attack-net-ipv6-ra-flood-l2, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-net-ipv6-ra-flood-l2, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-ipv6-ra-flood:latest
+          imagePullPolicy: Always

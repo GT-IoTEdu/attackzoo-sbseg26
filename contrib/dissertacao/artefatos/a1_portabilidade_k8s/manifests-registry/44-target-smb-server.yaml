@@ -1,0 +1,47 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: target-smb-server
+  namespace: leonardobitzki
+  labels: {app: target-smb-server, role: target}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: target-smb-server}
+  template:
+    metadata:
+      labels: {app: target-smb-server, role: target}
+    spec:
+      containers:
+        - name: target
+          image: docker.io/leftredshift/server-smb-server:latest
+          imagePullPolicy: Always
+          ports:
+            - {containerPort: 137, protocol: UDP}
+            - {containerPort: 138, protocol: UDP}
+            - {containerPort: 139, protocol: TCP}
+            - {containerPort: 445, protocol: TCP}
+        - name: capture
+          image: docker.io/leftredshift/capture-sidecar:latest
+          imagePullPolicy: Always
+          env:
+            - {name: CAPTURE_FILE, value: "recon_smb_enum.pcap"}
+          securityContext:
+            capabilities: {add: ["NET_RAW", "NET_ADMIN"]}
+          volumeMounts:
+            - {name: captures, mountPath: /captures}
+      volumes:
+        - {name: captures, emptyDir: {}}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: target-smb-server
+  namespace: leonardobitzki
+spec:
+  selector: {app: target-smb-server}
+  ports:
+    - {name: netbios-ns, port: 137, targetPort: 137, protocol: UDP}
+    - {name: netbios-dgm, port: 138, targetPort: 138, protocol: UDP}
+    - {name: netbios-ssn, port: 139, targetPort: 139, protocol: TCP}
+    - {name: smb, port: 445, targetPort: 445, protocol: TCP}

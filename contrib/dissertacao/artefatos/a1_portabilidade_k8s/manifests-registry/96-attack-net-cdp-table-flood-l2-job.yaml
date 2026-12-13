@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-net-cdp-table-flood-l2
+  namespace: leonardobitzki
+  labels: {app: attack-net-cdp-table-flood-l2, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-net-cdp-table-flood-l2, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-cdp-table-flood:latest
+          imagePullPolicy: Always
+          securityContext:
+            capabilities:
+              add: ["NET_RAW", "NET_ADMIN"]

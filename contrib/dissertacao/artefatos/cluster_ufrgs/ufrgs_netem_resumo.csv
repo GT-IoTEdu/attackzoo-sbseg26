@@ -1,0 +1,7 @@
+ataque,n0,n30,pacotes_0ms,pacotes_30ms,retencao_ufrgs_pct,retencao_a6_30ms_pct,retencao_mentored_rs_go_pct,snort_disparo_30ms,suricata_disparo_30ms,zeek_disparo_30ms,rtt_handshake_30ms
+iot_coap_get_flood,5,5,4004 [4004–4005],985 [981–986],25,25,24 [23–24],5/5,5/5,5/5,
+recon_web_simple_scanner,5,5,70912 [70470–71521],2865 [2838–2867],4,6,5 [5–6],5/5,5/5,5/5,30.1
+dos_icmp_flood,5,5,54779 [54156–55050],57147 [55097–57262],104,103,102 [100–102],5/5,5/5,5/5,
+recon_port_scanner_tcp,5,5,2015 [2015–2015],2015 [2015–2015],100,100,100 [100–100],5/5,5/5,5/5,15.0
+bf_ssh,5,5,890 [639–972],680 [643–900],76,178,95 [84–100],5/5,5/5,5/5,30.2
+dos_syn_flood,3,2,1 [1–1],1 [1–1],100,104,—,0/2,0/2,0/2,

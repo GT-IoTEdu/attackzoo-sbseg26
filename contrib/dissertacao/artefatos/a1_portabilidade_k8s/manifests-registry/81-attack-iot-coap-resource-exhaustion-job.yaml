@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-iot-coap-resource-exhaustion
+  namespace: leonardobitzki
+  labels: {app: attack-iot-coap-resource-exhaustion, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-iot-coap-resource-exhaustion, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-coap-resource-exhaustion:latest
+          imagePullPolicy: Always
+          args:
+            - "target-coap-server.attackzoo-portability.svc.cluster.local"
+            - "5683"

@@ -1,0 +1,19 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-recon-snmp-scanner
+  namespace: attackzoo-portability
+  labels: {app: attack-recon-snmp-scanner, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-recon-snmp-scanner, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-snmp-scanner:latest
+          imagePullPolicy: Never
+          args:
+            - "10.244.0.8"

@@ -1,0 +1,18 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-recon-arp-scan-baseline
+  namespace: attackzoo-portability
+  labels: {app: attack-recon-arp-scan-baseline, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-recon-arp-scan-baseline, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-arp-scan:latest
+          imagePullPolicy: Never
+          args: ["10.244.0.0/24"]

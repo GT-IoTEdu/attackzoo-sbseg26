@@ -1,0 +1,54 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: target-coap-server
+  namespace: leonardobitzki
+  labels:
+    app: target-coap-server
+    role: target
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: target-coap-server
+  template:
+    metadata:
+      labels:
+        app: target-coap-server
+        role: target
+    spec:
+      containers:
+        - name: target
+          image: docker.io/leftredshift/server-coap-server:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 5683
+              protocol: UDP
+        - name: capture
+          image: docker.io/leftredshift/capture-sidecar:latest
+          imagePullPolicy: Always
+          env:
+            - name: CAPTURE_FILE
+              value: "iot_coap_get_flood.pcap"
+          securityContext:
+            capabilities:
+              add: ["NET_RAW", "NET_ADMIN"]
+          volumeMounts:
+            - name: captures
+              mountPath: /captures
+      volumes:
+        - name: captures
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: target-coap-server
+  namespace: leonardobitzki
+spec:
+  selector:
+    app: target-coap-server
+  ports:
+    - port: 5683
+      targetPort: 5683
+      protocol: UDP

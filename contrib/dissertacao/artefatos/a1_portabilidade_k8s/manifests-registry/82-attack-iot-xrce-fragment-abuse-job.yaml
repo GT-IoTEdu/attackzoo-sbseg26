@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-iot-xrce-fragment-abuse
+  namespace: leonardobitzki
+  labels: {app: attack-iot-xrce-fragment-abuse, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-iot-xrce-fragment-abuse, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-xrce-dds-fragment-abuse:latest
+          imagePullPolicy: Always
+          args:
+            - "10.244.0.7"
+            - "8888"

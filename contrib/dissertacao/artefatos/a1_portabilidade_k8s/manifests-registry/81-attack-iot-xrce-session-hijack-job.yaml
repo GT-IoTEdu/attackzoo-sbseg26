@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-iot-xrce-session-hijack
+  namespace: leonardobitzki
+  labels: {app: attack-iot-xrce-session-hijack, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-iot-xrce-session-hijack, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-xrce-dds-session-hijack:latest
+          imagePullPolicy: Always
+          args:
+            - "10.100.218.66"
+            - "8888"

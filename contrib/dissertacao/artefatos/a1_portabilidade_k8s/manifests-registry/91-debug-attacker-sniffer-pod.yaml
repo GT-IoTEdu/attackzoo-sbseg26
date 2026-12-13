@@ -1,0 +1,27 @@
+# Pod de diagnostico (nao faz parte do A1 definitivo): dois containers desde
+# a criacao do Pod -- "attack" (dormindo, para disparo manual) e "sniffer"
+# (tcpdump em foreground como processo principal, com NET_RAW/NET_ADMIN
+# explicitos) -- ambos compartilham a mesma network namespace por estarem
+# no mesmo Pod. Corrige o problema do teste anterior: o container efemero
+# do `kubectl debug` nao recebia NET_RAW por padrao.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: debug-attacker-sniffer
+  namespace: leonardobitzki
+  labels:
+    role: attacker
+spec:
+  restartPolicy: Never
+  containers:
+    - name: attack
+      image: docker.io/leftredshift/attack-syn-flood:latest
+      imagePullPolicy: Always
+      command: ["sleep", "3600"]
+    - name: sniffer
+      image: docker.io/leftredshift/capture-sidecar:latest
+      imagePullPolicy: Always
+      command: ["tcpdump", "-i", "eth0", "-nn", "-v"]
+      securityContext:
+        capabilities:
+          add: ["NET_RAW", "NET_ADMIN"]

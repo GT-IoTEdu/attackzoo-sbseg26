@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-web-idor-path-traversal
+  namespace: attackzoo-portability
+  labels: {app: attack-web-idor-path-traversal, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-web-idor-path-traversal, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-idor-path-traversal:latest
+          imagePullPolicy: Never
+          args:
+            - "target-http-server.attackzoo-portability.svc.cluster.local"
+            - "80"

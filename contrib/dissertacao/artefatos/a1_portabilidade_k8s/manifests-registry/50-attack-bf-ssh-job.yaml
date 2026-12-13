@@ -1,0 +1,28 @@
+# bf_ssh: brute force SSH (hydra), SEM IP de origem forjado -- usado para
+# validar A1/A2 numa categoria diferente da família de floods dos Achados
+# 1-4. entrypoint.sh espera: arg1=TARGET, arg2=PORT (porta interna do
+# container, 22, nao a porta publicada 2222 usada na composicao Docker).
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-bf-ssh
+  namespace: leonardobitzki
+  labels:
+    app: attack-bf-ssh
+    role: attacker
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels:
+        app: attack-bf-ssh
+        role: attacker
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-ssh-bruteforce:latest
+          imagePullPolicy: Always
+          args:
+            - "target-ssh-server.attackzoo-portability.svc.cluster.local"
+            - "22"

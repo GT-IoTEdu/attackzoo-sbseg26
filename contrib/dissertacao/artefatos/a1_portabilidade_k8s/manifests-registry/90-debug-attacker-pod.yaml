@@ -1,0 +1,19 @@
+# Pod de depuracao (nao faz parte do A1 definitivo): mantem o container do
+# ataque vivo com "sleep" em vez do entrypoint padrao, para permitirmos
+# disparar o ataque manualmente e observar, com um container efêmero na
+# mesma namespace de rede, se os pacotes chegam a sair do proprio Pod do
+# atacante. Usado so para diagnosticar a divergencia encontrada nesta sessão.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: debug-attacker
+  namespace: leonardobitzki
+  labels:
+    role: attacker
+spec:
+  restartPolicy: Never
+  containers:
+    - name: attack
+      image: docker.io/leftredshift/attack-syn-flood:latest
+      imagePullPolicy: Always
+      command: ["sleep", "3600"]

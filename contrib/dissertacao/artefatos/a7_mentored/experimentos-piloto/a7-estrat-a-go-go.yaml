@@ -1,0 +1,361 @@
+# A7 — ESTRATIFICADO grupo a (A2/A3), posicionamento go-go: alvos em ids-go, atacantes em ids-go.
+# GERADO por a7_gerar_yamls.py — não editar à mão. O mesmo YAML roda no Docker local (simular_mentored.py).
+# Tempo de Execução na UI: 240 s. Janelas (s após t0): recon_smb_enum@20+20, recon_port_scanner_os@45+60, web_sql_injection@110+20, web_dir_enumeration@135+20, bf_telnet@160+20
+Experiment:
+  name: a7-estrat-a-go-go
+  nodeactors:
+  - name: alvo-smb
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-smb-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - mkdir -p /app/results; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-smb.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+  - name: atk-smb
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-smb-enumerating:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; M=/app/results/a7_marcas.txt
+        if grep -q '^inicio' $M 2>/dev/null; then echo "[a7] ataque ja executado neste pod; nao repete"; while :; do sleep 3600; done; fi
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        T=`tr -d ' \t\r\n' < /MENTORED_IP_LIST.json | sed -n 's/.*"alvo-smb":\[\[\["\([0-9.]*\)".*/\1/p'`
+        S=`expr $R + 20`
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+        A=`date +%s`; D=`expr $A - $S`
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A recon_smb_enum atraso=$D alvo=$T" >> $M; echo "[a7] PULADO recon_smb_enum atraso=$D alvo=$T"; while :; do sleep 3600; done; fi
+        echo "inicio $A recon_smb_enum alvo=$T" >> $M; echo "[a7] inicio $A recon_smb_enum alvo=$T"
+        timeout -k 5 20 python enum4linux-ng.py -A $T; RC=$?
+        echo "fim `date +%s` recon_smb_enum rc=$RC" >> $M; echo "[a7] fim recon_smb_enum rc=$RC"
+        while :; do sleep 3600; done
+      env: []
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+  - name: alvo-osscan
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-http-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - mkdir -p /app/results; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-osscan.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+  - name: atk-osscan
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-port-scanner-os:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; M=/app/results/a7_marcas.txt
+        if grep -q '^inicio' $M 2>/dev/null; then echo "[a7] ataque ja executado neste pod; nao repete"; while :; do sleep 3600; done; fi
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        T=`tr -d ' \t\r\n' < /MENTORED_IP_LIST.json | sed -n 's/.*"alvo-osscan":\[\[\["\([0-9.]*\)".*/\1/p'`
+        S=`expr $R + 45`
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+        A=`date +%s`; D=`expr $A - $S`
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A recon_port_scanner_os atraso=$D alvo=$T" >> $M; echo "[a7] PULADO recon_port_scanner_os atraso=$D alvo=$T"; while :; do sleep 3600; done; fi
+        echo "inicio $A recon_port_scanner_os alvo=$T" >> $M; echo "[a7] inicio $A recon_port_scanner_os alvo=$T"
+        timeout -k 5 60 /entrypoint.sh $T; RC=$?
+        echo "fim `date +%s` recon_port_scanner_os rc=$RC" >> $M; echo "[a7] fim recon_port_scanner_os rc=$RC"
+        while :; do sleep 3600; done
+      env: []
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+  - name: alvo-sqli
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-http-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - mkdir -p /app/results; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-sqli.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+  - name: atk-sqli
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-sql-injection:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; M=/app/results/a7_marcas.txt
+        if grep -q '^inicio' $M 2>/dev/null; then echo "[a7] ataque ja executado neste pod; nao repete"; while :; do sleep 3600; done; fi
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        T=`tr -d ' \t\r\n' < /MENTORED_IP_LIST.json | sed -n 's/.*"alvo-sqli":\[\[\["\([0-9.]*\)".*/\1/p'`
+        S=`expr $R + 110`
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+        A=`date +%s`; D=`expr $A - $S`
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A web_sql_injection atraso=$D alvo=$T" >> $M; echo "[a7] PULADO web_sql_injection atraso=$D alvo=$T"; while :; do sleep 3600; done; fi
+        echo "inicio $A web_sql_injection alvo=$T" >> $M; echo "[a7] inicio $A web_sql_injection alvo=$T"
+        timeout -k 5 20 /sqlmap/entrypoint.sh $T 80; RC=$?
+        echo "fim `date +%s` web_sql_injection rc=$RC" >> $M; echo "[a7] fim web_sql_injection rc=$RC"
+        while :; do sleep 3600; done
+      env: []
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+  - name: alvo-dirb
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-http-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - mkdir -p /app/results; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-dirb.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+  - name: atk-dirb
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-web-dir-enumeration:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; M=/app/results/a7_marcas.txt
+        if grep -q '^inicio' $M 2>/dev/null; then echo "[a7] ataque ja executado neste pod; nao repete"; while :; do sleep 3600; done; fi
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        T=`tr -d ' \t\r\n' < /MENTORED_IP_LIST.json | sed -n 's/.*"alvo-dirb":\[\[\["\([0-9.]*\)".*/\1/p'`
+        S=`expr $R + 135`
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+        A=`date +%s`; D=`expr $A - $S`
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A web_dir_enumeration atraso=$D alvo=$T" >> $M; echo "[a7] PULADO web_dir_enumeration atraso=$D alvo=$T"; while :; do sleep 3600; done; fi
+        echo "inicio $A web_dir_enumeration alvo=$T" >> $M; echo "[a7] inicio $A web_dir_enumeration alvo=$T"
+        timeout -k 5 20 /entrypoint.sh $T 80; RC=$?
+        echo "fim `date +%s` web_dir_enumeration rc=$RC" >> $M; echo "[a7] fim web_dir_enumeration rc=$RC"
+        while :; do sleep 3600; done
+      env: []
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+  - name: alvo-telnet
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-telnet-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - mkdir -p /app/results; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-telnet.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+  - name: atk-telnet
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-telnet-bruteforce:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - |
+        mkdir -p /app/results; M=/app/results/a7_marcas.txt
+        if grep -q '^inicio' $M 2>/dev/null; then echo "[a7] ataque ja executado neste pod; nao repete"; while :; do sleep 3600; done; fi
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep 1; done
+        R=`tr -dc 0-9 < /MENTORED_READY`
+        T=`tr -d ' \t\r\n' < /MENTORED_IP_LIST.json | sed -n 's/.*"alvo-telnet":\[\[\["\([0-9.]*\)".*/\1/p'`
+        S=`expr $R + 160`
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+        A=`date +%s`; D=`expr $A - $S`
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A bf_telnet atraso=$D alvo=$T" >> $M; echo "[a7] PULADO bf_telnet atraso=$D alvo=$T"; while :; do sleep 3600; done; fi
+        echo "inicio $A bf_telnet alvo=$T" >> $M; echo "[a7] inicio $A bf_telnet alvo=$T"
+        timeout -k 5 20 /tmp/entrypoint.sh $T 23; RC=$?
+        echo "fim `date +%s` bf_telnet rc=$RC" >> $M; echo "[a7] fim bf_telnet rc=$RC"
+        while :; do sleep 3600; done
+      env: []
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi

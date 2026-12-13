@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: target-telnet-server
+  namespace: leonardobitzki
+  labels: {app: target-telnet-server, role: target}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: target-telnet-server}
+  template:
+    metadata:
+      labels: {app: target-telnet-server, role: target}
+    spec:
+      containers:
+        - name: target
+          image: docker.io/leftredshift/server-telnet-server:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 23
+              protocol: TCP
+        - name: capture
+          image: docker.io/leftredshift/capture-sidecar:latest
+          imagePullPolicy: Always
+          env:
+            - {name: CAPTURE_FILE, value: "bf_telnet.pcap"}
+          securityContext:
+            capabilities: {add: ["NET_RAW", "NET_ADMIN"]}
+          volumeMounts:
+            - {name: captures, mountPath: /captures}
+      volumes:
+        - {name: captures, emptyDir: {}}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: target-telnet-server
+  namespace: leonardobitzki
+spec:
+  selector: {app: target-telnet-server}
+  ports:
+    - {port: 23, targetPort: 23, protocol: TCP}

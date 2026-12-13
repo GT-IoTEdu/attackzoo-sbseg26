@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-iot-coap-response-fuzz
+  namespace: leonardobitzki
+  labels: {app: attack-iot-coap-response-fuzz, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-iot-coap-response-fuzz, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-coap-response-fuzz:latest
+          imagePullPolicy: Always
+          args:
+            - "target-coap-server.attackzoo-portability.svc.cluster.local"
+            - "5683"

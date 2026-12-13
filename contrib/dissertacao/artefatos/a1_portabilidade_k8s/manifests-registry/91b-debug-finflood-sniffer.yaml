@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: debug-finflood-sniffer
+  namespace: leonardobitzki
+  labels: {role: attacker}
+spec:
+  restartPolicy: Never
+  containers:
+    - name: attack
+      image: docker.io/leftredshift/attack-fin-flood:latest
+      imagePullPolicy: Always
+      command: ["sleep", "3600"]
+    - name: sniffer
+      image: docker.io/leftredshift/capture-sidecar:latest
+      imagePullPolicy: Always
+      command: ["tcpdump", "-i", "eth0", "-nn", "-c", "5"]
+      securityContext:
+        capabilities: {add: ["NET_RAW", "NET_ADMIN"]}

@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-web-dir-enumeration
+  namespace: attackzoo-portability
+  labels: {app: attack-web-dir-enumeration, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-web-dir-enumeration, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-web-dir-enumeration:latest
+          imagePullPolicy: Never
+          args:
+            - "target-http-server.attackzoo-portability.svc.cluster.local"
+            - "80"

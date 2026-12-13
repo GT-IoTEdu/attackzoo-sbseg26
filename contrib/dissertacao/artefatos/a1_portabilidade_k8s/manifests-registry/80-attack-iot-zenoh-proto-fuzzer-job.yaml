@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-iot-zenoh-proto-fuzzer
+  namespace: leonardobitzki
+  labels: {app: attack-iot-zenoh-proto-fuzzer, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-iot-zenoh-proto-fuzzer, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-zenoh-pico-proto-fuzzer:latest
+          imagePullPolicy: Always
+          args:
+            - "10.108.196.80"
+            - "7447"

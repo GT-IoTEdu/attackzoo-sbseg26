@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-web-https-heartbleed
+  namespace: leonardobitzki
+  labels: {app: attack-web-https-heartbleed, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-web-https-heartbleed, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-web-https-heartbleed:latest
+          imagePullPolicy: Always
+          args:
+            - "target-ssl-heartbleed.attackzoo-portability.svc.cluster.local"
+            - "443"

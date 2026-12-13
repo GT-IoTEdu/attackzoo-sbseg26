@@ -1,0 +1,45 @@
+# Metadado migrado: attackzoo -> MENTORED
+# Origem: attackzoo-sbseg26/docker/clients/client-random (parte HTTP)
+id: client-web-benign
+name: Benign Web Client
+role: benign-client
+origin_attackzoo: clients/client-random
+description: Cliente web benigno de acessos aleatórios (ruído HTTP legítimo).
+
+protocols: [http, https]
+
+# Imagem no MENTORED
+image: docker.io/leftredshift/client-web-benign
+tags: [latest, v0.1]
+base: mentored-base (+ mentored-base-utils)
+
+# Execução no MENTORED (orquestrada pelo /entry.sh)
+command: [/entry.sh]
+args: [benign-web-client.sh]
+target_resolution:
+  via: SERVER_NA_NAME
+  append_flag: ADD_SERVER_IP_TO_COMMAND=true
+
+# Mapeamento attackzoo -> variáveis de ambiente MENTORED
+# (no attackzoo o alvo web era o 1o arg posicional WEB_SERVER)
+param_mapping:
+  WEB_SERVER: SERVER_NA_NAME          # node-actor alvo
+  port:       TARGET_PORT             # default 80
+  protocol:   PROTO                   # http | https (default http)
+  min_gap_s:  MIN_SLEEP               # default 1
+  max_gap_s:  MAX_SLEEP               # default 5
+
+orchestration_env:
+  TIME_WAIT_START: "0"
+  TIMEOUT_CMD: "300"                  # duração do ruído benigno (entry.sh)
+  ENABLE_CAPTURE: "true"
+  KILL_POD_AFTER_COMMAND: "false"
+
+target_services: [server-web-dvwa, server-web-simple]
+observability:
+- tráfego HTTP benigno em PCAP (/app/results)
+- log de requisições em /app/results/benign-web-client.log
+- espaçamento aleatório entre requisições
+notes:
+- Laço infinito; TIMEOUT_CMD (entry.sh) limita a duração.
+- Cobre só web; o client-random original também fazia ssh/smb/mqtt/coap/telnet.

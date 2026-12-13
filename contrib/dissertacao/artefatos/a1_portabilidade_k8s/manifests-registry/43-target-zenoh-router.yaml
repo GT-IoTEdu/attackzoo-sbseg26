@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: target-zenoh-router
+  namespace: leonardobitzki
+  labels: {app: target-zenoh-router, role: target}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: target-zenoh-router}
+  template:
+    metadata:
+      labels: {app: target-zenoh-router, role: target}
+    spec:
+      containers:
+        - name: target
+          image: docker.io/leftredshift/server-zenoh-router:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 7447
+              protocol: TCP
+        - name: capture
+          image: docker.io/leftredshift/capture-sidecar:latest
+          imagePullPolicy: Always
+          env:
+            - {name: CAPTURE_FILE, value: "iot_zenoh_pico_proto_fuzzer.pcap"}
+          securityContext:
+            capabilities: {add: ["NET_RAW", "NET_ADMIN"]}
+          volumeMounts:
+            - {name: captures, mountPath: /captures}
+      volumes:
+        - {name: captures, emptyDir: {}}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: target-zenoh-router
+  namespace: leonardobitzki
+spec:
+  selector: {app: target-zenoh-router}
+  ports:
+    - {port: 7447, targetPort: 7447, protocol: TCP}

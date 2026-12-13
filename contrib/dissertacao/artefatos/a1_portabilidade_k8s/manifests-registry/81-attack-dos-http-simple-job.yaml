@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-dos-http-simple
+  namespace: leonardobitzki
+  labels: {app: attack-dos-http-simple, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-dos-http-simple, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-dos-http-simple:latest
+          imagePullPolicy: Always
+          args:
+            - "target-http-server.attackzoo-portability.svc.cluster.local"
+            - "80"

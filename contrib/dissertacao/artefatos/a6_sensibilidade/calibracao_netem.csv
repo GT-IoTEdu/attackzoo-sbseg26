@@ -1,0 +1,17 @@
+latencia_alvo_ms,vazao_alvo_mbit,rtt_medido_ms,vazao_medida_mbit,rtt_ok,vazao_ok
+0,sem_limite,0.125,15707.076,True,True
+0,100,0.214,95.617,True,True
+0,10,0.317,9.413,True,True
+0,1,1.74,0.892,True,True
+30,sem_limite,30.22,980.744,True,True
+30,100,30.226,92.973,True,True
+30,10,30.377,9.395,True,True
+30,1,31.78,0.91,True,True
+80,sem_limite,80.22,352.446,True,True
+80,100,80.257,86.609,True,True
+80,10,80.376,9.056,True,True
+80,1,81.755,0.91,True,True
+170,sem_limite,170.21,139.096,True,True
+170,100,170.207,73.722,True,False
+170,10,170.406,8.233,True,True
+170,1,171.869,0.913,True,True

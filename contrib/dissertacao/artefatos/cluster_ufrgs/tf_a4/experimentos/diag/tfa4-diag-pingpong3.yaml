@@ -1,0 +1,128 @@
+# TF-A4 — diagnóstico pós-hoc: tfa4-web-padrao com tcp_pingpong_thresh=3 nos dois pods (diagnóstico local pós-hoc de 12/12)
+Experiment:
+  name: tfa4-diag-pingpong3
+  nodeactors:
+  - name: alvo-web
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: server
+      image: docker.io/leftredshift/server-http-server:v0.1
+      imagePullPolicy: Always
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 1Gi
+    - name: capture
+      image: docker.io/leftredshift/capture-sidecar:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - mkdir -p /app/results; echo 3 > /proc/sys/net/ipv4/tcp_pingpong_thresh; echo
+        "pingpong_thresh=`cat /proc/sys/net/ipv4/tcp_pingpong_thresh`" > /app/results/pingpong.txt
+        2>&1; exec tcpdump -i eth0 -U -s 0 -c 1000000 -w /app/results/alvo-web.pcap
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+  - name: atk-web
+    replicas: 1
+    region: ids-go
+    persistent_volume_path:
+    - /app/results/
+    - /app/results/
+    containers:
+    - name: attacker
+      image: docker.io/leftredshift/attack-web-simple-scanner:v0.1
+      imagePullPolicy: Always
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - 'mkdir -p /app/results; M=/app/results/a7_marcas.txt
+
+        if grep -q ''^inicio'' $M 2>/dev/null; then echo "[a7] ataque ja executado
+        neste pod; nao repete"; while :; do sleep 3600; done; fi
+
+        while [ ! -s /MENTORED_READY ] || [ ! -s /MENTORED_IP_LIST.json ]; do sleep
+        1; done
+
+        R=`tr -dc 0-9 < /MENTORED_READY`
+
+        T=`tr -d '' \t\r\n'' < /MENTORED_IP_LIST.json | sed -n ''s/.*"alvo-web":\[\[\["\([0-9.]*\)".*/\1/p''`
+
+        S=`expr $R + 20`
+
+        while [ `date +%s` -lt $S ]; do sleep 1; done
+
+        A=`date +%s`; D=`expr $A - $S`
+
+        if [ $D -gt 20 ] || [ -z "$T" ]; then echo "pulado $A recon_web_simple_scanner
+        atraso=$D alvo=$T" >> $M; echo "[a7] PULADO recon_web_simple_scanner atraso=$D
+        alvo=$T"; while :; do sleep 3600; done; fi
+
+        echo "inicio $A recon_web_simple_scanner alvo=$T" >> $M; echo "[a7] inicio
+        $A recon_web_simple_scanner alvo=$T"
+
+        timeout -k 5 40 /entrypoint.sh $T 80; RC=$?
+
+        echo "fim `date +%s` recon_web_simple_scanner rc=$RC" >> $M; echo "[a7] fim
+        recon_web_simple_scanner rc=$RC"
+
+        while :; do sleep 3600; done
+
+        '
+      env: []
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 100m
+          memory: 512Mi
+        limits:
+          cpu: '1'
+          memory: 512Mi
+    - name: observa
+      image: docker.io/nicolaka/netshoot:v0.13
+      imagePullPolicy: IfNotPresent
+      command:
+      - /bin/sh
+      - -c
+      args:
+      - "mkdir -p /app/results; echo 3 > /proc/sys/net/ipv4/tcp_pingpong_thresh; echo\
+        \ \"pingpong_thresh=`cat /proc/sys/net/ipv4/tcp_pingpong_thresh`\" > /app/results/pingpong.txt\
+        \ 2>&1\nmkdir -p /app/results; L=/app/results/observa.txt\necho \"kernel `uname\
+        \ -r`\" > $L; echo \"--- rotas\" >> $L; ip route >> $L\necho \"--- ethtool\
+        \ -k eth0\" >> $L; ethtool -k eth0 >> $L 2>&1\necho \"--- sysctl tcp\" >>\
+        \ $L; sysctl -a 2>/dev/null | grep '^net.ipv4.tcp_' >> $L\nif [ \"padrao\"\
+        \ = quickack ]; then\n  ip route show | while read r; do ip route change $r\
+        \ quickack 1 >> $L 2>&1; done\n  echo \"--- rotas (quickack)\" >> $L; ip route\
+        \ >> $L\nfi\nwhile [ ! -s /MENTORED_READY ]; do sleep 1; done\nR=`tr -dc 0-9\
+        \ < /MENTORED_READY`; S=`expr $R + 20 - 1`; E=`expr $R + 20 + 40 + 2`\nwhile\
+        \ [ `date +%s` -lt $S ]; do sleep 0.2; done\ntcpdump -i eth0 -U -s 128 -w\
+        \ /app/results/atk-lado-pod.pcap 2>> $L &\nP=$!\nwhile [ `date +%s` -lt $E\
+        \ ]; do echo \"T `date +%s.%N`\"; ss -tin state established; sleep 0.2; done\
+        \ > /app/results/ss.txt\nkill $P; echo \"fim `date +%s`\" >> $L\nwhile :;\
+        \ do sleep 3600; done\n"
+      securityContext:
+        privileged: true
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          cpu: 500m
+          memory: 256Mi

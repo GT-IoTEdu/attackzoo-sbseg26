@@ -1,0 +1,50 @@
+# Metadado migrado: attackzoo -> MENTORED
+# Origem: attackzoo-sbseg26/docker/servers/http-server/server.yaml
+id: server-web-dvwa
+name: HTTP / DVWA Server (sobre mentored-base)
+role: target-server
+origin_attackzoo: servers/http-server
+description: Aplicação web vulnerável (DVWA) para ataques web, scanners, enumeração e DoS HTTP controlado.
+service: HTTP com Damn Vulnerable Web Application (DVWA)
+protocols: [http]
+internal_ports: [80/tcp]
+
+# Imagem no MENTORED
+image: docker.io/leftredshift/server-web-dvwa
+tags: [latest, v0.1]
+# Diferença-chave: o attackzoo usa a imagem pronta vulnerables/web-dvwa; aqui o
+# DVWA (tag 2.5) é instalado sobre a mentored-base (Apache + PHP + MariaDB).
+base: mentored-base (+ mentored-base-utils)
+dvwa_version: "2.5"
+attackzoo_base_image: vulnerables/web-dvwa   # substituída
+
+# Execução: servidor sobe o daemon direto (NÃO passa pelo /entry.sh)
+command: [/usr/local/bin/start-dvwa.sh]      # CMD default da imagem
+startup_env:
+  ENABLE_CAPTURE: "true"                     # captura própria (requer privileged)
+  CAPTURE_FILE: "target.pcapng"
+  DVWA_AUTO_SETUP: "true"                    # cria tabelas headless (setup.php)
+  DB_DATABASE: "dvwa"                         # sobrescrevíveis
+  DB_USER: "dvwa"
+  DB_PASSWORD: "p@ssw0rd"
+
+related_attacks:
+- dos_http_simple        # portado (attacker-web-dos)
+- web_sql_injection
+- web_dir_enumeration
+- web_idor_path_traversal
+- php_lfi_enumeration
+- web_post_bruteforce
+- web_simple_scanner
+- web_xss_scanner
+benign_clients:
+- client-web-benign      # portado
+
+observability:
+- tráfego HTTP em PCAP (/app/results)
+- logs do Apache em /app/results (APACHE_LOG_DIR)
+- códigos de resposta HTTP
+credentials:
+  default_login: admin / password
+notes:
+- Setup headless é best-effort; na falha, acessar http://<alvo>/setup.php uma vez.

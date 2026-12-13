@@ -1,0 +1,90 @@
+# Exemplo de ExperimentDefinition amarrando os componentes portados.
+# Espelha mentored/ExperimentDefinitions/1 - K8S-On-Demand-PoC-Simples.yaml,
+# mas com DECISÕES DESTE EXERCÍCIO:
+#   - alvo DVWA real sobre a mentored-base (server-web-dvwa);
+#   - captura PRÓPRIA em cada container (ENABLE_CAPTURE=true), sem sidecar.
+# Registry: docker.io/leftredshift/  (repositório de testes do Leonardo).
+Experiment:
+  name: portabilidade_web_poc
+  topology:
+    links:
+      - id: edge-server-attacker
+        source: web-target
+        target: web-attacker
+        interaction: network
+      - id: edge-server-client
+        source: web-target
+        target: web-client
+        interaction: network
+  nodeactors:
+    # ---------------- ALVO WEB (DVWA sobre mentored-base) ----------------
+    - name: web-target
+      replicas: 1
+      persistent_volume_path:
+        - /app/results/
+        - /app/results/
+      containers:
+        - name: server
+          image: docker.io/leftredshift/server-web-dvwa:v0.1
+          imagePullPolicy: Always
+          securityContext:
+            privileged: true          # necessário p/ captura própria (dumpcap)
+          ports:
+            - containerPort: 80
+          env:
+            - { name: ENABLE_CAPTURE, value: 'true' }
+            - { name: CAPTURE_FILE,   value: 'target.pcapng' }
+            - { name: DVWA_AUTO_SETUP, value: 'true' }
+      icon: https://img.icons8.com/fluency/48/000000/browser-window.png
+      region: ids-go
+
+    # ---------------- CLIENTE BENIGNO ----------------
+    - name: web-client
+      replicas: 1
+      containers:
+        - name: client
+          image: docker.io/leftredshift/client-web-benign:v0.1
+          imagePullPolicy: Always
+          command: [/entry.sh]
+          args: [benign-web-client.sh]
+          securityContext:
+            privileged: true
+          env:
+            - { name: SERVER_NA_NAME,            value: web-target }
+            - { name: ADD_SERVER_IP_TO_COMMAND,  value: 'true' }
+            - { name: ENABLE_CAPTURE,            value: 'true' }
+            - { name: CAPTURE_FILE,              value: 'client.pcapng' }
+            - { name: TIME_WAIT_START,           value: '0' }
+            - { name: TIMEOUT_CMD,               value: '300' }   # roda 5 min
+            - { name: TARGET_PORT,               value: '80' }
+            - { name: MIN_SLEEP,                 value: '1' }
+            - { name: MAX_SLEEP,                 value: '5' }
+      icon: https://img.icons8.com/fluency/48/000000/user-location.png
+      region: ids-go
+
+    # ---------------- ATACANTE WEB LEVE ----------------
+    - name: web-attacker
+      replicas: 1
+      containers:
+        - name: attacker
+          image: docker.io/leftredshift/attacker-web-dos:v0.1
+          imagePullPolicy: Always
+          command: [/entry.sh]
+          args: [web-dos.sh]
+          securityContext:
+            privileged: true
+          env:
+            - { name: SERVER_NA_NAME,            value: web-target }
+            - { name: ADD_SERVER_IP_TO_COMMAND,  value: 'true' }
+            - { name: ENABLE_CAPTURE,            value: 'true' }
+            - { name: CAPTURE_FILE,              value: 'attacker.pcapng' }
+            - { name: TIME_WAIT_START,           value: '30' }    # ataca após 30s de ruído benigno
+            - { name: TIMEOUT_CMD,               value: '10' }    # janela curta de ataque
+            - { name: TARGET_PORT,               value: '80' }
+            - { name: COUNT,                     value: '200' }
+            - { name: CONCURRENCY,               value: '50' }
+            - { name: DELAY_MS,                  value: '100' }
+            - { name: PAYLOAD_SIZE,              value: '16' }
+            - { name: KILL_POD_AFTER_COMMAND,    value: 'false' }
+      icon: https://img.icons8.com/fluency/48/000000/hacker.png
+      region: ids-go

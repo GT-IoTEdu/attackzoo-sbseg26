@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-iot-zenoh-fragments-reassembly
+  namespace: leonardobitzki
+  labels: {app: attack-iot-zenoh-fragments-reassembly, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-iot-zenoh-fragments-reassembly, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-zenoh-pico-fragments-reassembly:latest
+          imagePullPolicy: Always
+          args:
+            - "10.244.0.3"
+            - "7447"

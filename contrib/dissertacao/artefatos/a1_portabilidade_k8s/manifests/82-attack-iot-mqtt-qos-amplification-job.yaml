@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-iot-mqtt-qos-amplification
+  namespace: attackzoo-portability
+  labels: {app: attack-iot-mqtt-qos-amplification, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-iot-mqtt-qos-amplification, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-mqtt-qos-amplification:latest
+          imagePullPolicy: Never
+          args:
+            - "target-mqtt-broker.attackzoo-portability.svc.cluster.local"
+            - "1883"

@@ -1,0 +1,19 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-net-stp-tcn-flood-l2
+  namespace: attackzoo-portability
+  labels: {app: attack-net-stp-tcn-flood-l2, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-net-stp-tcn-flood-l2, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: attack-stp-tcn-flood:latest
+          imagePullPolicy: Never
+          securityContext:
+            capabilities: {add: ["NET_RAW", "NET_ADMIN"]}

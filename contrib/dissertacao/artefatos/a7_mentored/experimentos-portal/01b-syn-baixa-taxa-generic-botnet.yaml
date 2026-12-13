@@ -1,0 +1,88 @@
+# PASSO 1b — família "flood de rede" SEM construir imagem: SYN em BAIXA taxa
+# (~100 pps, 30 s) com a imagem pública ghcr.io/khalilsantana/generic-botnet
+# (hping3 + nmap + entry.sh + mentored-attack), contra o mesmo alvo do passo 1.
+# Equivale em classe ao attackzoo syn-flood (T1498.001), mas com hping3 em vez do
+# sf.py do attackzoo — serve para validar a cadeia, não para o braço comparativo.
+#
+# Sem --flood de propósito: o tráfego atravessa enlaces reais entre sites da RNP.
+# Tempo de Execução sugerido na UI: 120 s.
+Experiment:
+  name: az-01b-syn-baixa-taxa
+  topology:
+    links:
+      - id: link-atacante-alvo
+        source: web-target
+        target: syn-attacker
+        interaction: network
+  nodeactors:
+    - name: web-target
+      replicas: 1
+      region: ids-go
+      persistent_volume_path:
+        - /app/results/
+      containers:
+        - name: server
+          image: docker.io/leftredshift/server-web-simple:v0.1
+          imagePullPolicy: Always
+          command:
+            - bash
+            - -c
+          args:
+            - "sed -i 's#^export APACHE_LOG_DIR=.*#export APACHE_LOG_DIR=/app/results#' /etc/apache2/envvars && exec /usr/local/bin/start-web-target.sh"
+          securityContext:
+            privileged: true
+          ports:
+            - containerPort: 80
+          env:
+            - name: ENABLE_CAPTURE
+              value: "true"
+            # Cluster real (24/11/2026): não há net1; o tráfego por nome passa pela eth0
+            # (Calico). Capturar só nela dá enquadramento Ethernet (com "any" seria SLL v1).
+            - name: CAPTURE_IFACE
+              value: eth0
+            - name: CAPTURE_FILE
+              value: target.pcapng
+    - name: syn-attacker
+      replicas: 1
+      region: ids-rs
+      persistent_volume_path:
+        - /app/results/
+      containers:
+        - name: attacker
+          image: ghcr.io/khalilsantana/generic-botnet:latest
+          imagePullPolicy: Always
+          command:
+            - /entry.sh
+          # mentored-attack <modo> <na-alvo> <iface> <duração_s> <porta> <args do hping3...>
+          # resolve o IP da eth0 do alvo via mentored-get-ip (no cluster real não há net1)
+          # e grava início/fim + IP alvo em /app/results/MENTORED_REGISTRY.yaml (rótulo).
+          # -i u10000 = 1 pacote a cada 10 ms (~100 pps); -d 64 = 64 B de payload.
+          args:
+            - mentored-attack
+            - hping3
+            - web-target
+            - eth0
+            - "30"
+            - "80"
+            - -S
+            - -i
+            - u10000
+            - -d
+            - "64"
+          securityContext:
+            privileged: true
+          env:
+            - name: SERVER_NA_NAME
+              value: web-target
+            # NÃO definir ADD_SERVER_IP_TO_COMMAND aqui: o nome do alvo seria anexado
+            # ao fim dos argumentos do hping3.
+            - name: TIME_WAIT_START
+              value: "30"
+            - name: ENABLE_CAPTURE
+              value: "true"
+            # Cluster real (24/11/2026): não há net1; o tráfego por nome passa pela eth0
+            # (Calico). Capturar só nela dá enquadramento Ethernet (com "any" seria SLL v1).
+            - name: CAPTURE_IFACE
+              value: eth0
+            - name: CAPTURE_FILE
+              value: attacker.pcapng

@@ -1,0 +1,35 @@
+# Politica de rede entre atacante e alvo (Secao 6.4.2): nega todo trafego de
+# entrada no namespace por padrao e libera apenas Pods com role=attacker ->
+# Pods com role=target na porta do servico. ATENCAO (achado real desta
+# sessao): o CNI padrao do minikube (kindnet) NAO aplica NetworkPolicy --
+# o manifesto abaixo e semanticamente correto e sera aceito pelo cluster,
+# mas nao terá efeito de bloqueio real neste ambiente local sem trocar o
+# CNI (ex.: `minikube start --cni=calico` ou habilitar o addon Cilium).
+# Ver RESUMO.md para a verificacao que confirma isso.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-ingress
+  namespace: attackzoo-portability
+spec:
+  podSelector: {}
+  policyTypes: ["Ingress"]
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-attacker-to-target
+  namespace: attackzoo-portability
+spec:
+  podSelector:
+    matchLabels:
+      role: target
+  policyTypes: ["Ingress"]
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels:
+              role: attacker
+      ports:
+        - port: 80
+          protocol: TCP

@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: attack-iot-coap-token-collision
+  namespace: leonardobitzki
+  labels: {app: attack-iot-coap-token-collision, role: attacker}
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: attack-iot-coap-token-collision, role: attacker}
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: attack
+          image: docker.io/leftredshift/attack-coap-token-collision:latest
+          imagePullPolicy: Always
+          args:
+            - "target-coap-server.attackzoo-portability.svc.cluster.local"
+            - "5683"

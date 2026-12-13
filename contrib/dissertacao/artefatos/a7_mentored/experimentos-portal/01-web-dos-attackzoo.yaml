@@ -1,0 +1,94 @@
+# PASSO 1 — primeiro ataque DO ATTACKZOO no MENTORED: dos_http_simple (porte já
+# publicado em docker.io/leftredshift/*:v0.1), alvo e atacante em regiões distintas.
+# Intensidade baixa de propósito (300 req, 10 em paralelo, janela de 30 s).
+#
+# Linha do tempo (t=0 no fim do warm-up / MENTORED_READY):
+#   0-30 s  só o alvo de pé (captura rodando)
+#   30-60 s ataque (TIME_WAIT_START=30, TIMEOUT_CMD=30)
+#   60 s+   alvo ocioso até o fim
+# Tempo de Execução sugerido na UI: 120 s.
+#
+# Validado localmente com simular_mentored.py (ver GUIA_PORTAL_MENTORED.md).
+Experiment:
+  name: az-01-dos-http-simple
+  topology:
+    links:
+      - id: link-atacante-alvo
+        source: web-target
+        target: web-attacker
+        interaction: network
+  nodeactors:
+    - name: web-target
+      replicas: 1
+      region: ids-go
+      persistent_volume_path:
+        - /app/results/
+      containers:
+        - name: server
+          image: docker.io/leftredshift/server-web-simple:v0.1
+          imagePullPolicy: Always
+          # CORREÇÃO sem rebuild: /etc/apache2/envvars sobrescreve APACHE_LOG_DIR com
+          # /var/log/apache2, então o access.log não caía em /app/results (não seria
+          # coletado). O sed reaponta para /app/results e depois roda o start original.
+          command:
+            - bash
+            - -c
+          args:
+            - "sed -i 's#^export APACHE_LOG_DIR=.*#export APACHE_LOG_DIR=/app/results#' /etc/apache2/envvars && exec /usr/local/bin/start-web-target.sh"
+          securityContext:
+            privileged: true
+          ports:
+            - containerPort: 80
+          env:
+            - name: ENABLE_CAPTURE
+              value: "true"
+            # Cluster real (24/11/2026): não há net1; o tráfego por nome passa pela eth0
+            # (Calico). Capturar só nela dá enquadramento Ethernet (com "any" seria SLL v1).
+            - name: CAPTURE_IFACE
+              value: eth0
+            - name: CAPTURE_FILE
+              value: target.pcapng
+    - name: web-attacker
+      replicas: 1
+      region: ids-rs
+      persistent_volume_path:
+        - /app/results/
+      containers:
+        - name: attacker
+          image: docker.io/leftredshift/attacker-web-dos:v0.1
+          imagePullPolicy: Always
+          command:
+            - /entry.sh
+          args:
+            - web-dos.sh
+          securityContext:
+            privileged: true
+          env:
+            - name: SERVER_NA_NAME
+              value: web-target
+            # entry.sh anexa SERVER_NA_NAME ao comando para QUALQUER valor != "no"
+            # (inclusive "false"). Aqui queremos: web-dos.sh recebe o alvo em $1.
+            - name: ADD_SERVER_IP_TO_COMMAND
+              value: "true"
+            - name: TIME_WAIT_START
+              value: "30"
+            - name: TIMEOUT_CMD
+              value: "30"
+            - name: TARGET_PORT
+              value: "80"
+            - name: COUNT
+              value: "300"
+            - name: CONCURRENCY
+              value: "10"
+            - name: DELAY_MS
+              value: "100"
+            - name: PAYLOAD_SIZE
+              value: "16"
+            - name: ENABLE_CAPTURE
+              value: "true"
+            # Cluster real (24/11/2026): não há net1; o tráfego por nome passa pela eth0
+            # (Calico). Capturar só nela dá enquadramento Ethernet (com "any" seria SLL v1).
+            - name: CAPTURE_IFACE
+              value: eth0
+            - name: CAPTURE_FILE
+              value: attacker.pcapng
