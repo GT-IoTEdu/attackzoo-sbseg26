@@ -1,0 +1,650 @@
+{
+ "pre_registro": "protocolo/criterio_ganho_ajustada_run05.md",
+ "reproducao_b5": {
+  "tarefas": 336,
+  "divergencias": 7,
+  "exemplos": [
+   [
+    [
+     "bf_ssh__L0__run05",
+     "suricata"
+    ],
+    "generic_semantically_related_detection",
+    "no_confirmed_detection"
+   ],
+   [
+    [
+     "bf_telnet__L2__run05",
+     "suricata"
+    ],
+    "generic_semantically_related_detection",
+    "no_confirmed_detection"
+   ],
+   [
+    [
+     "bf_telnet__L3__run05",
+     "suricata"
+    ],
+    "generic_semantically_related_detection",
+    "no_confirmed_detection"
+   ],
+   [
+    [
+     "dos_http_simple__L1__run04",
+     "suricata"
+    ],
+    "no_confirmed_detection",
+    "generic_semantically_related_detection"
+   ],
+   [
+    [
+     "dos_http_simple__L2__run04",
+     "suricata"
+    ],
+    "no_confirmed_detection",
+    "generic_semantically_related_detection"
+   ],
+   [
+    [
+     "dos_http_simple__L3__run04",
+     "suricata"
+    ],
+    "no_confirmed_detection",
+    "generic_semantically_related_detection"
+   ],
+   [
+    [
+     "dos_http_simple__L3__run05",
+     "suricata"
+    ],
+    "no_confirmed_detection",
+    "generic_semantically_related_detection"
+   ]
+  ]
+ },
+ "uniao_na_execucao_igual_a_uniao_b5": true,
+ "run05_L1_L3": {
+  "tarefas": 126,
+  "institucional_b5": {
+   "det": 29,
+   "cobertura": 0.2302,
+   "ataques": 4,
+   "por_motor": {
+    "snort": 6,
+    "suricata": 11,
+    "zeek": 12
+   }
+  },
+  "credito_b7": {
+   "det": 60,
+   "cobertura": 0.4762,
+   "ataques": 9,
+   "por_motor": {
+    "snort": 21,
+    "suricata": 24,
+    "zeek": 15
+   }
+  },
+  "ajustada": {
+   "det": 69,
+   "cobertura": 0.5476,
+   "ataques": 9,
+   "por_motor": {
+    "snort": 21,
+    "suricata": 24,
+    "zeek": 24
+   }
+  },
+  "institucional_sens": {
+   "det": 26,
+   "cobertura": 0.2063,
+   "ataques": 4,
+   "por_motor": {
+    "snort": 6,
+    "suricata": 11,
+    "zeek": 9
+   }
+  },
+  "ajustada_sens": {
+   "det": 66,
+   "cobertura": 0.5238,
+   "ataques": 9,
+   "por_motor": {
+    "snort": 21,
+    "suricata": 24,
+    "zeek": 21
+   }
+  },
+  "ganho_tarefas": 40,
+  "ganho_pp": 31.7,
+  "ganho_tarefas_sens": 40,
+  "ataques_ganhos": [
+   "dos_http_simple",
+   "net_arp_spoof",
+   "php_lfi_enumeration",
+   "recon_port_scanner_tcp",
+   "web_dir_enumeration"
+  ],
+  "por_ataque": {
+   "php_lfi_enumeration": {
+    "institucional": 0,
+    "b7": 9,
+    "ajustada": 9,
+    "tarefas": 9
+   },
+   "web_dir_enumeration": {
+    "institucional": 0,
+    "b7": 9,
+    "ajustada": 9,
+    "tarefas": 9
+   },
+   "dos_http_simple": {
+    "institucional": 0,
+    "b7": 6,
+    "ajustada": 6,
+    "tarefas": 9
+   },
+   "dos_http_slowloris": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 9
+   },
+   "net_arp_spoof": {
+    "institucional": 0,
+    "b7": 3,
+    "ajustada": 3,
+    "tarefas": 9
+   },
+   "net_dhcp_starvation": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 9
+   },
+   "iot_xrce_dds_discovery_poison": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 9
+   },
+   "iot_zenoh_pico_memory_exhaustion": {
+    "institucional": 6,
+    "b7": 6,
+    "ajustada": 6,
+    "tarefas": 9
+   },
+   "recon_port_scanner_os": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 9
+   },
+   "recon_port_scanner_tcp": {
+    "institucional": 0,
+    "b7": 9,
+    "ajustada": 9,
+    "tarefas": 9
+   },
+   "exf_icmp_tunnel": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 9
+   },
+   "exf_dns_tunneling": {
+    "institucional": 9,
+    "b7": 6,
+    "ajustada": 9,
+    "tarefas": 9
+   },
+   "bf_ssh": {
+    "institucional": 9,
+    "b7": 6,
+    "ajustada": 9,
+    "tarefas": 9
+   },
+   "bf_telnet": {
+    "institucional": 5,
+    "b7": 6,
+    "ajustada": 9,
+    "tarefas": 9
+   }
+  }
+ },
+ "run05_L0": {
+  "tarefas": 42,
+  "institucional_b5": {
+   "det": 3,
+   "cobertura": 0.0714,
+   "ataques": 2,
+   "por_motor": {
+    "snort": 1,
+    "suricata": 1,
+    "zeek": 1
+   }
+  },
+  "credito_b7": {
+   "det": 4,
+   "cobertura": 0.0952,
+   "ataques": 2,
+   "por_motor": {
+    "snort": 2,
+    "suricata": 2,
+    "zeek": 0
+   }
+  },
+  "ajustada": {
+   "det": 5,
+   "cobertura": 0.119,
+   "ataques": 2,
+   "por_motor": {
+    "snort": 2,
+    "suricata": 2,
+    "zeek": 1
+   }
+  },
+  "institucional_sens": {
+   "det": 2,
+   "cobertura": 0.0476,
+   "ataques": 1,
+   "por_motor": {
+    "snort": 1,
+    "suricata": 1,
+    "zeek": 0
+   }
+  },
+  "ajustada_sens": {
+   "det": 4,
+   "cobertura": 0.0952,
+   "ataques": 2,
+   "por_motor": {
+    "snort": 2,
+    "suricata": 2,
+    "zeek": 0
+   }
+  },
+  "ganho_tarefas": 2,
+  "ganho_pp": 4.8,
+  "ganho_tarefas_sens": 2,
+  "ataques_ganhos": [],
+  "por_ataque": {
+   "php_lfi_enumeration": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "web_dir_enumeration": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "dos_http_simple": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "dos_http_slowloris": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "net_arp_spoof": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "net_dhcp_starvation": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "iot_xrce_dds_discovery_poison": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "iot_zenoh_pico_memory_exhaustion": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "recon_port_scanner_os": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "recon_port_scanner_tcp": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "exf_icmp_tunnel": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "exf_dns_tunneling": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "bf_ssh": {
+    "institucional": 2,
+    "b7": 2,
+    "ajustada": 2,
+    "tarefas": 3
+   },
+   "bf_telnet": {
+    "institucional": 1,
+    "b7": 2,
+    "ajustada": 3,
+    "tarefas": 3
+   }
+  }
+ },
+ "run04_L1_L3": {
+  "tarefas": 126,
+  "institucional_b5": {
+   "det": 27,
+   "cobertura": 0.2143,
+   "ataques": 4,
+   "por_motor": {
+    "snort": 6,
+    "suricata": 9,
+    "zeek": 12
+   }
+  },
+  "credito_b7": {
+   "det": 60,
+   "cobertura": 0.4762,
+   "ataques": 9,
+   "por_motor": {
+    "snort": 21,
+    "suricata": 24,
+    "zeek": 15
+   }
+  },
+  "ajustada": {
+   "det": 69,
+   "cobertura": 0.5476,
+   "ataques": 9,
+   "por_motor": {
+    "snort": 21,
+    "suricata": 24,
+    "zeek": 24
+   }
+  },
+  "institucional_sens": {
+   "det": 24,
+   "cobertura": 0.1905,
+   "ataques": 3,
+   "por_motor": {
+    "snort": 6,
+    "suricata": 9,
+    "zeek": 9
+   }
+  },
+  "ajustada_sens": {
+   "det": 66,
+   "cobertura": 0.5238,
+   "ataques": 9,
+   "por_motor": {
+    "snort": 21,
+    "suricata": 24,
+    "zeek": 21
+   }
+  },
+  "ganho_tarefas": 42,
+  "ganho_pp": 33.3,
+  "ganho_tarefas_sens": 42,
+  "ataques_ganhos": [
+   "dos_http_simple",
+   "net_arp_spoof",
+   "php_lfi_enumeration",
+   "recon_port_scanner_tcp",
+   "web_dir_enumeration"
+  ],
+  "por_ataque": {
+   "php_lfi_enumeration": {
+    "institucional": 0,
+    "b7": 9,
+    "ajustada": 9,
+    "tarefas": 9
+   },
+   "web_dir_enumeration": {
+    "institucional": 0,
+    "b7": 9,
+    "ajustada": 9,
+    "tarefas": 9
+   },
+   "dos_http_simple": {
+    "institucional": 0,
+    "b7": 6,
+    "ajustada": 6,
+    "tarefas": 9
+   },
+   "dos_http_slowloris": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 9
+   },
+   "net_arp_spoof": {
+    "institucional": 0,
+    "b7": 3,
+    "ajustada": 3,
+    "tarefas": 9
+   },
+   "net_dhcp_starvation": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 9
+   },
+   "iot_xrce_dds_discovery_poison": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 9
+   },
+   "iot_zenoh_pico_memory_exhaustion": {
+    "institucional": 6,
+    "b7": 6,
+    "ajustada": 6,
+    "tarefas": 9
+   },
+   "recon_port_scanner_os": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 9
+   },
+   "recon_port_scanner_tcp": {
+    "institucional": 0,
+    "b7": 9,
+    "ajustada": 9,
+    "tarefas": 9
+   },
+   "exf_icmp_tunnel": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 9
+   },
+   "exf_dns_tunneling": {
+    "institucional": 9,
+    "b7": 6,
+    "ajustada": 9,
+    "tarefas": 9
+   },
+   "bf_ssh": {
+    "institucional": 9,
+    "b7": 6,
+    "ajustada": 9,
+    "tarefas": 9
+   },
+   "bf_telnet": {
+    "institucional": 3,
+    "b7": 6,
+    "ajustada": 9,
+    "tarefas": 9
+   }
+  }
+ },
+ "run04_L0": {
+  "tarefas": 42,
+  "institucional_b5": {
+   "det": 3,
+   "cobertura": 0.0714,
+   "ataques": 2,
+   "por_motor": {
+    "snort": 1,
+    "suricata": 1,
+    "zeek": 1
+   }
+  },
+  "credito_b7": {
+   "det": 4,
+   "cobertura": 0.0952,
+   "ataques": 2,
+   "por_motor": {
+    "snort": 2,
+    "suricata": 2,
+    "zeek": 0
+   }
+  },
+  "ajustada": {
+   "det": 5,
+   "cobertura": 0.119,
+   "ataques": 2,
+   "por_motor": {
+    "snort": 2,
+    "suricata": 2,
+    "zeek": 1
+   }
+  },
+  "institucional_sens": {
+   "det": 2,
+   "cobertura": 0.0476,
+   "ataques": 1,
+   "por_motor": {
+    "snort": 1,
+    "suricata": 1,
+    "zeek": 0
+   }
+  },
+  "ajustada_sens": {
+   "det": 4,
+   "cobertura": 0.0952,
+   "ataques": 2,
+   "por_motor": {
+    "snort": 2,
+    "suricata": 2,
+    "zeek": 0
+   }
+  },
+  "ganho_tarefas": 2,
+  "ganho_pp": 4.8,
+  "ganho_tarefas_sens": 2,
+  "ataques_ganhos": [],
+  "por_ataque": {
+   "php_lfi_enumeration": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "web_dir_enumeration": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "dos_http_simple": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "dos_http_slowloris": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "net_arp_spoof": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "net_dhcp_starvation": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "iot_xrce_dds_discovery_poison": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "iot_zenoh_pico_memory_exhaustion": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "recon_port_scanner_os": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "recon_port_scanner_tcp": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "exf_icmp_tunnel": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "exf_dns_tunneling": {
+    "institucional": 0,
+    "b7": 0,
+    "ajustada": 0,
+    "tarefas": 3
+   },
+   "bf_ssh": {
+    "institucional": 2,
+    "b7": 2,
+    "ajustada": 2,
+    "tarefas": 3
+   },
+   "bf_telnet": {
+    "institucional": 1,
+    "b7": 2,
+    "ajustada": 3,
+    "tarefas": 3
+   }
+  }
+ }
+}

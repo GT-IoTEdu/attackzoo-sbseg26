@@ -1,0 +1,318 @@
+{
+  "schema_version": 2,
+  "mapping_id": "semantic_mapping_somente_b7_v1",
+  "created_on": "2026-12-06",
+  "source_csv": [
+    "mapeamento/mapeamento_proposto_revisado.csv",
+    "mapeamento/mapeamento_zeek_suplementar.csv"
+  ],
+  "review_by": "Leonardo (revisao manual assinatura-a-assinatura contra o executor do GT)",
+  "match_policy": {
+    "snort": "gid_sid",
+    "suricata": "gid_sid",
+    "zeek": "module_type"
+  },
+  "allowed_outcomes": [
+    "generic_semantically_related_detection",
+    "specific_detection"
+  ],
+  "diagnostic_rules": {
+    "snort_signature_prefixes": [
+      "116:"
+    ],
+    "suricata_message_prefixes": [
+      "SURICATA "
+    ],
+    "zeek_notice_prefixes": [
+      "CaptureLoss::"
+    ],
+    "zeek_notice_exact": [
+      "Intel_Framework_Ready"
+    ]
+  },
+  "family_generic": [],
+  "mappings": [
+    {
+      "attack_id": "php_lfi_enumeration",
+      "engine": "snort",
+      "signature": "1:9901001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "php_lfi_enumeration",
+      "engine": "suricata",
+      "signature": "1:9901001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "php_lfi_enumeration",
+      "engine": "snort",
+      "signature": "1:9901002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "php_lfi_enumeration",
+      "engine": "suricata",
+      "signature": "1:9901002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "php_lfi_enumeration",
+      "engine": "zeek",
+      "signature": "B7_Web::LFI_Attempt",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "web_dir_enumeration",
+      "engine": "snort",
+      "signature": "1:9901003",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "web_dir_enumeration",
+      "engine": "suricata",
+      "signature": "1:9901003",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "web_dir_enumeration",
+      "engine": "snort",
+      "signature": "1:9901004",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "web_dir_enumeration",
+      "engine": "suricata",
+      "signature": "1:9901004",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "web_dir_enumeration",
+      "engine": "zeek",
+      "signature": "B7_Web::Dir_Enumeration",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "dos_http_simple",
+      "engine": "snort",
+      "signature": "1:9902001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "dos_http_simple",
+      "engine": "suricata",
+      "signature": "1:9902001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "dos_http_simple",
+      "engine": "zeek",
+      "signature": "B7_DoS::HTTP_Conn_Flood",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "dos_http_slowloris",
+      "engine": "zeek",
+      "signature": "B7_DoS::Slowloris",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "net_arp_spoof",
+      "engine": "zeek",
+      "signature": "B7_Net::ARP_Spoof",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "snort",
+      "signature": "1:9903001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "suricata",
+      "signature": "1:9903001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "zeek",
+      "signature": "B7_Net::DHCP_Starvation",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "snort",
+      "signature": "1:9904001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "suricata",
+      "signature": "1:9904001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "zeek",
+      "signature": "B7_IoT::XRCE_Discovery_Poison",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "snort",
+      "signature": "1:9904002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "suricata",
+      "signature": "1:9904002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "snort",
+      "signature": "1:9904003",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "suricata",
+      "signature": "1:9904003",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "zeek",
+      "signature": "B7_IoT::Zenoh_Memory_Exhaustion",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_tcp",
+      "engine": "snort",
+      "signature": "1:9905001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_tcp",
+      "engine": "suricata",
+      "signature": "1:9905001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_tcp",
+      "engine": "zeek",
+      "signature": "B7_Recon::Port_Scan_TCP",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "snort",
+      "signature": "1:9905002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "suricata",
+      "signature": "1:9905002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "snort",
+      "signature": "1:9905003",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "suricata",
+      "signature": "1:9905003",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "zeek",
+      "signature": "B7_Recon::Port_Scan_OS",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "snort",
+      "signature": "1:9906001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "suricata",
+      "signature": "1:9906001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "snort",
+      "signature": "1:9907001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "suricata",
+      "signature": "1:9907001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "bf_telnet",
+      "engine": "snort",
+      "signature": "1:9907002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "bf_telnet",
+      "engine": "suricata",
+      "signature": "1:9907002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    }
+  ],
+  "derived_from": "semantic_mapping_confirmatory_v1",
+  "note_b7": "Mapeamento confirmatório v1 inalterado + créditos B7 (specific_detection) apenas ao ataque-alvo declarado; ver protocolo/criterio_ganho_ajustada_run05.md"
+}

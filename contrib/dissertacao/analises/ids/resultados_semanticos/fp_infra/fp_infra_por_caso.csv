@@ -1,0 +1,10 @@
+service,capture,duration_s,fp_total,regras_disparadas
+arp,run01.pcap,20.44,0,nenhuma
+arp,run02.pcap,24.83,0,nenhuma
+arp,run03.pcap,20.45,0,nenhuma
+dhcp,run01.pcap,7.31,0,nenhuma
+dhcp,run02.pcap,7.29,0,nenhuma
+dhcp,run03.pcap,7.29,0,nenhuma
+dns,run01.pcap,16.46,0,nenhuma
+dns,run02.pcap,16.45,0,nenhuma
+dns,run03.pcap,16.45,0,nenhuma

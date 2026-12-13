@@ -1,0 +1,21 @@
+{
+  "condition": "clean_upstream_v1",
+  "confirmatory_mapping_applied": true,
+  "environment_id": "ids_clean_upstream_environment_v1",
+  "error_count": 0,
+  "errors": [],
+  "mapped_outcome_counts": {
+    "generic_semantically_related_detection": 15,
+    "specific_detection": 30,
+    "unrelated_or_unmapped": 3555
+  },
+  "note": "preliminary_outcome e independente de mapeamento (alerta nao-diagnostico na janela+endpoint); mapeamento confirmatorio por ataque pendente.",
+  "preliminary_outcome_counts": {
+    "relevant_alert": 395,
+    "visibility_only": 3205
+  },
+  "run_dir": "/home/leonardo/claude-projects/dissertacao/analises/ids/execucoes/b2_clean_matriz",
+  "schema_version": 1,
+  "skipped_count": 0,
+  "tasks": 3600
+}

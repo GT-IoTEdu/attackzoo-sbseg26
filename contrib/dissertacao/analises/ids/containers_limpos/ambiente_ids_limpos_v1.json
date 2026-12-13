@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "inventory_id": "ids_clean_upstream_environment_v1",
+  "execution_profile": "clean_upstream_v1",
+  "recorded_at": "2026-09-01T20:36:00-03:00",
+  "comparison_scope": "Ambiente paralelo sem regras ou detectores personalizados do AttackZoo.",
+  "engines": {
+    "snort": {
+      "version": "3.10.0.0",
+      "image_tag": "dissertacao/ids-clean-snort:3.10.0.0-v1",
+      "image_id": "sha256:cee6eeaeaa0bdefcf548948c643102494d4caca340fc6dbef445eb65c665b95a",
+      "upstream_reference": "ciscotalos/snort3@sha256:f15f714fd61ade114b1039687dd43352cae26cd6401b89f2b03404e0d21e322f",
+      "configuration_path": "/opt/dissertacao/snort/clean.lua",
+      "configuration_sha256": "2daafafb4920e32dadc87cda52e2105d656a1086286792cfa6c76126432b865a",
+      "upstream_configuration_sha256": "b407fd77e274613621861e506e26a04d79099db999d6d369ebe411c542df380f",
+      "rules_path": "/home/snorty/snort3/etc/rules/snort3-community.rules",
+      "rules_file_count": 1,
+      "rules_line_count": 4017,
+      "rules_aggregate_sha256": "9113fb15ac089b72aacc4c099dff4dfdb5d8762915d36ee38bcfbc695dd8b8a9",
+      "notes": "A imagem upstream disponível contém Snort 3.10.0.0; regras internas e snapshot comunitário da própria imagem são habilitados."
+    },
+    "suricata": {
+      "version": "8.0.6",
+      "image_tag": "dissertacao/ids-clean-suricata:8.0.6-v1",
+      "image_id": "sha256:603bea8be3defa08b191a33ff70d29a7b0a6e41c1a3198c00025048b0617f1f7",
+      "upstream_reference": "jasonish/suricata:8.0.6@sha256:cc7fdda42b6aec84c7c0bb08109df56e339c5585e2f32f1a91522dda081d4cd9",
+      "configuration_path": "/etc/suricata/suricata.yaml",
+      "configuration_sha256": "f43711327297b40ef6f83787b72600a57758bbe3404083d7833d81ff557e6e22",
+      "rules_path": "/var/lib/suricata/rules/suricata.rules",
+      "rules_file_count": 1,
+      "rules_line_count": 68643,
+      "enabled_rule_count": 52691,
+      "rules_aggregate_sha256": "cd554122d24f75a78218cfcd67464b249ea40e39c66a050e5243ad4b0994cb7e",
+      "ruleset": "Emerging Threats Open via suricata-update 1.3.8",
+      "notes": "O cache MPM foi desativado para execução não privilegiada e sem diretório gravável interno."
+    },
+    "zeek": {
+      "version": "8.2.2",
+      "image_tag": "dissertacao/ids-clean-zeek:8.2.2-v1",
+      "image_id": "sha256:eb7fa2b060cdbff4d8b18fd925f4f6357f3f598b45afc806c4efbbd4282572e0",
+      "upstream_reference": "zeek/zeek:8.2.2@sha256:703f0b22af150d9418739b2a012fbfb5d01ee004aded3bd43b0175010db05928",
+      "configuration_path": "/opt/dissertacao/zeek/clean.zeek",
+      "configuration_sha256": "0b79a67a91ab6c0f52187063a86f3ccd5603456f6aee43dbc7cc90f0811cf50e",
+      "upstream_policy_path": "/usr/local/zeek/share/zeek/site/local.zeek",
+      "upstream_policy_sha256": "1413181364de3c845a2c89b03f1f031a06d81d191fbfc97dc499cfbadd41ab5e",
+      "rules_path": "/usr/local/zeek/share/zeek/site/local.zeek",
+      "policy_directory": "/usr/local/zeek/share/zeek/site",
+      "rules_file_count": 1,
+      "rules_aggregate_sha256": "1413181364de3c845a2c89b03f1f031a06d81d191fbfc97dc499cfbadd41ab5e",
+      "notes": "Somente a política local distribuída pelo Zeek é carregada; não há detectores personalizados do AttackZoo."
+    }
+  },
+  "offline_replay": {
+    "network_mode": "none",
+    "run_as_host_user": true,
+    "snort_sll2_policy": "Converter cópia temporária de DLT_LINUX_SLL2 para Ethernet; MACs sintéticos não sustentam inferência L2.",
+    "checksum_policy": "Snort e Suricata recebem -k none porque os PCAPs foram capturados em ambiente com offload; eventos explícitos de decoder permanecem registráveis pelas regras.",
+    "zeek_policy": "Separar Notice da mera visibilidade em logs, conforme protocolo analítico."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "inventory_id": "ids_iotedu_rules_environment_v1",
+  "execution_profile": "iotedu_rules_v1",
+  "recorded_at": "2026-11-01T00:00:00-03:00",
+  "comparison_scope": "Condicao institucional: imagens iotedu/ids-*-rules:local com o conjunto de regras/assinaturas mantido pelo GT-IoTEdu.",
+  "rules_provenance": {
+    "repo": "GT-IoTEdu/ataques-regras-e-assinaturas",
+    "commit_declarado_no_texto": "b64fa47a",
+    "acesso": "restrito ao grupo",
+    "nota": "Confirmar que as imagens iotedu/ids-*-rules:local correspondem a este commit."
+  },
+  "version_note": "ATENCAO (achado 2026-11-01): as versoes dos motores DIFEREM da condicao limpa clean_upstream_v1 (snort 3.10.0.0, suricata 8.0.6, zeek 8.2.2). Aqui: snort 3.9.7.0, suricata 8.0.7, zeek 9.0.0. Comparar cobertura B2 (limpa) x B5 (institucional) confunde efeito de REGRAS com efeito de VERSAO do motor. Decisao metodologica pendente: (a) aceitar e declarar como limitacao, ou (b) reconstruir imagens institucionais sobre as MESMAS versoes da condicao limpa, trocando apenas o conjunto de regras.",
+  "engines": {
+    "snort": {
+      "version": "3.9.7.0",
+      "image_tag": "iotedu/ids-snort-rules:local",
+      "image_id": "sha256:389066ba3c940789a64a93383f850dc3080e6217de3d08111b305647933a3ce9",
+      "configuration_path": "/opt/snort3/etc/snort/snort.lua",
+      "configuration_sha256": "324d98979c297c5c2febe2bbd3b0f9345e224270fc8c6eaa14347e1c7b7508ff",
+      "entrypoint": "/opt/snort3/bin/snort",
+      "notes": "Ramo nao-limpo do build_command: -c /opt/snort3/etc/snort/snort.lua."
+    },
+    "suricata": {
+      "version": "8.0.7",
+      "image_tag": "iotedu/ids-suricata-rules:local",
+      "image_id": "sha256:fc6450027ec31570e6fe6c899da93caf40dae0546325827ff7fe4bb371b05314",
+      "configuration_path": "/etc/suricata/suricata.yaml",
+      "configuration_sha256": "0f67d2af5270e95713c3677a6f93f62fdbe51f38ec4f34c4b8173672f9336680",
+      "entrypoint": "/usr/bin/suricata",
+      "supplementary_group_id": 106,
+      "notes": "Ramo nao-limpo do build_command: -c /etc/suricata/suricata.yaml. Imagem usa /etc/suricata (750, dono 105:106) e /var/lib/suricata (2770); execucao nao-root exige --group-add 106 (supplementary_group_id), que o build_command aplica."
+    },
+    "zeek": {
+      "version": "9.0.0",
+      "image_tag": "iotedu/ids-zeek-rules:local",
+      "image_id": "sha256:0e3a96099b498f454b5e4cd2ddc9febb0637bc891980d4fa3e975a53b6ecb0ae",
+      "configuration_path": "/usr/local/zeek/share/zeek/site/local.zeek",
+      "configuration_sha256": "fc95aa94289978591fbe674b85761fa0e2f5fe359d51c16268c5ed4b5151a939",
+      "entrypoint": "/usr/local/zeek/bin/zeek",
+      "notes": "Ramo nao-limpo do build_command: carrega /usr/local/zeek/share/zeek/site/local.zeek."
+    }
+  }
+}

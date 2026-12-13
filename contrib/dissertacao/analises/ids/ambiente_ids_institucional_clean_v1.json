@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "inventory_id": "ids_iotedu_rules_on_clean_engines_v1",
+  "execution_profile": "iotedu_on_clean_v1",
+  "recorded_at": "2026-11-01T00:00:00-03:00",
+  "comparison_scope": "Condicao institucional (regras + configs do GT-IoTEdu) sobre as MESMAS versoes de motor da condicao limpa (snort 3.10.0.0, suricata 8.0.6, zeek 8.2.2), para isolar o efeito do conjunto de regras na QP5. Usa o ramo nao-limpo do build_command.",
+  "rules_provenance": {
+    "repo": "GT-IoTEdu/ataques-regras-e-assinaturas",
+    "nota": "Regras/configs copiadas do repo local; snort.lua->rules/all.rules (42 includes); suricata etc/+rules/; zeek site/."
+  },
+  "version_match_note": "Versoes de motor casadas com clean_upstream_v1: a diferenca B2 x B5 isola regras/config institucionais, nao a versao do motor.",
+  "engines": {
+    "snort": {
+      "version": "3.10.0.0",
+      "image_tag": "dissertacao/ids-iotedu-clean-snort:3.10.0.0-v1",
+      "image_id": "sha256:a65c7b57b23e5b4c4771477497243ce517b6afcefee50d368d5769bcb6f1fe63",
+      "configuration_path": "/opt/snort3/etc/snort/snort.lua",
+      "entrypoint": "/opt/snort3/bin/snort",
+      "notes": "Recompilado 3.10.0.0 (Dockerfile do GT, versao trocada, make -j8). Ramo nao-limpo: -c /opt/snort3/etc/snort/snort.lua."
+    },
+    "suricata": {
+      "version": "8.0.6",
+      "image_tag": "dissertacao/ids-iotedu-clean-suricata:8.0.6-v1",
+      "image_id": "sha256:400d001478f148a1a1b438a2fbc2e936721153c1d1d8980f05eff6959fc23547",
+      "configuration_path": "/etc/suricata/suricata.yaml",
+      "entrypoint": "/usr/bin/suricata",
+      "notes": "FROM jasonish/suricata:8.0.6 + etc/+rules/ do GT. /etc/suricata e 755 (mundo-legivel) -> sem --group-add."
+    },
+    "zeek": {
+      "version": "8.2.2",
+      "image_tag": "dissertacao/ids-iotedu-clean-zeek:8.2.2-v1",
+      "image_id": "sha256:63fcb729651e932ce354d98877b02071327577556e2202423043ac48e7f35557",
+      "configuration_path": "/usr/local/zeek/share/zeek/site/local.zeek",
+      "entrypoint": "/usr/local/zeek/bin/zeek",
+      "notes": "FROM zeek/zeek:8.2.2 + site/ do GT. Ramo nao-limpo carrega /usr/local/zeek/share/zeek/site/local.zeek."
+    }
+  }
+}

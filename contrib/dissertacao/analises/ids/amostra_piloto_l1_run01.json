@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "selection_id": "ids_pilot_l1_run01_v1",
+  "purpose": "Piloto técnico offline dos três IDS; não produz a matriz confirmatória da QP5.",
+  "campaign_id": "all_5runs_4levels",
+  "level": "L1",
+  "run_id": "run01",
+  "selection_policy": "Amostra prévia aos resultados, cobrindo as sete famílias analíticas, TCP, UDP, ICMPv6, ARP e quatro protocolos IoT.",
+  "attacks": [
+    {
+      "attack_id": "bf_ssh",
+      "family_id": "remote_access_brute_force",
+      "reason": "Representa força bruta remota e tráfego TCP/SSH."
+    },
+    {
+      "attack_id": "dos_syn_flood",
+      "family_id": "denial_of_service_impact",
+      "reason": "Representa inundação TCP com estado incompleto."
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "family_id": "denial_of_service_impact",
+      "reason": "Representa inundação UDP e captura volumosa."
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "family_id": "exfiltration_tunneling",
+      "reason": "Representa exfiltração/túnel com semântica DNS."
+    },
+    {
+      "attack_id": "iot_coap_response_fuzz",
+      "family_id": "iot_protocol_attacks",
+      "reason": "Representa CoAP e anomalia de resposta."
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "family_id": "iot_protocol_attacks",
+      "reason": "Representa MQTT sobre TCP e abuso de LWT."
+    },
+    {
+      "attack_id": "iot_xrce_dds_malformed_inject",
+      "family_id": "iot_protocol_attacks",
+      "reason": "Representa XRCE-DDS/UDP e injeção malformada."
+    },
+    {
+      "attack_id": "iot_zenoh_pico_proto_fuzzer",
+      "family_id": "iot_protocol_attacks",
+      "reason": "Representa Zenoh-Pico/UDP e fuzzing de protocolo."
+    },
+    {
+      "attack_id": "net_arp_spoof",
+      "family_id": "network_interception_exploitation",
+      "reason": "Representa interceptação em camada 2 e explicita o limite da conversão SLL2 do Snort."
+    },
+    {
+      "attack_id": "net_ipv6_ra_flood",
+      "family_id": "network_interception_exploitation",
+      "reason": "Representa ICMPv6/RA e o maior PCAP da amostra."
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "family_id": "reconnaissance_discovery",
+      "reason": "Representa reconhecimento multiprotocolo e varredura de portas."
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "family_id": "web_application_attacks",
+      "reason": "Representa ataque de aplicação com semântica HTTP."
+    }
+  ]
+}

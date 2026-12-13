@@ -1,0 +1,10 @@
+case_id,origin,service,profile,run_id,duration_s,engine,status,events,diagnostic,pertinent
+trex__sfr__alto__run01,trex,sfr,alto,run01,82.89546,snort,completed,436803,0,436803
+trex__sfr__alto__run01,trex,sfr,alto,run01,82.89546,suricata,completed_with_warnings,0,0,0
+trex__sfr__alto__run01,trex,sfr,alto,run01,82.89546,zeek,completed,1732,1,1731
+trex__sfr__baixo__run01,trex,sfr,baixo,run01,61.453099,snort,completed,0,0,0
+trex__sfr__baixo__run01,trex,sfr,baixo,run01,61.453099,suricata,completed_with_warnings,0,0,0
+trex__sfr__baixo__run01,trex,sfr,baixo,run01,61.453099,zeek,completed,23,1,22
+trex__sfr__medio__run01,trex,sfr,medio,run01,75.89608,snort,completed,36450,0,36450
+trex__sfr__medio__run01,trex,sfr,medio,run01,75.89608,suricata,completed_with_warnings,0,0,0
+trex__sfr__medio__run01,trex,sfr,medio,run01,75.89608,zeek,completed,192,1,191

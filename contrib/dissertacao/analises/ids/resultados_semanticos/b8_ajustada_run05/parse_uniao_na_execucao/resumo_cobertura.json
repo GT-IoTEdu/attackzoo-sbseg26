@@ -1,0 +1,29 @@
+{
+  "condition": "ajustada_uniao_na_execucao",
+  "confirmatory_mapping_applied": true,
+  "environment_id": "ids_iotedu_rules_on_clean_engines_v1",
+  "error_count": 0,
+  "errors": [],
+  "l2_strict_attacks": [
+    "net_arp_spoof",
+    "net_cdp_table_flood",
+    "net_stp_conf_flood",
+    "net_stp_tcn_flood",
+    "recon_arp_scan"
+  ],
+  "mapped_outcome_counts": {
+    "generic_semantically_related_detection": 20,
+    "no_confirmed_detection": 188,
+    "specific_detection": 128
+  },
+  "mapping_id": "semantic_mapping_ajustada_b7_v1",
+  "note": "preliminary_outcome = alerta nao-diagnostico na janela+endpoint (independe de mapeamento). mapped_outcome = confirmatorio por ataque (casamento GID:SID snort/suricata, Module::Type zeek, + family_generic para ddos transversal).",
+  "preliminary_outcome_counts": {
+    "relevant_alert": 264,
+    "visibility_only": 72
+  },
+  "run_dir": "/home/leonardo/claude-projects/dissertacao/analises/ids/execucoes/b8_ajustada_matriz",
+  "schema_version": 1,
+  "skipped_count": 0,
+  "tasks": 336
+}

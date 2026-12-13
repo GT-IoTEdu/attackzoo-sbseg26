@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "mapping_id": "semantic_mapping_clean_pilot_v1",
+  "environment_id": "ids_clean_upstream_environment_v1",
+  "scope": "Exploratory L1/run01 pilot only; must not be reused as the frozen confirmatory mapping without review on run01-run04.",
+  "created_on": "2026-09-06",
+  "allowed_outcomes": [
+    "specific_detection",
+    "generic_semantically_related_detection"
+  ],
+  "diagnostic_rules": {
+    "snort_signature_prefixes": ["116:"],
+    "suricata_message_prefixes": ["SURICATA "],
+    "zeek_notice_prefixes": ["CaptureLoss::"],
+    "zeek_notice_exact": ["Intel_Framework_Ready"]
+  },
+  "mappings": [
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "snort",
+      "signature": "122:1:1",
+      "outcome": "specific_detection",
+      "rationale": "Snort port_scan identifies a TCP port scan during the attack window against the declared target."
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "suricata",
+      "signature": "1:2024364:5",
+      "outcome": "specific_detection",
+      "rationale": "ET SCAN explicitly identifies an Nmap user agent during the attack window against the declared target."
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "engine": "snort",
+      "signature": "1:1122:16",
+      "outcome": "generic_semantically_related_detection",
+      "rationale": "The payload indicates an /etc/passwd access attempt but does not specifically identify SQL injection."
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "engine": "snort",
+      "signature": "1:1147:21",
+      "outcome": "generic_semantically_related_detection",
+      "rationale": "The payload indicates command/file access behavior related to exploitation but does not specifically identify SQL injection."
+    }
+  ]
+}

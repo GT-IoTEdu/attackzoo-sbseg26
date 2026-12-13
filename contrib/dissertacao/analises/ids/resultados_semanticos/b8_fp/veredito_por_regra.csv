@@ -1,0 +1,26 @@
+rule_id,servico_pareado,veredito,x_leve,alto,y_max,fp_cruzado,evidencia
+9901001,http,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+9901002,http,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+9901003,http,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+9901004,http,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+9902001,http,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+9903001,NAO_COBERTO,NAO_COBERTO,-,-,0,0,servico nao presente na campanha benigna
+9904001,xrce,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+9904002,zenoh,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+9904003,zenoh,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+9905001,ALL,MANTER,0 casos,-,0.0,0,0 disparos no benigno
+9905002,ALL,MANTER,0 casos,-,0.0,0,0 disparos no benigno
+9905003,ALL,MANTER,0 casos,-,0.0,0,0 disparos no benigno
+9906001,NAO_COBERTO,NAO_COBERTO,-,-,0,0,servico nao presente na campanha benigna
+9907001,ssh,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+9907002,telnet,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+B7_DoS::HTTP_Conn_Flood,http,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+B7_DoS::Slowloris,http,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+B7_IoT::XRCE_Discovery_Poison,xrce,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+B7_IoT::Zenoh_Memory_Exhaustion,zenoh,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+B7_Net::ARP_Spoof,NAO_COBERTO,NAO_COBERTO,-,-,0,0,servico nao presente na campanha benigna
+B7_Net::DHCP_Starvation,NAO_COBERTO,NAO_COBERTO,-,-,0,0,servico nao presente na campanha benigna
+B7_Recon::Port_Scan_OS,ALL,MANTER,0 casos,-,0.0,0,0 disparos no benigno
+B7_Recon::Port_Scan_TCP,ALL,MANTER,0 casos,-,0.0,0,0 disparos no benigno
+B7_Web::Dir_Enumeration,http,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado
+B7_Web::LFI_Attempt,http,MANTER,0/10,0/5,0.0,0,sem disparo no servico pareado

@@ -1,0 +1,19 @@
+{
+  "condition": "iotedu_on_clean_v1",
+  "confirmatory_mapping_applied": true,
+  "environment_id": "ids_iotedu_rules_on_clean_engines_v1",
+  "error_count": 0,
+  "errors": [],
+  "mapped_outcome_counts": {
+    "unrelated_or_unmapped": 3600
+  },
+  "note": "preliminary_outcome e independente de mapeamento (alerta nao-diagnostico na janela+endpoint); mapeamento confirmatorio por ataque pendente.",
+  "preliminary_outcome_counts": {
+    "relevant_alert": 2680,
+    "visibility_only": 920
+  },
+  "run_dir": "/home/leonardo/claude-projects/dissertacao/analises/ids/execucoes/b5_iotedu_matriz",
+  "schema_version": 1,
+  "skipped_count": 0,
+  "tasks": 3600
+}

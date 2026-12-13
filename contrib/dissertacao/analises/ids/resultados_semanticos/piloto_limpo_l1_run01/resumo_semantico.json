@@ -1,0 +1,24 @@
+{
+  "classification_precedence": [
+    "specific_detection",
+    "generic_semantically_related_detection",
+    "unrelated_alert",
+    "visibility_only",
+    "no_evidence"
+  ],
+  "decoder_or_diagnostic_is_not_an_outcome": true,
+  "environment_id": "ids_clean_upstream_environment_v1",
+  "environment_sha256": "4f449595a8b3a427320f63c8feff5f2db21531e37b3ed55684675728a772d5c9",
+  "mapping_id": "semantic_mapping_clean_pilot_v1",
+  "mapping_sha256": "e84a784f5345709ef7fa43841f47953bd75f095e208770e269724337ba1abffa",
+  "outcome_counts": {
+    "generic_semantically_related_detection": 1,
+    "specific_detection": 2,
+    "unrelated_alert": 3,
+    "visibility_only": 30
+  },
+  "run_dir": "analises/ids/execucoes/comparacao_limpa_l1_run01",
+  "schema_version": 1,
+  "scope": "Exploratory L1/run01 pilot only; must not be reused as the frozen confirmatory mapping without review on run01-run04.",
+  "tasks": 36
+}

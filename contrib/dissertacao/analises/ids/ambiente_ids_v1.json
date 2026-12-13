@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "inventory_id": "ids_offline_environment_v1",
+  "recorded_at": "2026-09-01T20:00:00-03:00",
+  "engines": {
+    "snort": {
+      "version": "3.9.7.0",
+      "image_tag": "iotedu-dockerized-iotedu-ids-snort:latest",
+      "image_id": "sha256:c037d70d9e4db6cbe9dff0639b325ebe3734c5cd8e2c5f73e4a9ce3f59644f2d",
+      "configuration_path": "/opt/snort3/etc/snort/snort.lua",
+      "configuration_sha256": "324d98979c297c5c2febe2bbd3b0f9345e224270fc8c6eaa14347e1c7b7508ff",
+      "rules_path": "/opt/snort3/etc/snort/rules",
+      "rules_file_count": 45,
+      "rules_aggregate_sha256": "092d7c18d4f646944462f204f54881c8313aa7f2c914c7e5f3d37018878548ab"
+    },
+    "suricata": {
+      "version": "8.0.6",
+      "image_tag": "iotedu-dockerized-iotedu-ids-suricata:latest",
+      "image_id": "sha256:b213d874265911acf8364f78f5e95a0e6565258c35056ffac9b7d340be46a415",
+      "configuration_path": "/etc/suricata/suricata.yaml",
+      "configuration_sha256": "8654586b233840fa408e8936bc567d0235392ea8e687a32cdc29698d1c52c5a1",
+      "rules_path": "/var/lib/suricata/rules",
+      "rules_file_count": 44,
+      "rules_aggregate_sha256": "ce7be1745600b555373539f75f83d7d44a66f17500c52f5a52628ddf20c50386",
+      "supplementary_group_id": 106
+    },
+    "zeek": {
+      "version": "8.2.2",
+      "image_tag": "iotedu-dockerized-iotedu-ids-zeek:latest",
+      "image_id": "sha256:598b7242e01bb123e921760955eac233ac944f531554979c59bfe9a2289aee8e",
+      "configuration_path": "/usr/local/zeek/share/zeek/site/local.zeek",
+      "configuration_sha256": "500c0318623351e3ed5d05501e63c591c585301edf875673d06c462a4d3db43f",
+      "rules_path": "/usr/local/zeek/share/zeek/site",
+      "rules_file_count": 27,
+      "rules_aggregate_sha256": "b0a4a1fb8c0ecc20fbd2bf9d12e24249e8482dbb4dee931b32f280c740daefdc"
+    }
+  },
+  "aggregate_hash_method": "SHA-256 da saída ordenada por caminho de sha256sum de todos os arquivos regulares sob rules_path; os nomes absolutos fazem parte do agregado."
+}

@@ -1,0 +1,120 @@
+{
+  "protocolo": "protocolo/criterio_fp_institucional.md secao 8",
+  "tarefas": 3600,
+  "fontes_fp": [
+    "fp_por_assinatura.csv",
+    "etapa2_fp_por_assinatura.csv"
+  ],
+  "pares_afetados": 41,
+  "tarefas_relidas": 820,
+  "reproducao_b5": "ok",
+  "assinaturas_retiradas": {
+    "v1": 55,
+    "v2": 55
+  },
+  "b5": {
+    "detectadas": 1760,
+    "cobertura": 0.4889,
+    "especificas": 800,
+    "genericas": 960,
+    "por_motor": {
+      "snort": {
+        "det": 535,
+        "cobertura": 0.4458
+      },
+      "suricata": {
+        "det": 624,
+        "cobertura": 0.52
+      },
+      "zeek": {
+        "det": 601,
+        "cobertura": 0.5008
+      }
+    },
+    "casos_por_nivel_qualquer_motor": {
+      "L0": "58/300",
+      "L1": "215/300",
+      "L2": "215/300",
+      "L3": "215/300"
+    },
+    "ataques_detectados": 43,
+    "ataques_por_nivel": {
+      "L0": 12,
+      "L1": 43,
+      "L2": 43,
+      "L3": 43
+    }
+  },
+  "v1": {
+    "detectadas": 1442,
+    "cobertura": 0.4006,
+    "especificas": 781,
+    "genericas": 661,
+    "por_motor": {
+      "snort": {
+        "det": 455,
+        "cobertura": 0.3792
+      },
+      "suricata": {
+        "det": 522,
+        "cobertura": 0.435
+      },
+      "zeek": {
+        "det": 465,
+        "cobertura": 0.3875
+      }
+    },
+    "casos_por_nivel_qualquer_motor": {
+      "L0": "7/300",
+      "L1": "190/300",
+      "L2": "192/300",
+      "L3": "192/300"
+    },
+    "ataques_detectados": 39,
+    "ataques_por_nivel": {
+      "L0": 2,
+      "L1": 38,
+      "L2": 39,
+      "L3": 39
+    }
+  },
+  "v2": {
+    "detectadas": 1442,
+    "cobertura": 0.4006,
+    "especificas": 781,
+    "genericas": 661,
+    "por_motor": {
+      "snort": {
+        "det": 455,
+        "cobertura": 0.3792
+      },
+      "suricata": {
+        "det": 522,
+        "cobertura": 0.435
+      },
+      "zeek": {
+        "det": 465,
+        "cobertura": 0.3875
+      }
+    },
+    "casos_por_nivel_qualquer_motor": {
+      "L0": "7/300",
+      "L1": "190/300",
+      "L2": "192/300",
+      "L3": "192/300"
+    },
+    "ataques_detectados": 39,
+    "ataques_por_nivel": {
+      "L0": 2,
+      "L1": 38,
+      "L2": 39,
+      "L3": 39
+    }
+  },
+  "ataques_que_deixam_de_ser_detectados_v1": [
+    "iot_coap_resource_exhaustion",
+    "iot_mqtt_bruteforce",
+    "iot_mqtt_publisher",
+    "recon_smb_enum"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "condition": "iotedu_on_clean_v1",
+  "confirmatory_mapping_applied": true,
+  "environment_id": "ids_iotedu_rules_on_clean_engines_v1",
+  "error_count": 0,
+  "errors": [],
+  "l2_strict_attacks": [
+    "net_arp_spoof",
+    "net_cdp_table_flood",
+    "net_stp_conf_flood",
+    "net_stp_tcn_flood",
+    "recon_arp_scan"
+  ],
+  "mapped_outcome_counts": {
+    "generic_semantically_related_detection": 960,
+    "no_confirmed_detection": 1840,
+    "specific_detection": 800
+  },
+  "mapping_id": "semantic_mapping_confirmatory_v1",
+  "note": "L2-aware repatch: tarefas estritamente-L2 re-parseadas (filtro de IP inaplicavel a quadros sem IP); demais tarefas inalteradas do parse completo.",
+  "preliminary_outcome_counts": {
+    "relevant_alert": 2695,
+    "visibility_only": 905
+  },
+  "repatched_l2": true,
+  "run_dir": "/home/leonardo/claude-projects/dissertacao/analises/ids/execucoes/b5_iotedu_matriz",
+  "schema_version": 1,
+  "skipped_count": 0,
+  "tasks": 3600
+}

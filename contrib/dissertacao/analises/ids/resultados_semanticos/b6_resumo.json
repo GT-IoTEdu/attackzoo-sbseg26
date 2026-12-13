@@ -1,0 +1,41 @@
+{
+  "condition_primary": "iotedu_on_clean_v1 (B5)",
+  "celulas_ataque_motor": 180,
+  "por_causa": {
+    "0_detectado": 112,
+    "1_sem_trafego": 15,
+    "2_ausencia_de_regra": 17,
+    "3_regra_nao_acionada": 11,
+    "4_semantica_incorreta": 25
+  },
+  "por_motor_causa": {
+    "snort": {
+      "0_detectado": 34,
+      "1_sem_trafego": 5,
+      "2_ausencia_de_regra": 5,
+      "3_regra_nao_acionada": 5,
+      "4_semantica_incorreta": 11
+    },
+    "suricata": {
+      "0_detectado": 40,
+      "1_sem_trafego": 5,
+      "2_ausencia_de_regra": 6,
+      "3_regra_nao_acionada": 2,
+      "4_semantica_incorreta": 7
+    },
+    "zeek": {
+      "0_detectado": 38,
+      "1_sem_trafego": 5,
+      "2_ausencia_de_regra": 6,
+      "3_regra_nao_acionada": 4,
+      "4_semantica_incorreta": 7
+    }
+  },
+  "b2_baseline_contraste": {
+    "nota": "B2 (clean/upstream) nao roda regras GT; 0 deteccao confirmada por construcao. Celulas com evento na janela = default/decoder disparando (semantica generica, causa 4-like); demais = ausencia de regra no conjunto base.",
+    "celulas": {
+      "fired_in_window": 35,
+      "nada_na_janela": 145
+    }
+  }
+}

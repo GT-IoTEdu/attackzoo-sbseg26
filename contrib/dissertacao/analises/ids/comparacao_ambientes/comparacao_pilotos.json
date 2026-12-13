@@ -1,0 +1,136 @@
+{
+  "aggregate": {
+    "clean_upstream": {
+      "artifact_bytes_from_reports": 1495819679,
+      "engines": {
+        "snort": {
+          "duplicate_revision_warnings": 0,
+          "peak_memory_bytes_observed_max": 202165452,
+          "records": 6952468,
+          "reporter_errors": 0,
+          "signals": {
+            "candidate_detection": 640,
+            "decoder_or_diagnostic": 6951828
+          },
+          "task_elapsed_seconds_median": 0.925,
+          "task_elapsed_seconds_sum": 75.503
+        },
+        "suricata": {
+          "duplicate_revision_warnings": 0,
+          "peak_memory_bytes_observed_max": 1028548198,
+          "records": 70842,
+          "reporter_errors": 0,
+          "signals": {
+            "candidate_detection": 31,
+            "decoder_or_diagnostic": 70811
+          },
+          "task_elapsed_seconds_median": 27.861,
+          "task_elapsed_seconds_sum": 350.835
+        },
+        "zeek": {
+          "duplicate_revision_warnings": 0,
+          "peak_memory_bytes_observed_max": 1473173782,
+          "records": 3,
+          "reporter_errors": 0,
+          "signals": {
+            "decoder_or_diagnostic": 3
+          },
+          "task_elapsed_seconds_median": 1.026,
+          "task_elapsed_seconds_sum": 29.329
+        }
+      },
+      "finished_at": "2026-09-01T20:50:05-03:00",
+      "run_status": "completed",
+      "signals": {
+        "candidate_detection": 671,
+        "decoder_or_diagnostic": 7022642
+      },
+      "started_at": "2026-09-01T20:42:24-03:00",
+      "status_counts": {
+        "completed": 36
+      },
+      "task_elapsed_seconds_sum": 455.667,
+      "wall_elapsed_seconds": 458.0
+    },
+    "custom_reference": {
+      "artifact_bytes_from_reports": 12417868389,
+      "engines": {
+        "snort": {
+          "duplicate_revision_warnings": 0,
+          "peak_memory_bytes_observed_max": 131072000,
+          "records": 12232013,
+          "reporter_errors": 0,
+          "signals": {
+            "candidate_detection": 12232013
+          },
+          "task_elapsed_seconds_median": 0.542,
+          "task_elapsed_seconds_sum": 176.545
+        },
+        "suricata": {
+          "duplicate_revision_warnings": 48,
+          "peak_memory_bytes_observed_max": 798910054,
+          "records": 7579887,
+          "reporter_errors": 0,
+          "signals": {
+            "candidate_detection": 7579887
+          },
+          "task_elapsed_seconds_median": 1.29,
+          "task_elapsed_seconds_sum": 192.368
+        },
+        "zeek": {
+          "duplicate_revision_warnings": 0,
+          "peak_memory_bytes_observed_max": 2935610146,
+          "records": 39,
+          "reporter_errors": 680752,
+          "signals": {
+            "candidate_detection": 27,
+            "decoder_or_diagnostic": 12
+          },
+          "task_elapsed_seconds_median": 1.133,
+          "task_elapsed_seconds_sum": 72.85
+        }
+      },
+      "finished_at": "2026-09-01T20:19:00-03:00",
+      "run_status": "completed_with_warnings",
+      "signals": {
+        "candidate_detection": 19811927,
+        "decoder_or_diagnostic": 12
+      },
+      "started_at": "2026-09-01T20:11:25-03:00",
+      "status_counts": {
+        "completed": 17,
+        "completed_with_warnings": 19
+      },
+      "task_elapsed_seconds_sum": 441.763,
+      "wall_elapsed_seconds": 451.0
+    }
+  },
+  "classification_note": "candidate_detection separates signatures/notices from decoder and diagnostic events; it does not establish correctness or attack coverage. Semantic assessment remains manual.",
+  "integrity": {
+    "attack_count": 12,
+    "source_bytes": 650830943,
+    "source_packets": 5399390,
+    "source_sha256_by_attack": {
+      "bf_ssh": "76d8efa5bd7b6d529613936f4a3b8409c714aede4a14e6d20b88deb2f6c5b8db",
+      "dos_syn_flood": "ac9eadcbb9f3e9d2b5aaf01a39253809913bd89ef3b0acd3a0256e873da93f58",
+      "dos_udp_flood": "99c209164df4ae6961a00ef279a474d41b9c2266c503bb5b96ad0ec0768da462",
+      "exf_dns_tunneling": "c5d6f835005bab602d193791b32b6f4afa36a92ce975f77f94d172d1e0d73994",
+      "iot_coap_response_fuzz": "1a7740094f9e7219f8a0ffce072217249eab90a1d60bf999bd83213991204f69",
+      "iot_mqtt_lwt_abuse": "8494139a94c8a11726274210fadf4c484b224262cfeeec50aa0cf40f2d6bac9f",
+      "iot_xrce_dds_malformed_inject": "c37efa4fc44f89a2274b6f06c560d42b711d8e54ff5b3e6d08aefccc367a103d",
+      "iot_zenoh_pico_proto_fuzzer": "3d5526b260b2c61e3d5365a14d5f5162a9aee2520c05313dc451eae27af404ce",
+      "net_arp_spoof": "0f57e4d046dd51d4e1a5db9e54c8bbb8c343092b2bb69fc19e5cfa1024e3b8b8",
+      "net_ipv6_ra_flood": "e461cfc67b5f802c1e7715297d6bb8ace12ff1ce588126e0ecbdb35a2a1a9b3f",
+      "recon_port_scanner_aggressive": "d6a9618341e8a65eca7836f1ef064b6edd20d52270116265367dca7b5507ba36",
+      "web_sql_injection": "999fb1ea78397d9e0c0a75600e98e74c66584cff8e4480b73ebb88dfbd5580c6"
+    },
+    "sources_identical_between_profiles": true,
+    "task_count_per_profile": 36
+  },
+  "profiles": {
+    "clean_upstream": "comparacao_limpa_l1_run01",
+    "custom_reference": "piloto_l1_run01"
+  },
+  "schema_version": 1,
+  "scope": "Exploratory L1/run01 pilot; not the confirmatory QP5 matrix."
+}

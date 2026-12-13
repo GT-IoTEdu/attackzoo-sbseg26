@@ -1,0 +1,69 @@
+{
+  "engines": {
+    "snort": {
+      "aggregate_mebibytes_per_second": 8.220611,
+      "aggregate_packets_per_second": 71512.258,
+      "case_packets_per_second": {
+        "maximum": 89155.493,
+        "median": 3638.358,
+        "minimum": 281.356
+      },
+      "cases": 12,
+      "resource_sampling": {
+        "cases_with_samples": 2,
+        "peak_cpu_percent_observed": 101.62,
+        "peak_memory_bytes_observed": 202165452
+      },
+      "total_elapsed_seconds": 75.503,
+      "total_packets": 5399390,
+      "total_pcap_bytes": 650830943
+    },
+    "suricata": {
+      "aggregate_mebibytes_per_second": 1.769153,
+      "aggregate_packets_per_second": 15390.112,
+      "case_packets_per_second": {
+        "maximum": 106457.832,
+        "median": 119.355,
+        "minimum": 9.162
+      },
+      "cases": 12,
+      "resource_sampling": {
+        "cases_with_samples": 12,
+        "peak_cpu_percent_observed": 568.61,
+        "peak_memory_bytes_observed": 1028548198
+      },
+      "total_elapsed_seconds": 350.835,
+      "total_packets": 5399390,
+      "total_pcap_bytes": 650830943
+    },
+    "zeek": {
+      "aggregate_mebibytes_per_second": 21.162697,
+      "aggregate_packets_per_second": 184097.31,
+      "case_packets_per_second": {
+        "maximum": 297317.945,
+        "median": 3379.641,
+        "minimum": 283.27
+      },
+      "cases": 12,
+      "resource_sampling": {
+        "cases_with_samples": 2,
+        "peak_cpu_percent_observed": 170.26,
+        "peak_memory_bytes_observed": 1473173782
+      },
+      "total_elapsed_seconds": 29.329,
+      "total_packets": 5399390,
+      "total_pcap_bytes": 650830943
+    }
+  },
+  "errors": [],
+  "execution_dir": "/home/leonardo/Dissertacao/Overleaf/analises/ids/execucoes/comparacao_limpa_l1_run01",
+  "interpretation_limits": [
+    "The 12-PCAP pilot is a planning benchmark, not a hardware-neutral performance comparison.",
+    "Aggregate throughput is dominated by the largest captures; case medians reflect fixed startup overhead.",
+    "Resource sampling at approximately one-second intervals can miss short-lived peaks."
+  ],
+  "measured_at_utc": "2026-09-07T13:00:19.144137+00:00",
+  "measurement": "end_to_end_offline_replay_including_container_startup_and_output_validation",
+  "schema_version": 1,
+  "status": "completed"
+}
