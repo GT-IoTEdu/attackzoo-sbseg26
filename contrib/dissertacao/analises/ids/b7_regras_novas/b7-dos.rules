@@ -1,0 +1,23 @@
+# ============================================================
+# B7 — Família denial_of_service  (Snort/Suricata — sintaxe compartilhada)
+# Desenvolvido em run01-03. Faixa SID 9902xxx.
+# ENDURECIDO (B8): removida a regra de taxa de GET estabelecido (disparava em
+# navegacao normal ~2/s). O discriminante benigno-seguro e a taxa de CONEXOES NOVAS
+# (navegacao legitima reusa conexao via keep-alive; flood/slowloris abrem conexao nova
+# por requisicao). Slowloris propriamente (conexoes abertas e seguras, requisicao
+# incompleta) e caracterizado por ESTADO DE CONEXAO -> fica no Zeek (b7-dos.zeek);
+# Snort/Suricata nao medem concorrencia/incompletude de forma confiavel (limitacao do motor).
+# ============================================================
+
+# ---- dos_http_simple (causa 4: regra GT exigia 300 GET/5s=60/s; ataque ~8,7/s) ----
+# Sinal (run01-03): ~342 CONEXOES NOVAS (SYN) a porta HTTP em ~39s (~8,7 conex/s),
+# 1 GET por conexao (sem keep-alive). Navegacao pesada reusa conexao -> taxa de conexoes
+# NOVAS permanece baixa; por isso 100 SYN/15s (~6,7/s) fica acima do benigno e abaixo
+# do ataque. (Tambem cobre o acumulo de conexoes do slowloris.)
+#
+# 9902001: flood de conexoes novas HTTP por origem
+alert tcp any any -> any [80,443,8080] (msg:"B7 DoS HTTP - flood de conexoes novas (SYN) por origem"; flow:to_server; flags:S,12; detection_filter:track by_src, count 100, seconds 15; classtype:attempted-dos; sid:9902001; rev:2;)
+
+# Nota (B8): dos_http_slowloris nao recebe regra Snort/Suricata dedicada por taxa —
+# seria redundante com 9902001 e/ou propensa a FP. A deteccao especifica (muitas conexoes
+# abertas com poucas requisicoes completas) esta em b7-dos.zeek (B7_DoS::Slowloris).

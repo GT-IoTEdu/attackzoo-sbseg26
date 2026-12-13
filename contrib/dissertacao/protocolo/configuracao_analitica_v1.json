@@ -1,0 +1,330 @@
+{
+  "schema_version": "1.1",
+  "protocol_id": "dissertacao-qp4-qp5-v1.1",
+  "frozen_on": "2026-09-06",
+  "administratively_reconciled_on": "2026-09-08",
+  "status": "frozen_after_advisor_authorized_methodological_decision",
+  "random_seed": 20260901,
+  "corpus": {
+    "campaign_id": "all_5runs_4levels",
+    "campaign_relative_path": "experiments/all_5runs_4levels",
+    "campaign_started_on": "2026-07-13",
+    "attackzoo_commit": "be02d1ce61df4d8349c2c7a1bfea588d897bd07f",
+    "operational_checkout_commit": "793f5d888901762831fe6e06696b96786e5211ab",
+    "attacks": 60,
+    "levels": ["L0", "L1", "L2", "L3"],
+    "runs": ["run01", "run02", "run03", "run04", "run05"],
+    "cases": 1200,
+    "pcaps": 1200,
+    "meta_files": 1200,
+    "dataset_files": 1200,
+    "feature_files": 3600,
+    "excluded_campaigns": {
+      "rule": "exclude_every_campaign_started_before_2026-07-13",
+      "reason": "preliminary executions are outside the paper and dissertation evidence"
+    }
+  },
+  "levels": {
+    "L0": {
+      "role": "no_attack_baseline",
+      "attack_hook_called": false
+    },
+    "L1": {
+      "role": "attack_condition",
+      "intensity_claim_requires_recorded_parameters": true
+    },
+    "L2": {
+      "role": "attack_condition",
+      "intensity_claim_requires_recorded_parameters": true
+    },
+    "L3": {
+      "role": "attack_condition",
+      "intensity_claim_requires_recorded_parameters": true
+    }
+  },
+  "splits": {
+    "run01": {
+      "role": "development",
+      "model_fit": true,
+      "feature_selection": true,
+      "threshold_selection": true,
+      "rule_development": true,
+      "final_reporting": false
+    },
+    "run02": {
+      "role": "development",
+      "model_fit": true,
+      "feature_selection": true,
+      "threshold_selection": true,
+      "rule_development": true,
+      "final_reporting": false
+    },
+    "run03": {
+      "role": "development",
+      "model_fit": true,
+      "feature_selection": true,
+      "threshold_selection": true,
+      "rule_development": true,
+      "final_reporting": false
+    },
+    "run04": {
+      "role": "validation",
+      "model_fit": false,
+      "feature_selection": false,
+      "threshold_selection": false,
+      "rule_development": false,
+      "one_documented_correction_round": true,
+      "final_reporting": false
+    },
+    "run05": {
+      "role": "final_test",
+      "protected": true,
+      "model_fit": false,
+      "feature_selection": false,
+      "threshold_selection": false,
+      "rule_development": false,
+      "one_shot_after_freeze": true,
+      "final_reporting": true
+    }
+  },
+  "taxonomy": {
+    "path": "protocolo/taxonomia_ataques.csv",
+    "primary_family_source": "AttackZoo catalog category declared before analysis",
+    "family_count": 7,
+    "service_stratification_required": true,
+    "mitre_aggregation": "exploratory_only"
+  },
+  "extractors": {
+    "ntlflowlyzer": {
+      "sample_unit": "flow_record",
+      "analysis_track": "separate",
+      "scope": "only protocol-compatible cases documented by the eligibility matrix",
+      "unsupported_cases": "structural_unavailability_not_imputed",
+      "eligibility_matrix": "analises/ntlflowlyzer/matriz_elegibilidade.json",
+      "eligibility_matrix_sha256": "835db632206929fcdc19902ddf69eb2abab1cb8967f57e7c89df5cbccbee39f2",
+      "protocol_rules": "analises/ntlflowlyzer/regras_protocolos.json",
+      "protocol_rules_sha256": "e9cf46dee652a99fe0ad6028bd66b5a8353ee1a1f1049e64d0fcad7ae3b00f17"
+    },
+    "tshark": {
+      "sample_unit": "captured_frame",
+      "analysis_track": "separate"
+    },
+    "scapy": {
+      "sample_unit": "parsed_packet",
+      "analysis_track": "separate"
+    }
+  },
+  "labels": {
+    "required_fields": [
+      "phase",
+      "condition",
+      "provenance",
+      "attack_id",
+      "family_id",
+      "level",
+      "run_id",
+      "campaign_id"
+    ],
+    "phase_values": ["warmup", "attack", "cooldown"],
+    "condition_values": ["benign_control", "attack_present"],
+    "provenance_values": [
+      "attacker_generated",
+      "target_response",
+      "benign_probe_or_client",
+      "indeterminate"
+    ],
+    "indeterminate_policy": "retain_for_quality_reporting_and_exclude_from_supervised_primary_fit",
+    "label_schemes": ["permissive", "restrictive"],
+    "restrictive_artifacts": {
+      "eligibility_matrix": "analises/preparacao_qp4/matriz_elegibilidade_rotulagem_restritiva_v1.csv",
+      "eligibility_matrix_sha256": "d06be18345205b51defc07b5687fe4553246ebe0a3766479e913e5b65035ad83",
+      "aggregation_plan": "analises/preparacao_qp4/plano_limiares_agregados_v1.json",
+      "aggregation_plan_sha256": "25f20d6ebe02e139a01e0493d075d448e8faca797f0a7b87e8454b4f923cf935",
+      "aggregation_thresholds": "analises/preparacao_qp4/limiares_agregados_restritivos_v1.json",
+      "aggregation_thresholds_sha256": "776eaf956293ad9dbcb931ab71735efc2becf84c6c5649a3cda6a9e405ed60f9"
+    }
+  },
+  "feature_sets": {
+    "permissive": {
+      "include_service_port_and_protocol": true
+    },
+    "restrictive": {
+      "include_service_port_and_protocol": false
+    },
+    "always_excluded": [
+      "absolute_timestamp",
+      "absolute_ip_address",
+      "mac_address",
+      "file_path",
+      "file_hash",
+      "run_id",
+      "campaign_id",
+      "row_label",
+      "attack_id",
+      "family_id"
+    ]
+  },
+  "preprocessing": {
+    "fit_scope": "development_only",
+    "non_finite_policy": "convert_positive_and_negative_infinity_to_missing",
+    "missing_numeric": "development_median_plus_missing_indicator",
+    "missing_categorical": "development_mode_with_explicit_unknown_category",
+    "drop_missing_fraction_greater_or_equal": 0.99,
+    "drop_constant": true,
+    "drop_near_constant_dominant_fraction_greater_or_equal": 0.995,
+    "training_max_rows_per_case_phase_condition": 100000,
+    "training_sampling": "deterministic_without_replacement",
+    "evaluation_sampling": "none_chunked_full_split",
+    "case_weighting": "equal_total_weight_per_case_within_comparison",
+    "chunk_rows": 100000
+  },
+  "qp4": {
+    "primary_comparisons": [
+      "individual_attack_vs_service_matched_benign",
+      "family_vs_service_stratified_benign"
+    ],
+    "secondary_comparisons": [
+      "generalization_across_levels",
+      "generalization_to_unseen_attack_within_family_when_feasible"
+    ],
+    "selection_methods": [
+      "mutual_information",
+      "mrmr",
+      "random_forest_permutation_importance"
+    ],
+    "selection_parameters": {
+      "mutual_information_neighbors": 3,
+      "mrmr_relevance": "mutual_information",
+      "random_forest": {
+        "n_estimators": 300,
+        "criterion": "gini",
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "class_weight": "balanced_subsample",
+        "permutation_repeats": 10
+      }
+    },
+    "subset_sizes": [5, 10, 20],
+    "primary_metrics": ["balanced_accuracy", "macro_f1", "mcc", "pr_auc"],
+    "primary_aggregation": "macro_average_of_case_level_metrics",
+    "uncertainty_unit": "execution_case_not_row",
+    "uncertainty": {
+      "method": "percentile_bootstrap",
+      "confidence_level": 0.95,
+      "resamples": 2000
+    },
+    "stability": {
+      "development_presence_minimum_runs": 2,
+      "development_runs": 3,
+      "minimum_levels": 2,
+      "validation_presence_required": true,
+      "final_presence_minimum_runs_out_of_run01_to_run04": 3,
+      "measures": ["jaccard", "kuncheva"]
+    },
+    "reduced_subset_acceptance": {
+      "reference": "full_feature_space_on_validation",
+      "maximum_balanced_accuracy_loss": 0.02,
+      "maximum_macro_f1_loss": 0.02
+    },
+    "required_ablations": [
+      "with_vs_without_service_port_protocol",
+      "permissive_vs_restrictive_labels"
+    ]
+  },
+  "benign_campaign": {
+    "attackzoo_commit": "793f5d888901762831fe6e06696b96786e5211ab",
+    "operational_environment_path": "analises/campanha_benigna/ambiente_benigno_v1.json",
+    "controller_path": "analises/campanha_benigna/executar_campanha_benigna.py",
+    "auditor_path": "analises/campanha_benigna/auditar_campanha_benigna.py",
+    "services": ["http", "https", "ssh", "telnet", "smb", "mqtt", "coap", "xrce-dds", "zenoh"],
+    "profiles": {
+      "low": {
+        "max_accesses": 5,
+        "interval_seconds": 4,
+        "active_seconds": 20
+      },
+      "medium": {
+        "max_accesses": 10,
+        "interval_seconds": 2,
+        "active_seconds": 20
+      },
+      "high": {
+        "max_accesses": 20,
+        "interval_seconds": 1,
+        "active_seconds": 20
+      }
+    },
+    "repetitions": 5,
+    "warmup_seconds": 10,
+    "cooldown_seconds": 10,
+    "planned_cases": 135,
+    "client": "client-super",
+    "success_rule": "retain attempted and successful access counts separately"
+  },
+  "qp5": {
+    "baseline_environment_id": "ids_clean_upstream_environment_v1",
+    "baseline_environment_path": "analises/ids/containers_limpos/ambiente_ids_limpos_v1.json",
+    "only_clean_environment_is_admissible": true,
+    "iot_edu_ids_artifacts_excluded": true,
+    "hybrid_profile_rejected": true,
+    "engines": {
+      "snort": {
+        "version": "3.10.0.0",
+        "image_id": "sha256:cee6eeaeaa0bdefcf548948c643102494d4caca340fc6dbef445eb65c665b95a"
+      },
+      "suricata": {
+        "version": "8.0.6",
+        "image_id": "sha256:603bea8be3defa08b191a33ff70d29a7b0a6e41c1a3198c00025048b0617f1f7"
+      },
+      "zeek": {
+        "version": "8.2.2",
+        "image_id": "sha256:eb7fa2b060cdbff4d8b18fd925f4f6357f3f598b45afc806c4efbbd4282572e0"
+      }
+    },
+    "baseline_scope": "60_attacks_x_4_levels_x_5_runs_x_3_engines",
+    "temporal_tolerance_seconds": 1,
+    "outcomes": [
+      "specific_detection",
+      "generic_semantically_related_detection",
+      "unrelated_alert",
+      "visibility_only",
+      "no_evidence"
+    ],
+    "counts_as_detection": [
+      "specific_detection",
+      "generic_semantically_related_detection"
+    ],
+    "zeek_protocol_logs_count_as_detection": false,
+    "required_match_dimensions": ["time", "endpoint_or_flow", "semantics"],
+    "reporting_metrics": [
+      "semantic_detection_rate_per_engine_attack_and_level",
+      "specific_detection_rate",
+      "generic_related_detection_rate",
+      "visibility_only_rate",
+      "unrelated_alert_rate",
+      "benign_alerts_per_minute",
+      "benign_cases_with_any_semantic_alert"
+    ],
+    "adjusted_condition_max_attacks": 14,
+    "adjusted_condition_max_attacks_per_family": 2,
+    "adjusted_selection_uses_run05": false,
+    "adjusted_rules_origin": "created_from_scratch_within_dissertation_using_run01_run03",
+    "adjusted_rules_may_reuse_iot_edu_artifacts": false
+  },
+  "change_control": {
+    "substantive_change_requires_new_version": true,
+    "substantive_fields": [
+      "corpus",
+      "splits",
+      "taxonomy",
+      "labels",
+      "feature_sets",
+      "preprocessing",
+      "qp4",
+      "benign_campaign",
+      "qp5"
+    ],
+    "post_test_changes_forbidden": true
+  }
+}

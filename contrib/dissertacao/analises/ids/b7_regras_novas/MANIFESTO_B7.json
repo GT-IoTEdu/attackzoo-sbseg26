@@ -1,0 +1,111 @@
+{
+  "artifact": "conjunto_b7_regras_novas",
+  "version": "1.1",
+  "frozen_on": "2026-11-08",
+  "engines": [
+    "snort 3.10.0.0",
+    "suricata 8.0.6",
+    "zeek 8.2.2"
+  ],
+  "sid_range": "9900000+ (blocos por familia; ver README_B7.md)",
+  "provenance": "desenvolvido em run01-03; regressao B8 (aplicacao) + FP_infra (infraestrutura)",
+  "file_count": 15,
+  "aggregate_sha256": "d942717a42f3e6de411f8c39f4e9509d1332be1eac2eacc146da143709f82f71",
+  "files": [
+    {
+      "file": "b7-brute_force.rules",
+      "bytes": 1332,
+      "sha256": "29a6e56059b0fe76d9e8bfbe769bf7184fca65fac73a7247b474ebbd361927c9"
+    },
+    {
+      "file": "b7-dos.rules",
+      "bytes": 1715,
+      "sha256": "9cac63fb857ec8426cf7bd2723bf0e5fd5f0d2b36791588b0b28b10d928b1a29"
+    },
+    {
+      "file": "b7-dos.zeek",
+      "bytes": 2497,
+      "sha256": "7b412ad833ce35eb94b89301d7ad3e6b631333dbab824a88195f7d098ac9566a"
+    },
+    {
+      "file": "b7-exfiltration.rules",
+      "bytes": 2289,
+      "sha256": "381c5fbd66c7ec5473f9b876f8da8ee8e2897273d6db6da837bd72a2d35e384b"
+    },
+    {
+      "file": "b7-iot.rules",
+      "bytes": 2895,
+      "sha256": "fd9d43e05be63e80f89e622414bee28e5eff890bfd76d4615a2af91af3b444cb"
+    },
+    {
+      "file": "b7-iot.sig",
+      "bytes": 852,
+      "sha256": "4214a149d07524b7fe815c845e3b98b1923c158f13a173dc21b6dbf4f6031e1c"
+    },
+    {
+      "file": "b7-iot.zeek",
+      "bytes": 1406,
+      "sha256": "1651781c921b560d53980c04f4eccfb2bf4ad4eed3c35d373163c6c747240466"
+    },
+    {
+      "file": "b7-network.rules",
+      "bytes": 2082,
+      "sha256": "57eb077c85f0351cdea60741a236b7727f244b75420ea061b086ece1fd72398d"
+    },
+    {
+      "file": "b7-network.zeek",
+      "bytes": 2581,
+      "sha256": "74f1dba006339d118d803fbd4020de9f833482f1c3c866e5b5276698a984956b"
+    },
+    {
+      "file": "b7-reconnaissance.rules",
+      "bytes": 2113,
+      "sha256": "720b52cc7b0dcba13e775fc4a5ee17ab456a16b0189d1dc765ac90ca5313f38e"
+    },
+    {
+      "file": "b7-reconnaissance.zeek",
+      "bytes": 1702,
+      "sha256": "a7b51d5de9463e6153d66aec6967a23dd8709002d42e7dcc3befbdbe80f40d12"
+    },
+    {
+      "file": "b7-web.rules",
+      "bytes": 2860,
+      "sha256": "efbabd6396e98d8867c13a649a6ecfcb2f926eb21baca652391e0fd906a41678"
+    },
+    {
+      "file": "b7-web.zeek",
+      "bytes": 2290,
+      "sha256": "558eff7992a16db920c979ec4d2fb50a86af0cb424acd93dfffeedc375749a59"
+    },
+    {
+      "file": "b7_snort.rules",
+      "bytes": 4223,
+      "sha256": "6862a9b1c122fd47876b3c22805c83a67b3e0dd3d93c3fcbda65c7864554bd65"
+    },
+    {
+      "file": "b7_todas.rules",
+      "bytes": 3915,
+      "sha256": "e045acd94facabe64ecbb6b5ca9d9606dbd54222fb6ed30f27ebd7d6b2b6cac0"
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.0",
+      "date": "2026-11-04",
+      "note": "14 regras/politicas novas (2/familia), desenvolvidas em run01-03; regressao benigna B8 = 0 FP nos 9 servicos de aplicacao (135 casos); correcao unica do perfil SSH (recalibracao)."
+    },
+    {
+      "version": "1.1",
+      "date": "2026-11-08",
+      "note": "Correcao da politica Zeek B7_Net::ARP_Spoof (b7-network.zeek): removido o gatilho por MAC localmente-administrado (FP estrutural em ambientes Docker/VM/nuvem, que usam MAC LA; medido em FP_INFRA_RESULTADO.md), mantido o gatilho de >=3 IPs distintos->alvo. Re-execucao: benigno 0 FP; net_arp_spoof detectado 15/15 (L1-L3 x run01-05). Campanha benigna de infraestrutura confirmou 0 FP tambem p/ 9906001 (DNS) e 9903001 (DHCP)."
+    }
+  ],
+  "fp_status": {
+    "snort/suricata SID 9901-9907xxx": "regressao B8: 0 FP em 135 casos benignos de aplicacao (MANTER).",
+    "9906001 (DNS tunneling) / 9903001 (DHCP starvation)": "FP_infra: 0 FP em trafego benigno de DNS/DHCP (MANTER).",
+    "B7_Net::ARP_Spoof (zeek)": "corrigida v1.1: 0 FP benigno, deteccao 15/15 do net_arp_spoof.",
+    "B7_Net::DHCP_Starvation (zeek)": "INERTE: evento dhcp_message comentado (incompat. Zeek 8.2.2); requer port da API."
+  },
+  "generated_by": "gerar_manifesto_b7.py",
+  "generated_at_utc": "2026-11-09T00:20:45+00:00"
+}

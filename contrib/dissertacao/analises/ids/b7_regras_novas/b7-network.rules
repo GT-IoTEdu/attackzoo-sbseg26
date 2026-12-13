@@ -1,0 +1,28 @@
+# ============================================================
+# B7 — Família network_interception  (Snort/Suricata)
+# Desenvolvido em run01-03. Faixa SID 9903xxx.
+# ============================================================
+
+# ---- net_dhcp_starvation (causa 3: regra GT conta por IP origem, limiar 150/10s) ----
+# Sinal (run01-03): o ataque emite DHCP Discover com MUITOS chaddr (MACs de cliente)
+# falsos — 9 chaddr distintos em ~19 Discovers (L3). A regra GT (track by_src, 150/10s)
+# nunca acumula porque os pacotes vem de 0.0.0.0/broadcast com chaddr variavel.
+# Correcao: contar Discovers no destino (servidor/broadcast), limiar baixo compativel
+# com a taxa real. (A contagem de chaddr DISTINTOS e feita no Zeek — ver b7-network.zeek.)
+#
+# 9903001: volume de DHCP Discover (option 53 = 1) rumo ao servidor/broadcast
+alert udp any any -> any 67 (msg:"B7 DHCP Starvation - volume de DHCP Discover (possivel exaustao de pool)"; content:"|35 01 01|"; detection_filter:track by_dst, count 12, seconds 20; classtype:attempted-dos; sid:9903001; rev:1;)
+
+# ---- net_arp_spoof ----
+# Sinal (run01-03): 20 ARP replies anunciando varios IPs (172.17.0.1..9) ao alvo
+# 172.17.0.7, cada um com MAC LOCALMENTE-ADMINISTRADO (aleatorio) — todos os primeiros
+# octetos tem o bit LA (0x02) setado. Snort/Suricata nao inspecionam ARP via regra de
+# conteudo de forma robusta; a deteccao canonica e:
+#   - Snort: preprocessor arp_spoof (detecta unicast ARP request e IP->MAC inconsistente
+#     a partir de uma lista de hosts conhecidos). Exemplo de config (snort.lua):
+#       arp_spoof = { hosts = { { ip = '172.17.0.1', mac = '<mac_real_do_gw>' }, ... } }
+#     -> requer a tabela IP->MAC legitima do segmento (ground truth).
+#   - Suricata: decodificacao de ARP e limitada; sem suporte nativo a assinatura ARP.
+# Portanto a deteccao efetiva de net_arp_spoof vai na politica Zeek (b7-network.zeek),
+# que sinaliza ARP reply com MAC localmente-administrado e multiplos IPs -> um alvo.
+# (Sem regra .rules aqui: registrado como limitacao de expressividade de Snort/Suricata p/ ARP.)

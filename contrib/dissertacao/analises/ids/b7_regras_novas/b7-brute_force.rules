@@ -1,0 +1,17 @@
+# ============================================================
+# B7 — Família remote_access_brute_force  (Snort/Suricata)
+# Desenvolvido em run01-03. Faixa SID 9907xxx.
+# Objetivo: converter deteccao GENERICA (hoje) em deteccao ESPECIFICA e nomeada.
+# ============================================================
+
+# ---- bf_ssh -> especifico ----
+# Sinal (run01-03): 95 CONEXOES NOVAS a 22/2222 em ~39s (~2,4/s) — cada tentativa do
+# hydra abre nova conexao. Deteccao especifica = taxa de conexoes novas SSH por origem.
+# 9907001: brute force SSH por taxa de conexoes novas
+alert tcp any any -> any [22,2222] (msg:"B7 SSH Brute Force - taxa de conexoes novas por origem"; flow:to_server; flags:S,12; detection_filter:track by_src, count 20, seconds 30; classtype:attempted-admin; sid:9907001; rev:1;)
+
+# ---- bf_telnet -> especifico ----
+# Sinal (run01-03): 110 CONEXOES NOVAS a porta 2323 (telnet IoT, estilo Mirai) em ~39s
+# (~2,8/s) — NAO porta 23. A regra GT que mira apenas 23 erra o alvo; incluir 2323.
+# 9907002: brute force Telnet por taxa de conexoes novas (portas 23 e 2323)
+alert tcp any any -> any [23,2323] (msg:"B7 Telnet Brute Force - taxa de conexoes novas por origem (23/2323)"; flow:to_server; flags:S,12; detection_filter:track by_src, count 20, seconds 30; classtype:attempted-admin; sid:9907002; rev:1;)

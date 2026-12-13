@@ -1,0 +1,34 @@
+# ============================================================
+# B7 — Família iot_protocol  (Snort/Suricata)
+# Desenvolvido em run01-03. Faixa SID 9904xxx.
+# ============================================================
+
+# ---- iot_xrce_dds_discovery_poison — CORRIGIDO (B8): ataque e REATIVO e nao emite trafego ----
+# Investigacao (attack_discovery_poison.c): o ataque RESPONDE a requests de discovery com
+# RTPS header (protocol "RTPS") + guid_prefix preenchido com 0x42 (memset(guid,0x42,12)).
+# Marcador REAL do ataque = "RTPS" + |42 42 42 42| (identico ao da regra GT 1000080).
+# PORaM na captura do testbed: RTPS=0 pacotes (o ataque e reativo e nada o aciona — nenhum
+# participante DDS faz discovery). Os ~117 pacotes "uxrce_probe_" sao o PROBE BENIGNO
+# (client-super do_xrce_dds envia "uxrce_probe_"+random). => iot_xrce_dds_discovery_poison e,
+# neste testbed, CAUSA 1 (sem trafego efetivo de ataque na captura), nao causa 3.
+# A regra 9904001 ANTERIOR (content "uxrce_probe_") estava ERRADA: dava FALSO POSITIVO no
+# probe benigno e NAO detectava o ataque. Substituida pelo marcador correto do ataque, que
+# NAO casa o probe benigno (sem FP) — mas nao dispara nesta campanha (RTPS ausente).
+#
+# 9904001: discovery poison real (RTPS + GUID forjado 0x42). Nao ha FP no benigno "uxrce_probe_".
+alert udp any any -> any [7400,8888] (msg:"B7 XRCE-DDS Discovery Poison - resposta RTPS com GUID forjado 0x42"; content:"RTPS"; content:"|42 42 42 42|"; distance:0; detection_filter:track by_src, count 3, seconds 10; classtype:attempted-admin; sid:9904001; rev:2;)
+
+# ---- iot_zenoh_pico_memory_exhaustion (causa 3: dsize:>60000 nao casa fragmento) ----
+# Sinal (run01-03): UDP 7447, datagramas de 65443 B com 1o byte 0x20 — EXATAMENTE o
+# predicado da regra GT 1000215/216 (byte_test:1,=,32,0; dsize:>60000). Mas o datagrama
+# jumbo chega FRAGMENTADO em IP (~45 fragmentos); sem remontagem de IP, nenhum fragmento
+# isolado tem dsize>60000, entao a regra nao dispara. Fix: detectar o MARCADOR 0x20 no
+# 1o fragmento + TAXA (sem exigir dsize), robusto a fragmentacao.
+#
+# 9904002: flood de frames Zenoh com marcador 0x20 (exaustao de memoria), por taxa
+alert udp any any -> any 7447 (msg:"B7 Zenoh Memory Exhaustion - flood de frames 0x20 (robusto a fragmentacao)"; byte_test:1,=,32,0; detection_filter:track by_src, count 50, seconds 5; classtype:attempted-dos; sid:9904002; rev:1;)
+#
+# 9904003 (mantem o alvo original p/ quando houver remontagem de IP): frame grande 0x20
+alert udp any any -> any 7447 (msg:"B7 Zenoh Memory Exhaustion - frame grande 0x20 (requer defrag de IP)"; byte_test:1,=,32,0; dsize:>60000; detection_filter:track by_src, count 10, seconds 5; classtype:attempted-dos; sid:9904003; rev:1;)
+# Nota: garantir que o preprocessor de desfragmentacao de IP (frag3 no Snort; defrag no
+# Suricata) esteja ativo para 9904003 e para as regras GT 1000215/216 originais.

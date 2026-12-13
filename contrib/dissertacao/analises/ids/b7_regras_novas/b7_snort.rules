@@ -1,0 +1,32 @@
+# B7 — variante SNORT 3 (sintaxe propria: modificadores de content por virgula;
+# pcre sem flags de buffer /U/H, usando sticky buffers). As regras sem pcre/http
+# sao identicas a b7_todas.rules (Suricata). Ver b7-*.rules para os comentarios.
+
+# --- web (portadas p/ snort3) ---
+alert tcp any any -> any [80,443,8080] (msg:"B7 LFI - page= aponta arquivo sensivel"; flow:to_server,established; http_method; content:"GET"; http_uri; content:"page=", nocase; pcre:"/page=[^&]*(etc\/(passwd|shadow|group|gshadow)|\.htpasswd|httpd\.conf|access\.log|error\.log)/i"; classtype:web-application-attack; sid:9901001; rev:1;)
+alert tcp any any -> any [80,443,8080] (msg:"B7 LFI - path traversal em page= (../)"; flow:to_server,established; http_raw_uri; content:"page=", nocase; pcre:"/page=[^&]*(\.\.(\/|%2f)){2,}/i"; detection_filter:track by_src, count 3, seconds 10; classtype:web-application-attack; sid:9901002; rev:1;)
+alert tcp any any -> any [80,443,8080] (msg:"B7 Dir Enumeration - User-Agent de dir-buster"; flow:to_server,established; http_method; content:"GET"; http_header; pcre:"/(gobuster|dirb|dirbuster|ffuf|feroxbuster|wfuzz)/i"; detection_filter:track by_src, count 20, seconds 10; classtype:web-application-attack; sid:9901003; rev:1;)
+alert tcp any any -> any [80,443,8080] (msg:"B7 Dir Enumeration - rajada de GET por origem"; flow:to_server,established; http_method; content:"GET"; detection_filter:track by_src, count 200, seconds 10; classtype:web-application-activity; sid:9901004; rev:1;)
+
+# --- dos ---
+alert tcp any any -> any [80,443,8080] (msg:"B7 DoS HTTP - flood de conexoes novas (SYN) por origem"; flow:to_server; flags:S,12; detection_filter:track by_src, count 100, seconds 15; classtype:attempted-dos; sid:9902001; rev:2;)
+
+# --- network ---
+alert udp any any -> any 67 (msg:"B7 DHCP Starvation - volume de DHCP Discover"; content:"|35 01 01|"; detection_filter:track by_dst, count 12, seconds 20; classtype:attempted-dos; sid:9903001; rev:1;)
+
+# --- iot (9904001 portado: distance como opcao de content) ---
+alert udp any any -> any [7400,8888] (msg:"B7 XRCE-DDS Discovery Poison - resposta RTPS com GUID forjado 0x42"; content:"RTPS"; content:"|42 42 42 42|", distance 0; detection_filter:track by_src, count 3, seconds 10; classtype:attempted-admin; sid:9904001; rev:2;)
+alert udp any any -> any 7447 (msg:"B7 Zenoh Memory Exhaustion - flood de frames 0x20"; byte_test:1,=,32,0; detection_filter:track by_src, count 50, seconds 5; classtype:attempted-dos; sid:9904002; rev:1;)
+alert udp any any -> any 7447 (msg:"B7 Zenoh Memory Exhaustion - frame grande 0x20 (requer defrag IP)"; byte_test:1,=,32,0; dsize:>60000; detection_filter:track by_src, count 10, seconds 5; classtype:attempted-dos; sid:9904003; rev:1;)
+
+# --- reconnaissance ---
+alert tcp any any -> any any (msg:"B7 Port Scan TCP - alta taxa de conexoes novas por origem"; flow:to_server; flags:S,12; detection_filter:track by_src, count 200, seconds 5; classtype:attempted-recon; sid:9905001; rev:1;)
+alert icmp any any -> any any (msg:"B7 Port Scan OS - sonda ICMP de fingerprint (nmap -O)"; itype:13; detection_filter:track by_src, count 1, seconds 60; classtype:attempted-recon; sid:9905002; rev:1;)
+alert tcp any any -> any any (msg:"B7 Port Scan OS - flags TCP atipicas de fingerprint"; flags:SF,12; detection_filter:track by_src, count 3, seconds 10; classtype:attempted-recon; sid:9905003; rev:1;)
+
+# --- exfiltration (9906001 portado: offset/depth como opcoes de content) ---
+alert udp any any -> any 53 (msg:"B7 DNS Tunneling - rotulo hexadecimal longo em query"; content:"|00 01|", offset 4, depth 2; pcre:"/[a-fA-F0-9]{12,}/"; detection_filter:track by_src, count 20, seconds 10; classtype:policy-violation; sid:9906001; rev:3;)
+
+# --- brute force ---
+alert tcp any any -> any [22,2222] (msg:"B7 SSH Brute Force - taxa de conexoes novas por origem"; flow:to_server; flags:S,12; detection_filter:track by_src, count 20, seconds 30; classtype:attempted-admin; sid:9907001; rev:1;)
+alert tcp any any -> any [23,2323] (msg:"B7 Telnet Brute Force - taxa de conexoes novas por origem (23/2323)"; flow:to_server; flags:S,12; detection_filter:track by_src, count 20, seconds 30; classtype:attempted-admin; sid:9907002; rev:1;)

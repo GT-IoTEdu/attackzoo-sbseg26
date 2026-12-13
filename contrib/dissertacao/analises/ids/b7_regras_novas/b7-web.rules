@@ -1,0 +1,30 @@
+# ============================================================
+# B7 — Família web_application  (Snort/Suricata — sintaxe compartilhada)
+# Desenvolvido em run01-03. Faixa SID 9901xxx.
+# Nota: 443 incluido por sugestao do Leonardo para uso pratico do GT (o ataque
+# executado usa 80/8080). Em 443/TLS o match de http_uri/http_raw_uri so vale se
+# houver inspecao de TLS decifrado; sem isso, as regras HTTP valem para 80/8080.
+# ============================================================
+
+# ---- php_lfi_enumeration (causa 2: GT nao tinha regra de LFI) ----
+# Sinal (run01-03): GET /login.php?page=<payload>, com traversal e arquivos
+# sensiveis: ../../../../etc/passwd, /etc/shadow, /etc/group, apache/logs/access.log,
+# httpd.conf, .htpasswd.  Parametro vulneravel = "page=".
+#
+# 9901001: acesso a arquivo sensivel via parametro page= (alta precisao)
+alert tcp any any -> any [80,443,8080] (msg:"B7 LFI - page= aponta arquivo sensivel (/etc/passwd,/etc/shadow,httpd.conf)"; flow:to_server,established; content:"GET"; http_method; content:"page="; http_uri; nocase; pcre:"/page=[^&]*(etc\/(passwd|shadow|group|gshadow)|\.htpasswd|httpd\.conf|access\.log|error\.log)/Ui"; classtype:web-application-attack; sid:9901001; rev:1;)
+#
+# 9901002: sequencia de path traversal no parametro page= (buffer http_raw_uri p/
+# nao sofrer normalizacao que removeria "../"). Limiar baixo p/ reduzir FP de 1 req.
+alert tcp any any -> any [80,443,8080] (msg:"B7 LFI - path traversal em page= (../)"; flow:to_server,established; content:"page="; http_raw_uri; nocase; pcre:"/page=[^&]*(\.\.(\/|%2f)){2,}/Ui"; detection_filter:track by_src, count 3, seconds 10; classtype:web-application-attack; sid:9901002; rev:1;)
+
+# ---- web_dir_enumeration (causa 2: GT so tinha scanner generico) ----
+# Sinal (run01-03): User-Agent "gobuster/3.6" + rajada de GETs a caminhos adivinhados
+# (centenas de milhares de req, muitas 404). UA e a assinatura mais limpa.
+#
+# 9901003: User-Agent de ferramenta de brute-force de diretorio (gobuster/dirb/dirbuster/ffuf/feroxbuster)
+alert tcp any any -> any [80,443,8080] (msg:"B7 Dir Enumeration - User-Agent de dir-buster (gobuster/dirb/ffuf)"; flow:to_server,established; content:"GET"; http_method; pcre:"/(gobuster|dirb|dirbuster|ffuf|feroxbuster|wfuzz)/Hi"; detection_filter:track by_src, count 20, seconds 10; classtype:web-application-attack; sid:9901003; rev:1;)
+#
+# 9901004: rajada de GETs por origem sem o UA acima (fallback p/ dir-enum "stealth"):
+# 200 GET/10s por origem = muito acima de navegacao, caracteristico de brute-force de caminho.
+alert tcp any any -> any [80,443,8080] (msg:"B7 Dir Enumeration - rajada de GET por origem (possivel brute-force de caminho)"; flow:to_server,established; content:"GET"; http_method; detection_filter:track by_src, count 200, seconds 10; classtype:web-application-activity; sid:9901004; rev:1;)

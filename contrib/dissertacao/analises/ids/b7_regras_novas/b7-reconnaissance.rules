@@ -1,0 +1,25 @@
+# ============================================================
+# B7 — Família reconnaissance  (Snort/Suricata)
+# Desenvolvido em run01-03. Faixa SID 9905xxx.
+# ============================================================
+# Observacao: varredura horizontal (muitas PORTAS distintas por origem) e melhor
+# detectada por contagem de portas distintas, que detection_filter do Snort/Suricata
+# NAO faz nativamente. A deteccao canonica e o preprocessor de portscan:
+#   - Snort: sfPortscan / port_scan  (conta destinos/portas por origem)
+#   - Suricata: nao tem portscan nativo robusto -> aproximacao por taxa de SYN
+# A contagem de portas distintas vai na politica Zeek (b7-reconnaissance.zeek).
+# Abaixo, regras de TAXA como aproximacao/complemento.
+
+# ---- recon_port_scanner_tcp (causa 4: disparava como outra variante) ----
+# Sinal (run01-03): 2477 SYN para 1000 PORTAS distintas em ~39s (nmap -sT connect scan).
+# 9905001: alta taxa de SYN novas por origem (aproximacao de scan horizontal)
+alert tcp any any -> any any (msg:"B7 Port Scan TCP - alta taxa de conexoes novas por origem (scan horizontal)"; flow:to_server; flags:S,12; detection_filter:track by_src, count 200, seconds 5; classtype:attempted-recon; sid:9905001; rev:1;)
+
+# ---- recon_port_scanner_os (causa 4) ----
+# Sinal (run01-03): scan horizontal amplo (1000 portas) + sondas de OS fingerprint
+# do nmap -O/-A (combinacoes de flags atipicas + sondas ICMP). O que distingue de -sT
+# e a presenca de probes ICMP e flags fora do handshake normal.
+# 9905002a: probes ICMP de fingerprint durante scan (nmap -O envia ICMP timestamp/echo)
+alert icmp any any -> any any (msg:"B7 Port Scan OS - sonda ICMP de fingerprint (nmap -O)"; itype:13; detection_filter:track by_src, count 1, seconds 60; classtype:attempted-recon; sid:9905002; rev:1;)
+# 9905003: pacotes TCP com combinacao de flags atipica de OS-probe (ex.: SYN+FIN, NULL)
+alert tcp any any -> any any (msg:"B7 Port Scan OS - flags TCP atipicas de fingerprint (SYN+FIN/NULL/Xmas)"; flags:SF,12; detection_filter:track by_src, count 3, seconds 10; classtype:attempted-recon; sid:9905003; rev:1;)

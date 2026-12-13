@@ -1,0 +1,29 @@
+# ============================================================
+# B7 — Família exfiltration  (Snort/Suricata)
+# Desenvolvido em run01-03. Faixa SID 9906xxx.
+# ============================================================
+
+# ---- exf_dns_tunneling -> especifico (causa 4: GT mira TXT/NULL/dnscat2) ----
+# Sinal (run01-03): 291 queries tipo A (nao TXT/NULL) com rotulos HEX longos de alta
+# entropia sob um dominio fixo, ex.: "aB5BD8DA4EDA1Ff.D0FA64f0.com",
+# "BCc9022F8db14AEd18eA3eF1BbB8bEb.D0FA64f0.com". O executor usa dig com nomes hex +
+# query A padrao; por isso as regras GT que exigem TXT/NULL/ferramentas (iodine/dnscat2)
+# nao casam. Marcador real = rotulo hexadecimal longo (>=16 hex) em query A.
+#
+# 9906001: query DNS com rotulo hexadecimal longo (tunel por subdominio)
+# ENDURECIDO/CORRIGIDO (B8): (1) no formato DNS do fio os rotulos sao prefixados por tamanho
+# (sem ponto) -> o pcre nao pode exigir "\."; casa um rotulo hex contiguo (>=12, edicao do
+# Leonardo). (2) As flags da query sao 0x0120 (dig moderno seta o bit AD), nao 0x0100 -> em
+# vez de ancorar nas flags, ancora em qdcount=1 (offset 4), robusto a variacao de flags.
+# Direcao de query garantida por dst port 53.
+alert udp any any -> any 53 (msg:"B7 DNS Tunneling - rotulo hexadecimal longo em query (exfil por subdominio)"; content:"|00 01|"; offset:4; depth:2; pcre:"/[a-fA-F0-9]{12,}/"; detection_filter:track by_src, count 20, seconds 10; classtype:policy-violation; sid:9906001; rev:3;)
+
+# ---- exf_icmp_tunnel: NAO ASSINATURAVEL NESTA CAPTURA (limitacao de visibilidade) ----
+# Observacao (run01-03): a captura NAO contem ICMP (perfil: sll->ip->tcp->data). A perna
+# ICMP do tunel ocorre entre o atacante e um endpoint externo que NAO passa pelo ponto de
+# captura (bridge Docker); so se observa trafego TCP incidental (porta 2222). Portanto
+# nao ha trafego ICMP para assinar — mesma natureza das limitacoes de captura dos ataques
+# estritamente-L2 (ver B6_SINTESE_NAO_DETECCAO.md e REFERENCIAS_DETECCAO_L2.md).
+# -> Nao foi escrita regra: registrar como limitacao de captura/ambiente, nao lacuna de regra.
+#    (Alternativa de baixo valor, se desejado: heuristica de exfil por volume de 'data' TCP
+#     a endpoint incomum — fraca e propensa a FP; nao recomendada como deteccao de "tunel ICMP".)
