@@ -1,0 +1,3425 @@
+{
+  "schema_version": 2,
+  "mapping_id": "semantic_mapping_ajustada_b7_v1",
+  "created_on": "2026-12-06",
+  "source_csv": [
+    "mapeamento/mapeamento_proposto_revisado.csv",
+    "mapeamento/mapeamento_zeek_suplementar.csv"
+  ],
+  "review_by": "Leonardo (revisao manual assinatura-a-assinatura contra o executor do GT)",
+  "match_policy": {
+    "snort": "gid_sid",
+    "suricata": "gid_sid",
+    "zeek": "module_type"
+  },
+  "allowed_outcomes": [
+    "generic_semantically_related_detection",
+    "specific_detection"
+  ],
+  "diagnostic_rules": {
+    "snort_signature_prefixes": [
+      "116:"
+    ],
+    "suricata_message_prefixes": [
+      "SURICATA "
+    ],
+    "zeek_notice_prefixes": [
+      "CaptureLoss::"
+    ],
+    "zeek_notice_exact": [
+      "Intel_Framework_Ready"
+    ]
+  },
+  "family_generic": [
+    {
+      "engine": "zeek",
+      "signature": "DDoS::DDoS_Attack_Detected",
+      "outcome": "generic_semantically_related_detection",
+      "applies_to_attack_ids": [
+        "iot_coap_get_flood",
+        "dos_http_simple",
+        "dos_http_slowloris",
+        "dos_fin_flood",
+        "dos_icmp_flood",
+        "exf_icmp_tunnel",
+        "net_ipv6_mld_flood",
+        "net_ipv6_ns_flood",
+        "net_ipv6_ra_flood",
+        "iot_mqtt_publisher",
+        "dos_psh_flood",
+        "dos_rst_flood",
+        "dos_syn_flood",
+        "dos_udp_flood",
+        "iot_xrce_dds_udp_dos"
+      ],
+      "note": "Detector transversal de DoS/DDoS; generico de familia (flood/DoS)."
+    },
+    {
+      "engine": "zeek",
+      "signature": "DDoS::DoS_Attack_Detected",
+      "outcome": "generic_semantically_related_detection",
+      "applies_to_attack_ids": [
+        "iot_coap_get_flood",
+        "dos_http_simple",
+        "dos_http_slowloris",
+        "dos_fin_flood",
+        "dos_icmp_flood",
+        "exf_icmp_tunnel",
+        "net_ipv6_mld_flood",
+        "net_ipv6_ns_flood",
+        "net_ipv6_ra_flood",
+        "iot_mqtt_publisher",
+        "dos_psh_flood",
+        "dos_rst_flood",
+        "dos_syn_flood",
+        "dos_udp_flood",
+        "iot_xrce_dds_udp_dos"
+      ],
+      "note": "Detector transversal de DoS/DDoS; generico de familia (flood/DoS)."
+    }
+  ],
+  "mappings": [
+    {
+      "attack_id": "bf_ssh",
+      "engine": "snort",
+      "signature": "1:1000025",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "snort",
+      "signature": "1:1000026",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "snort",
+      "signature": "1:9002001",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "snort",
+      "signature": "1:9002002",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "snort",
+      "signature": "1:9002003",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "snort",
+      "signature": "1:9002005",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "suricata",
+      "signature": "1:1000001",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "suricata",
+      "signature": "1:1000002",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "suricata",
+      "signature": "1:2902001",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "suricata",
+      "signature": "1:2902002",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "suricata",
+      "signature": "1:2902003",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "suricata",
+      "signature": "1:2902005",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "zeek",
+      "signature": "BruteForce::SSH_Brute_Force",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "zeek",
+      "signature": "BruteForce::Successful_After_Failures",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "zeek",
+      "signature": "ProtocolAnomaly::SSH_Non_Standard_Port",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_telnet",
+      "engine": "snort",
+      "signature": "1:10000010",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_telnet",
+      "engine": "suricata",
+      "signature": "1:10000010",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "bf_telnet",
+      "engine": "zeek",
+      "signature": "BruteForce::Generic_Brute_Force",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_fin_flood",
+      "engine": "snort",
+      "signature": "1:1000002",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_fin_flood",
+      "engine": "suricata",
+      "signature": "1:2000002",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_fin_flood",
+      "engine": "zeek",
+      "signature": "FINFlood::Possible_FIN_Flood",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_http_simple",
+      "engine": "snort",
+      "signature": "1:1000026",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_http_simple",
+      "engine": "snort",
+      "signature": "1:1000073",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_http_simple",
+      "engine": "suricata",
+      "signature": "1:1000021",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_http_simple",
+      "engine": "suricata",
+      "signature": "1:1000073",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_http_slowloris",
+      "engine": "snort",
+      "signature": "1:1000075",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_http_slowloris",
+      "engine": "snort",
+      "signature": "1:1000077",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_icmp_flood",
+      "engine": "snort",
+      "signature": "1:1000003",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_icmp_flood",
+      "engine": "snort",
+      "signature": "1:9400009",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_icmp_flood",
+      "engine": "suricata",
+      "signature": "1:10000113",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_icmp_flood",
+      "engine": "zeek",
+      "signature": "ICMPTunnel::ICMP_Flood_Detected",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_icmp_flood",
+      "engine": "zeek",
+      "signature": "ICMPTunnel::ICMP_High_Volume",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_psh_flood",
+      "engine": "snort",
+      "signature": "1:9000001",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_psh_flood",
+      "engine": "snort",
+      "signature": "1:9000002",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_psh_flood",
+      "engine": "snort",
+      "signature": "1:9000004",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_psh_flood",
+      "engine": "suricata",
+      "signature": "1:2900001",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_psh_flood",
+      "engine": "suricata",
+      "signature": "1:2900002",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_psh_flood",
+      "engine": "suricata",
+      "signature": "1:2900004",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_psh_flood",
+      "engine": "zeek",
+      "signature": "PSHFlood::PSH_ACK_Flood",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_psh_flood",
+      "engine": "zeek",
+      "signature": "PSHFlood::PSH_Flood_High_Rate",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_psh_flood",
+      "engine": "zeek",
+      "signature": "PSHFlood::PSH_Flood_Small_Payload",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_psh_flood",
+      "engine": "zeek",
+      "signature": "PSHFlood::PSH_Flood_Web_Server",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_rst_flood",
+      "engine": "snort",
+      "signature": "1:9001001",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_rst_flood",
+      "engine": "snort",
+      "signature": "1:9001002",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_rst_flood",
+      "engine": "snort",
+      "signature": "1:9001003",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_rst_flood",
+      "engine": "suricata",
+      "signature": "1:2000010",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_rst_flood",
+      "engine": "suricata",
+      "signature": "1:2000011",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_rst_flood",
+      "engine": "zeek",
+      "signature": "PortScan::RST_Flood_Outbound",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_rst_flood",
+      "engine": "zeek",
+      "signature": "RSTFlood::RST_Flood_By_Dst",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_rst_flood",
+      "engine": "zeek",
+      "signature": "RSTFlood::RST_Flood_By_Src",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_syn_flood",
+      "engine": "snort",
+      "signature": "1:10000099",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_syn_flood",
+      "engine": "snort",
+      "signature": "1:1000068",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_syn_flood",
+      "engine": "suricata",
+      "signature": "1:1000096",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_syn_flood",
+      "engine": "suricata",
+      "signature": "1:2000099",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_syn_flood",
+      "engine": "zeek",
+      "signature": "SYN_Flood::SYN_Flood_Attack",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "engine": "snort",
+      "signature": "1:1000063",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "engine": "snort",
+      "signature": "1:1000066",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "engine": "snort",
+      "signature": "1:1000070",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "engine": "snort",
+      "signature": "1:1000071",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "engine": "snort",
+      "signature": "1:1000072",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "engine": "suricata",
+      "signature": "1:1000063",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "engine": "suricata",
+      "signature": "1:1000064",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "engine": "suricata",
+      "signature": "1:1000065",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "engine": "suricata",
+      "signature": "1:1000066",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "engine": "zeek",
+      "signature": "UDPFlood::UDP_Flood_DNS",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "engine": "zeek",
+      "signature": "UDPFlood::UDP_Flood_Generic",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "engine": "zeek",
+      "signature": "UDPFlood::UDP_Flood_HighPort",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "engine": "zeek",
+      "signature": "UDPFlood::UDP_Flood_NTP",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "snort",
+      "signature": "1:1000033",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "snort",
+      "signature": "1:1000035",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "snort",
+      "signature": "1:10000371",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "snort",
+      "signature": "1:1000044",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "snort",
+      "signature": "1:1000045",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "suricata",
+      "signature": "1:1000013",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "suricata",
+      "signature": "1:1000014",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "suricata",
+      "signature": "1:1000015",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "suricata",
+      "signature": "1:1000018",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "suricata",
+      "signature": "1:1000023",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "suricata",
+      "signature": "1:1000024",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "suricata",
+      "signature": "1:1000025",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "zeek",
+      "signature": "DNSTunneling::DNS_Excessive_NXDOMAIN",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "zeek",
+      "signature": "DNSTunneling::DNS_High_Entropy",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "zeek",
+      "signature": "DNSTunneling::DNS_Long_Subdomain",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "zeek",
+      "signature": "DNSTunneling::DNS_Tunneling_Pattern",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_icmp_tunnel",
+      "engine": "snort",
+      "signature": "1:9400001",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_icmp_tunnel",
+      "engine": "snort",
+      "signature": "1:9400002",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_icmp_tunnel",
+      "engine": "snort",
+      "signature": "1:9400003",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_icmp_tunnel",
+      "engine": "snort",
+      "signature": "1:9400005",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "exf_icmp_tunnel",
+      "engine": "snort",
+      "signature": "1:9400010",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_icmp_tunnel",
+      "engine": "snort",
+      "signature": "1:9400011",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_icmp_tunnel",
+      "engine": "suricata",
+      "signature": "1:10000401",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_icmp_tunnel",
+      "engine": "suricata",
+      "signature": "1:10000402",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_icmp_tunnel",
+      "engine": "suricata",
+      "signature": "1:10000403",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_icmp_tunnel",
+      "engine": "suricata",
+      "signature": "1:10000404",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "exf_icmp_tunnel",
+      "engine": "zeek",
+      "signature": "ICMPTunnel::ICMP_Large_Payload",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "snort",
+      "signature": "1:1000067",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "snort",
+      "signature": "1:1000301",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "snort",
+      "signature": "1:1000302",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "snort",
+      "signature": "1:1000303",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "snort",
+      "signature": "1:1000304",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "snort",
+      "signature": "1:1000305",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "suricata",
+      "signature": "1:1000067",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "suricata",
+      "signature": "1:1000301",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "suricata",
+      "signature": "1:1000302",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "suricata",
+      "signature": "1:1000303",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "suricata",
+      "signature": "1:1000304",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "suricata",
+      "signature": "1:1000305",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "zeek",
+      "signature": "CoAP_Flood::CoAP_GET_Flood_Directional",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "zeek",
+      "signature": "CoAP_Flood::CoAP_GET_Flood_Generic",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "engine": "zeek",
+      "signature": "UDPFlood::UDP_Flood_CoAP",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_resource_exhaustion",
+      "engine": "snort",
+      "signature": "1:1005201",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_resource_exhaustion",
+      "engine": "snort",
+      "signature": "1:1005202",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_resource_exhaustion",
+      "engine": "snort",
+      "signature": "1:1005203",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_resource_exhaustion",
+      "engine": "snort",
+      "signature": "1:1005204",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_resource_exhaustion",
+      "engine": "snort",
+      "signature": "1:1005205",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_resource_exhaustion",
+      "engine": "suricata",
+      "signature": "1:1009201",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_resource_exhaustion",
+      "engine": "suricata",
+      "signature": "1:1009202",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_resource_exhaustion",
+      "engine": "suricata",
+      "signature": "1:1009203",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_resource_exhaustion",
+      "engine": "suricata",
+      "signature": "1:1009204",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_resource_exhaustion",
+      "engine": "suricata",
+      "signature": "1:1009205",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_resource_exhaustion",
+      "engine": "zeek",
+      "signature": "CoAP_Exhaustion::CoAP_Resource_Exhaustion_Directional",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_resource_exhaustion",
+      "engine": "zeek",
+      "signature": "CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_response_fuzz",
+      "engine": "snort",
+      "signature": "1:1008101",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_response_fuzz",
+      "engine": "snort",
+      "signature": "1:1008102",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_response_fuzz",
+      "engine": "snort",
+      "signature": "1:1008103",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_response_fuzz",
+      "engine": "snort",
+      "signature": "1:1008104",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_response_fuzz",
+      "engine": "snort",
+      "signature": "1:1008105",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_response_fuzz",
+      "engine": "suricata",
+      "signature": "1:1007101",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_response_fuzz",
+      "engine": "suricata",
+      "signature": "1:1007102",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_response_fuzz",
+      "engine": "suricata",
+      "signature": "1:1007103",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_response_fuzz",
+      "engine": "suricata",
+      "signature": "1:1007104",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_response_fuzz",
+      "engine": "suricata",
+      "signature": "1:1007105",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_response_fuzz",
+      "engine": "zeek",
+      "signature": "CoAP_Fuzz::CoAP_Response_Fuzz_Directional",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_response_fuzz",
+      "engine": "zeek",
+      "signature": "CoAP_Fuzz::CoAP_Response_Fuzz_Generic",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_token_collision",
+      "engine": "snort",
+      "signature": "1:1000401",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_token_collision",
+      "engine": "snort",
+      "signature": "1:1000402",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_token_collision",
+      "engine": "snort",
+      "signature": "1:1000403",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_token_collision",
+      "engine": "snort",
+      "signature": "1:1000404",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_token_collision",
+      "engine": "snort",
+      "signature": "1:1000405",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_token_collision",
+      "engine": "suricata",
+      "signature": "1:1000401",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_token_collision",
+      "engine": "suricata",
+      "signature": "1:1000402",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_token_collision",
+      "engine": "suricata",
+      "signature": "1:1000403",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_token_collision",
+      "engine": "suricata",
+      "signature": "1:1000404",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_token_collision",
+      "engine": "suricata",
+      "signature": "1:1000405",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_token_collision",
+      "engine": "zeek",
+      "signature": "CoAP_Token::CoAP_Token_Collision_Directional",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_coap_token_collision",
+      "engine": "zeek",
+      "signature": "CoAP_Token::CoAP_Token_Collision_Generic",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_bruteforce",
+      "engine": "snort",
+      "signature": "1:1000098",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_bruteforce",
+      "engine": "snort",
+      "signature": "1:1000099",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_bruteforce",
+      "engine": "suricata",
+      "signature": "1:1009620",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_bruteforce",
+      "engine": "suricata",
+      "signature": "1:1009621",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_bruteforce",
+      "engine": "zeek",
+      "signature": "MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_bruteforce",
+      "engine": "zeek",
+      "signature": "MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "engine": "snort",
+      "signature": "1:1000100",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "engine": "snort",
+      "signature": "1:1000101",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "engine": "snort",
+      "signature": "1:1000102",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "engine": "snort",
+      "signature": "1:1000103",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "engine": "suricata",
+      "signature": "1:1009622",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "engine": "suricata",
+      "signature": "1:1009623",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "engine": "suricata",
+      "signature": "1:1009624",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "engine": "suricata",
+      "signature": "1:1009625",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "engine": "zeek",
+      "signature": "MQTTLWTAbuse::MQTT_LWT_Abuse_ClientID_Suspeito",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "engine": "zeek",
+      "signature": "MQTTLWTAbuse::MQTT_LWT_Abuse_Muitas_Conexoes",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "engine": "zeek",
+      "signature": "MQTTLWTAbuse::MQTT_LWT_Abuse_WillMessage_DeviceFailure",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "engine": "zeek",
+      "signature": "MQTTLWTAbuse::MQTT_LWT_Abuse_WillTopic_Suspeito",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_publisher",
+      "engine": "snort",
+      "signature": "1:1000104",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_publisher",
+      "engine": "snort",
+      "signature": "1:1000105",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_publisher",
+      "engine": "snort",
+      "signature": "1:1000106",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_publisher",
+      "engine": "suricata",
+      "signature": "1:1009626",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_publisher",
+      "engine": "suricata",
+      "signature": "1:1009627",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_publisher",
+      "engine": "suricata",
+      "signature": "1:1009628",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_publisher",
+      "engine": "zeek",
+      "signature": "MQTTPublisherFlood::MQTT_Publisher_Flood_Muitas_Conexoes",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_publisher",
+      "engine": "zeek",
+      "signature": "MQTTPublisherFlood::MQTT_Publisher_Flood_Payload_Suspeito",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_publisher",
+      "engine": "zeek",
+      "signature": "MQTTPublisherFlood::MQTT_Publisher_Flood_Topico_Sequencial",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "engine": "snort",
+      "signature": "1:10000107",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "engine": "snort",
+      "signature": "1:1000108",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "engine": "snort",
+      "signature": "1:1000109",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "engine": "snort",
+      "signature": "1:1000110",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "engine": "suricata",
+      "signature": "1:1009629",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "engine": "suricata",
+      "signature": "1:1009630",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "engine": "suricata",
+      "signature": "1:1009631",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "engine": "suricata",
+      "signature": "1:1009632",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "engine": "zeek",
+      "signature": "MQTTQoSAmplification::MQTT_QoS_Amplification_ClientID_Suspeito",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "engine": "zeek",
+      "signature": "MQTTQoSAmplification::MQTT_QoS_Amplification_Muitas_Conexoes",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "engine": "zeek",
+      "signature": "MQTTQoSAmplification::MQTT_QoS_Amplification_Payload_QoS2",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "engine": "zeek",
+      "signature": "MQTTQoSAmplification::MQTT_QoS_Amplification_Topico_Alvo",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "snort",
+      "signature": "1:1000080",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "snort",
+      "signature": "1:1000081",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "snort",
+      "signature": "1:1000107",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "suricata",
+      "signature": "1:1000080",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "suricata",
+      "signature": "1:1000081",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "suricata",
+      "signature": "1:1000107",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "zeek",
+      "signature": "XRCE_DDS_Detect::XRCE_DDS_Discovery_Poison",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "zeek",
+      "signature": "XRCE_DDS_Detect::XRCE_DDS_Rogue_Agent",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_entity_flood",
+      "engine": "snort",
+      "signature": "1:1000083",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_entity_flood",
+      "engine": "snort",
+      "signature": "1:1000084",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_entity_flood",
+      "engine": "snort",
+      "signature": "1:1000085",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_entity_flood",
+      "engine": "suricata",
+      "signature": "1:1000083",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_entity_flood",
+      "engine": "suricata",
+      "signature": "1:1000084",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_entity_flood",
+      "engine": "suricata",
+      "signature": "1:1000085",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_entity_flood",
+      "engine": "zeek",
+      "signature": "XRCE_DDS_Detect::XRCE_DDS_Entity_Flood",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_fragment_abuse",
+      "engine": "snort",
+      "signature": "1:1000086",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_fragment_abuse",
+      "engine": "suricata",
+      "signature": "1:1000086",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_fragment_abuse",
+      "engine": "zeek",
+      "signature": "XRCE_DDS_Detect::XRCE_DDS_Fragment_Abuse",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_malformed_inject",
+      "engine": "snort",
+      "signature": "1:1000089",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_malformed_inject",
+      "engine": "snort",
+      "signature": "1:1000090",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_malformed_inject",
+      "engine": "snort",
+      "signature": "1:1000091",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_malformed_inject",
+      "engine": "suricata",
+      "signature": "1:1000089",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_malformed_inject",
+      "engine": "suricata",
+      "signature": "1:1000090",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_malformed_inject",
+      "engine": "suricata",
+      "signature": "1:1000091",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_malformed_inject",
+      "engine": "zeek",
+      "signature": "XRCE_DDS_Detect::XRCE_DDS_Malformed_Inject",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_session_hijack",
+      "engine": "snort",
+      "signature": "1:1000092",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_session_hijack",
+      "engine": "snort",
+      "signature": "1:1000093",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_session_hijack",
+      "engine": "snort",
+      "signature": "1:1000094",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_session_hijack",
+      "engine": "snort",
+      "signature": "1:1000095",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_session_hijack",
+      "engine": "suricata",
+      "signature": "1:1000092",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_session_hijack",
+      "engine": "suricata",
+      "signature": "1:1000093",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_session_hijack",
+      "engine": "suricata",
+      "signature": "1:1000094",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_session_hijack",
+      "engine": "suricata",
+      "signature": "1:1000095",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_session_hijack",
+      "engine": "zeek",
+      "signature": "XRCE_DDS_Detect::XRCE_DDS_Session_Hijack",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_time_desync",
+      "engine": "snort",
+      "signature": "1:1000096",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_time_desync",
+      "engine": "suricata",
+      "signature": "1:1000097",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_time_desync",
+      "engine": "suricata",
+      "signature": "1:1000098",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_time_desync",
+      "engine": "suricata",
+      "signature": "1:1000104",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_time_desync",
+      "engine": "zeek",
+      "signature": "XRCE_DDS_Detect::XRCE_DDS_Time_Desync",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_udp_dos",
+      "engine": "snort",
+      "signature": "1:1000082",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_udp_dos",
+      "engine": "snort",
+      "signature": "1:1000097",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_udp_dos",
+      "engine": "suricata",
+      "signature": "1:1000082",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_udp_dos",
+      "engine": "suricata",
+      "signature": "1:1000099",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_xrce_dds_udp_dos",
+      "engine": "zeek",
+      "signature": "XRCE_DDS_Detect::XRCE_DDS_Ping_Flood",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_fragments_reassembly",
+      "engine": "snort",
+      "signature": "1:1000210",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_fragments_reassembly",
+      "engine": "snort",
+      "signature": "1:1000211",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_fragments_reassembly",
+      "engine": "snort",
+      "signature": "1:1000212",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_fragments_reassembly",
+      "engine": "suricata",
+      "signature": "1:1000210",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_fragments_reassembly",
+      "engine": "suricata",
+      "signature": "1:1000211",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_fragments_reassembly",
+      "engine": "suricata",
+      "signature": "1:1000212",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_fragments_reassembly",
+      "engine": "zeek",
+      "signature": "Zenoh_Fragment_Bomb::Zenoh_Fragment_Bomb_Attack",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_fragments_reassembly",
+      "engine": "zeek",
+      "signature": "Zenoh_Fragment_Bomb::Zenoh_Fragment_Flood",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_keepalive_flood",
+      "engine": "snort",
+      "signature": "1:1000213",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_keepalive_flood",
+      "engine": "snort",
+      "signature": "1:1000214",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_keepalive_flood",
+      "engine": "suricata",
+      "signature": "1:1000213",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_keepalive_flood",
+      "engine": "suricata",
+      "signature": "1:1000214",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_keepalive_flood",
+      "engine": "zeek",
+      "signature": "Zenoh_Keepalive_Flood::Zenoh_Keepalive_Flood_Attack",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_keepalive_flood",
+      "engine": "zeek",
+      "signature": "Zenoh_Keepalive_Flood::Zenoh_Keepalive_Flood_Volume",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "snort",
+      "signature": "1:1000215",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "snort",
+      "signature": "1:1000216",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "suricata",
+      "signature": "1:1000215",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "suricata",
+      "signature": "1:1000216",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "zeek",
+      "signature": "Zenoh_Memory_Exhaustion::Zenoh_Memory_Exhaustion_Attack",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "zeek",
+      "signature": "Zenoh_Memory_Exhaustion::Zenoh_Memory_Exhaustion_Flood",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_proto_fuzzer",
+      "engine": "snort",
+      "signature": "1:1000217",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_proto_fuzzer",
+      "engine": "snort",
+      "signature": "1:1000218",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_proto_fuzzer",
+      "engine": "suricata",
+      "signature": "1:1000217",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_proto_fuzzer",
+      "engine": "suricata",
+      "signature": "1:1000218",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_proto_fuzzer",
+      "engine": "zeek",
+      "signature": "Zenoh_Proto_Fuzzer::Zenoh_Proto_Fuzzer_Overflow",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_proto_fuzzer",
+      "engine": "zeek",
+      "signature": "Zenoh_Proto_Fuzzer::Zenoh_Proto_Fuzzer_Underflow",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_sequence_exhaustion",
+      "engine": "snort",
+      "signature": "1:1000217",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_sequence_exhaustion",
+      "engine": "snort",
+      "signature": "1:1000218",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_sequence_exhaustion",
+      "engine": "suricata",
+      "signature": "1:1000217",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_sequence_exhaustion",
+      "engine": "suricata",
+      "signature": "1:1000218",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_sequence_exhaustion",
+      "engine": "zeek",
+      "signature": "Zenoh_Sequence_Exhaustion::Zenoh_Sequence_Exhaustion_Attack",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_sequence_exhaustion",
+      "engine": "zeek",
+      "signature": "Zenoh_Sequence_Exhaustion::Zenoh_Sequence_Exhaustion_Flood",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_timestamp_mess",
+      "engine": "snort",
+      "signature": "1:1000219",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_timestamp_mess",
+      "engine": "snort",
+      "signature": "1:1000220",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_timestamp_mess",
+      "engine": "suricata",
+      "signature": "1:1000219",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_timestamp_mess",
+      "engine": "suricata",
+      "signature": "1:1000220",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_timestamp_mess",
+      "engine": "zeek",
+      "signature": "Zenoh_Timestamp_Manipulation::Zenoh_Timestamp_Manipulation_Attack",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_timestamp_mess",
+      "engine": "zeek",
+      "signature": "Zenoh_Timestamp_Manipulation::Zenoh_Timestamp_Manipulation_Flood",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_arp_spoof",
+      "engine": "zeek",
+      "signature": "LabZeek::Ataque_ARP_Spoof",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "net_cdp_table_flood",
+      "engine": "zeek",
+      "signature": "CDPFlood::CDP_Table_Flood_Alta_Frequencia",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "snort",
+      "signature": "1:9230003",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "snort",
+      "signature": "1:9230004",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "snort",
+      "signature": "1:9230005",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "suricata",
+      "signature": "1:2920001",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "suricata",
+      "signature": "1:2920002",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "suricata",
+      "signature": "1:2920003",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "suricata",
+      "signature": "1:2920004",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "suricata",
+      "signature": "1:2920005",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "zeek",
+      "signature": "DHCPStarvation::DHCP_Discover_Flood",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "zeek",
+      "signature": "DHCPStarvation::DHCP_MAC_Spoofing",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "net_ipv6_mld_flood",
+      "engine": "snort",
+      "signature": "1:1009608",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_ipv6_mld_flood",
+      "engine": "suricata",
+      "signature": "1:1009604",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_ipv6_mld_flood",
+      "engine": "zeek",
+      "signature": "IPv6MLDFlood::IPv6_MLD_Flood_Alta_Frequencia",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "net_ipv6_mld_flood",
+      "engine": "zeek",
+      "signature": "IPv6MLDFlood::IPv6_MLD_Flood_MLD_Report",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_ipv6_ns_flood",
+      "engine": "snort",
+      "signature": "1:1009609",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_ipv6_ns_flood",
+      "engine": "suricata",
+      "signature": "1:1009609",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "net_ipv6_ns_flood",
+      "engine": "zeek",
+      "signature": "IPv6NSFlood::IPv6_NS_Flood_Alta_Frequencia",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "net_ipv6_ra_flood",
+      "engine": "snort",
+      "signature": "1:1009611",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "net_ipv6_ra_flood",
+      "engine": "suricata",
+      "signature": "1:1009611",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "net_ipv6_ra_flood",
+      "engine": "zeek",
+      "signature": "IPv6RAFlood::IPv6_RA_Flood_Alta_Frequencia",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "net_stp_tcn_flood",
+      "engine": "zeek",
+      "signature": "STPFlood::STP_BPDU_Flood",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_arp_scan",
+      "engine": "zeek",
+      "signature": "ARP_SCAN::Ataque_ARP_Scan",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "recon_ping_sweep",
+      "engine": "snort",
+      "signature": "1:1009441",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_ping_sweep",
+      "engine": "suricata",
+      "signature": "1:2000040",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_ping_sweep",
+      "engine": "zeek",
+      "signature": "ICMP::AddressMaskScan",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_ping_sweep",
+      "engine": "zeek",
+      "signature": "ICMP::ICMPAddressScan",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "recon_ping_sweep",
+      "engine": "zeek",
+      "signature": "ICMP::ICMPConnectionPair",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_ping_sweep",
+      "engine": "zeek",
+      "signature": "ICMP::InfoRequestScan",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_ping_sweep",
+      "engine": "zeek",
+      "signature": "ICMP::ScanSummary",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "recon_ping_sweep",
+      "engine": "zeek",
+      "signature": "ICMP::TimestampScan",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "snort",
+      "signature": "1:1000004",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "snort",
+      "signature": "1:1000005",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "snort",
+      "signature": "1:9220001",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "snort",
+      "signature": "1:9220002",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "snort",
+      "signature": "1:9220003",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "snort",
+      "signature": "1:9220004",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "snort",
+      "signature": "1:9220005",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "suricata",
+      "signature": "1:2000004",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "suricata",
+      "signature": "1:2000005",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "suricata",
+      "signature": "1:2910001",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "suricata",
+      "signature": "1:2910002",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "suricata",
+      "signature": "1:2910003",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "suricata",
+      "signature": "1:2910004",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "suricata",
+      "signature": "1:2910005",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "engine": "zeek",
+      "signature": "PortScan::Aggressive_Port_Scan",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "snort",
+      "signature": "1:9220010",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "snort",
+      "signature": "1:9220011",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "snort",
+      "signature": "1:9220012",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "snort",
+      "signature": "1:9220013",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "snort",
+      "signature": "1:9220014",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "snort",
+      "signature": "1:9220015",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "suricata",
+      "signature": "1:2910010",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "suricata",
+      "signature": "1:2910011",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "suricata",
+      "signature": "1:2910012",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "suricata",
+      "signature": "1:2910013",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "suricata",
+      "signature": "1:2910014",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "suricata",
+      "signature": "1:2910015",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "zeek",
+      "signature": "PortScan::OS_Fingerprint",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "zeek",
+      "signature": "PortScan::TCP_Invalid_Flags",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_tcp",
+      "engine": "zeek",
+      "signature": "LateralMovement::Internal_Scanning_Pattern",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_tcp",
+      "engine": "zeek",
+      "signature": "ProtocolAnomaly::High_Port_Activity",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_udp",
+      "engine": "snort",
+      "signature": "1:9220030",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_udp",
+      "engine": "snort",
+      "signature": "1:9220032",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_udp",
+      "engine": "snort",
+      "signature": "1:9220035",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_udp",
+      "engine": "suricata",
+      "signature": "1:2910030",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_udp",
+      "engine": "suricata",
+      "signature": "1:2910032",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_udp",
+      "engine": "suricata",
+      "signature": "1:2910035",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "snort",
+      "signature": "1:9220044",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "snort",
+      "signature": "1:9220045",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "snort",
+      "signature": "1:9220046",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "snort",
+      "signature": "1:9220047",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "snort",
+      "signature": "1:9220048",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "snort",
+      "signature": "1:9220049",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "snort",
+      "signature": "1:9220050",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "snort",
+      "signature": "1:9220051",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "snort",
+      "signature": "1:9220052",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "snort",
+      "signature": "1:9220053",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "snort",
+      "signature": "1:9220054",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "suricata",
+      "signature": "1:2910044",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "suricata",
+      "signature": "1:2910045",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "suricata",
+      "signature": "1:2910046",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "suricata",
+      "signature": "1:2910047",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "suricata",
+      "signature": "1:2910048",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "suricata",
+      "signature": "1:2910049",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "suricata",
+      "signature": "1:2910050",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "suricata",
+      "signature": "1:2910051",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "suricata",
+      "signature": "1:2910052",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "suricata",
+      "signature": "1:2910053",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "engine": "suricata",
+      "signature": "1:2910054",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_smb_enum",
+      "engine": "snort",
+      "signature": "1:1000201",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_smb_enum",
+      "engine": "suricata",
+      "signature": "1:1000201",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_smb_enum",
+      "engine": "zeek",
+      "signature": "SMB_Enumeration::SMB_Enumeration_Attack",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_snmp_scanner",
+      "engine": "snort",
+      "signature": "1:1000093",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_snmp_scanner",
+      "engine": "snort",
+      "signature": "1:1000094",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "recon_snmp_scanner",
+      "engine": "snort",
+      "signature": "1:1000095",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_snmp_scanner",
+      "engine": "snort",
+      "signature": "1:9220055",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_snmp_scanner",
+      "engine": "suricata",
+      "signature": "1:1009633",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_snmp_scanner",
+      "engine": "suricata",
+      "signature": "1:1009634",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "recon_snmp_scanner",
+      "engine": "suricata",
+      "signature": "1:1009635",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_snmp_scanner",
+      "engine": "suricata",
+      "signature": "1:2910055",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_snmp_scanner",
+      "engine": "zeek",
+      "signature": "PortScan::UDP_Sensitive_Port_Probe",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_snmp_scanner",
+      "engine": "zeek",
+      "signature": "SNMPScanner::SNMP_Scanner_Alta_Frequencia_UDP161",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "recon_snmp_scanner",
+      "engine": "zeek",
+      "signature": "SNMPScanner::SNMP_Scanner_Community_Strings_Comuns",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "recon_snmp_scanner",
+      "engine": "zeek",
+      "signature": "SNMPScanner::SNMP_Scanner_GetRequest_Burst",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "engine": "snort",
+      "signature": "1:1000102",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "engine": "snort",
+      "signature": "1:30516",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "engine": "snort",
+      "signature": "1:30781",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "engine": "snort",
+      "signature": "1:30782",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "engine": "snort",
+      "signature": "1:30787",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "engine": "suricata",
+      "signature": "1:1000102",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "engine": "suricata",
+      "signature": "1:30516",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "engine": "suricata",
+      "signature": "1:30781",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "engine": "suricata",
+      "signature": "1:30782",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "engine": "suricata",
+      "signature": "1:30787",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "engine": "zeek",
+      "signature": "Heartbleed::SSL_Heartbleed_Flood",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "engine": "zeek",
+      "signature": "Heartbleed::SSL_Heartbleed_Request",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "engine": "zeek",
+      "signature": "Heartbleed::SSL_Heartbleed_Response",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "snort",
+      "signature": "1:9000010",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "snort",
+      "signature": "1:9000011",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "snort",
+      "signature": "1:9000012",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "snort",
+      "signature": "1:9000013",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "snort",
+      "signature": "1:9000014",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "snort",
+      "signature": "1:9000015",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "suricata",
+      "signature": "1:9000012",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "suricata",
+      "signature": "1:9000013",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "suricata",
+      "signature": "1:9000014",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "suricata",
+      "signature": "1:9000015",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "zeek",
+      "signature": "PathTraversal::Path_Traversal_DotDot",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "zeek",
+      "signature": "PathTraversal::Path_Traversal_Logs",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "zeek",
+      "signature": "PathTraversal::Path_Traversal_ProcSelf",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "engine": "zeek",
+      "signature": "PathTraversal::Path_Traversal_SensitiveFile",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_url_parameter",
+      "engine": "snort",
+      "signature": "1:1000058",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_url_parameter",
+      "engine": "snort",
+      "signature": "1:1000059",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_idor_url_parameter",
+      "engine": "snort",
+      "signature": "1:1000060",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_url_parameter",
+      "engine": "snort",
+      "signature": "1:1000062",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_url_parameter",
+      "engine": "suricata",
+      "signature": "1:1000058",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_url_parameter",
+      "engine": "suricata",
+      "signature": "1:1000059",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_idor_url_parameter",
+      "engine": "suricata",
+      "signature": "1:1000060",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_url_parameter",
+      "engine": "suricata",
+      "signature": "1:1000062",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_url_parameter",
+      "engine": "zeek",
+      "signature": "IDORURLParameter::IDOR_URL_Parameter_Enumeracao_Login",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_url_parameter",
+      "engine": "zeek",
+      "signature": "IDORURLParameter::IDOR_URL_Parameter_Ffuf_User_Agent",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_url_parameter",
+      "engine": "zeek",
+      "signature": "IDORURLParameter::IDOR_URL_Parameter_Fuzzing_Parametro_Unico",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_idor_url_parameter",
+      "engine": "zeek",
+      "signature": "IDORURLParameter::IDOR_URL_Parameter_Scanner_Alta_Frequencia",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_post_bruteforce",
+      "engine": "zeek",
+      "signature": "BruteForce::HTTP_Brute_Force",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "snort",
+      "signature": "1:9210001",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "snort",
+      "signature": "1:9210002",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "snort",
+      "signature": "1:9210010",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "snort",
+      "signature": "1:9210011",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "snort",
+      "signature": "1:9210012",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "snort",
+      "signature": "1:9210013",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "snort",
+      "signature": "1:9210014",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "snort",
+      "signature": "1:9210020",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "snort",
+      "signature": "1:9210021",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "snort",
+      "signature": "1:9210031",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "snort",
+      "signature": "1:9220040",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "suricata",
+      "signature": "1:10000301",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "suricata",
+      "signature": "1:2910040",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "zeek",
+      "signature": "PortScan::HTTP_Scanner_UA",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "zeek",
+      "signature": "WebScannerDetector::Web_Simple_Scanner_Rate",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "engine": "zeek",
+      "signature": "WebScannerDetector::Web_Simple_Scanner_UA",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "engine": "snort",
+      "signature": "1:1000029",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "engine": "snort",
+      "signature": "1:1000030",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "engine": "snort",
+      "signature": "1:1000032",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "engine": "suricata",
+      "signature": "1:1000005",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "engine": "suricata",
+      "signature": "1:1000006",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "engine": "suricata",
+      "signature": "1:1000007",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "engine": "zeek",
+      "signature": "SQLInjection::SQL_Error_Disclosure",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "engine": "zeek",
+      "signature": "SQLInjection::SQL_Injection_Attempt",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "engine": "zeek",
+      "signature": "SQLInjection::SQL_Injection_High_Risk",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "engine": "zeek",
+      "signature": "SQLInjection::SQL_Injection_Pattern",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "snort",
+      "signature": "1:9300004",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "snort",
+      "signature": "1:9300005",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "snort",
+      "signature": "1:9300010",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "snort",
+      "signature": "1:9300011",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "snort",
+      "signature": "1:9300020",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "snort",
+      "signature": "1:9300021",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "snort",
+      "signature": "1:9300022",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "snort",
+      "signature": "1:9300023",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "snort",
+      "signature": "1:9300024",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "snort",
+      "signature": "1:9300030",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "snort",
+      "signature": "1:9300031",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "snort",
+      "signature": "1:9300040",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000310",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000311",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000312",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000313",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000314",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000315",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000316",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000317",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000318",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000325",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000326",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000327",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000328",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000329",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000330",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000331",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000332",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000333",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "suricata",
+      "signature": "1:10000335",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "engine": "zeek",
+      "signature": "WebScannerDetector::Web_Wide_Scanner",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000047",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000048",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000049",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000050",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000051",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000052",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000053",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000054",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000055",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000056",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000057",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000111",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000112",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000113",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000114",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000115",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000116",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "snort",
+      "signature": "1:1000117",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000040",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000041",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000042",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000043",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000044",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000045",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000046",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000047",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000048",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000049",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000050",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000051",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000052",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000053",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000054",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000055",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000056",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "suricata",
+      "signature": "1:1000057",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "zeek",
+      "signature": "XSSScanner::XSS_Double_Encoded",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "zeek",
+      "signature": "XSSScanner::XSS_Payload_Detected",
+      "outcome": "specific_detection"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "engine": "zeek",
+      "signature": "XSSScanner::XSS_Scanner_Detected",
+      "outcome": "generic_semantically_related_detection"
+    },
+    {
+      "attack_id": "php_lfi_enumeration",
+      "engine": "snort",
+      "signature": "1:9901001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "php_lfi_enumeration",
+      "engine": "suricata",
+      "signature": "1:9901001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "php_lfi_enumeration",
+      "engine": "snort",
+      "signature": "1:9901002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "php_lfi_enumeration",
+      "engine": "suricata",
+      "signature": "1:9901002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "php_lfi_enumeration",
+      "engine": "zeek",
+      "signature": "B7_Web::LFI_Attempt",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "web_dir_enumeration",
+      "engine": "snort",
+      "signature": "1:9901003",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "web_dir_enumeration",
+      "engine": "suricata",
+      "signature": "1:9901003",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "web_dir_enumeration",
+      "engine": "snort",
+      "signature": "1:9901004",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "web_dir_enumeration",
+      "engine": "suricata",
+      "signature": "1:9901004",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "web_dir_enumeration",
+      "engine": "zeek",
+      "signature": "B7_Web::Dir_Enumeration",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "dos_http_simple",
+      "engine": "snort",
+      "signature": "1:9902001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "dos_http_simple",
+      "engine": "suricata",
+      "signature": "1:9902001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "dos_http_simple",
+      "engine": "zeek",
+      "signature": "B7_DoS::HTTP_Conn_Flood",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "dos_http_slowloris",
+      "engine": "zeek",
+      "signature": "B7_DoS::Slowloris",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "net_arp_spoof",
+      "engine": "zeek",
+      "signature": "B7_Net::ARP_Spoof",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "snort",
+      "signature": "1:9903001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "suricata",
+      "signature": "1:9903001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "net_dhcp_starvation",
+      "engine": "zeek",
+      "signature": "B7_Net::DHCP_Starvation",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "snort",
+      "signature": "1:9904001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "suricata",
+      "signature": "1:9904001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_xrce_dds_discovery_poison",
+      "engine": "zeek",
+      "signature": "B7_IoT::XRCE_Discovery_Poison",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "snort",
+      "signature": "1:9904002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "suricata",
+      "signature": "1:9904002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "snort",
+      "signature": "1:9904003",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "suricata",
+      "signature": "1:9904003",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "iot_zenoh_pico_memory_exhaustion",
+      "engine": "zeek",
+      "signature": "B7_IoT::Zenoh_Memory_Exhaustion",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_tcp",
+      "engine": "snort",
+      "signature": "1:9905001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_tcp",
+      "engine": "suricata",
+      "signature": "1:9905001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_tcp",
+      "engine": "zeek",
+      "signature": "B7_Recon::Port_Scan_TCP",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "snort",
+      "signature": "1:9905002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "suricata",
+      "signature": "1:9905002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "snort",
+      "signature": "1:9905003",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "suricata",
+      "signature": "1:9905003",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "engine": "zeek",
+      "signature": "B7_Recon::Port_Scan_OS",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "snort",
+      "signature": "1:9906001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "engine": "suricata",
+      "signature": "1:9906001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "snort",
+      "signature": "1:9907001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "engine": "suricata",
+      "signature": "1:9907001",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "bf_telnet",
+      "engine": "snort",
+      "signature": "1:9907002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    },
+    {
+      "attack_id": "bf_telnet",
+      "engine": "suricata",
+      "signature": "1:9907002",
+      "outcome": "specific_detection",
+      "source": "B7"
+    }
+  ],
+  "derived_from": "semantic_mapping_confirmatory_v1",
+  "note_b7": "Mapeamento confirmatório v1 inalterado + créditos B7 (specific_detection) apenas ao ataque-alvo declarado; ver protocolo/criterio_ganho_ajustada_run05.md"
+}

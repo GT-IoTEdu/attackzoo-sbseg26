@@ -1,0 +1,283 @@
+profile,attack_id,family_id,engine,signal_class,signature,message_or_notice_type,records
+custom_reference,bf_ssh,remote_access_brute_force,snort,candidate_detection,1:1000025:1,ATAQUE -> SSH Brute Force,7
+custom_reference,bf_ssh,remote_access_brute_force,snort,candidate_detection,1:9002002:4,SSH BRUTE FORCE - Multiplas tentativas porta 2222,85
+custom_reference,bf_ssh,remote_access_brute_force,snort,candidate_detection,1:9002003:4,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,25
+custom_reference,bf_ssh,remote_access_brute_force,snort,candidate_detection,1:9002005:4,SSH BRUTE FORCE - Ataque distribuido SSH,65
+custom_reference,bf_ssh,remote_access_brute_force,snort,candidate_detection,1:9220045:3,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 2222,17
+custom_reference,bf_ssh,remote_access_brute_force,suricata,candidate_detection,1:1000001:2,LOCAL SSH Brute-Force - multiple SYNs to SSH port,2
+custom_reference,bf_ssh,remote_access_brute_force,suricata,candidate_detection,1:1000002:1,LOCAL SSH LibSSH Frequent Connections - possible brute,1
+custom_reference,bf_ssh,remote_access_brute_force,suricata,candidate_detection,1:2902002:2,SSH BRUTE FORCE - Multiplas tentativas porta 2222,1
+custom_reference,bf_ssh,remote_access_brute_force,suricata,candidate_detection,1:2902003:1,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1
+custom_reference,bf_ssh,remote_access_brute_force,suricata,candidate_detection,1:2902005:2,SSH BRUTE FORCE - Ataque distribuido SSH,1
+custom_reference,bf_ssh,remote_access_brute_force,suricata,candidate_detection,1:2910005:2,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1
+custom_reference,bf_ssh,remote_access_brute_force,suricata,candidate_detection,1:2910045:2,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 2222,17
+custom_reference,bf_ssh,remote_access_brute_force,zeek,candidate_detection,BruteForce::SSH_Brute_Force,BruteForce::SSH_Brute_Force,1
+custom_reference,bf_ssh,remote_access_brute_force,zeek,decoder_or_diagnostic,Intel_Framework_Ready,Intel_Framework_Ready,1
+custom_reference,bf_ssh,remote_access_brute_force,zeek,candidate_detection,ProtocolAnomaly::SSH_Non_Standard_Port,ProtocolAnomaly::SSH_Non_Standard_Port,1
+custom_reference,dos_syn_flood,denial_of_service_impact,snort,candidate_detection,1:1000068:1,ATAQUE -> SYN Flood Detected,1287
+custom_reference,dos_syn_flood,denial_of_service_impact,suricata,candidate_detection,1:1000021:2,LOCAL HTTP DoS GET Flood,31
+custom_reference,dos_syn_flood,denial_of_service_impact,suricata,candidate_detection,1:1000096:3,LOCAL SYN Flood Detected,4
+custom_reference,dos_syn_flood,denial_of_service_impact,suricata,candidate_detection,1:2910005:2,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1
+custom_reference,dos_syn_flood,denial_of_service_impact,zeek,candidate_detection,DDoS::DDoS_Attack_Detected,DDoS::DDoS_Attack_Detected,1
+custom_reference,dos_syn_flood,denial_of_service_impact,zeek,decoder_or_diagnostic,Intel_Framework_Ready,Intel_Framework_Ready,1
+custom_reference,dos_udp_flood,denial_of_service_impact,snort,candidate_detection,1:1000066:3,"ATAQUE -> UDP Flood (Porta Alta, alto volume)",1585616
+custom_reference,dos_udp_flood,denial_of_service_impact,snort,candidate_detection,1:1000070:1,"ATAQUE -> UDP Flood (pacotes pequenos, possivel hping3)",1585616
+custom_reference,dos_udp_flood,denial_of_service_impact,snort,candidate_detection,1:1000072:1,"ATAQUE -> UDP Flood (Porta Alta, pacotes pequenos suspeitos)",1595112
+custom_reference,dos_udp_flood,denial_of_service_impact,suricata,candidate_detection,1:1000063:1,ATAQUE -> UDP Flood (Genérico),55536
+custom_reference,dos_udp_flood,denial_of_service_impact,suricata,candidate_detection,1:1000066:1,ATAQUE -> UDP Flood (Porta Alta),64036
+custom_reference,dos_udp_flood,denial_of_service_impact,suricata,candidate_detection,1:1000096:3,LOCAL SYN Flood Detected,4
+custom_reference,dos_udp_flood,denial_of_service_impact,zeek,decoder_or_diagnostic,Intel_Framework_Ready,Intel_Framework_Ready,1
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,snort,candidate_detection,1:1000033:1,ATAQUE -> DNS Tunneling High Volume,58
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,snort,candidate_detection,1:10000361:1,ATAQUE -> DNS Tunneling - Label Base32 Iodine,18
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,snort,candidate_detection,1:10000371:1,ATAQUE -> DNS Tunneling - Label Hex Estrito CobaltStrike/DNSStager,246
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,snort,candidate_detection,1:10000381:1,ATAQUE -> DNS Tunneling - Label Longo Base64url,165
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,snort,candidate_detection,1:1000039:1,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,261
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,suricata,candidate_detection,1:1000013:3,LOCAL DNS Tunneling - Potential Encoded Subdomain,279
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,suricata,candidate_detection,1:1000015:2,LOCAL DNS Tunneling - Excessive Query Rate,1
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,suricata,candidate_detection,1:1000016:1,LOCAL DNS Tunneling - Encoding Base32 iodine,3
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,suricata,candidate_detection,1:1000017:1,LOCAL DNS Tunneling - Encoding Base64url Label,165
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,suricata,candidate_detection,1:1000018:1,LOCAL DNS Tunneling - Encoding Hex Estrito CobaltStrike,216
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,suricata,candidate_detection,1:1000021:2,LOCAL HTTP DoS GET Flood,56
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,suricata,candidate_detection,1:1000096:3,LOCAL SYN Flood Detected,7
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,suricata,candidate_detection,1:2910005:2,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,4
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,zeek,candidate_detection,DDoS::DoS_Attack_Detected,DDoS::DoS_Attack_Detected,1
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,zeek,candidate_detection,DNSTunneling::DNS_High_Entropy,DNSTunneling::DNS_High_Entropy,2
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,zeek,candidate_detection,DNSTunneling::DNS_Long_Subdomain,DNSTunneling::DNS_Long_Subdomain,2
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,zeek,candidate_detection,DNSTunneling::DNS_Tunneling_Pattern,DNSTunneling::DNS_Tunneling_Pattern,2
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,zeek,decoder_or_diagnostic,Intel_Framework_Ready,Intel_Framework_Ready,1
+custom_reference,exf_dns_tunneling,exfiltration_tunneling,zeek,candidate_detection,PortScan::Closed_Port_Access,PortScan::Closed_Port_Access,2
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,snort,candidate_detection,1:1000403:8,ATAQUE -> COAP TOKEN COLLISION (Validacao),11
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,snort,candidate_detection,1:1000405:8,ATAQUE -> COAP TOKEN COLLISION (Estrita v1),11
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,snort,candidate_detection,1:1005203:2,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),121
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,snort,candidate_detection,1:1005204:2,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),121
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,snort,candidate_detection,1:1005205:2,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),121
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,snort,candidate_detection,1:1008103:1,ATAQUE -> COAP RESPONSE FUZZ (Validacao de Tamanho),85
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,snort,candidate_detection,1:1008104:1,ATAQUE -> COAP RESPONSE FUZZ (Otimizada),96
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,snort,candidate_detection,1:1008105:1,ATAQUE -> COAP RESPONSE FUZZ (Estrita v1),85
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,suricata,candidate_detection,1:1000403:8,ATAQUE -> COAP TOKEN COLLISION (Validacao),11
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,suricata,candidate_detection,1:1000405:8,ATAQUE -> COAP TOKEN COLLISION (Estrita v1),11
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,suricata,candidate_detection,1:1007101:1,ATAQUE -> COAP RESPONSE FUZZ (Generico),96
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,suricata,candidate_detection,1:1007102:1,ATAQUE -> COAP RESPONSE FUZZ (Direcao),96
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,suricata,candidate_detection,1:1007103:1,ATAQUE -> COAP RESPONSE FUZZ (Validacao de Tamanho),96
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,suricata,candidate_detection,1:1007104:1,ATAQUE -> COAP RESPONSE FUZZ (Otimizada),96
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,suricata,candidate_detection,1:1007105:1,ATAQUE -> COAP RESPONSE FUZZ (Estrita v1),96
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,suricata,candidate_detection,1:1009201:2,ATAQUE -> Coap Resource Exhaustion (Generico),121
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,suricata,candidate_detection,1:1009202:2,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),121
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,suricata,candidate_detection,1:1009203:2,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),121
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,suricata,candidate_detection,1:1009204:2,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),121
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,suricata,candidate_detection,1:1009205:2,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),121
+custom_reference,iot_coap_response_fuzz,iot_protocol_attacks,zeek,decoder_or_diagnostic,Intel_Framework_Ready,Intel_Framework_Ready,1
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,snort,candidate_detection,1:1000098:1,ATAQUE -> MQTT Brute Force (Muitas Conexoes),150
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,snort,candidate_detection,1:1000099:1,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),206
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,snort,candidate_detection,1:1000100:1,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),270
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,snort,candidate_detection,1:1000101:1,ATAQUE -> MQTT LWT Abuse (Will Topic Suspeito),52
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,snort,candidate_detection,1:1000102:1,ATAQUE -> MQTT LWT Abuse (Will Message Device Failure),52
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,snort,candidate_detection,1:1000103:1,ATAQUE -> MQTT LWT Abuse (Client ID Suspeito),52
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,snort,candidate_detection,1:1000104:1,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),140
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,snort,candidate_detection,1:9220054:3,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,330
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,suricata,candidate_detection,1:1009620:2,ATAQUE -> MQTT Brute Force (Muitas Conexoes),250
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,suricata,candidate_detection,1:1009621:1,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),190
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,suricata,candidate_detection,1:1009622:1,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),210
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,suricata,candidate_detection,1:1009623:1,ATAQUE -> MQTT LWT Abuse (Will Topic Suspeito),42
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,suricata,candidate_detection,1:1009624:1,ATAQUE -> MQTT LWT Abuse (Will Message Device Failure),42
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,suricata,candidate_detection,1:1009625:1,ATAQUE -> MQTT LWT Abuse (Client ID Suspeito),42
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,suricata,candidate_detection,1:1009626:1,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),82
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,suricata,candidate_detection,1:2910005:2,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,2
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,suricata,candidate_detection,1:2910054:2,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,330
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,zeek,candidate_detection,DDoS::DoS_Attack_Detected,DDoS::DoS_Attack_Detected,1
+custom_reference,iot_mqtt_lwt_abuse,iot_protocol_attacks,zeek,decoder_or_diagnostic,Intel_Framework_Ready,Intel_Framework_Ready,1
+custom_reference,iot_xrce_dds_malformed_inject,iot_protocol_attacks,snort,candidate_detection,1:1000082:1,LOCAL XRCE-DDS CREATE_SESSION Flood,14
+custom_reference,iot_xrce_dds_malformed_inject,iot_protocol_attacks,snort,candidate_detection,1:1000090:1,LOCAL XRCE-DDS Malformed Inject - format string,7
+custom_reference,iot_xrce_dds_malformed_inject,iot_protocol_attacks,suricata,candidate_detection,1:1000090:1,LOCAL XRCE-DDS Malformed Inject - format string payload,3
+custom_reference,iot_xrce_dds_malformed_inject,iot_protocol_attacks,zeek,decoder_or_diagnostic,Intel_Framework_Ready,Intel_Framework_Ready,1
+custom_reference,iot_xrce_dds_malformed_inject,iot_protocol_attacks,zeek,candidate_detection,PortScan::Closed_Port_Access,PortScan::Closed_Port_Access,1
+custom_reference,iot_zenoh_pico_proto_fuzzer,iot_protocol_attacks,snort,candidate_detection,1:1000211:2,ATAQUE -> Zenoh Fragment Bomb (fragmento grande incompleto),1
+custom_reference,iot_zenoh_pico_proto_fuzzer,iot_protocol_attacks,snort,candidate_detection,1:1000217:2,ATAQUE -> Zenoh Proto Fuzzer (underflow - pacotes minimos 1 byte),30
+custom_reference,iot_zenoh_pico_proto_fuzzer,iot_protocol_attacks,suricata,candidate_detection,1:1000211:1,ATAQUE -> Zenoh Fragment Bomb (fragmento grande incompleto),1
+custom_reference,iot_zenoh_pico_proto_fuzzer,iot_protocol_attacks,suricata,candidate_detection,1:1000217:2,ATAQUE -> Zenoh Proto Fuzzer (underflow - pacotes minimos 1 byte),15
+custom_reference,iot_zenoh_pico_proto_fuzzer,iot_protocol_attacks,suricata,candidate_detection,1:1000218:2,ATAQUE -> Zenoh Proto Fuzzer (overflow - pacotes maximos 4096 bytes),16
+custom_reference,iot_zenoh_pico_proto_fuzzer,iot_protocol_attacks,zeek,decoder_or_diagnostic,Intel_Framework_Ready,Intel_Framework_Ready,1
+custom_reference,net_arp_spoof,network_interception_exploitation,suricata,candidate_detection,1:1000096:3,LOCAL SYN Flood Detected,8
+custom_reference,net_arp_spoof,network_interception_exploitation,zeek,candidate_detection,DDoS::DoS_Attack_Detected,DDoS::DoS_Attack_Detected,2
+custom_reference,net_arp_spoof,network_interception_exploitation,zeek,decoder_or_diagnostic,Intel_Framework_Ready,Intel_Framework_Ready,1
+custom_reference,net_ipv6_ra_flood,network_interception_exploitation,snort,candidate_detection,1:1009609:2,ATAQUE -> IPv6 NS Flood (Neighbor Solicitation para ff02::1),3728631
+custom_reference,net_ipv6_ra_flood,network_interception_exploitation,snort,candidate_detection,1:1009611:11,ATAQUE -> IPv6 RA Flood (Alta Frequencia),3728631
+custom_reference,net_ipv6_ra_flood,network_interception_exploitation,suricata,candidate_detection,1:1000096:3,LOCAL SYN Flood Detected,8
+custom_reference,net_ipv6_ra_flood,network_interception_exploitation,suricata,candidate_detection,1:1009609:2,ATAQUE -> IPv6 NS Flood (Neighbor Solicitation para ff02::1),3728471
+custom_reference,net_ipv6_ra_flood,network_interception_exploitation,suricata,candidate_detection,1:1009611:3,ATAQUE -> IPv6 RA Flood (Alta Frequencia),3728471
+custom_reference,net_ipv6_ra_flood,network_interception_exploitation,suricata,candidate_detection,1:2910005:2,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1
+custom_reference,net_ipv6_ra_flood,network_interception_exploitation,zeek,candidate_detection,DDoS::DDoS_Attack_Detected,DDoS::DDoS_Attack_Detected,1
+custom_reference,net_ipv6_ra_flood,network_interception_exploitation,zeek,candidate_detection,DDoS::DoS_Attack_Detected,DDoS::DoS_Attack_Detected,2
+custom_reference,net_ipv6_ra_flood,network_interception_exploitation,zeek,decoder_or_diagnostic,Intel_Framework_Ready,Intel_Framework_Ready,1
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:1000004:2,NULL SCAN/FLOOD - Nmap ou Hping3 detectado,8
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:1000005:2,XMAS SCAN/FLOOD - Pacotes com flags FPU,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:10000099:2,SYN FLOOD - Alta taxa de pacotes TCP SYN,164
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:1000039:1,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,3
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:1000068:1,ATAQUE -> SYN Flood Detected,64
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:9001002:2,RST FLOOD - Pacotes RST+ACK forcando encerramento de sessoes,1948
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:9220001:3,GT-IoTEdu Port Scanner Aggressive - TCP NULL flags,8
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:9220002:3,GT-IoTEdu Port Scanner Aggressive - TCP XMAS scan FIN+PSH+URG,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:9220005:3,GT-IoTEdu Port Scanner Aggressive - SYN rate alto 50 em 5s,1986
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:9220044:3,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,1
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:9220048:3,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:9220049:3,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 139,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:9220050:3,GT-IoTEdu Port Scanner Vuln - FTP probe externo porta 21,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:9220051:3,GT-IoTEdu Port Scanner Vuln - RDP probe externo porta 3389,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:9220052:3,GT-IoTEdu Port Scanner Vuln - IoT admin HTTPS externo 8443,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:9220053:3,GT-IoTEdu Port Scanner Vuln - IoT admin probe externo 8888,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:9400001:1,GT-IoTEdu ICMP Tunnel - Echo Request payload grande (>100 bytes),4
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:9400002:1,GT-IoTEdu ICMP Tunnel - Echo Reply payload grande (>100 bytes),4
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:1000019:1,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,3
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:1000021:2,LOCAL HTTP DoS GET Flood,7
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:10000303:1,SCAN Nmap Scripting Engine,31
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:10000321:2,SCAN Tool nmap Detected,31
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:1000096:3,LOCAL SYN Flood Detected,8
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2000004:1,NULL SCAN/FLOOD - Nmap ou Hping3 detectado,8
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2000005:1,XMAS SCAN/FLOOD - Pacotes com flags FPU,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2000099:1,SYN FLOOD - Alta taxa de pacotes TCP SYN,1
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2910001:2,GT-IoTEdu SCAN Aggressive - TCP NULL flags,8
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2910002:2,GT-IoTEdu SCAN Aggressive - TCP XMAS scan FIN+PSH+URG,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2910005:2,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,44
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2910044:2,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,1
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2910048:2,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2910049:2,GT-IoTEdu SCAN Vuln - SMB probe externo porta 139,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2910050:2,GT-IoTEdu SCAN Vuln - FTP probe externo porta 21,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2910051:2,GT-IoTEdu SCAN Vuln - RDP probe externo porta 3389,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2910052:2,GT-IoTEdu SCAN Vuln - IoT admin HTTPS externo 8443,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2910053:2,GT-IoTEdu SCAN Vuln - IoT admin probe externo 8888,2
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,zeek,candidate_detection,BruteForce::Generic_Brute_Force,BruteForce::Generic_Brute_Force,1
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,zeek,candidate_detection,BruteForce::SSH_Brute_Force,BruteForce::SSH_Brute_Force,1
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,zeek,candidate_detection,DDoS::DoS_Attack_Detected,DDoS::DoS_Attack_Detected,1
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,zeek,decoder_or_diagnostic,Intel_Framework_Ready,Intel_Framework_Ready,1
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,zeek,candidate_detection,PortScan::Closed_Port_Access,PortScan::Closed_Port_Access,1
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,zeek,candidate_detection,PortScan::Port_Scan,PortScan::Port_Scan,1
+custom_reference,recon_port_scanner_aggressive,reconnaissance_discovery,zeek,candidate_detection,ProtocolAnomaly::High_Port_Activity,ProtocolAnomaly::High_Port_Activity,1
+custom_reference,web_sql_injection,web_application_attacks,snort,candidate_detection,1:1000111:1,ATAQUE -> XSS (Script Tag na URI),1
+custom_reference,web_sql_injection,web_application_attacks,snort,candidate_detection,1:1000115:1,ATAQUE -> XSS (alert() na URI),1
+custom_reference,web_sql_injection,web_application_attacks,snort,candidate_detection,1:9210003:3,GT-IoTEdu Web Simple Scanner - User-Agent sqlmap detectado,10
+custom_reference,web_sql_injection,web_application_attacks,suricata,candidate_detection,1:1000005:1,LOCAL SQLi attempt - classic keywords,1
+custom_reference,web_sql_injection,web_application_attacks,suricata,candidate_detection,1:1000007:1,LOCAL SQLi attempt - comment sequence,1
+custom_reference,web_sql_injection,web_application_attacks,suricata,candidate_detection,1:1000021:2,LOCAL HTTP DoS GET Flood,39
+custom_reference,web_sql_injection,web_application_attacks,suricata,candidate_detection,1:10000302:1,SCAN SQLMap Web Scanner,10
+custom_reference,web_sql_injection,web_application_attacks,suricata,candidate_detection,1:10000312:2,SCAN etc/passwd Path Traversal,1
+custom_reference,web_sql_injection,web_application_attacks,suricata,candidate_detection,1:10000322:2,SCAN Tool sqlmap Detected,10
+custom_reference,web_sql_injection,web_application_attacks,suricata,candidate_detection,1:10000326:1,SCAN SQL Injection Union,1
+custom_reference,web_sql_injection,web_application_attacks,suricata,candidate_detection,1:1000040:2,ATAQUE -> XSS (Script Tag na URI),1
+custom_reference,web_sql_injection,web_application_attacks,suricata,candidate_detection,1:1000044:2,ATAQUE -> XSS (alert() na URI),1
+custom_reference,web_sql_injection,web_application_attacks,suricata,candidate_detection,1:1000096:3,LOCAL SYN Flood Detected,4
+custom_reference,web_sql_injection,web_application_attacks,suricata,candidate_detection,1:2910005:2,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1
+custom_reference,web_sql_injection,web_application_attacks,suricata,candidate_detection,1:9000013:1,ATAQUE -> Path Traversal (Arquivo Sensivel - etc),1
+custom_reference,web_sql_injection,web_application_attacks,zeek,decoder_or_diagnostic,Intel_Framework_Ready,Intel_Framework_Ready,1
+custom_reference,web_sql_injection,web_application_attacks,zeek,candidate_detection,SQLInjection::SQL_Injection_Attempt,SQLInjection::SQL_Injection_Attempt,1
+custom_reference,web_sql_injection,web_application_attacks,zeek,candidate_detection,SQLInjection::SQL_Injection_High_Risk,SQLInjection::SQL_Injection_High_Risk,1
+clean_upstream,bf_ssh,remote_access_brute_force,snort,decoder_or_diagnostic,116:150:1,(decode) loopback IP,1194
+clean_upstream,bf_ssh,remote_access_brute_force,snort,decoder_or_diagnostic,116:151:1,(decode) same src/dst IP,1194
+clean_upstream,bf_ssh,remote_access_brute_force,suricata,decoder_or_diagnostic,1:2200074:2,SURICATA TCPv4 invalid checksum,1159
+clean_upstream,bf_ssh,remote_access_brute_force,suricata,decoder_or_diagnostic,1:2228000:1,SURICATA SSH invalid banner,8
+clean_upstream,bf_ssh,remote_access_brute_force,suricata,decoder_or_diagnostic,1:2260002:1,SURICATA Applayer Detect protocol only one direction,4
+clean_upstream,dos_syn_flood,denial_of_service_impact,snort,decoder_or_diagnostic,116:150:1,(decode) loopback IP,3117
+clean_upstream,dos_syn_flood,denial_of_service_impact,snort,decoder_or_diagnostic,116:151:1,(decode) same src/dst IP,1501
+clean_upstream,dos_syn_flood,denial_of_service_impact,snort,decoder_or_diagnostic,116:408:1,(ipv4) IPv4 packet from 'current net' source address,7
+clean_upstream,dos_syn_flood,denial_of_service_impact,snort,decoder_or_diagnostic,116:410:1,(ipv4) IPv4 packet from multicast source address,78
+clean_upstream,dos_syn_flood,denial_of_service_impact,snort,decoder_or_diagnostic,116:6:1,(ipv4) IPv4 datagram length > captured length,79
+clean_upstream,dos_syn_flood,denial_of_service_impact,suricata,decoder_or_diagnostic,1:2200074:2,SURICATA TCPv4 invalid checksum,1950
+clean_upstream,dos_syn_flood,denial_of_service_impact,suricata,decoder_or_diagnostic,1:2221036:1,SURICATA HTTP Response excessive header repetition,158
+clean_upstream,dos_udp_flood,denial_of_service_impact,snort,decoder_or_diagnostic,116:150:1,(decode) loopback IP,1597113
+clean_upstream,dos_udp_flood,denial_of_service_impact,snort,decoder_or_diagnostic,116:151:1,(decode) same src/dst IP,1597113
+clean_upstream,dos_udp_flood,denial_of_service_impact,snort,decoder_or_diagnostic,116:180:1,(geneve) insufficient room for geneve header,25
+clean_upstream,dos_udp_flood,denial_of_service_impact,snort,decoder_or_diagnostic,116:447:1,(udp) UDP port 0 traffic,24
+clean_upstream,dos_udp_flood,denial_of_service_impact,snort,decoder_or_diagnostic,116:6:1,(ipv4) IPv4 datagram length > captured length,79
+clean_upstream,dos_udp_flood,denial_of_service_impact,suricata,decoder_or_diagnostic,1:2200074:2,SURICATA TCPv4 invalid checksum,1580
+clean_upstream,dos_udp_flood,denial_of_service_impact,suricata,decoder_or_diagnostic,1:2221036:1,SURICATA HTTP Response excessive header repetition,158
+clean_upstream,exf_dns_tunneling,exfiltration_tunneling,snort,candidate_detection,112:1:1,(arp_spoof) unicast ARP request,92
+clean_upstream,exf_dns_tunneling,exfiltration_tunneling,snort,candidate_detection,112:2:1,(arp_spoof) ethernet/ARP mismatch for source hardware address,3
+clean_upstream,exf_dns_tunneling,exfiltration_tunneling,snort,decoder_or_diagnostic,116:150:1,(decode) loopback IP,1501
+clean_upstream,exf_dns_tunneling,exfiltration_tunneling,snort,decoder_or_diagnostic,116:151:1,(decode) same src/dst IP,1501
+clean_upstream,exf_dns_tunneling,exfiltration_tunneling,snort,decoder_or_diagnostic,116:408:1,(ipv4) IPv4 packet from 'current net' source address,10
+clean_upstream,exf_dns_tunneling,exfiltration_tunneling,snort,decoder_or_diagnostic,116:414:1,(ipv4) IPv4 packet to broadcast dest address,10
+clean_upstream,exf_dns_tunneling,exfiltration_tunneling,snort,decoder_or_diagnostic,116:6:1,(ipv4) IPv4 datagram length > captured length,237
+clean_upstream,exf_dns_tunneling,exfiltration_tunneling,snort,candidate_detection,122:23:1,(port_scan) UDP filtered portsweep,2
+clean_upstream,exf_dns_tunneling,exfiltration_tunneling,suricata,decoder_or_diagnostic,1:2200074:2,SURICATA TCPv4 invalid checksum,4740
+clean_upstream,exf_dns_tunneling,exfiltration_tunneling,suricata,decoder_or_diagnostic,1:2200075:2,SURICATA UDPv4 invalid checksum,279
+clean_upstream,exf_dns_tunneling,exfiltration_tunneling,suricata,decoder_or_diagnostic,1:2200078:2,SURICATA UDPv6 invalid checksum,1
+clean_upstream,exf_dns_tunneling,exfiltration_tunneling,suricata,decoder_or_diagnostic,1:2221036:1,SURICATA HTTP Response excessive header repetition,316
+clean_upstream,iot_coap_response_fuzz,iot_protocol_attacks,snort,decoder_or_diagnostic,116:150:1,(decode) loopback IP,180
+clean_upstream,iot_coap_response_fuzz,iot_protocol_attacks,snort,decoder_or_diagnostic,116:151:1,(decode) same src/dst IP,180
+clean_upstream,iot_coap_response_fuzz,iot_protocol_attacks,suricata,decoder_or_diagnostic,1:2200075:2,SURICATA UDPv4 invalid checksum,298
+clean_upstream,iot_coap_response_fuzz,iot_protocol_attacks,zeek,decoder_or_diagnostic,CaptureLoss::Too_Little_Traffic,CaptureLoss::Too_Little_Traffic,1
+clean_upstream,iot_mqtt_lwt_abuse,iot_protocol_attacks,snort,decoder_or_diagnostic,116:150:1,(decode) loopback IP,1147
+clean_upstream,iot_mqtt_lwt_abuse,iot_protocol_attacks,snort,decoder_or_diagnostic,116:151:1,(decode) same src/dst IP,1147
+clean_upstream,iot_mqtt_lwt_abuse,iot_protocol_attacks,suricata,decoder_or_diagnostic,1:2200074:2,SURICATA TCPv4 invalid checksum,3347
+clean_upstream,iot_xrce_dds_malformed_inject,iot_protocol_attacks,snort,decoder_or_diagnostic,116:150:1,(decode) loopback IP,83
+clean_upstream,iot_xrce_dds_malformed_inject,iot_protocol_attacks,snort,decoder_or_diagnostic,116:151:1,(decode) same src/dst IP,83
+clean_upstream,iot_xrce_dds_malformed_inject,iot_protocol_attacks,suricata,decoder_or_diagnostic,1:2200075:2,SURICATA UDPv4 invalid checksum,249
+clean_upstream,iot_xrce_dds_malformed_inject,iot_protocol_attacks,zeek,decoder_or_diagnostic,CaptureLoss::Too_Little_Traffic,CaptureLoss::Too_Little_Traffic,1
+clean_upstream,iot_zenoh_pico_proto_fuzzer,iot_protocol_attacks,snort,decoder_or_diagnostic,116:150:1,(decode) loopback IP,661
+clean_upstream,iot_zenoh_pico_proto_fuzzer,iot_protocol_attacks,snort,decoder_or_diagnostic,116:151:1,(decode) same src/dst IP,661
+clean_upstream,iot_zenoh_pico_proto_fuzzer,iot_protocol_attacks,snort,decoder_or_diagnostic,116:6:1,(ipv4) IPv4 datagram length > captured length,69
+clean_upstream,iot_zenoh_pico_proto_fuzzer,iot_protocol_attacks,suricata,decoder_or_diagnostic,1:2200074:2,SURICATA TCPv4 invalid checksum,1748
+clean_upstream,iot_zenoh_pico_proto_fuzzer,iot_protocol_attacks,suricata,decoder_or_diagnostic,1:2200075:2,SURICATA UDPv4 invalid checksum,191
+clean_upstream,iot_zenoh_pico_proto_fuzzer,iot_protocol_attacks,zeek,decoder_or_diagnostic,CaptureLoss::Too_Little_Traffic,CaptureLoss::Too_Little_Traffic,1
+clean_upstream,net_arp_spoof,network_interception_exploitation,snort,candidate_detection,112:1:1,(arp_spoof) unicast ARP request,287
+clean_upstream,net_arp_spoof,network_interception_exploitation,snort,candidate_detection,112:2:1,(arp_spoof) ethernet/ARP mismatch for source hardware address,20
+clean_upstream,net_arp_spoof,network_interception_exploitation,snort,decoder_or_diagnostic,116:150:1,(decode) loopback IP,1694
+clean_upstream,net_arp_spoof,network_interception_exploitation,snort,decoder_or_diagnostic,116:151:1,(decode) same src/dst IP,1694
+clean_upstream,net_arp_spoof,network_interception_exploitation,snort,decoder_or_diagnostic,116:408:1,(ipv4) IPv4 packet from 'current net' source address,7
+clean_upstream,net_arp_spoof,network_interception_exploitation,snort,decoder_or_diagnostic,116:414:1,(ipv4) IPv4 packet to broadcast dest address,7
+clean_upstream,net_arp_spoof,network_interception_exploitation,snort,decoder_or_diagnostic,116:6:1,(ipv4) IPv4 datagram length > captured length,234
+clean_upstream,net_arp_spoof,network_interception_exploitation,suricata,decoder_or_diagnostic,1:2200074:2,SURICATA TCPv4 invalid checksum,5008
+clean_upstream,net_arp_spoof,network_interception_exploitation,suricata,decoder_or_diagnostic,1:2200075:2,SURICATA UDPv4 invalid checksum,17495
+clean_upstream,net_arp_spoof,network_interception_exploitation,suricata,decoder_or_diagnostic,1:2200077:2,SURICATA TCPv6 invalid checksum,3
+clean_upstream,net_arp_spoof,network_interception_exploitation,suricata,decoder_or_diagnostic,1:2221036:1,SURICATA HTTP Response excessive header repetition,312
+clean_upstream,net_ipv6_ra_flood,network_interception_exploitation,snort,candidate_detection,112:1:1,(arp_spoof) unicast ARP request,78
+clean_upstream,net_ipv6_ra_flood,network_interception_exploitation,snort,candidate_detection,112:2:1,(arp_spoof) ethernet/ARP mismatch for source hardware address,1
+clean_upstream,net_ipv6_ra_flood,network_interception_exploitation,snort,decoder_or_diagnostic,116:150:1,(decode) loopback IP,1501
+clean_upstream,net_ipv6_ra_flood,network_interception_exploitation,snort,decoder_or_diagnostic,116:151:1,(decode) same src/dst IP,1501
+clean_upstream,net_ipv6_ra_flood,network_interception_exploitation,snort,decoder_or_diagnostic,116:290:1,(icmp6) ICMPv6 router advertisement packet with the reachable time field set > 1 hour,3728791
+clean_upstream,net_ipv6_ra_flood,network_interception_exploitation,snort,decoder_or_diagnostic,116:408:1,(ipv4) IPv4 packet from 'current net' source address,5
+clean_upstream,net_ipv6_ra_flood,network_interception_exploitation,snort,decoder_or_diagnostic,116:414:1,(ipv4) IPv4 packet to broadcast dest address,5
+clean_upstream,net_ipv6_ra_flood,network_interception_exploitation,snort,decoder_or_diagnostic,116:6:1,(ipv4) IPv4 datagram length > captured length,237
+clean_upstream,net_ipv6_ra_flood,network_interception_exploitation,suricata,decoder_or_diagnostic,1:2200074:2,SURICATA TCPv4 invalid checksum,4740
+clean_upstream,net_ipv6_ra_flood,network_interception_exploitation,suricata,decoder_or_diagnostic,1:2200075:2,SURICATA UDPv4 invalid checksum,17941
+clean_upstream,net_ipv6_ra_flood,network_interception_exploitation,suricata,decoder_or_diagnostic,1:2200079:2,SURICATA ICMPv6 invalid checksum,627
+clean_upstream,net_ipv6_ra_flood,network_interception_exploitation,suricata,decoder_or_diagnostic,1:2221036:1,SURICATA HTTP Response excessive header repetition,316
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,112:1:1,(arp_spoof) unicast ARP request,118
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,112:2:1,(arp_spoof) ethernet/ARP mismatch for source hardware address,10
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,decoder_or_diagnostic,116:150:1,(decode) loopback IP,1817
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,decoder_or_diagnostic,116:151:1,(decode) same src/dst IP,1809
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,decoder_or_diagnostic,116:401:1,(tcp) Nmap XMAS attack detected,10
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,decoder_or_diagnostic,116:408:1,(ipv4) IPv4 packet from 'current net' source address,8
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,decoder_or_diagnostic,116:414:1,(ipv4) IPv4 packet to broadcast dest address,8
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,decoder_or_diagnostic,116:420:1,(tcp) TCP SYN with FIN,8
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,decoder_or_diagnostic,116:422:1,(tcp) TCP PDU missing ack for established session,10
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,decoder_or_diagnostic,116:423:1,"(tcp) TCP has no SYN, ACK, or RST",10
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,decoder_or_diagnostic,116:6:1,(ipv4) IPv4 datagram length > captured length,270
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,119:31:1,(http_inspect) HTTP request method is not known to Snort,1
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,122:1:1,(port_scan) TCP portscan,1
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,128:6:1,(ssh) payload size incorrect for the given payload,1
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,137:2:1,(ssl) invalid server HELLO without client HELLO detected,1
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:1390:17,INDICATOR-SHELLCODE x86 inc ebx NOOP,4
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:1418:19,PROTOCOL-SNMP request tcp,2
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:1421:19,PROTOCOL-SNMP AgentX/tcp request,2
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:1852:11,SERVER-WEBAPP robots.txt access,1
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:29456:3,PROTOCOL-ICMP Unusual PING detected,2
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:365:11,PROTOCOL-ICMP PING undefined code,2
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:384:8,PROTOCOL-ICMP PING,2
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:402:16,PROTOCOL-ICMP destination unreachable port unreachable packet detected,4
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:408:8,PROTOCOL-ICMP Echo Reply,2
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,snort,candidate_detection,1:409:10,PROTOCOL-ICMP Echo Reply undefined code,2
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,candidate_detection,1:2024364:5,ET SCAN Possible Nmap User-Agent Observed,31
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,decoder_or_diagnostic,1:2200025:2,SURICATA ICMPv4 unknown code,4
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,decoder_or_diagnostic,1:2200074:2,SURICATA TCPv4 invalid checksum,6014
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,decoder_or_diagnostic,1:2200075:2,SURICATA UDPv4 invalid checksum,16
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,decoder_or_diagnostic,1:2200077:2,SURICATA TCPv6 invalid checksum,6
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,decoder_or_diagnostic,1:2200078:2,SURICATA UDPv6 invalid checksum,1
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,decoder_or_diagnostic,1:2221036:1,SURICATA HTTP Response excessive header repetition,340
+clean_upstream,recon_port_scanner_aggressive,reconnaissance_discovery,suricata,decoder_or_diagnostic,1:2260002:1,SURICATA Applayer Detect protocol only one direction,1
+clean_upstream,web_sql_injection,web_application_attacks,snort,decoder_or_diagnostic,116:150:1,(decode) loopback IP,1565
+clean_upstream,web_sql_injection,web_application_attacks,snort,decoder_or_diagnostic,116:151:1,(decode) same src/dst IP,1565
+clean_upstream,web_sql_injection,web_application_attacks,snort,decoder_or_diagnostic,116:6:1,(ipv4) IPv4 datagram length > captured length,78
+clean_upstream,web_sql_injection,web_application_attacks,snort,candidate_detection,1:1122:16,SERVER-WEBAPP /etc/passwd file access attempt,1
+clean_upstream,web_sql_injection,web_application_attacks,snort,candidate_detection,1:1147:21,SERVER-WEBAPP cat_ access,1
+clean_upstream,web_sql_injection,web_application_attacks,suricata,decoder_or_diagnostic,1:2200074:2,SURICATA TCPv4 invalid checksum,1643
+clean_upstream,web_sql_injection,web_application_attacks,suricata,decoder_or_diagnostic,1:2221036:1,SURICATA HTTP Response excessive header repetition,158

@@ -1,0 +1,552 @@
+case_id,origin,service,profile,run_id,duration_s,engine,signature,message,alerts,alerts_per_min,creditavel
+appdns__coap__alto__run01,appdns,coap,alto,run01,19.52202,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),98,301.2,1
+appdns__coap__alto__run01,appdns,coap,alto,run01,19.52202,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),98,301.2,1
+appdns__coap__alto__run01,appdns,coap,alto,run01,19.52202,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),98,301.2,1
+appdns__coap__alto__run01,appdns,coap,alto,run01,19.52202,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),98,301.2,1
+appdns__coap__alto__run01,appdns,coap,alto,run01,19.52202,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),98,301.2,1
+appdns__coap__alto__run01,appdns,coap,alto,run01,19.52202,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),98,301.2,1
+appdns__coap__alto__run01,appdns,coap,alto,run01,19.52202,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),98,301.2,1
+appdns__coap__alto__run01,appdns,coap,alto,run01,19.52202,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),98,301.2,1
+appdns__coap__alto__run01,appdns,coap,alto,run01,19.52202,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,98,301.2,1
+appdns__coap__alto__run01,appdns,coap,alto,run01,19.52202,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),90,276.61,1
+appdns__coap__alto__run02,appdns,coap,alto,run02,19.511527,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),98,301.36,1
+appdns__coap__alto__run02,appdns,coap,alto,run02,19.511527,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),98,301.36,1
+appdns__coap__alto__run02,appdns,coap,alto,run02,19.511527,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),98,301.36,1
+appdns__coap__alto__run02,appdns,coap,alto,run02,19.511527,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),98,301.36,1
+appdns__coap__alto__run02,appdns,coap,alto,run02,19.511527,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),98,301.36,1
+appdns__coap__alto__run02,appdns,coap,alto,run02,19.511527,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),98,301.36,1
+appdns__coap__alto__run02,appdns,coap,alto,run02,19.511527,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),98,301.36,1
+appdns__coap__alto__run02,appdns,coap,alto,run02,19.511527,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),98,301.36,1
+appdns__coap__alto__run02,appdns,coap,alto,run02,19.511527,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,98,301.36,1
+appdns__coap__alto__run02,appdns,coap,alto,run02,19.511527,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),90,276.76,1
+appdns__coap__alto__run03,appdns,coap,alto,run03,19.519286,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),98,301.24,1
+appdns__coap__alto__run03,appdns,coap,alto,run03,19.519286,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),98,301.24,1
+appdns__coap__alto__run03,appdns,coap,alto,run03,19.519286,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),98,301.24,1
+appdns__coap__alto__run03,appdns,coap,alto,run03,19.519286,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),98,301.24,1
+appdns__coap__alto__run03,appdns,coap,alto,run03,19.519286,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),98,301.24,1
+appdns__coap__alto__run03,appdns,coap,alto,run03,19.519286,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),98,301.24,1
+appdns__coap__alto__run03,appdns,coap,alto,run03,19.519286,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),98,301.24,1
+appdns__coap__alto__run03,appdns,coap,alto,run03,19.519286,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),98,301.24,1
+appdns__coap__alto__run03,appdns,coap,alto,run03,19.519286,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,98,301.24,1
+appdns__coap__alto__run03,appdns,coap,alto,run03,19.519286,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),90,276.65,1
+appdns__coap__alto__run04,appdns,coap,alto,run04,19.514974,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),98,301.31,1
+appdns__coap__alto__run04,appdns,coap,alto,run04,19.514974,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),98,301.31,1
+appdns__coap__alto__run04,appdns,coap,alto,run04,19.514974,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),98,301.31,1
+appdns__coap__alto__run04,appdns,coap,alto,run04,19.514974,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),98,301.31,1
+appdns__coap__alto__run04,appdns,coap,alto,run04,19.514974,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),98,301.31,1
+appdns__coap__alto__run04,appdns,coap,alto,run04,19.514974,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),98,301.31,1
+appdns__coap__alto__run04,appdns,coap,alto,run04,19.514974,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),98,301.31,1
+appdns__coap__alto__run04,appdns,coap,alto,run04,19.514974,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),98,301.31,1
+appdns__coap__alto__run04,appdns,coap,alto,run04,19.514974,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,98,301.31,1
+appdns__coap__alto__run04,appdns,coap,alto,run04,19.514974,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),90,276.71,1
+appdns__coap__alto__run05,appdns,coap,alto,run05,19.530288,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),98,301.07,1
+appdns__coap__alto__run05,appdns,coap,alto,run05,19.530288,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),98,301.07,1
+appdns__coap__alto__run05,appdns,coap,alto,run05,19.530288,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),98,301.07,1
+appdns__coap__alto__run05,appdns,coap,alto,run05,19.530288,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),98,301.07,1
+appdns__coap__alto__run05,appdns,coap,alto,run05,19.530288,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),98,301.07,1
+appdns__coap__alto__run05,appdns,coap,alto,run05,19.530288,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),98,301.07,1
+appdns__coap__alto__run05,appdns,coap,alto,run05,19.530288,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),98,301.07,1
+appdns__coap__alto__run05,appdns,coap,alto,run05,19.530288,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),98,301.07,1
+appdns__coap__alto__run05,appdns,coap,alto,run05,19.530288,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,98,301.07,1
+appdns__coap__alto__run05,appdns,coap,alto,run05,19.530288,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),90,276.49,1
+appdns__coap__baixo__run01,appdns,coap,baixo,run01,15.00529,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+appdns__coap__baixo__run01,appdns,coap,baixo,run01,15.00529,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),4,15.99,1
+appdns__coap__baixo__run01,appdns,coap,baixo,run01,15.00529,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),4,15.99,1
+appdns__coap__baixo__run01,appdns,coap,baixo,run01,15.00529,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),4,15.99,1
+appdns__coap__baixo__run01,appdns,coap,baixo,run01,15.00529,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),4,15.99,1
+appdns__coap__baixo__run01,appdns,coap,baixo,run01,15.00529,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+appdns__coap__baixo__run01,appdns,coap,baixo,run01,15.00529,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),4,15.99,1
+appdns__coap__baixo__run01,appdns,coap,baixo,run01,15.00529,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),4,15.99,1
+appdns__coap__baixo__run01,appdns,coap,baixo,run01,15.00529,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,4,15.99,1
+appdns__coap__baixo__run02,appdns,coap,baixo,run02,15.004967,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+appdns__coap__baixo__run02,appdns,coap,baixo,run02,15.004967,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),4,15.99,1
+appdns__coap__baixo__run02,appdns,coap,baixo,run02,15.004967,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),4,15.99,1
+appdns__coap__baixo__run02,appdns,coap,baixo,run02,15.004967,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),4,15.99,1
+appdns__coap__baixo__run02,appdns,coap,baixo,run02,15.004967,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),4,15.99,1
+appdns__coap__baixo__run02,appdns,coap,baixo,run02,15.004967,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+appdns__coap__baixo__run02,appdns,coap,baixo,run02,15.004967,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),4,15.99,1
+appdns__coap__baixo__run02,appdns,coap,baixo,run02,15.004967,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),4,15.99,1
+appdns__coap__baixo__run02,appdns,coap,baixo,run02,15.004967,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,4,15.99,1
+appdns__coap__baixo__run03,appdns,coap,baixo,run03,15.005844,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+appdns__coap__baixo__run03,appdns,coap,baixo,run03,15.005844,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),4,15.99,1
+appdns__coap__baixo__run03,appdns,coap,baixo,run03,15.005844,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),4,15.99,1
+appdns__coap__baixo__run03,appdns,coap,baixo,run03,15.005844,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),4,15.99,1
+appdns__coap__baixo__run03,appdns,coap,baixo,run03,15.005844,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),4,15.99,1
+appdns__coap__baixo__run03,appdns,coap,baixo,run03,15.005844,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+appdns__coap__baixo__run03,appdns,coap,baixo,run03,15.005844,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),4,15.99,1
+appdns__coap__baixo__run03,appdns,coap,baixo,run03,15.005844,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),4,15.99,1
+appdns__coap__baixo__run03,appdns,coap,baixo,run03,15.005844,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,4,15.99,1
+appdns__coap__baixo__run04,appdns,coap,baixo,run04,15.004346,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),4,16.0,1
+appdns__coap__baixo__run04,appdns,coap,baixo,run04,15.004346,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),4,16.0,1
+appdns__coap__baixo__run04,appdns,coap,baixo,run04,15.004346,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),4,16.0,1
+appdns__coap__baixo__run04,appdns,coap,baixo,run04,15.004346,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),4,16.0,1
+appdns__coap__baixo__run04,appdns,coap,baixo,run04,15.004346,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),4,16.0,1
+appdns__coap__baixo__run04,appdns,coap,baixo,run04,15.004346,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),4,16.0,1
+appdns__coap__baixo__run04,appdns,coap,baixo,run04,15.004346,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),4,16.0,1
+appdns__coap__baixo__run04,appdns,coap,baixo,run04,15.004346,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),4,16.0,1
+appdns__coap__baixo__run04,appdns,coap,baixo,run04,15.004346,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,4,16.0,1
+appdns__coap__baixo__run05,appdns,coap,baixo,run05,15.005016,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+appdns__coap__baixo__run05,appdns,coap,baixo,run05,15.005016,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),4,15.99,1
+appdns__coap__baixo__run05,appdns,coap,baixo,run05,15.005016,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),4,15.99,1
+appdns__coap__baixo__run05,appdns,coap,baixo,run05,15.005016,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),4,15.99,1
+appdns__coap__baixo__run05,appdns,coap,baixo,run05,15.005016,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),4,15.99,1
+appdns__coap__baixo__run05,appdns,coap,baixo,run05,15.005016,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+appdns__coap__baixo__run05,appdns,coap,baixo,run05,15.005016,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),4,15.99,1
+appdns__coap__baixo__run05,appdns,coap,baixo,run05,15.005016,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),4,15.99,1
+appdns__coap__baixo__run05,appdns,coap,baixo,run05,15.005016,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,4,15.99,1
+appdns__coap__medio__run01,appdns,coap,medio,run01,19.030196,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),20,63.06,1
+appdns__coap__medio__run01,appdns,coap,medio,run01,19.030196,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),20,63.06,1
+appdns__coap__medio__run01,appdns,coap,medio,run01,19.030196,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),20,63.06,1
+appdns__coap__medio__run01,appdns,coap,medio,run01,19.030196,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),20,63.06,1
+appdns__coap__medio__run01,appdns,coap,medio,run01,19.030196,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),20,63.06,1
+appdns__coap__medio__run01,appdns,coap,medio,run01,19.030196,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),20,63.06,1
+appdns__coap__medio__run01,appdns,coap,medio,run01,19.030196,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),20,63.06,1
+appdns__coap__medio__run01,appdns,coap,medio,run01,19.030196,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),20,63.06,1
+appdns__coap__medio__run01,appdns,coap,medio,run01,19.030196,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,20,63.06,1
+appdns__coap__medio__run01,appdns,coap,medio,run01,19.030196,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),12,37.83,1
+appdns__coap__medio__run02,appdns,coap,medio,run02,19.023963,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),20,63.08,1
+appdns__coap__medio__run02,appdns,coap,medio,run02,19.023963,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),20,63.08,1
+appdns__coap__medio__run02,appdns,coap,medio,run02,19.023963,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),20,63.08,1
+appdns__coap__medio__run02,appdns,coap,medio,run02,19.023963,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),20,63.08,1
+appdns__coap__medio__run02,appdns,coap,medio,run02,19.023963,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),20,63.08,1
+appdns__coap__medio__run02,appdns,coap,medio,run02,19.023963,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),20,63.08,1
+appdns__coap__medio__run02,appdns,coap,medio,run02,19.023963,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),20,63.08,1
+appdns__coap__medio__run02,appdns,coap,medio,run02,19.023963,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),20,63.08,1
+appdns__coap__medio__run02,appdns,coap,medio,run02,19.023963,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,20,63.08,1
+appdns__coap__medio__run02,appdns,coap,medio,run02,19.023963,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),12,37.85,1
+appdns__coap__medio__run03,appdns,coap,medio,run03,19.023536,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),20,63.08,1
+appdns__coap__medio__run03,appdns,coap,medio,run03,19.023536,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),20,63.08,1
+appdns__coap__medio__run03,appdns,coap,medio,run03,19.023536,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),20,63.08,1
+appdns__coap__medio__run03,appdns,coap,medio,run03,19.023536,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),20,63.08,1
+appdns__coap__medio__run03,appdns,coap,medio,run03,19.023536,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),20,63.08,1
+appdns__coap__medio__run03,appdns,coap,medio,run03,19.023536,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),20,63.08,1
+appdns__coap__medio__run03,appdns,coap,medio,run03,19.023536,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),20,63.08,1
+appdns__coap__medio__run03,appdns,coap,medio,run03,19.023536,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),20,63.08,1
+appdns__coap__medio__run03,appdns,coap,medio,run03,19.023536,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,20,63.08,1
+appdns__coap__medio__run03,appdns,coap,medio,run03,19.023536,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),12,37.85,1
+appdns__coap__medio__run04,appdns,coap,medio,run04,19.025325,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),20,63.07,1
+appdns__coap__medio__run04,appdns,coap,medio,run04,19.025325,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),20,63.07,1
+appdns__coap__medio__run04,appdns,coap,medio,run04,19.025325,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),20,63.07,1
+appdns__coap__medio__run04,appdns,coap,medio,run04,19.025325,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),20,63.07,1
+appdns__coap__medio__run04,appdns,coap,medio,run04,19.025325,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),20,63.07,1
+appdns__coap__medio__run04,appdns,coap,medio,run04,19.025325,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),20,63.07,1
+appdns__coap__medio__run04,appdns,coap,medio,run04,19.025325,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),20,63.07,1
+appdns__coap__medio__run04,appdns,coap,medio,run04,19.025325,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),20,63.07,1
+appdns__coap__medio__run04,appdns,coap,medio,run04,19.025325,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,20,63.07,1
+appdns__coap__medio__run04,appdns,coap,medio,run04,19.025325,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),12,37.84,1
+appdns__coap__medio__run05,appdns,coap,medio,run05,19.02204,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),20,63.08,1
+appdns__coap__medio__run05,appdns,coap,medio,run05,19.02204,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),20,63.08,1
+appdns__coap__medio__run05,appdns,coap,medio,run05,19.02204,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),20,63.08,1
+appdns__coap__medio__run05,appdns,coap,medio,run05,19.02204,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),20,63.08,1
+appdns__coap__medio__run05,appdns,coap,medio,run05,19.02204,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),20,63.08,1
+appdns__coap__medio__run05,appdns,coap,medio,run05,19.02204,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),20,63.08,1
+appdns__coap__medio__run05,appdns,coap,medio,run05,19.02204,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),20,63.08,1
+appdns__coap__medio__run05,appdns,coap,medio,run05,19.02204,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),20,63.08,1
+appdns__coap__medio__run05,appdns,coap,medio,run05,19.02204,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.4,20,63.08,1
+appdns__coap__medio__run05,appdns,coap,medio,run05,19.02204,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),12,37.85,1
+appdns__http__alto__run01,appdns,http,alto,run01,19.583249,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.13,1
+appdns__http__alto__run01,appdns,http,alto,run01,19.583249,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.06,1
+appdns__http__alto__run02,appdns,http,alto,run02,19.571332,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.13,1
+appdns__http__alto__run02,appdns,http,alto,run02,19.571332,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.07,1
+appdns__http__alto__run03,appdns,http,alto,run03,19.583312,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.13,1
+appdns__http__alto__run03,appdns,http,alto,run03,19.583312,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.06,1
+appdns__http__alto__run04,appdns,http,alto,run04,19.565483,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.13,1
+appdns__http__alto__run04,appdns,http,alto,run04,19.565483,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.07,1
+appdns__http__alto__run05,appdns,http,alto,run05,19.587409,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.13,1
+appdns__http__alto__run05,appdns,http,alto,run05,19.587409,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.06,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,snort,1:1000098,ATAQUE -> MQTT Brute Force (Muitas Conexoes),60,183.28,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),90,274.91,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,snort,1:1000100,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.66,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,snort,1:1000104,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.93,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,97,296.3,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,suricata,1:1009620,ATAQUE -> MQTT Brute Force (Muitas Conexoes),77,235.2,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),82,250.48,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,suricata,1:1009622,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.66,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,suricata,1:1009626,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.93,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.05,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,97,296.3,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),78,238.26,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),83,253.53,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,zeek,MQTTLWTAbuse::MQTT_LWT_Abuse_Muitas_Conexoes,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),68,207.71,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,zeek,MQTTPublisherFlood::MQTT_Publisher_Flood_Muitas_Conexoes,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),18,54.98,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,1,3.05,1
+appdns__mqtt__alto__run01,appdns,mqtt,alto,run01,19.642574,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,1,3.05,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,snort,1:1000098,ATAQUE -> MQTT Brute Force (Muitas Conexoes),60,182.84,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),90,274.26,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,snort,1:1000100,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.17,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,snort,1:1000104,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.8,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,97,295.59,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,suricata,1:1009620,ATAQUE -> MQTT Brute Force (Muitas Conexoes),77,234.64,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),82,249.88,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,suricata,1:1009622,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.17,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,suricata,1:1009626,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.8,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.05,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,97,295.59,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),78,237.69,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),83,252.93,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,zeek,MQTTLWTAbuse::MQTT_LWT_Abuse_Muitas_Conexoes,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),68,207.22,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,zeek,MQTTPublisherFlood::MQTT_Publisher_Flood_Muitas_Conexoes,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),18,54.85,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,1,3.05,1
+appdns__mqtt__alto__run02,appdns,mqtt,alto,run02,19.689577,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,1,3.05,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,snort,1:1000098,ATAQUE -> MQTT Brute Force (Muitas Conexoes),60,183.02,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),90,274.53,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,snort,1:1000100,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.37,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,snort,1:1000104,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.86,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,97,295.88,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,suricata,1:1009620,ATAQUE -> MQTT Brute Force (Muitas Conexoes),77,234.88,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),82,250.13,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,suricata,1:1009622,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.37,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,suricata,1:1009626,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.86,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,97,295.88,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),78,237.93,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),83,253.18,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,zeek,MQTTLWTAbuse::MQTT_LWT_Abuse_Muitas_Conexoes,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),68,207.42,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,zeek,MQTTPublisherFlood::MQTT_Publisher_Flood_Muitas_Conexoes,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),18,54.91,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,1,3.05,1
+appdns__mqtt__alto__run03,appdns,mqtt,alto,run03,19.669995,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,1,3.05,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,snort,1:1000098,ATAQUE -> MQTT Brute Force (Muitas Conexoes),60,183.35,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),90,275.03,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,snort,1:1000100,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.74,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,snort,1:1000104,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.95,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,97,296.42,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,suricata,1:1009620,ATAQUE -> MQTT Brute Force (Muitas Conexoes),77,235.3,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),82,250.58,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,suricata,1:1009622,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.74,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,suricata,1:1009626,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.95,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.06,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,97,296.42,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),78,238.36,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),83,253.64,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,zeek,MQTTLWTAbuse::MQTT_LWT_Abuse_Muitas_Conexoes,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),68,207.8,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,zeek,MQTTPublisherFlood::MQTT_Publisher_Flood_Muitas_Conexoes,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),18,55.01,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,1,3.06,1
+appdns__mqtt__alto__run04,appdns,mqtt,alto,run04,19.634419,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,1,3.06,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,snort,1:1000098,ATAQUE -> MQTT Brute Force (Muitas Conexoes),60,183.31,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),90,274.96,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,snort,1:1000100,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.7,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,snort,1:1000104,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.94,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,97,296.35,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,suricata,1:1009620,ATAQUE -> MQTT Brute Force (Muitas Conexoes),77,235.25,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),82,250.52,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,suricata,1:1009622,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.7,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,suricata,1:1009626,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.94,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.06,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,97,296.35,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),78,238.3,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),83,253.58,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,zeek,MQTTLWTAbuse::MQTT_LWT_Abuse_Muitas_Conexoes,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),68,207.75,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,zeek,MQTTPublisherFlood::MQTT_Publisher_Flood_Muitas_Conexoes,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),18,54.99,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,1,3.06,1
+appdns__mqtt__alto__run05,appdns,mqtt,alto,run05,19.638875,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,1,3.06,1
+appdns__mqtt__baixo__run01,appdns,mqtt,baixo,run01,15.020345,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,4,15.98,1
+appdns__mqtt__baixo__run01,appdns,mqtt,baixo,run01,15.020345,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,4,15.98,1
+appdns__mqtt__baixo__run02,appdns,mqtt,baixo,run02,15.01872,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,4,15.98,1
+appdns__mqtt__baixo__run02,appdns,mqtt,baixo,run02,15.01872,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,4,15.98,1
+appdns__mqtt__baixo__run03,appdns,mqtt,baixo,run03,15.017358,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,4,15.98,1
+appdns__mqtt__baixo__run03,appdns,mqtt,baixo,run03,15.017358,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,4,15.98,1
+appdns__mqtt__baixo__run04,appdns,mqtt,baixo,run04,15.016879,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,4,15.98,1
+appdns__mqtt__baixo__run04,appdns,mqtt,baixo,run04,15.016879,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,4,15.98,1
+appdns__mqtt__baixo__run05,appdns,mqtt,baixo,run05,15.015446,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,4,15.98,1
+appdns__mqtt__baixo__run05,appdns,mqtt,baixo,run05,15.015446,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,4,15.98,1
+appdns__mqtt__medio__run01,appdns,mqtt,medio,run01,19.093419,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),13,40.85,1
+appdns__mqtt__medio__run01,appdns,mqtt,medio,run01,19.093419,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,20,62.85,1
+appdns__mqtt__medio__run01,appdns,mqtt,medio,run01,19.093419,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),5,15.71,1
+appdns__mqtt__medio__run01,appdns,mqtt,medio,run01,19.093419,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,20,62.85,1
+appdns__mqtt__medio__run01,appdns,mqtt,medio,run01,19.093419,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),1,3.14,1
+appdns__mqtt__medio__run01,appdns,mqtt,medio,run01,19.093419,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),6,18.85,1
+appdns__mqtt__medio__run02,appdns,mqtt,medio,run02,19.087358,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),13,40.86,1
+appdns__mqtt__medio__run02,appdns,mqtt,medio,run02,19.087358,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,20,62.87,1
+appdns__mqtt__medio__run02,appdns,mqtt,medio,run02,19.087358,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),5,15.72,1
+appdns__mqtt__medio__run02,appdns,mqtt,medio,run02,19.087358,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,20,62.87,1
+appdns__mqtt__medio__run02,appdns,mqtt,medio,run02,19.087358,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),1,3.14,1
+appdns__mqtt__medio__run02,appdns,mqtt,medio,run02,19.087358,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),6,18.86,1
+appdns__mqtt__medio__run03,appdns,mqtt,medio,run03,19.089153,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),13,40.86,1
+appdns__mqtt__medio__run03,appdns,mqtt,medio,run03,19.089153,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,20,62.86,1
+appdns__mqtt__medio__run03,appdns,mqtt,medio,run03,19.089153,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),5,15.72,1
+appdns__mqtt__medio__run03,appdns,mqtt,medio,run03,19.089153,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,20,62.86,1
+appdns__mqtt__medio__run03,appdns,mqtt,medio,run03,19.089153,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),1,3.14,1
+appdns__mqtt__medio__run03,appdns,mqtt,medio,run03,19.089153,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),6,18.86,1
+appdns__mqtt__medio__run04,appdns,mqtt,medio,run04,19.089004,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),13,40.86,1
+appdns__mqtt__medio__run04,appdns,mqtt,medio,run04,19.089004,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,20,62.86,1
+appdns__mqtt__medio__run04,appdns,mqtt,medio,run04,19.089004,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),5,15.72,1
+appdns__mqtt__medio__run04,appdns,mqtt,medio,run04,19.089004,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,20,62.86,1
+appdns__mqtt__medio__run04,appdns,mqtt,medio,run04,19.089004,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),1,3.14,1
+appdns__mqtt__medio__run04,appdns,mqtt,medio,run04,19.089004,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),6,18.86,1
+appdns__mqtt__medio__run05,appdns,mqtt,medio,run05,19.095943,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),13,40.85,1
+appdns__mqtt__medio__run05,appdns,mqtt,medio,run05,19.095943,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,20,62.84,1
+appdns__mqtt__medio__run05,appdns,mqtt,medio,run05,19.095943,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),5,15.71,1
+appdns__mqtt__medio__run05,appdns,mqtt,medio,run05,19.095943,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,20,62.84,1
+appdns__mqtt__medio__run05,appdns,mqtt,medio,run05,19.095943,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),1,3.14,1
+appdns__mqtt__medio__run05,appdns,mqtt,medio,run05,19.095943,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),6,18.85,1
+appdns__smb__alto__run01,appdns,smb,alto,run01,19.695004,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,710,2162.99,1
+appdns__smb__alto__run01,appdns,smb,alto,run01,19.695004,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,81,246.76,1
+appdns__smb__alto__run01,appdns,smb,alto,run01,19.695004,suricata,1:1000201,LOCAL Possivel SMB Enumeration,58,176.69,1
+appdns__smb__alto__run01,appdns,smb,alto,run01,19.695004,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,81,246.76,1
+appdns__smb__alto__run01,appdns,smb,alto,run01,19.695004,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.09,1
+appdns__smb__alto__run01,appdns,smb,alto,run01,19.695004,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,2,6.09,1
+appdns__smb__alto__run01,appdns,smb,alto,run01,19.695004,zeek,SMB_Enumeration::SMB_Enumeration_Attack,ATAQUE -> Possivel SMB Enumeration,5,15.23,1
+appdns__smb__alto__run02,appdns,smb,alto,run02,19.62793,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,710,2170.38,1
+appdns__smb__alto__run02,appdns,smb,alto,run02,19.62793,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,81,247.61,1
+appdns__smb__alto__run02,appdns,smb,alto,run02,19.62793,suricata,1:1000201,LOCAL Possivel SMB Enumeration,51,155.9,1
+appdns__smb__alto__run02,appdns,smb,alto,run02,19.62793,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,81,247.61,1
+appdns__smb__alto__run02,appdns,smb,alto,run02,19.62793,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.11,1
+appdns__smb__alto__run02,appdns,smb,alto,run02,19.62793,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,2,6.11,1
+appdns__smb__alto__run02,appdns,smb,alto,run02,19.62793,zeek,SMB_Enumeration::SMB_Enumeration_Attack,ATAQUE -> Possivel SMB Enumeration,5,15.28,1
+appdns__smb__alto__run03,appdns,smb,alto,run03,19.609764,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,710,2172.39,1
+appdns__smb__alto__run03,appdns,smb,alto,run03,19.609764,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,81,247.84,1
+appdns__smb__alto__run03,appdns,smb,alto,run03,19.609764,suricata,1:1000201,LOCAL Possivel SMB Enumeration,56,171.34,1
+appdns__smb__alto__run03,appdns,smb,alto,run03,19.609764,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,81,247.84,1
+appdns__smb__alto__run03,appdns,smb,alto,run03,19.609764,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.12,1
+appdns__smb__alto__run03,appdns,smb,alto,run03,19.609764,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,2,6.12,1
+appdns__smb__alto__run03,appdns,smb,alto,run03,19.609764,zeek,SMB_Enumeration::SMB_Enumeration_Attack,ATAQUE -> Possivel SMB Enumeration,5,15.3,1
+appdns__smb__alto__run04,appdns,smb,alto,run04,19.596425,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,691,2115.69,1
+appdns__smb__alto__run04,appdns,smb,alto,run04,19.596425,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,81,248.0,1
+appdns__smb__alto__run04,appdns,smb,alto,run04,19.596425,suricata,1:1000201,LOCAL Possivel SMB Enumeration,53,162.27,1
+appdns__smb__alto__run04,appdns,smb,alto,run04,19.596425,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,81,248.0,1
+appdns__smb__alto__run04,appdns,smb,alto,run04,19.596425,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.12,1
+appdns__smb__alto__run04,appdns,smb,alto,run04,19.596425,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,2,6.12,1
+appdns__smb__alto__run04,appdns,smb,alto,run04,19.596425,zeek,SMB_Enumeration::SMB_Enumeration_Attack,ATAQUE -> Possivel SMB Enumeration,5,15.31,1
+appdns__smb__alto__run05,appdns,smb,alto,run05,19.577497,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,710,2175.97,1
+appdns__smb__alto__run05,appdns,smb,alto,run05,19.577497,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,81,248.24,1
+appdns__smb__alto__run05,appdns,smb,alto,run05,19.577497,suricata,1:1000201,LOCAL Possivel SMB Enumeration,51,156.3,1
+appdns__smb__alto__run05,appdns,smb,alto,run05,19.577497,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,81,248.24,1
+appdns__smb__alto__run05,appdns,smb,alto,run05,19.577497,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.13,1
+appdns__smb__alto__run05,appdns,smb,alto,run05,19.577497,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,2,6.13,1
+appdns__smb__alto__run05,appdns,smb,alto,run05,19.577497,zeek,SMB_Enumeration::SMB_Enumeration_Attack,ATAQUE -> Possivel SMB Enumeration,5,15.32,1
+appdns__smb__baixo__run01,appdns,smb,baixo,run01,15.157447,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,4,15.83,1
+appdns__smb__baixo__run01,appdns,smb,baixo,run01,15.157447,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,4,15.83,1
+appdns__smb__baixo__run02,appdns,smb,baixo,run02,15.149302,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,4,15.84,1
+appdns__smb__baixo__run02,appdns,smb,baixo,run02,15.149302,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,4,15.84,1
+appdns__smb__baixo__run03,appdns,smb,baixo,run03,15.155645,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,4,15.84,1
+appdns__smb__baixo__run03,appdns,smb,baixo,run03,15.155645,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,4,15.84,1
+appdns__smb__baixo__run04,appdns,smb,baixo,run04,15.156709,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,4,15.83,1
+appdns__smb__baixo__run04,appdns,smb,baixo,run04,15.156709,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,4,15.83,1
+appdns__smb__baixo__run05,appdns,smb,baixo,run05,15.148481,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,4,15.84,1
+appdns__smb__baixo__run05,appdns,smb,baixo,run05,15.148481,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,4,15.84,1
+appdns__smb__medio__run01,appdns,smb,medio,run01,18.842941,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,152,484.0,1
+appdns__smb__medio__run01,appdns,smb,medio,run01,18.842941,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,19,60.5,1
+appdns__smb__medio__run01,appdns,smb,medio,run01,18.842941,suricata,1:1000201,LOCAL Possivel SMB Enumeration,4,12.74,1
+appdns__smb__medio__run01,appdns,smb,medio,run01,18.842941,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,19,60.5,1
+appdns__smb__medio__run02,appdns,smb,medio,run02,18.83744,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,152,484.14,1
+appdns__smb__medio__run02,appdns,smb,medio,run02,18.83744,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,19,60.52,1
+appdns__smb__medio__run02,appdns,smb,medio,run02,18.83744,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,19,60.52,1
+appdns__smb__medio__run03,appdns,smb,medio,run03,18.813418,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,152,484.76,1
+appdns__smb__medio__run03,appdns,smb,medio,run03,18.813418,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,19,60.6,1
+appdns__smb__medio__run03,appdns,smb,medio,run03,18.813418,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,19,60.6,1
+appdns__smb__medio__run04,appdns,smb,medio,run04,18.831158,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,152,484.3,1
+appdns__smb__medio__run04,appdns,smb,medio,run04,18.831158,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,19,60.54,1
+appdns__smb__medio__run04,appdns,smb,medio,run04,18.831158,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,19,60.54,1
+appdns__smb__medio__run05,appdns,smb,medio,run05,18.82801,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,152,484.38,1
+appdns__smb__medio__run05,appdns,smb,medio,run05,18.82801,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,19,60.55,1
+appdns__smb__medio__run05,appdns,smb,medio,run05,18.82801,suricata,1:1000201,LOCAL Possivel SMB Enumeration,3,9.56,1
+appdns__smb__medio__run05,appdns,smb,medio,run05,18.82801,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,19,60.55,1
+appdns__ssh__alto__run01,appdns,ssh,alto,run01,18.731305,snort,1:9002001,SSH BRUTE FORCE - Multiplas tentativas porta 22,5,16.02,1
+appdns__ssh__alto__run01,appdns,ssh,alto,run01,18.731305,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,10,32.03,1
+appdns__ssh__alto__run01,appdns,ssh,alto,run01,18.731305,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,15,48.05,1
+appdns__ssh__alto__run01,appdns,ssh,alto,run01,18.731305,suricata,1:2902001,SSH BRUTE FORCE - Multiplas tentativas porta 22,1,3.2,1
+appdns__ssh__alto__run01,appdns,ssh,alto,run01,18.731305,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.2,1
+appdns__ssh__alto__run01,appdns,ssh,alto,run01,18.731305,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,15,48.05,1
+appdns__ssh__alto__run01,appdns,ssh,alto,run01,18.731305,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,3.2,1
+appdns__ssh__alto__run01,appdns,ssh,alto,run01,18.731305,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,3.2,1
+appdns__ssh__alto__run02,appdns,ssh,alto,run02,18.734362,snort,1:9002001,SSH BRUTE FORCE - Multiplas tentativas porta 22,5,16.01,1
+appdns__ssh__alto__run02,appdns,ssh,alto,run02,18.734362,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,10,32.03,1
+appdns__ssh__alto__run02,appdns,ssh,alto,run02,18.734362,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,15,48.04,1
+appdns__ssh__alto__run02,appdns,ssh,alto,run02,18.734362,suricata,1:2902001,SSH BRUTE FORCE - Multiplas tentativas porta 22,1,3.2,1
+appdns__ssh__alto__run02,appdns,ssh,alto,run02,18.734362,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.2,1
+appdns__ssh__alto__run02,appdns,ssh,alto,run02,18.734362,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,15,48.04,1
+appdns__ssh__alto__run02,appdns,ssh,alto,run02,18.734362,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,3.2,1
+appdns__ssh__alto__run02,appdns,ssh,alto,run02,18.734362,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,3.2,1
+appdns__ssh__alto__run03,appdns,ssh,alto,run03,18.72749,snort,1:9002001,SSH BRUTE FORCE - Multiplas tentativas porta 22,5,16.02,1
+appdns__ssh__alto__run03,appdns,ssh,alto,run03,18.72749,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,10,32.04,1
+appdns__ssh__alto__run03,appdns,ssh,alto,run03,18.72749,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,15,48.06,1
+appdns__ssh__alto__run03,appdns,ssh,alto,run03,18.72749,suricata,1:2902001,SSH BRUTE FORCE - Multiplas tentativas porta 22,1,3.2,1
+appdns__ssh__alto__run03,appdns,ssh,alto,run03,18.72749,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.2,1
+appdns__ssh__alto__run03,appdns,ssh,alto,run03,18.72749,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,15,48.06,1
+appdns__ssh__alto__run03,appdns,ssh,alto,run03,18.72749,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,3.2,1
+appdns__ssh__alto__run03,appdns,ssh,alto,run03,18.72749,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,3.2,1
+appdns__ssh__alto__run04,appdns,ssh,alto,run04,18.769852,snort,1:9002001,SSH BRUTE FORCE - Multiplas tentativas porta 22,5,15.98,1
+appdns__ssh__alto__run04,appdns,ssh,alto,run04,18.769852,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,10,31.97,1
+appdns__ssh__alto__run04,appdns,ssh,alto,run04,18.769852,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,15,47.95,1
+appdns__ssh__alto__run04,appdns,ssh,alto,run04,18.769852,suricata,1:2902001,SSH BRUTE FORCE - Multiplas tentativas porta 22,1,3.2,1
+appdns__ssh__alto__run04,appdns,ssh,alto,run04,18.769852,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.2,1
+appdns__ssh__alto__run04,appdns,ssh,alto,run04,18.769852,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,15,47.95,1
+appdns__ssh__alto__run04,appdns,ssh,alto,run04,18.769852,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,3.2,1
+appdns__ssh__alto__run04,appdns,ssh,alto,run04,18.769852,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,3.2,1
+appdns__ssh__alto__run05,appdns,ssh,alto,run05,18.722063,snort,1:9002001,SSH BRUTE FORCE - Multiplas tentativas porta 22,5,16.02,1
+appdns__ssh__alto__run05,appdns,ssh,alto,run05,18.722063,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,10,32.05,1
+appdns__ssh__alto__run05,appdns,ssh,alto,run05,18.722063,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,15,48.07,1
+appdns__ssh__alto__run05,appdns,ssh,alto,run05,18.722063,suricata,1:2902001,SSH BRUTE FORCE - Multiplas tentativas porta 22,1,3.2,1
+appdns__ssh__alto__run05,appdns,ssh,alto,run05,18.722063,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.2,1
+appdns__ssh__alto__run05,appdns,ssh,alto,run05,18.722063,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,15,48.07,1
+appdns__ssh__alto__run05,appdns,ssh,alto,run05,18.722063,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,3.2,1
+appdns__ssh__alto__run05,appdns,ssh,alto,run05,18.722063,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,3.2,1
+appdns__ssh__baixo__run01,appdns,ssh,baixo,run01,12.410038,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,3,14.5,1
+appdns__ssh__baixo__run01,appdns,ssh,baixo,run01,12.410038,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,3,14.5,1
+appdns__ssh__baixo__run01,appdns,ssh,baixo,run01,12.410038,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,4.83,1
+appdns__ssh__baixo__run01,appdns,ssh,baixo,run01,12.410038,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,4.83,1
+appdns__ssh__baixo__run02,appdns,ssh,baixo,run02,12.410158,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,3,14.5,1
+appdns__ssh__baixo__run02,appdns,ssh,baixo,run02,12.410158,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,3,14.5,1
+appdns__ssh__baixo__run02,appdns,ssh,baixo,run02,12.410158,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,4.83,1
+appdns__ssh__baixo__run02,appdns,ssh,baixo,run02,12.410158,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,4.83,1
+appdns__ssh__baixo__run03,appdns,ssh,baixo,run03,12.414416,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,3,14.5,1
+appdns__ssh__baixo__run03,appdns,ssh,baixo,run03,12.414416,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,3,14.5,1
+appdns__ssh__baixo__run03,appdns,ssh,baixo,run03,12.414416,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,4.83,1
+appdns__ssh__baixo__run03,appdns,ssh,baixo,run03,12.414416,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,4.83,1
+appdns__ssh__baixo__run04,appdns,ssh,baixo,run04,12.408263,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,3,14.51,1
+appdns__ssh__baixo__run04,appdns,ssh,baixo,run04,12.408263,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,3,14.51,1
+appdns__ssh__baixo__run04,appdns,ssh,baixo,run04,12.408263,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,4.84,1
+appdns__ssh__baixo__run04,appdns,ssh,baixo,run04,12.408263,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,4.84,1
+appdns__ssh__baixo__run05,appdns,ssh,baixo,run05,12.40813,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,3,14.51,1
+appdns__ssh__baixo__run05,appdns,ssh,baixo,run05,12.40813,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,3,14.51,1
+appdns__ssh__baixo__run05,appdns,ssh,baixo,run05,12.40813,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,4.84,1
+appdns__ssh__baixo__run05,appdns,ssh,baixo,run05,12.40813,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,4.84,1
+appdns__ssh__medio__run01,appdns,ssh,medio,run01,18.575594,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,3,9.69,1
+appdns__ssh__medio__run01,appdns,ssh,medio,run01,18.575594,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,8,25.84,1
+appdns__ssh__medio__run01,appdns,ssh,medio,run01,18.575594,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.23,1
+appdns__ssh__medio__run01,appdns,ssh,medio,run01,18.575594,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,8,25.84,1
+appdns__ssh__medio__run01,appdns,ssh,medio,run01,18.575594,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,3.23,1
+appdns__ssh__medio__run01,appdns,ssh,medio,run01,18.575594,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,3.23,1
+appdns__ssh__medio__run02,appdns,ssh,medio,run02,18.569666,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,3,9.69,1
+appdns__ssh__medio__run02,appdns,ssh,medio,run02,18.569666,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,8,25.85,1
+appdns__ssh__medio__run02,appdns,ssh,medio,run02,18.569666,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.23,1
+appdns__ssh__medio__run02,appdns,ssh,medio,run02,18.569666,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,8,25.85,1
+appdns__ssh__medio__run02,appdns,ssh,medio,run02,18.569666,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,3.23,1
+appdns__ssh__medio__run02,appdns,ssh,medio,run02,18.569666,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,3.23,1
+appdns__ssh__medio__run03,appdns,ssh,medio,run03,18.561357,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,3,9.7,1
+appdns__ssh__medio__run03,appdns,ssh,medio,run03,18.561357,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,8,25.86,1
+appdns__ssh__medio__run03,appdns,ssh,medio,run03,18.561357,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.23,1
+appdns__ssh__medio__run03,appdns,ssh,medio,run03,18.561357,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,8,25.86,1
+appdns__ssh__medio__run03,appdns,ssh,medio,run03,18.561357,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,3.23,1
+appdns__ssh__medio__run03,appdns,ssh,medio,run03,18.561357,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,3.23,1
+appdns__ssh__medio__run04,appdns,ssh,medio,run04,18.56699,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,3,9.69,1
+appdns__ssh__medio__run04,appdns,ssh,medio,run04,18.56699,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,8,25.85,1
+appdns__ssh__medio__run04,appdns,ssh,medio,run04,18.56699,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.23,1
+appdns__ssh__medio__run04,appdns,ssh,medio,run04,18.56699,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,8,25.85,1
+appdns__ssh__medio__run04,appdns,ssh,medio,run04,18.56699,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,3.23,1
+appdns__ssh__medio__run04,appdns,ssh,medio,run04,18.56699,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,3.23,1
+appdns__ssh__medio__run05,appdns,ssh,medio,run05,18.565013,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,3,9.7,1
+appdns__ssh__medio__run05,appdns,ssh,medio,run05,18.565013,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,8,25.86,1
+appdns__ssh__medio__run05,appdns,ssh,medio,run05,18.565013,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.23,1
+appdns__ssh__medio__run05,appdns,ssh,medio,run05,18.565013,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,8,25.86,1
+appdns__ssh__medio__run05,appdns,ssh,medio,run05,18.565013,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.4 | Target: [PRIVATE] 172.17.0.3 | Attempts: 5,1,3.23,1
+appdns__ssh__medio__run05,appdns,ssh,medio,run05,18.565013,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.4 para 172.17.0.3,1,3.23,1
+appdns__ssl__alto__run01,appdns,ssl,alto,run01,19.529033,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.14,1
+appdns__ssl__alto__run01,appdns,ssl,alto,run01,19.529033,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.14,1
+appdns__ssl__alto__run01,appdns,ssl,alto,run01,19.529033,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,2,6.14,1
+appdns__ssl__alto__run01,appdns,ssl,alto,run01,19.529033,zeek,PSHFlood::PSH_Flood_Web_Server,[PSH-FLOOD] Origem 172.17.0.4 enviou 150 pacotes PSH para portas web em 5 segundos,1,3.07,1
+appdns__ssl__alto__run02,appdns,ssl,alto,run02,19.480684,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.16,1
+appdns__ssl__alto__run02,appdns,ssl,alto,run02,19.480684,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.16,1
+appdns__ssl__alto__run02,appdns,ssl,alto,run02,19.480684,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,2,6.16,1
+appdns__ssl__alto__run02,appdns,ssl,alto,run02,19.480684,zeek,PSHFlood::PSH_Flood_Web_Server,[PSH-FLOOD] Origem 172.17.0.4 enviou 150 pacotes PSH para portas web em 5 segundos,1,3.08,1
+appdns__ssl__alto__run03,appdns,ssl,alto,run03,19.68086,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.1,1
+appdns__ssl__alto__run03,appdns,ssl,alto,run03,19.68086,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.1,1
+appdns__ssl__alto__run03,appdns,ssl,alto,run03,19.68086,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,2,6.1,1
+appdns__ssl__alto__run03,appdns,ssl,alto,run03,19.68086,zeek,PSHFlood::PSH_Flood_Web_Server,[PSH-FLOOD] Origem 172.17.0.4 enviou 150 pacotes PSH para portas web em 5 segundos,1,3.05,1
+appdns__ssl__alto__run04,appdns,ssl,alto,run04,19.48278,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.16,1
+appdns__ssl__alto__run04,appdns,ssl,alto,run04,19.48278,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.16,1
+appdns__ssl__alto__run04,appdns,ssl,alto,run04,19.48278,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,2,6.16,1
+appdns__ssl__alto__run04,appdns,ssl,alto,run04,19.48278,zeek,PSHFlood::PSH_Flood_Web_Server,[PSH-FLOOD] Origem 172.17.0.4 enviou 150 pacotes PSH para portas web em 5 segundos,1,3.08,1
+appdns__ssl__alto__run05,appdns,ssl,alto,run05,19.674432,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.1,1
+appdns__ssl__alto__run05,appdns,ssl,alto,run05,19.674432,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.1,1
+appdns__ssl__alto__run05,appdns,ssl,alto,run05,19.674432,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.4 enviou 200 pacotes PSH em 5 segundos,2,6.1,1
+appdns__ssl__alto__run05,appdns,ssl,alto,run05,19.674432,zeek,PSHFlood::PSH_Flood_Web_Server,[PSH-FLOOD] Origem 172.17.0.4 enviou 150 pacotes PSH para portas web em 5 segundos,1,3.05,1
+appdns__telnet__alto__run01,appdns,telnet,alto,run01,19.687485,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,17,51.81,0
+appdns__telnet__alto__run01,appdns,telnet,alto,run01,19.687485,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,12,36.57,1
+appdns__telnet__alto__run01,appdns,telnet,alto,run01,19.687485,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,17,51.81,0
+appdns__telnet__alto__run01,appdns,telnet,alto,run01,19.687485,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,3,9.14,1
+appdns__telnet__alto__run01,appdns,telnet,alto,run01,19.687485,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.4 realizou 10 conexões para 172.17.0.3:23/tcp,1,3.05,1
+appdns__telnet__alto__run02,appdns,telnet,alto,run02,19.694115,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,17,51.79,0
+appdns__telnet__alto__run02,appdns,telnet,alto,run02,19.694115,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,12,36.56,1
+appdns__telnet__alto__run02,appdns,telnet,alto,run02,19.694115,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,17,51.79,0
+appdns__telnet__alto__run02,appdns,telnet,alto,run02,19.694115,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,3,9.14,1
+appdns__telnet__alto__run02,appdns,telnet,alto,run02,19.694115,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.4 realizou 10 conexões para 172.17.0.3:23/tcp,1,3.05,1
+appdns__telnet__alto__run03,appdns,telnet,alto,run03,19.729324,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,17,51.7,0
+appdns__telnet__alto__run03,appdns,telnet,alto,run03,19.729324,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,12,36.49,1
+appdns__telnet__alto__run03,appdns,telnet,alto,run03,19.729324,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,17,51.7,0
+appdns__telnet__alto__run03,appdns,telnet,alto,run03,19.729324,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,3,9.12,1
+appdns__telnet__alto__run03,appdns,telnet,alto,run03,19.729324,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.4 realizou 10 conexões para 172.17.0.3:23/tcp,1,3.04,1
+appdns__telnet__alto__run04,appdns,telnet,alto,run04,19.686622,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,17,51.81,0
+appdns__telnet__alto__run04,appdns,telnet,alto,run04,19.686622,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,12,36.57,1
+appdns__telnet__alto__run04,appdns,telnet,alto,run04,19.686622,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,17,51.81,0
+appdns__telnet__alto__run04,appdns,telnet,alto,run04,19.686622,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,3,9.14,1
+appdns__telnet__alto__run04,appdns,telnet,alto,run04,19.686622,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.4 realizou 10 conexões para 172.17.0.3:23/tcp,1,3.05,1
+appdns__telnet__alto__run05,appdns,telnet,alto,run05,19.651745,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,17,51.9,0
+appdns__telnet__alto__run05,appdns,telnet,alto,run05,19.651745,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,12,36.64,1
+appdns__telnet__alto__run05,appdns,telnet,alto,run05,19.651745,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,17,51.9,0
+appdns__telnet__alto__run05,appdns,telnet,alto,run05,19.651745,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,3,9.16,1
+appdns__telnet__alto__run05,appdns,telnet,alto,run05,19.651745,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.4 realizou 10 conexões para 172.17.0.3:23/tcp,1,3.05,1
+appdns__telnet__baixo__run01,appdns,telnet,baixo,run01,19.02297,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,4,12.62,0
+appdns__telnet__baixo__run01,appdns,telnet,baixo,run01,19.02297,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,4,12.62,0
+appdns__telnet__baixo__run02,appdns,telnet,baixo,run02,19.023514,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,4,12.62,0
+appdns__telnet__baixo__run02,appdns,telnet,baixo,run02,19.023514,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,4,12.62,0
+appdns__telnet__baixo__run03,appdns,telnet,baixo,run03,19.022487,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,4,12.62,0
+appdns__telnet__baixo__run03,appdns,telnet,baixo,run03,19.022487,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,4,12.62,0
+appdns__telnet__baixo__run04,appdns,telnet,baixo,run04,19.021614,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,4,12.62,0
+appdns__telnet__baixo__run04,appdns,telnet,baixo,run04,19.021614,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,4,12.62,0
+appdns__telnet__baixo__run05,appdns,telnet,baixo,run05,19.022108,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,4,12.62,0
+appdns__telnet__baixo__run05,appdns,telnet,baixo,run05,19.022108,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,4,12.62,0
+appdns__telnet__medio__run01,appdns,telnet,medio,run01,19.053245,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,10,31.49,0
+appdns__telnet__medio__run01,appdns,telnet,medio,run01,19.053245,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,5,15.75,1
+appdns__telnet__medio__run01,appdns,telnet,medio,run01,19.053245,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,10,31.49,0
+appdns__telnet__medio__run01,appdns,telnet,medio,run01,19.053245,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,2,6.3,1
+appdns__telnet__medio__run01,appdns,telnet,medio,run01,19.053245,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.4 realizou 10 conexões para 172.17.0.3:23/tcp,1,3.15,1
+appdns__telnet__medio__run02,appdns,telnet,medio,run02,19.051967,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,10,31.49,0
+appdns__telnet__medio__run02,appdns,telnet,medio,run02,19.051967,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,5,15.75,1
+appdns__telnet__medio__run02,appdns,telnet,medio,run02,19.051967,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,10,31.49,0
+appdns__telnet__medio__run02,appdns,telnet,medio,run02,19.051967,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,2,6.3,1
+appdns__telnet__medio__run02,appdns,telnet,medio,run02,19.051967,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.4 realizou 10 conexões para 172.17.0.3:23/tcp,1,3.15,1
+appdns__telnet__medio__run03,appdns,telnet,medio,run03,19.055972,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,10,31.49,0
+appdns__telnet__medio__run03,appdns,telnet,medio,run03,19.055972,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,5,15.74,1
+appdns__telnet__medio__run03,appdns,telnet,medio,run03,19.055972,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,10,31.49,0
+appdns__telnet__medio__run03,appdns,telnet,medio,run03,19.055972,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,2,6.3,1
+appdns__telnet__medio__run03,appdns,telnet,medio,run03,19.055972,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.4 realizou 10 conexões para 172.17.0.3:23/tcp,1,3.15,1
+appdns__telnet__medio__run04,appdns,telnet,medio,run04,19.059666,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,10,31.48,0
+appdns__telnet__medio__run04,appdns,telnet,medio,run04,19.059666,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,5,15.74,1
+appdns__telnet__medio__run04,appdns,telnet,medio,run04,19.059666,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,10,31.48,0
+appdns__telnet__medio__run04,appdns,telnet,medio,run04,19.059666,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,2,6.3,1
+appdns__telnet__medio__run04,appdns,telnet,medio,run04,19.059666,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.4 realizou 10 conexões para 172.17.0.3:23/tcp,1,3.15,1
+appdns__telnet__medio__run05,appdns,telnet,medio,run05,19.057943,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,10,31.48,0
+appdns__telnet__medio__run05,appdns,telnet,medio,run05,19.057943,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,5,15.74,1
+appdns__telnet__medio__run05,appdns,telnet,medio,run05,19.057943,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,10,31.48,0
+appdns__telnet__medio__run05,appdns,telnet,medio,run05,19.057943,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,2,6.3,1
+appdns__telnet__medio__run05,appdns,telnet,medio,run05,19.057943,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.4 realizou 10 conexões para 172.17.0.3:23/tcp,1,3.15,1
+appdns__xrce__alto__run01,appdns,xrce,alto,run01,19.225421,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.4 -> 172.17.0.3 (6 tentativas de sessao em 6.0s),2,6.24,1
+appdns__xrce__alto__run02,appdns,xrce,alto,run02,19.225018,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.4 -> 172.17.0.3 (6 tentativas de sessao em 6.0s),2,6.24,1
+appdns__xrce__alto__run03,appdns,xrce,alto,run03,19.225071,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.4 -> 172.17.0.3 (6 tentativas de sessao em 6.0s),2,6.24,1
+appdns__xrce__alto__run04,appdns,xrce,alto,run04,19.224816,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.4 -> 172.17.0.3 (6 tentativas de sessao em 6.0s),2,6.24,1
+appdns__xrce__alto__run05,appdns,xrce,alto,run05,19.228138,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.4 -> 172.17.0.3 (6 tentativas de sessao em 6.0s),2,6.24,1
+appdns__xrce__medio__run01,appdns,xrce,medio,run01,18.015357,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.4 -> 172.17.0.3 (6 tentativas de sessao em 6.0s),2,6.66,1
+appdns__xrce__medio__run02,appdns,xrce,medio,run02,18.015219,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.4 -> 172.17.0.3 (6 tentativas de sessao em 6.0s),2,6.66,1
+appdns__xrce__medio__run03,appdns,xrce,medio,run03,18.01448,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.4 -> 172.17.0.3 (6 tentativas de sessao em 6.0s),2,6.66,1
+appdns__xrce__medio__run04,appdns,xrce,medio,run04,18.014209,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.4 -> 172.17.0.3 (6 tentativas de sessao em 6.0s),2,6.66,1
+appdns__xrce__medio__run05,appdns,xrce,medio,run05,18.015559,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.4 -> 172.17.0.3 (6 tentativas de sessao em 6.0s),2,6.66,1
+infradns__dns_ptr__infra__run01,infradns,dns_ptr,infra,run01,50.799265,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,72,85.04,0
+infradns__dns_ptr__infra__run01,infradns,dns_ptr,infra,run01,50.799265,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,72,85.04,0
+infradns__dns_ptr__infra__run02,infradns,dns_ptr,infra,run02,50.782898,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,72,85.07,0
+infradns__dns_ptr__infra__run02,infradns,dns_ptr,infra,run02,50.782898,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,72,85.07,0
+infradns__dns_ptr__infra__run03,infradns,dns_ptr,infra,run03,51.554666,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,72,83.79,0
+infradns__dns_ptr__infra__run03,infradns,dns_ptr,infra,run03,51.554666,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,72,83.79,0
+infradns__dns_search__infra__run01,infradns,dns_search,infra,run01,155.445703,snort,1:1000033,ATAQUE -> DNS Tunneling High Volume,54,20.84,1
+infradns__dns_search__infra__run01,infradns,dns_search,infra,run01,155.445703,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,273,105.37,0
+infradns__dns_search__infra__run01,infradns,dns_search,infra,run01,155.445703,snort,1:1000045,ATAQUE -> DNS Tunneling - Alto Rate NXDOMAIN (25/30s) DGA ou Tunneling,200,77.2,1
+infradns__dns_search__infra__run01,infradns,dns_search,infra,run01,155.445703,suricata,1:1000015,LOCAL DNS Tunneling - Excessive Query Rate,2,0.77,1
+infradns__dns_search__infra__run01,infradns,dns_search,infra,run01,155.445703,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,90,34.74,0
+infradns__dns_search__infra__run01,infradns,dns_search,infra,run01,155.445703,zeek,DDoS::DoS_Attack_Detected,[DDOS] [HIGH] Target: [PRIVATE] 172.30.14.2:53 | Type: DoS (single source) | Connections: 100 | Sources: 1,1,0.39,1
+infradns__dns_search__infra__run01,infradns,dns_search,infra,run01,155.445703,zeek,DNSTunneling::DNS_Excessive_NXDOMAIN,[DNS-TUNNEL] [HIGH] Excessive NXDOMAIN: [PRIVATE] 172.30.14.3 received 50 NXDOMAIN responses (possible DGA),1,0.39,1
+infradns__dns_search__infra__run01,infradns,dns_search,infra,run01,155.445703,zeek,Malicious_Domain_Hit,[THREAT-INTEL] [HIGH] [DOMAIN] Indicator: example.com | Source: Suricata-Malware | Confidence: Domínio de Malware detectado via regras Suricata,1,0.39,0
+infradns__dns_search__infra__run02,infradns,dns_search,infra,run02,155.460552,snort,1:1000033,ATAQUE -> DNS Tunneling High Volume,54,20.84,1
+infradns__dns_search__infra__run02,infradns,dns_search,infra,run02,155.460552,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,273,105.36,0
+infradns__dns_search__infra__run02,infradns,dns_search,infra,run02,155.460552,snort,1:1000045,ATAQUE -> DNS Tunneling - Alto Rate NXDOMAIN (25/30s) DGA ou Tunneling,200,77.19,1
+infradns__dns_search__infra__run02,infradns,dns_search,infra,run02,155.460552,suricata,1:1000015,LOCAL DNS Tunneling - Excessive Query Rate,2,0.77,1
+infradns__dns_search__infra__run02,infradns,dns_search,infra,run02,155.460552,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,90,34.74,0
+infradns__dns_search__infra__run02,infradns,dns_search,infra,run02,155.460552,zeek,DDoS::DoS_Attack_Detected,[DDOS] [HIGH] Target: [PRIVATE] 172.30.14.2:53 | Type: DoS (single source) | Connections: 100 | Sources: 1,1,0.39,1
+infradns__dns_search__infra__run02,infradns,dns_search,infra,run02,155.460552,zeek,DNSTunneling::DNS_Excessive_NXDOMAIN,[DNS-TUNNEL] [HIGH] Excessive NXDOMAIN: [PRIVATE] 172.30.14.3 received 50 NXDOMAIN responses (possible DGA),1,0.39,1
+infradns__dns_search__infra__run02,infradns,dns_search,infra,run02,155.460552,zeek,Malicious_Domain_Hit,[THREAT-INTEL] [HIGH] [DOMAIN] Indicator: example.com | Source: Suricata-Malware | Confidence: Domínio de Malware detectado via regras Suricata,1,0.39,0
+infradns__dns_search__infra__run03,infradns,dns_search,infra,run03,155.45494,snort,1:1000033,ATAQUE -> DNS Tunneling High Volume,54,20.84,1
+infradns__dns_search__infra__run03,infradns,dns_search,infra,run03,155.45494,snort,1:1000039,ATAQUE -> DNS Tunneling - Profundidade Excessiva 5+ Subdominios,273,105.37,0
+infradns__dns_search__infra__run03,infradns,dns_search,infra,run03,155.45494,snort,1:1000045,ATAQUE -> DNS Tunneling - Alto Rate NXDOMAIN (25/30s) DGA ou Tunneling,200,77.19,1
+infradns__dns_search__infra__run03,infradns,dns_search,infra,run03,155.45494,suricata,1:1000015,LOCAL DNS Tunneling - Excessive Query Rate,2,0.77,1
+infradns__dns_search__infra__run03,infradns,dns_search,infra,run03,155.45494,suricata,1:1000019,LOCAL DNS Tunneling - Profundidade Excessiva Subdominio 5+ niveis,90,34.74,0
+infradns__dns_search__infra__run03,infradns,dns_search,infra,run03,155.45494,zeek,DDoS::DoS_Attack_Detected,[DDOS] [HIGH] Target: [PRIVATE] 172.30.14.2:53 | Type: DoS (single source) | Connections: 100 | Sources: 1,1,0.39,1
+infradns__dns_search__infra__run03,infradns,dns_search,infra,run03,155.45494,zeek,DNSTunneling::DNS_Excessive_NXDOMAIN,[DNS-TUNNEL] [HIGH] Excessive NXDOMAIN: [PRIVATE] 172.30.14.3 received 50 NXDOMAIN responses (possible DGA),1,0.39,1
+infradns__dns_search__infra__run03,infradns,dns_search,infra,run03,155.45494,zeek,Malicious_Domain_Hit,[THREAT-INTEL] [HIGH] [DOMAIN] Indicator: example.com | Source: Suricata-Malware | Confidence: Domínio de Malware detectado via regras Suricata,1,0.39,0

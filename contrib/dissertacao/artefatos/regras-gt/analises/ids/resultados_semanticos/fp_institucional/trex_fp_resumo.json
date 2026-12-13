@@ -1,0 +1,44 @@
+{
+  "protocolo": "protocolo/criterio_fp_institucional.md",
+  "casos": 3,
+  "tarefas_com_problema": [],
+  "casos_com_qualquer_fp": 3,
+  "por_motor": {
+    "snort": {
+      "casos_com_fp": 2,
+      "casos": 3,
+      "assinaturas_com_fp": 1
+    },
+    "suricata": {
+      "casos_com_fp": 0,
+      "casos": 3,
+      "assinaturas_com_fp": 0
+    },
+    "zeek": {
+      "casos_com_fp": 3,
+      "casos": 3,
+      "assinaturas_com_fp": 5
+    }
+  },
+  "assinaturas_com_fp": 6,
+  "sistematicas": 6,
+  "creditaveis_com_fp": [
+    "zeek PSHFlood::PSH_ACK_Flood",
+    "zeek PSHFlood::PSH_Flood_High_Rate",
+    "snort 1:1000072",
+    "zeek PSHFlood::PSH_Flood_Small_Payload",
+    "zeek BruteForce::Generic_Brute_Force",
+    "zeek PSHFlood::PSH_Flood_Web_Server"
+  ],
+  "gatilho_etapa4": true,
+  "assinaturas_com_disparo_na_porta53": [],
+  "assinaturas_novas_vs_etapa1": [
+    "snort 1:1000072",
+    "zeek PSHFlood::PSH_Flood_Small_Payload"
+  ],
+  "creditaveis_novas_vs_etapa1": [
+    "snort 1:1000072",
+    "zeek PSHFlood::PSH_Flood_Small_Payload"
+  ],
+  "gatilho_etapa4_adendo_A8": true
+}

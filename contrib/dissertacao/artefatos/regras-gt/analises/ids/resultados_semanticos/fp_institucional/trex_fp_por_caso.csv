@@ -1,0 +1,13 @@
+case_id,origin,service,profile,run_id,duration_s,engine,signature,message,alerts,alerts_per_min,creditavel
+trex__sfr__alto__run01,trex,sfr,alto,run01,82.89546,snort,1:1000072,"ATAQUE -> UDP Flood (Porta Alta, pacotes pequenos suspeitos)",436803,316159.41,1
+trex__sfr__alto__run01,trex,sfr,alto,run01,82.89546,zeek,BruteForce::Generic_Brute_Force,[BRUTE-FORCE] [HIGH] Service: Generic | Attacker: [PUBLIC] 16.0.0.172 | Target: [PUBLIC] 48.0.7.165 | Attempts: 8,30,21.71,1
+trex__sfr__alto__run01,trex,sfr,alto,run01,82.89546,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 16.0.0.8 enviou 200 pacotes PSH+ACK em 5 segundos,804,581.94,1
+trex__sfr__alto__run01,trex,sfr,alto,run01,82.89546,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 16.0.0.8 enviou 200 pacotes PSH em 5 segundos,804,581.94,1
+trex__sfr__alto__run01,trex,sfr,alto,run01,82.89546,zeek,PSHFlood::PSH_Flood_Small_Payload,[PSH-FLOOD] Origem 16.0.0.96 enviou 100 pacotes PSH payload 1-10 bytes em 5 segundos,30,21.71,1
+trex__sfr__alto__run01,trex,sfr,alto,run01,82.89546,zeek,PSHFlood::PSH_Flood_Web_Server,[PSH-FLOOD] Origem 16.0.0.2 enviou 150 pacotes PSH para portas web em 5 segundos,63,45.6,1
+trex__sfr__baixo__run01,trex,sfr,baixo,run01,61.453099,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 16.0.0.8 enviou 200 pacotes PSH+ACK em 5 segundos,11,10.74,1
+trex__sfr__baixo__run01,trex,sfr,baixo,run01,61.453099,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 16.0.0.8 enviou 200 pacotes PSH em 5 segundos,11,10.74,1
+trex__sfr__medio__run01,trex,sfr,medio,run01,75.89608,snort,1:1000072,"ATAQUE -> UDP Flood (Porta Alta, pacotes pequenos suspeitos)",36450,28815.72,1
+trex__sfr__medio__run01,trex,sfr,medio,run01,75.89608,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 16.0.0.8 enviou 200 pacotes PSH+ACK em 5 segundos,95,75.1,1
+trex__sfr__medio__run01,trex,sfr,medio,run01,75.89608,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 16.0.0.8 enviou 200 pacotes PSH em 5 segundos,95,75.1,1
+trex__sfr__medio__run01,trex,sfr,medio,run01,75.89608,zeek,PSHFlood::PSH_Flood_Small_Payload,[PSH-FLOOD] Origem 16.0.0.96 enviou 100 pacotes PSH payload 1-10 bytes em 5 segundos,1,0.79,1

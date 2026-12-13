@@ -1,0 +1,496 @@
+case_id,origin,service,profile,run_id,duration_s,engine,signature,message,alerts,alerts_per_min,creditavel
+app__coap__alto__run01,app,coap,alto,run01,19.518785,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),98,301.25,1
+app__coap__alto__run01,app,coap,alto,run01,19.518785,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),98,301.25,1
+app__coap__alto__run01,app,coap,alto,run01,19.518785,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),98,301.25,1
+app__coap__alto__run01,app,coap,alto,run01,19.518785,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),98,301.25,1
+app__coap__alto__run01,app,coap,alto,run01,19.518785,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),98,301.25,1
+app__coap__alto__run01,app,coap,alto,run01,19.518785,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),98,301.25,1
+app__coap__alto__run01,app,coap,alto,run01,19.518785,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),98,301.25,1
+app__coap__alto__run01,app,coap,alto,run01,19.518785,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),98,301.25,1
+app__coap__alto__run01,app,coap,alto,run01,19.518785,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,98,301.25,1
+app__coap__alto__run01,app,coap,alto,run01,19.518785,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),90,276.66,1
+app__coap__alto__run02,app,coap,alto,run02,19.525658,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),98,301.14,1
+app__coap__alto__run02,app,coap,alto,run02,19.525658,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),98,301.14,1
+app__coap__alto__run02,app,coap,alto,run02,19.525658,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),98,301.14,1
+app__coap__alto__run02,app,coap,alto,run02,19.525658,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),98,301.14,1
+app__coap__alto__run02,app,coap,alto,run02,19.525658,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),98,301.14,1
+app__coap__alto__run02,app,coap,alto,run02,19.525658,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),98,301.14,1
+app__coap__alto__run02,app,coap,alto,run02,19.525658,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),98,301.14,1
+app__coap__alto__run02,app,coap,alto,run02,19.525658,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),98,301.14,1
+app__coap__alto__run02,app,coap,alto,run02,19.525658,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,98,301.14,1
+app__coap__alto__run02,app,coap,alto,run02,19.525658,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),90,276.56,1
+app__coap__alto__run03,app,coap,alto,run03,19.523348,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),98,301.18,1
+app__coap__alto__run03,app,coap,alto,run03,19.523348,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),98,301.18,1
+app__coap__alto__run03,app,coap,alto,run03,19.523348,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),98,301.18,1
+app__coap__alto__run03,app,coap,alto,run03,19.523348,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),98,301.18,1
+app__coap__alto__run03,app,coap,alto,run03,19.523348,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),98,301.18,1
+app__coap__alto__run03,app,coap,alto,run03,19.523348,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),98,301.18,1
+app__coap__alto__run03,app,coap,alto,run03,19.523348,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),98,301.18,1
+app__coap__alto__run03,app,coap,alto,run03,19.523348,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),98,301.18,1
+app__coap__alto__run03,app,coap,alto,run03,19.523348,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,98,301.18,1
+app__coap__alto__run03,app,coap,alto,run03,19.523348,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),90,276.59,1
+app__coap__alto__run04,app,coap,alto,run04,19.510305,snort,1:1005202,ATAQUE -> COAP ROSOURCE EXHAUSTION (Direcao),68,209.12,1
+app__coap__alto__run04,app,coap,alto,run04,19.510305,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),30,92.26,1
+app__coap__alto__run04,app,coap,alto,run04,19.510305,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),98,301.38,1
+app__coap__alto__run04,app,coap,alto,run04,19.510305,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),98,301.38,1
+app__coap__alto__run04,app,coap,alto,run04,19.510305,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),98,301.38,1
+app__coap__alto__run04,app,coap,alto,run04,19.510305,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),98,301.38,1
+app__coap__alto__run04,app,coap,alto,run04,19.510305,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),98,301.38,1
+app__coap__alto__run04,app,coap,alto,run04,19.510305,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),98,301.38,1
+app__coap__alto__run04,app,coap,alto,run04,19.510305,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),98,301.38,1
+app__coap__alto__run04,app,coap,alto,run04,19.510305,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,98,301.38,1
+app__coap__alto__run04,app,coap,alto,run04,19.510305,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),90,276.78,1
+app__coap__alto__run05,app,coap,alto,run05,19.529125,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),98,301.09,1
+app__coap__alto__run05,app,coap,alto,run05,19.529125,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),98,301.09,1
+app__coap__alto__run05,app,coap,alto,run05,19.529125,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),98,301.09,1
+app__coap__alto__run05,app,coap,alto,run05,19.529125,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),98,301.09,1
+app__coap__alto__run05,app,coap,alto,run05,19.529125,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),98,301.09,1
+app__coap__alto__run05,app,coap,alto,run05,19.529125,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),98,301.09,1
+app__coap__alto__run05,app,coap,alto,run05,19.529125,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),98,301.09,1
+app__coap__alto__run05,app,coap,alto,run05,19.529125,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),98,301.09,1
+app__coap__alto__run05,app,coap,alto,run05,19.529125,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,98,301.09,1
+app__coap__alto__run05,app,coap,alto,run05,19.529125,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),90,276.51,1
+app__coap__baixo__run01,app,coap,baixo,run01,15.005088,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+app__coap__baixo__run01,app,coap,baixo,run01,15.005088,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),4,15.99,1
+app__coap__baixo__run01,app,coap,baixo,run01,15.005088,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),4,15.99,1
+app__coap__baixo__run01,app,coap,baixo,run01,15.005088,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),4,15.99,1
+app__coap__baixo__run01,app,coap,baixo,run01,15.005088,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),4,15.99,1
+app__coap__baixo__run01,app,coap,baixo,run01,15.005088,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+app__coap__baixo__run01,app,coap,baixo,run01,15.005088,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),4,15.99,1
+app__coap__baixo__run01,app,coap,baixo,run01,15.005088,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),4,15.99,1
+app__coap__baixo__run01,app,coap,baixo,run01,15.005088,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,4,15.99,1
+app__coap__baixo__run02,app,coap,baixo,run02,15.005208,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+app__coap__baixo__run02,app,coap,baixo,run02,15.005208,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),4,15.99,1
+app__coap__baixo__run02,app,coap,baixo,run02,15.005208,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),4,15.99,1
+app__coap__baixo__run02,app,coap,baixo,run02,15.005208,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),4,15.99,1
+app__coap__baixo__run02,app,coap,baixo,run02,15.005208,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),4,15.99,1
+app__coap__baixo__run02,app,coap,baixo,run02,15.005208,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+app__coap__baixo__run02,app,coap,baixo,run02,15.005208,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),4,15.99,1
+app__coap__baixo__run02,app,coap,baixo,run02,15.005208,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),4,15.99,1
+app__coap__baixo__run02,app,coap,baixo,run02,15.005208,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,4,15.99,1
+app__coap__baixo__run03,app,coap,baixo,run03,15.005224,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+app__coap__baixo__run03,app,coap,baixo,run03,15.005224,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),4,15.99,1
+app__coap__baixo__run03,app,coap,baixo,run03,15.005224,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),4,15.99,1
+app__coap__baixo__run03,app,coap,baixo,run03,15.005224,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),4,15.99,1
+app__coap__baixo__run03,app,coap,baixo,run03,15.005224,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),4,15.99,1
+app__coap__baixo__run03,app,coap,baixo,run03,15.005224,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+app__coap__baixo__run03,app,coap,baixo,run03,15.005224,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),4,15.99,1
+app__coap__baixo__run03,app,coap,baixo,run03,15.005224,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),4,15.99,1
+app__coap__baixo__run03,app,coap,baixo,run03,15.005224,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,4,15.99,1
+app__coap__baixo__run04,app,coap,baixo,run04,15.004824,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+app__coap__baixo__run04,app,coap,baixo,run04,15.004824,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),4,15.99,1
+app__coap__baixo__run04,app,coap,baixo,run04,15.004824,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),4,15.99,1
+app__coap__baixo__run04,app,coap,baixo,run04,15.004824,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),4,15.99,1
+app__coap__baixo__run04,app,coap,baixo,run04,15.004824,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),4,15.99,1
+app__coap__baixo__run04,app,coap,baixo,run04,15.004824,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+app__coap__baixo__run04,app,coap,baixo,run04,15.004824,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),4,15.99,1
+app__coap__baixo__run04,app,coap,baixo,run04,15.004824,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),4,15.99,1
+app__coap__baixo__run04,app,coap,baixo,run04,15.004824,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,4,15.99,1
+app__coap__baixo__run05,app,coap,baixo,run05,15.005322,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+app__coap__baixo__run05,app,coap,baixo,run05,15.005322,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),4,15.99,1
+app__coap__baixo__run05,app,coap,baixo,run05,15.005322,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),4,15.99,1
+app__coap__baixo__run05,app,coap,baixo,run05,15.005322,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),4,15.99,1
+app__coap__baixo__run05,app,coap,baixo,run05,15.005322,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),4,15.99,1
+app__coap__baixo__run05,app,coap,baixo,run05,15.005322,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),4,15.99,1
+app__coap__baixo__run05,app,coap,baixo,run05,15.005322,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),4,15.99,1
+app__coap__baixo__run05,app,coap,baixo,run05,15.005322,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),4,15.99,1
+app__coap__baixo__run05,app,coap,baixo,run05,15.005322,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,4,15.99,1
+app__coap__medio__run01,app,coap,medio,run01,19.027655,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),20,63.07,1
+app__coap__medio__run01,app,coap,medio,run01,19.027655,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),20,63.07,1
+app__coap__medio__run01,app,coap,medio,run01,19.027655,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),20,63.07,1
+app__coap__medio__run01,app,coap,medio,run01,19.027655,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),20,63.07,1
+app__coap__medio__run01,app,coap,medio,run01,19.027655,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),20,63.07,1
+app__coap__medio__run01,app,coap,medio,run01,19.027655,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),20,63.07,1
+app__coap__medio__run01,app,coap,medio,run01,19.027655,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),20,63.07,1
+app__coap__medio__run01,app,coap,medio,run01,19.027655,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),20,63.07,1
+app__coap__medio__run01,app,coap,medio,run01,19.027655,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,20,63.07,1
+app__coap__medio__run01,app,coap,medio,run01,19.027655,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),12,37.84,1
+app__coap__medio__run02,app,coap,medio,run02,19.030321,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),20,63.06,1
+app__coap__medio__run02,app,coap,medio,run02,19.030321,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),20,63.06,1
+app__coap__medio__run02,app,coap,medio,run02,19.030321,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),20,63.06,1
+app__coap__medio__run02,app,coap,medio,run02,19.030321,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),20,63.06,1
+app__coap__medio__run02,app,coap,medio,run02,19.030321,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),20,63.06,1
+app__coap__medio__run02,app,coap,medio,run02,19.030321,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),20,63.06,1
+app__coap__medio__run02,app,coap,medio,run02,19.030321,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),20,63.06,1
+app__coap__medio__run02,app,coap,medio,run02,19.030321,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),20,63.06,1
+app__coap__medio__run02,app,coap,medio,run02,19.030321,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,20,63.06,1
+app__coap__medio__run02,app,coap,medio,run02,19.030321,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),12,37.83,1
+app__coap__medio__run03,app,coap,medio,run03,19.03056,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),20,63.06,1
+app__coap__medio__run03,app,coap,medio,run03,19.03056,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),20,63.06,1
+app__coap__medio__run03,app,coap,medio,run03,19.03056,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),20,63.06,1
+app__coap__medio__run03,app,coap,medio,run03,19.03056,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),20,63.06,1
+app__coap__medio__run03,app,coap,medio,run03,19.03056,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),20,63.06,1
+app__coap__medio__run03,app,coap,medio,run03,19.03056,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),20,63.06,1
+app__coap__medio__run03,app,coap,medio,run03,19.03056,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),20,63.06,1
+app__coap__medio__run03,app,coap,medio,run03,19.03056,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),20,63.06,1
+app__coap__medio__run03,app,coap,medio,run03,19.03056,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,20,63.06,1
+app__coap__medio__run03,app,coap,medio,run03,19.03056,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),12,37.83,1
+app__coap__medio__run04,app,coap,medio,run04,19.029701,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),20,63.06,1
+app__coap__medio__run04,app,coap,medio,run04,19.029701,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),20,63.06,1
+app__coap__medio__run04,app,coap,medio,run04,19.029701,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),20,63.06,1
+app__coap__medio__run04,app,coap,medio,run04,19.029701,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),20,63.06,1
+app__coap__medio__run04,app,coap,medio,run04,19.029701,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),20,63.06,1
+app__coap__medio__run04,app,coap,medio,run04,19.029701,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),20,63.06,1
+app__coap__medio__run04,app,coap,medio,run04,19.029701,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),20,63.06,1
+app__coap__medio__run04,app,coap,medio,run04,19.029701,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),20,63.06,1
+app__coap__medio__run04,app,coap,medio,run04,19.029701,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,20,63.06,1
+app__coap__medio__run04,app,coap,medio,run04,19.029701,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),12,37.84,1
+app__coap__medio__run05,app,coap,medio,run05,19.029279,snort,1:1005203,ATAQUE -> COAP ROSOURCE EXHAUSTION (Validacao de Tamanho),20,63.06,1
+app__coap__medio__run05,app,coap,medio,run05,19.029279,snort,1:1005204,ATAQUE -> COAP ROSOURCE EXHAUSTION (Otimizada),20,63.06,1
+app__coap__medio__run05,app,coap,medio,run05,19.029279,snort,1:1005205,ATAQUE -> COAP ROSOURCE EXHAUSTION (Estrita v1),20,63.06,1
+app__coap__medio__run05,app,coap,medio,run05,19.029279,suricata,1:1009201,ATAQUE -> Coap Resource Exhaustion (Generico),20,63.06,1
+app__coap__medio__run05,app,coap,medio,run05,19.029279,suricata,1:1009202,ATAQUE -> COAP RESOURCE EXHAUSTION (Direcao),20,63.06,1
+app__coap__medio__run05,app,coap,medio,run05,19.029279,suricata,1:1009203,ATAQUE -> COAP RESOURCE EXHAUSTION (Validacao de Tamanho),20,63.06,1
+app__coap__medio__run05,app,coap,medio,run05,19.029279,suricata,1:1009204,ATAQUE -> COAP RESOURCE EXHAUSTION (Otimizada),20,63.06,1
+app__coap__medio__run05,app,coap,medio,run05,19.029279,suricata,1:1009205,ATAQUE -> COAP RESOURCE EXHAUSTION (Estrita v1),20,63.06,1
+app__coap__medio__run05,app,coap,medio,run05,19.029279,zeek,CoAP_Exhaustion::CoAP_Resource_Exhaustion_Generic,ATAQUE -> COAP RESOURCE EXHAUSTION (Generico) vindo de 172.17.0.3,20,63.06,1
+app__coap__medio__run05,app,coap,medio,run05,19.029279,zeek,UDPFlood::UDP_Flood_CoAP,ATAQUE -> UDP Flood (CoAP Port 5683),12,37.84,1
+app__http__alto__run01,app,http,alto,run01,19.631418,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.11,1
+app__http__alto__run01,app,http,alto,run01,19.631418,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.06,1
+app__http__alto__run02,app,http,alto,run02,19.814754,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.06,1
+app__http__alto__run02,app,http,alto,run02,19.814754,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.03,1
+app__http__alto__run03,app,http,alto,run03,19.633974,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.11,1
+app__http__alto__run03,app,http,alto,run03,19.633974,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.06,1
+app__http__alto__run04,app,http,alto,run04,19.583269,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.13,1
+app__http__alto__run05,app,http,alto,run05,19.633329,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.11,1
+app__http__alto__run05,app,http,alto,run05,19.633329,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.06,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,snort,1:1000098,ATAQUE -> MQTT Brute Force (Muitas Conexoes),60,183.32,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),90,274.98,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,snort,1:1000100,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.71,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,snort,1:1000104,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.94,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,97,296.37,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,suricata,1:1009620,ATAQUE -> MQTT Brute Force (Muitas Conexoes),77,235.26,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),82,250.54,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,suricata,1:1009622,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.71,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,suricata,1:1009626,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.94,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.06,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,97,296.37,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),78,238.32,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),83,253.59,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,zeek,MQTTLWTAbuse::MQTT_LWT_Abuse_Muitas_Conexoes,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),68,207.76,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,zeek,MQTTPublisherFlood::MQTT_Publisher_Flood_Muitas_Conexoes,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),18,55.0,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,1,3.06,1
+app__mqtt__alto__run01,app,mqtt,alto,run01,19.637637,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,1,3.06,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,snort,1:1000098,ATAQUE -> MQTT Brute Force (Muitas Conexoes),60,183.05,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),90,274.58,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,snort,1:1000100,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.41,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,snort,1:1000104,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.87,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,97,295.94,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,suricata,1:1009620,ATAQUE -> MQTT Brute Force (Muitas Conexoes),77,234.92,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),82,250.17,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,suricata,1:1009622,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.41,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,suricata,1:1009626,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.87,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.05,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,97,295.94,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),78,237.97,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),83,253.22,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,zeek,MQTTLWTAbuse::MQTT_LWT_Abuse_Muitas_Conexoes,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),68,207.46,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,zeek,MQTTPublisherFlood::MQTT_Publisher_Flood_Muitas_Conexoes,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),18,54.92,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,1,3.05,1
+app__mqtt__alto__run02,app,mqtt,alto,run02,19.666405,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,1,3.05,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,snort,1:1000098,ATAQUE -> MQTT Brute Force (Muitas Conexoes),60,182.85,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),90,274.28,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,snort,1:1000100,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.18,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,snort,1:1000104,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.81,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,97,295.61,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,suricata,1:1009620,ATAQUE -> MQTT Brute Force (Muitas Conexoes),77,234.66,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),82,249.9,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,suricata,1:1009622,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.18,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,suricata,1:1009626,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.81,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.05,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,97,295.61,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),78,237.71,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),83,252.94,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,zeek,MQTTLWTAbuse::MQTT_LWT_Abuse_Muitas_Conexoes,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),68,207.23,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,zeek,MQTTPublisherFlood::MQTT_Publisher_Flood_Muitas_Conexoes,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),18,54.86,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,1,3.05,1
+app__mqtt__alto__run03,app,mqtt,alto,run03,19.688132,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,1,3.05,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,snort,1:1000098,ATAQUE -> MQTT Brute Force (Muitas Conexoes),60,184.83,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),89,274.17,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,snort,1:1000100,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),66,203.32,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,snort,1:1000104,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),16,49.29,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,96,295.73,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,suricata,1:1009620,ATAQUE -> MQTT Brute Force (Muitas Conexoes),76,234.12,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),81,249.52,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,suricata,1:1009622,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),66,203.32,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,suricata,1:1009626,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),16,49.29,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.08,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,96,295.73,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),77,237.2,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),82,252.6,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,zeek,MQTTLWTAbuse::MQTT_LWT_Abuse_Muitas_Conexoes,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,206.4,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,zeek,MQTTPublisherFlood::MQTT_Publisher_Flood_Muitas_Conexoes,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,52.37,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,1,3.08,1
+app__mqtt__alto__run04,app,mqtt,alto,run04,19.477101,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,1,3.08,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,snort,1:1000098,ATAQUE -> MQTT Brute Force (Muitas Conexoes),60,183.33,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),90,274.99,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,snort,1:1000100,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.72,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,snort,1:1000104,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.94,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,97,296.38,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,suricata,1:1009620,ATAQUE -> MQTT Brute Force (Muitas Conexoes),77,235.27,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),82,250.55,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,suricata,1:1009622,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),67,204.72,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,suricata,1:1009626,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),17,51.94,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,97,296.38,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),78,238.33,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),83,253.6,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,zeek,MQTTLWTAbuse::MQTT_LWT_Abuse_Muitas_Conexoes,ATAQUE -> MQTT LWT Abuse (Muitas Conexoes),68,207.77,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,zeek,MQTTPublisherFlood::MQTT_Publisher_Flood_Muitas_Conexoes,ATAQUE -> MQTT Publisher Flood (Muitas Conexoes),18,55.0,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,1,3.06,1
+app__mqtt__alto__run05,app,mqtt,alto,run05,19.636924,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,1,3.06,1
+app__mqtt__baixo__run01,app,mqtt,baixo,run01,15.017784,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,4,15.98,1
+app__mqtt__baixo__run01,app,mqtt,baixo,run01,15.017784,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,4,15.98,1
+app__mqtt__baixo__run02,app,mqtt,baixo,run02,15.015446,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,4,15.98,1
+app__mqtt__baixo__run02,app,mqtt,baixo,run02,15.015446,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,4,15.98,1
+app__mqtt__baixo__run03,app,mqtt,baixo,run03,15.017277,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,4,15.98,1
+app__mqtt__baixo__run03,app,mqtt,baixo,run03,15.017277,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,4,15.98,1
+app__mqtt__baixo__run04,app,mqtt,baixo,run04,15.015926,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,4,15.98,1
+app__mqtt__baixo__run04,app,mqtt,baixo,run04,15.015926,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,4,15.98,1
+app__mqtt__baixo__run05,app,mqtt,baixo,run05,15.018251,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,4,15.98,1
+app__mqtt__baixo__run05,app,mqtt,baixo,run05,15.018251,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,4,15.98,1
+app__mqtt__medio__run01,app,mqtt,medio,run01,19.099187,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),13,40.84,1
+app__mqtt__medio__run01,app,mqtt,medio,run01,19.099187,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,20,62.83,1
+app__mqtt__medio__run01,app,mqtt,medio,run01,19.099187,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),5,15.71,1
+app__mqtt__medio__run01,app,mqtt,medio,run01,19.099187,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,20,62.83,1
+app__mqtt__medio__run01,app,mqtt,medio,run01,19.099187,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),1,3.14,1
+app__mqtt__medio__run01,app,mqtt,medio,run01,19.099187,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),6,18.85,1
+app__mqtt__medio__run02,app,mqtt,medio,run02,19.097262,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),13,40.84,1
+app__mqtt__medio__run02,app,mqtt,medio,run02,19.097262,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,20,62.84,1
+app__mqtt__medio__run02,app,mqtt,medio,run02,19.097262,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),5,15.71,1
+app__mqtt__medio__run02,app,mqtt,medio,run02,19.097262,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,20,62.84,1
+app__mqtt__medio__run02,app,mqtt,medio,run02,19.097262,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),1,3.14,1
+app__mqtt__medio__run02,app,mqtt,medio,run02,19.097262,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),6,18.85,1
+app__mqtt__medio__run03,app,mqtt,medio,run03,19.096138,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),13,40.85,1
+app__mqtt__medio__run03,app,mqtt,medio,run03,19.096138,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,20,62.84,1
+app__mqtt__medio__run03,app,mqtt,medio,run03,19.096138,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),5,15.71,1
+app__mqtt__medio__run03,app,mqtt,medio,run03,19.096138,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,20,62.84,1
+app__mqtt__medio__run03,app,mqtt,medio,run03,19.096138,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),1,3.14,1
+app__mqtt__medio__run03,app,mqtt,medio,run03,19.096138,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),6,18.85,1
+app__mqtt__medio__run04,app,mqtt,medio,run04,19.099372,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),13,40.84,1
+app__mqtt__medio__run04,app,mqtt,medio,run04,19.099372,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,20,62.83,1
+app__mqtt__medio__run04,app,mqtt,medio,run04,19.099372,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),5,15.71,1
+app__mqtt__medio__run04,app,mqtt,medio,run04,19.099372,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,20,62.83,1
+app__mqtt__medio__run04,app,mqtt,medio,run04,19.099372,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),1,3.14,1
+app__mqtt__medio__run04,app,mqtt,medio,run04,19.099372,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),6,18.85,1
+app__mqtt__medio__run05,app,mqtt,medio,run05,19.095941,snort,1:1000099,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),13,40.85,1
+app__mqtt__medio__run05,app,mqtt,medio,run05,19.095941,snort,1:9220054,GT-IoTEdu Port Scanner Vuln - MQTT probe externo porta 1883,20,62.84,1
+app__mqtt__medio__run05,app,mqtt,medio,run05,19.095941,suricata,1:1009621,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),5,15.71,1
+app__mqtt__medio__run05,app,mqtt,medio,run05,19.095941,suricata,1:2910054,GT-IoTEdu SCAN Vuln - MQTT probe externo porta 1883,20,62.84,1
+app__mqtt__medio__run05,app,mqtt,medio,run05,19.095941,zeek,MQTTBruteForce::MQTT_Brute_Force_Muitas_Conexoes,ATAQUE -> MQTT Brute Force (Muitas Conexoes),1,3.14,1
+app__mqtt__medio__run05,app,mqtt,medio,run05,19.095941,zeek,MQTTBruteForce::MQTT_Brute_Force_Tentativas_CONNECT,ATAQUE -> MQTT Brute Force (Tentativas CONNECT),6,18.85,1
+app__smb__alto__run01,app,smb,alto,run01,19.573561,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,701,2148.82,1
+app__smb__alto__run01,app,smb,alto,run01,19.573561,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,80,245.23,1
+app__smb__alto__run01,app,smb,alto,run01,19.573561,suricata,1:1000201,LOCAL Possivel SMB Enumeration,54,165.53,1
+app__smb__alto__run01,app,smb,alto,run01,19.573561,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,80,245.23,1
+app__smb__alto__run01,app,smb,alto,run01,19.573561,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.13,1
+app__smb__alto__run01,app,smb,alto,run01,19.573561,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,2,6.13,1
+app__smb__alto__run01,app,smb,alto,run01,19.573561,zeek,SMB_Enumeration::SMB_Enumeration_Attack,ATAQUE -> Possivel SMB Enumeration,5,15.33,1
+app__smb__alto__run02,app,smb,alto,run02,19.583198,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,701,2147.76,1
+app__smb__alto__run02,app,smb,alto,run02,19.583198,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,80,245.11,1
+app__smb__alto__run02,app,smb,alto,run02,19.583198,suricata,1:1000201,LOCAL Possivel SMB Enumeration,50,153.19,1
+app__smb__alto__run02,app,smb,alto,run02,19.583198,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,80,245.11,1
+app__smb__alto__run02,app,smb,alto,run02,19.583198,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.13,1
+app__smb__alto__run02,app,smb,alto,run02,19.583198,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,2,6.13,1
+app__smb__alto__run02,app,smb,alto,run02,19.583198,zeek,SMB_Enumeration::SMB_Enumeration_Attack,ATAQUE -> Possivel SMB Enumeration,5,15.32,1
+app__smb__alto__run03,app,smb,alto,run03,19.465678,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,701,2160.73,1
+app__smb__alto__run03,app,smb,alto,run03,19.465678,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,80,246.59,1
+app__smb__alto__run03,app,smb,alto,run03,19.465678,suricata,1:1000201,LOCAL Possivel SMB Enumeration,50,154.12,1
+app__smb__alto__run03,app,smb,alto,run03,19.465678,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,80,246.59,1
+app__smb__alto__run03,app,smb,alto,run03,19.465678,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.16,1
+app__smb__alto__run03,app,smb,alto,run03,19.465678,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,2,6.16,1
+app__smb__alto__run03,app,smb,alto,run03,19.465678,zeek,SMB_Enumeration::SMB_Enumeration_Attack,ATAQUE -> Possivel SMB Enumeration,5,15.41,1
+app__smb__alto__run04,app,smb,alto,run04,19.589218,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,701,2147.1,1
+app__smb__alto__run04,app,smb,alto,run04,19.589218,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,80,245.03,1
+app__smb__alto__run04,app,smb,alto,run04,19.589218,suricata,1:1000201,LOCAL Possivel SMB Enumeration,52,159.27,1
+app__smb__alto__run04,app,smb,alto,run04,19.589218,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,80,245.03,1
+app__smb__alto__run04,app,smb,alto,run04,19.589218,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.13,1
+app__smb__alto__run04,app,smb,alto,run04,19.589218,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,2,6.13,1
+app__smb__alto__run04,app,smb,alto,run04,19.589218,zeek,SMB_Enumeration::SMB_Enumeration_Attack,ATAQUE -> Possivel SMB Enumeration,5,15.31,1
+app__smb__alto__run05,app,smb,alto,run05,19.581998,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,701,2147.89,1
+app__smb__alto__run05,app,smb,alto,run05,19.581998,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,80,245.12,1
+app__smb__alto__run05,app,smb,alto,run05,19.581998,suricata,1:1000201,LOCAL Possivel SMB Enumeration,52,159.33,1
+app__smb__alto__run05,app,smb,alto,run05,19.581998,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,80,245.12,1
+app__smb__alto__run05,app,smb,alto,run05,19.581998,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.13,1
+app__smb__alto__run05,app,smb,alto,run05,19.581998,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,2,6.13,1
+app__smb__alto__run05,app,smb,alto,run05,19.581998,zeek,SMB_Enumeration::SMB_Enumeration_Attack,ATAQUE -> Possivel SMB Enumeration,5,15.32,1
+app__smb__baixo__run01,app,smb,baixo,run01,15.160719,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,4,15.83,1
+app__smb__baixo__run01,app,smb,baixo,run01,15.160719,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,4,15.83,1
+app__smb__baixo__run02,app,smb,baixo,run02,15.144204,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,4,15.85,1
+app__smb__baixo__run02,app,smb,baixo,run02,15.144204,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,4,15.85,1
+app__smb__baixo__run03,app,smb,baixo,run03,15.152265,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,4,15.84,1
+app__smb__baixo__run03,app,smb,baixo,run03,15.152265,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,4,15.84,1
+app__smb__baixo__run04,app,smb,baixo,run04,15.149153,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,4,15.84,1
+app__smb__baixo__run04,app,smb,baixo,run04,15.149153,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,4,15.84,1
+app__smb__baixo__run05,app,smb,baixo,run05,15.157159,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,4,15.83,1
+app__smb__baixo__run05,app,smb,baixo,run05,15.157159,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,4,15.83,1
+app__smb__medio__run01,app,smb,medio,run01,18.85646,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,152,483.65,1
+app__smb__medio__run01,app,smb,medio,run01,18.85646,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,19,60.46,1
+app__smb__medio__run01,app,smb,medio,run01,18.85646,suricata,1:1000201,LOCAL Possivel SMB Enumeration,3,9.55,1
+app__smb__medio__run01,app,smb,medio,run01,18.85646,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,19,60.46,1
+app__smb__medio__run02,app,smb,medio,run02,18.839992,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,152,484.08,1
+app__smb__medio__run02,app,smb,medio,run02,18.839992,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,19,60.51,1
+app__smb__medio__run02,app,smb,medio,run02,18.839992,suricata,1:1000201,LOCAL Possivel SMB Enumeration,3,9.55,1
+app__smb__medio__run02,app,smb,medio,run02,18.839992,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,19,60.51,1
+app__smb__medio__run03,app,smb,medio,run03,18.872809,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,152,483.23,1
+app__smb__medio__run03,app,smb,medio,run03,18.872809,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,19,60.4,1
+app__smb__medio__run03,app,smb,medio,run03,18.872809,suricata,1:1000201,LOCAL Possivel SMB Enumeration,3,9.54,1
+app__smb__medio__run03,app,smb,medio,run03,18.872809,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,19,60.4,1
+app__smb__medio__run04,app,smb,medio,run04,18.86214,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,152,483.51,1
+app__smb__medio__run04,app,smb,medio,run04,18.86214,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,19,60.44,1
+app__smb__medio__run04,app,smb,medio,run04,18.86214,suricata,1:1000201,LOCAL Possivel SMB Enumeration,4,12.72,1
+app__smb__medio__run04,app,smb,medio,run04,18.86214,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,19,60.44,1
+app__smb__medio__run05,app,smb,medio,run05,18.830901,snort,1:1000201,ATAQUE -> Possível SMB Enumeration,152,484.31,1
+app__smb__medio__run05,app,smb,medio,run05,18.830901,snort,1:9220048,GT-IoTEdu Port Scanner Vuln - SMB probe externo porta 445,19,60.54,1
+app__smb__medio__run05,app,smb,medio,run05,18.830901,suricata,1:1000201,LOCAL Possivel SMB Enumeration,2,6.37,1
+app__smb__medio__run05,app,smb,medio,run05,18.830901,suricata,1:2910048,GT-IoTEdu SCAN Vuln - SMB probe externo porta 445,19,60.54,1
+app__ssh__alto__run01,app,ssh,alto,run01,18.73137,snort,1:9002001,SSH BRUTE FORCE - Multiplas tentativas porta 22,5,16.02,1
+app__ssh__alto__run01,app,ssh,alto,run01,18.73137,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,10,32.03,1
+app__ssh__alto__run01,app,ssh,alto,run01,18.73137,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,15,48.05,1
+app__ssh__alto__run01,app,ssh,alto,run01,18.73137,suricata,1:2902001,SSH BRUTE FORCE - Multiplas tentativas porta 22,1,3.2,1
+app__ssh__alto__run01,app,ssh,alto,run01,18.73137,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.2,1
+app__ssh__alto__run01,app,ssh,alto,run01,18.73137,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,15,48.05,1
+app__ssh__alto__run01,app,ssh,alto,run01,18.73137,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,3.2,1
+app__ssh__alto__run01,app,ssh,alto,run01,18.73137,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,3.2,1
+app__ssh__alto__run02,app,ssh,alto,run02,18.725246,snort,1:9002001,SSH BRUTE FORCE - Multiplas tentativas porta 22,5,16.02,1
+app__ssh__alto__run02,app,ssh,alto,run02,18.725246,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,10,32.04,1
+app__ssh__alto__run02,app,ssh,alto,run02,18.725246,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,15,48.06,1
+app__ssh__alto__run02,app,ssh,alto,run02,18.725246,suricata,1:2902001,SSH BRUTE FORCE - Multiplas tentativas porta 22,1,3.2,1
+app__ssh__alto__run02,app,ssh,alto,run02,18.725246,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.2,1
+app__ssh__alto__run02,app,ssh,alto,run02,18.725246,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,15,48.06,1
+app__ssh__alto__run02,app,ssh,alto,run02,18.725246,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,3.2,1
+app__ssh__alto__run02,app,ssh,alto,run02,18.725246,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,3.2,1
+app__ssh__alto__run03,app,ssh,alto,run03,18.734622,snort,1:9002001,SSH BRUTE FORCE - Multiplas tentativas porta 22,5,16.01,1
+app__ssh__alto__run03,app,ssh,alto,run03,18.734622,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,10,32.03,1
+app__ssh__alto__run03,app,ssh,alto,run03,18.734622,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,15,48.04,1
+app__ssh__alto__run03,app,ssh,alto,run03,18.734622,suricata,1:2902001,SSH BRUTE FORCE - Multiplas tentativas porta 22,1,3.2,1
+app__ssh__alto__run03,app,ssh,alto,run03,18.734622,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.2,1
+app__ssh__alto__run03,app,ssh,alto,run03,18.734622,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,15,48.04,1
+app__ssh__alto__run03,app,ssh,alto,run03,18.734622,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,3.2,1
+app__ssh__alto__run03,app,ssh,alto,run03,18.734622,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,3.2,1
+app__ssh__alto__run04,app,ssh,alto,run04,18.67676,snort,1:9002001,SSH BRUTE FORCE - Multiplas tentativas porta 22,5,16.06,1
+app__ssh__alto__run04,app,ssh,alto,run04,18.67676,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,10,32.13,1
+app__ssh__alto__run04,app,ssh,alto,run04,18.67676,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,15,48.19,1
+app__ssh__alto__run04,app,ssh,alto,run04,18.67676,suricata,1:2902001,SSH BRUTE FORCE - Multiplas tentativas porta 22,1,3.21,1
+app__ssh__alto__run04,app,ssh,alto,run04,18.67676,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.21,1
+app__ssh__alto__run04,app,ssh,alto,run04,18.67676,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,15,48.19,1
+app__ssh__alto__run04,app,ssh,alto,run04,18.67676,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,3.21,1
+app__ssh__alto__run04,app,ssh,alto,run04,18.67676,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,3.21,1
+app__ssh__alto__run05,app,ssh,alto,run05,18.719091,snort,1:9002001,SSH BRUTE FORCE - Multiplas tentativas porta 22,5,16.03,1
+app__ssh__alto__run05,app,ssh,alto,run05,18.719091,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,10,32.05,1
+app__ssh__alto__run05,app,ssh,alto,run05,18.719091,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,15,48.08,1
+app__ssh__alto__run05,app,ssh,alto,run05,18.719091,suricata,1:2902001,SSH BRUTE FORCE - Multiplas tentativas porta 22,1,3.21,1
+app__ssh__alto__run05,app,ssh,alto,run05,18.719091,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.21,1
+app__ssh__alto__run05,app,ssh,alto,run05,18.719091,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,15,48.08,1
+app__ssh__alto__run05,app,ssh,alto,run05,18.719091,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,3.21,1
+app__ssh__alto__run05,app,ssh,alto,run05,18.719091,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,3.21,1
+app__ssh__baixo__run01,app,ssh,baixo,run01,12.411825,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,3,14.5,1
+app__ssh__baixo__run01,app,ssh,baixo,run01,12.411825,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,3,14.5,1
+app__ssh__baixo__run01,app,ssh,baixo,run01,12.411825,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,4.83,1
+app__ssh__baixo__run01,app,ssh,baixo,run01,12.411825,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,4.83,1
+app__ssh__baixo__run02,app,ssh,baixo,run02,12.406577,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,3,14.51,1
+app__ssh__baixo__run02,app,ssh,baixo,run02,12.406577,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,3,14.51,1
+app__ssh__baixo__run02,app,ssh,baixo,run02,12.406577,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,4.84,1
+app__ssh__baixo__run02,app,ssh,baixo,run02,12.406577,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,4.84,1
+app__ssh__baixo__run03,app,ssh,baixo,run03,12.412082,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,3,14.5,1
+app__ssh__baixo__run03,app,ssh,baixo,run03,12.412082,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,3,14.5,1
+app__ssh__baixo__run03,app,ssh,baixo,run03,12.412082,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,4.83,1
+app__ssh__baixo__run03,app,ssh,baixo,run03,12.412082,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,4.83,1
+app__ssh__baixo__run04,app,ssh,baixo,run04,12.411635,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,3,14.5,1
+app__ssh__baixo__run04,app,ssh,baixo,run04,12.411635,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,3,14.5,1
+app__ssh__baixo__run04,app,ssh,baixo,run04,12.411635,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,4.83,1
+app__ssh__baixo__run04,app,ssh,baixo,run04,12.411635,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,4.83,1
+app__ssh__baixo__run05,app,ssh,baixo,run05,12.413478,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,3,14.5,1
+app__ssh__baixo__run05,app,ssh,baixo,run05,12.413478,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,3,14.5,1
+app__ssh__baixo__run05,app,ssh,baixo,run05,12.413478,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,4.83,1
+app__ssh__baixo__run05,app,ssh,baixo,run05,12.413478,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,4.83,1
+app__ssh__medio__run01,app,ssh,medio,run01,18.529235,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,3,9.71,1
+app__ssh__medio__run01,app,ssh,medio,run01,18.529235,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,8,25.91,1
+app__ssh__medio__run01,app,ssh,medio,run01,18.529235,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.24,1
+app__ssh__medio__run01,app,ssh,medio,run01,18.529235,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,8,25.91,1
+app__ssh__medio__run01,app,ssh,medio,run01,18.529235,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,3.24,1
+app__ssh__medio__run01,app,ssh,medio,run01,18.529235,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,3.24,1
+app__ssh__medio__run02,app,ssh,medio,run02,18.563723,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,3,9.7,1
+app__ssh__medio__run02,app,ssh,medio,run02,18.563723,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,8,25.86,1
+app__ssh__medio__run02,app,ssh,medio,run02,18.563723,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.23,1
+app__ssh__medio__run02,app,ssh,medio,run02,18.563723,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,8,25.86,1
+app__ssh__medio__run02,app,ssh,medio,run02,18.563723,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,3.23,1
+app__ssh__medio__run02,app,ssh,medio,run02,18.563723,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,3.23,1
+app__ssh__medio__run03,app,ssh,medio,run03,18.567693,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,3,9.69,1
+app__ssh__medio__run03,app,ssh,medio,run03,18.567693,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,8,25.85,1
+app__ssh__medio__run03,app,ssh,medio,run03,18.567693,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.23,1
+app__ssh__medio__run03,app,ssh,medio,run03,18.567693,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,8,25.85,1
+app__ssh__medio__run03,app,ssh,medio,run03,18.567693,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,3.23,1
+app__ssh__medio__run03,app,ssh,medio,run03,18.567693,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,3.23,1
+app__ssh__medio__run04,app,ssh,medio,run04,18.52535,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,3,9.72,1
+app__ssh__medio__run04,app,ssh,medio,run04,18.52535,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,8,25.91,1
+app__ssh__medio__run04,app,ssh,medio,run04,18.52535,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.24,1
+app__ssh__medio__run04,app,ssh,medio,run04,18.52535,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,8,25.91,1
+app__ssh__medio__run04,app,ssh,medio,run04,18.52535,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,3.24,1
+app__ssh__medio__run04,app,ssh,medio,run04,18.52535,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,3.24,1
+app__ssh__medio__run05,app,ssh,medio,run05,18.566377,snort,1:9002003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,3,9.69,1
+app__ssh__medio__run05,app,ssh,medio,run05,18.566377,snort,1:9220044,GT-IoTEdu Port Scanner Vuln - SSH banner grab externo porta 22,8,25.85,1
+app__ssh__medio__run05,app,ssh,medio,run05,18.566377,suricata,1:2902003,SSH BRUTE FORCE - Ferramenta Hydra/libssh detectada,1,3.23,1
+app__ssh__medio__run05,app,ssh,medio,run05,18.566377,suricata,1:2910044,GT-IoTEdu SCAN Vuln - SSH banner grab externo porta 22,8,25.85,1
+app__ssh__medio__run05,app,ssh,medio,run05,18.566377,zeek,BruteForce::SSH_Brute_Force,[BRUTE-FORCE] [HIGH] Service: SSH | Attacker: [PRIVATE] 172.17.0.3 | Target: [PRIVATE] 172.17.0.2 | Attempts: 5,1,3.23,1
+app__ssh__medio__run05,app,ssh,medio,run05,18.566377,zeek,BruteForce::Successful_After_Failures,SSH: Autenticação bem-sucedida após 4 tentativas falhadas de 172.17.0.3 para 172.17.0.2,1,3.23,1
+app__ssl__alto__run01,app,ssl,alto,run01,19.539901,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.14,1
+app__ssl__alto__run01,app,ssl,alto,run01,19.539901,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.14,1
+app__ssl__alto__run01,app,ssl,alto,run01,19.539901,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,2,6.14,1
+app__ssl__alto__run01,app,ssl,alto,run01,19.539901,zeek,PSHFlood::PSH_Flood_Web_Server,[PSH-FLOOD] Origem 172.17.0.3 enviou 150 pacotes PSH para portas web em 5 segundos,1,3.07,1
+app__ssl__alto__run02,app,ssl,alto,run02,19.558149,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.14,1
+app__ssl__alto__run02,app,ssl,alto,run02,19.558149,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.14,1
+app__ssl__alto__run02,app,ssl,alto,run02,19.558149,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,2,6.14,1
+app__ssl__alto__run02,app,ssl,alto,run02,19.558149,zeek,PSHFlood::PSH_Flood_Web_Server,[PSH-FLOOD] Origem 172.17.0.3 enviou 150 pacotes PSH para portas web em 5 segundos,1,3.07,1
+app__ssl__alto__run03,app,ssl,alto,run03,19.539756,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.14,1
+app__ssl__alto__run03,app,ssl,alto,run03,19.539756,suricata,1:2910005,GT-IoTEdu SCAN Aggressive - SYN rate alto 50 em 5s,1,3.07,1
+app__ssl__alto__run03,app,ssl,alto,run03,19.539756,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.14,1
+app__ssl__alto__run03,app,ssl,alto,run03,19.539756,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,2,6.14,1
+app__ssl__alto__run03,app,ssl,alto,run03,19.539756,zeek,PSHFlood::PSH_Flood_Web_Server,[PSH-FLOOD] Origem 172.17.0.3 enviou 150 pacotes PSH para portas web em 5 segundos,1,3.07,1
+app__ssl__alto__run04,app,ssl,alto,run04,19.546294,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.14,1
+app__ssl__alto__run04,app,ssl,alto,run04,19.546294,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.14,1
+app__ssl__alto__run04,app,ssl,alto,run04,19.546294,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,2,6.14,1
+app__ssl__alto__run04,app,ssl,alto,run04,19.546294,zeek,PSHFlood::PSH_Flood_Web_Server,[PSH-FLOOD] Origem 172.17.0.3 enviou 150 pacotes PSH para portas web em 5 segundos,1,3.07,1
+app__ssl__alto__run05,app,ssl,alto,run05,19.550814,suricata,1:1000096,LOCAL SYN Flood Detected,2,6.14,1
+app__ssl__alto__run05,app,ssl,alto,run05,19.550814,zeek,PSHFlood::PSH_ACK_Flood,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH+ACK em 5 segundos,2,6.14,1
+app__ssl__alto__run05,app,ssl,alto,run05,19.550814,zeek,PSHFlood::PSH_Flood_High_Rate,[PSH-FLOOD] Origem 172.17.0.3 enviou 200 pacotes PSH em 5 segundos,2,6.14,1
+app__ssl__alto__run05,app,ssl,alto,run05,19.550814,zeek,PSHFlood::PSH_Flood_Web_Server,[PSH-FLOOD] Origem 172.17.0.3 enviou 150 pacotes PSH para portas web em 5 segundos,1,3.07,1
+app__telnet__alto__run01,app,telnet,alto,run01,19.676847,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,12,36.59,1
+app__telnet__alto__run01,app,telnet,alto,run01,19.676847,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,3,9.15,1
+app__telnet__alto__run01,app,telnet,alto,run01,19.676847,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.3 realizou 10 conexões para 172.17.0.2:23/tcp,1,3.05,1
+app__telnet__alto__run02,app,telnet,alto,run02,19.674497,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,12,36.6,1
+app__telnet__alto__run02,app,telnet,alto,run02,19.674497,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,3,9.15,1
+app__telnet__alto__run02,app,telnet,alto,run02,19.674497,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.3 realizou 10 conexões para 172.17.0.2:23/tcp,1,3.05,1
+app__telnet__alto__run03,app,telnet,alto,run03,19.691163,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,12,36.56,1
+app__telnet__alto__run03,app,telnet,alto,run03,19.691163,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,3,9.14,1
+app__telnet__alto__run03,app,telnet,alto,run03,19.691163,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.3 realizou 10 conexões para 172.17.0.2:23/tcp,1,3.05,1
+app__telnet__alto__run04,app,telnet,alto,run04,19.702027,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,12,36.54,1
+app__telnet__alto__run04,app,telnet,alto,run04,19.702027,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,3,9.14,1
+app__telnet__alto__run04,app,telnet,alto,run04,19.702027,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.3 realizou 10 conexões para 172.17.0.2:23/tcp,1,3.05,1
+app__telnet__alto__run05,app,telnet,alto,run05,19.673507,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,12,36.6,1
+app__telnet__alto__run05,app,telnet,alto,run05,19.673507,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,3,9.15,1
+app__telnet__alto__run05,app,telnet,alto,run05,19.673507,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.3 realizou 10 conexões para 172.17.0.2:23/tcp,1,3.05,1
+app__telnet__medio__run01,app,telnet,medio,run01,19.062045,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,5,15.74,1
+app__telnet__medio__run01,app,telnet,medio,run01,19.062045,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,2,6.3,1
+app__telnet__medio__run01,app,telnet,medio,run01,19.062045,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.3 realizou 10 conexões para 172.17.0.2:23/tcp,1,3.15,1
+app__telnet__medio__run02,app,telnet,medio,run02,19.059892,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,5,15.74,1
+app__telnet__medio__run02,app,telnet,medio,run02,19.059892,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,2,6.3,1
+app__telnet__medio__run02,app,telnet,medio,run02,19.059892,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.3 realizou 10 conexões para 172.17.0.2:23/tcp,1,3.15,1
+app__telnet__medio__run03,app,telnet,medio,run03,19.061903,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,5,15.74,1
+app__telnet__medio__run03,app,telnet,medio,run03,19.061903,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,2,6.3,1
+app__telnet__medio__run03,app,telnet,medio,run03,19.061903,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.3 realizou 10 conexões para 172.17.0.2:23/tcp,1,3.15,1
+app__telnet__medio__run04,app,telnet,medio,run04,19.062524,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,5,15.74,1
+app__telnet__medio__run04,app,telnet,medio,run04,19.062524,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,2,6.3,1
+app__telnet__medio__run04,app,telnet,medio,run04,19.062524,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.3 realizou 10 conexões para 172.17.0.2:23/tcp,1,3.15,1
+app__telnet__medio__run05,app,telnet,medio,run05,19.062157,snort,1:9220046,GT-IoTEdu Port Scanner Vuln - Telnet probe externo porta 23,5,15.74,1
+app__telnet__medio__run05,app,telnet,medio,run05,19.062157,suricata,1:2910046,GT-IoTEdu SCAN Vuln - Telnet probe externo porta 23,2,6.3,1
+app__telnet__medio__run05,app,telnet,medio,run05,19.062157,zeek,BruteForce::Generic_Brute_Force,TELNET brute force suspeito: 172.17.0.3 realizou 10 conexões para 172.17.0.2:23/tcp,1,3.15,1
+app__xrce__alto__run01,app,xrce,alto,run01,19.224722,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.3 -> 172.17.0.2 (6 tentativas de sessao em 6.0s),2,6.24,1
+app__xrce__alto__run02,app,xrce,alto,run02,19.22656,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.3 -> 172.17.0.2 (6 tentativas de sessao em 6.0s),2,6.24,1
+app__xrce__alto__run03,app,xrce,alto,run03,19.224942,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.3 -> 172.17.0.2 (6 tentativas de sessao em 6.0s),2,6.24,1
+app__xrce__alto__run04,app,xrce,alto,run04,19.227163,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.3 -> 172.17.0.2 (6 tentativas de sessao em 6.0s),2,6.24,1
+app__xrce__alto__run05,app,xrce,alto,run05,19.225924,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.3 -> 172.17.0.2 (6 tentativas de sessao em 6.0s),2,6.24,1
+app__xrce__medio__run01,app,xrce,medio,run01,18.015562,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.3 -> 172.17.0.2 (6 tentativas de sessao em 6.0s),2,6.66,1
+app__xrce__medio__run02,app,xrce,medio,run02,18.016069,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.3 -> 172.17.0.2 (6 tentativas de sessao em 6.0s),2,6.66,1
+app__xrce__medio__run03,app,xrce,medio,run03,18.014297,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.3 -> 172.17.0.2 (6 tentativas de sessao em 6.0s),2,6.66,1
+app__xrce__medio__run04,app,xrce,medio,run04,18.015102,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.3 -> 172.17.0.2 (6 tentativas de sessao em 6.0s),2,6.66,1
+app__xrce__medio__run05,app,xrce,medio,run05,18.01422,zeek,XRCE_DDS_Detect::XRCE_DDS_Session_Hijack,XRCE-DDS Session Hijack de 172.17.0.3 -> 172.17.0.2 (6 tentativas de sessao em 6.0s),2,6.66,1

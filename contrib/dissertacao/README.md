@@ -26,6 +26,7 @@ institutional ruleset are not included; see "O que não está aqui".
 | `analises/perdas_filas/` | Perdas e filas no ambiente local | A |
 | `analises/ids/` | Ambientes dos motores, execução e leitura das matrizes, cobertura confirmatória por tarefa e por família (`resultados_semanticos/`), diagnóstico das não detecções, regras novas (`b7_regras_novas/`), verificação da exaustão DHCP no Zeek 8 (`b3a_pos_congelamento/`) e falso positivo institucional em forma agregada | B |
 | `artefatos/b_modo_online_evidencia_secundaria/` | Evidência secundária do modo *online* | B |
+| `artefatos/regras-gt/` | Identificadores do conjunto institucional (mapeamento confirmatório entre assinaturas e ataques, falso positivo por assinatura), sem o texto das regras; ver o README da pasta | B |
 | `analises/preparacao_qp4/` | Rotulagem restritiva, seleção de atributos, *pipelines* congelados com os modelos (`execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/`), resultados no teste protegido (run05), interpretação por SHAP e os testes E1, E2 e E3 | C |
 | `analises/campanha_benigna/` | Executor e auditoria da campanha benigna usada como controle | C |
 | `analises/ntlflowlyzer/` | Reextração e avaliação da trilha de fluxo | C |
@@ -53,10 +54,9 @@ e os resultados.
   de definição e dos scripts publicados.
 - **O conjunto institucional de regras do GT-IoTEdu**, e qualquer arquivo que o reproduza ou descreva sua lógica. O
   repositório é privado, por decisão do GT; por isso, a condição institucional não pode ser reexecutada por terceiros.
-  Os resultados registram apenas os nomes das notificações e os tipos de alerta observados.
-- **Os identificadores do conjunto institucional**: o mapeamento confirmatório entre assinaturas e ataques e o falso
-  positivo por assinatura. Eles aguardam a autorização do GT. Alguns scripts de `analises/ids/` leem esses arquivos e
-  não rodam sem eles; os resultados que dependem deles estão publicados em forma agregada, por tarefa, família e motor.
+  Os resultados registram só os identificadores das assinaturas (SID, mensagem, nome da notificação) e os alertas
+  observados. Os arquivos com esses identificadores estão reunidos em `artefatos/regras-gt/`; alguns scripts de
+  `analises/ids/` só rodam depois de devolvê-los aos caminhos originais, como explica o README daquela pasta.
 - **PDFs, capturas avulsas e registros de execução.** Os PDFs são versões de documentos `.md` publicados ao lado; as
   capturas e os registros seguem a política deste repositório, que não os versiona.
 
@@ -72,6 +72,8 @@ e os resultados.
   `6ae6ec2407cedb6914cd622bdab14dceaee8bbc36365cb946482a67ac4cf03d1`) e
   `analises/ids/b3a_pos_congelamento/b3a_dhcp_zeek8.py`.
 - Em `analises/ids/b7_regras_novas/README_B7.md`, a referência à descrição interna das regras do GT virou uma nota.
+- Em `artefatos/regras-gt/.../FP_INSTITUCIONAL_RESULTADO.md`, os exemplos que citavam trechos das regras do GT foram
+  reescritos pelo efeito, sem o texto das regras.
 - Os scripts preservam o layout original: o repositório da dissertação ao lado de `attackzoo-sbseg26`, com caminhos
   absolutos da máquina do autor em parte deles. Para reexecutar, ajuste os caminhos.
 
