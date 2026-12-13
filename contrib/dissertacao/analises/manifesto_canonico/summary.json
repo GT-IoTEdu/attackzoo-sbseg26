@@ -1,0 +1,102 @@
+{
+  "artifacts": {
+    "dataset": {
+      "bytes": 235837286133,
+      "max_data_lines": 21797238,
+      "min_data_lines": 14,
+      "missing": 0,
+      "present": 1200,
+      "schema_variant_count": 1,
+      "schemas": [
+        {
+          "column_count": 34,
+          "execution_count": 1200,
+          "sha256": "2b3782cc614ce093880597de9577898ac1c93bb0fafcb2c9ce3e34979b57cf2a"
+        }
+      ],
+      "total_data_lines": 1273200932,
+      "unique_sha256_count": 1200
+    },
+    "meta": {
+      "bytes": 438792826,
+      "missing": 0,
+      "present": 1200,
+      "unique_sha256_count": 1200
+    },
+    "ntlflowlyzer": {
+      "bytes": 0,
+      "max_data_lines": 0,
+      "min_data_lines": 0,
+      "missing": 0,
+      "present": 1200,
+      "schema_variant_count": 0,
+      "schemas": [],
+      "total_data_lines": 0,
+      "unique_sha256_count": 1
+    },
+    "pcap": {
+      "bytes": 165178524845,
+      "missing": 0,
+      "present": 1200,
+      "unique_sha256_count": 1200
+    },
+    "scapy": {
+      "bytes": 38134550708,
+      "max_data_lines": 10898619,
+      "min_data_lines": 7,
+      "missing": 0,
+      "present": 1200,
+      "schema_variant_count": 1,
+      "schemas": [
+        {
+          "column_count": 12,
+          "execution_count": 1200,
+          "sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b"
+        }
+      ],
+      "total_data_lines": 636600466,
+      "unique_sha256_count": 1200
+    },
+    "tshark": {
+      "bytes": 52226802537,
+      "max_data_lines": 10898619,
+      "min_data_lines": 7,
+      "missing": 0,
+      "present": 1200,
+      "schema_variant_count": 1,
+      "schemas": [
+        {
+          "column_count": 14,
+          "execution_count": 1200,
+          "sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b"
+        }
+      ],
+      "total_data_lines": 636600466,
+      "unique_sha256_count": 1200
+    }
+  },
+  "attack_count": 60,
+  "audit_issue_count": 1200,
+  "audit_pass_count": 0,
+  "campaign_dir": "/home/leonardo/Dissertacao/attackzoo-sbseg26/experiments/all_5runs_4levels",
+  "campaign_id": "all_5runs_4levels",
+  "content_mode": "full",
+  "duplicate_execution_keys": [],
+  "execution_count": 1200,
+  "expected_execution_count": 1200,
+  "finished_at_utc_max": "2026-07-17T21:53:24.018799+00:00",
+  "generated_at_utc": "2026-09-01T12:48:23+00:00",
+  "issue_counts": {
+    "empty_ntlflowlyzer": 1200,
+    "reported_failure_ntlflowlyzer": 1200
+  },
+  "missing_execution_keys": [],
+  "partial": false,
+  "schema_version": "1.0",
+  "split_counts": {
+    "development": 720,
+    "test": 240,
+    "validation": 240
+  },
+  "started_at_utc_min": "2026-07-14T22:40:06.885142+00:00"
+}

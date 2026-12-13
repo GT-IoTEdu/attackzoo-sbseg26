@@ -1,0 +1,3245 @@
+{
+  "generated_at_utc": "2026-09-10T00:03:20+00:00",
+  "guardrails": {
+    "final_snapshot": {
+      "available_memory_gib": 52.16904830932617,
+      "free_gib": 3298.937973022461,
+      "load1": 0.25048828125,
+      "load15": 0.46923828125,
+      "load5": 0.46337890625,
+      "max_load1": 30.0,
+      "max_output_gib": 1.0,
+      "max_process_rss_gib": 2.0,
+      "max_used_memory_percent": 85.0,
+      "min_available_memory_gib": 8.0,
+      "min_free_gib": 256.0,
+      "ok": true,
+      "output_bytes": 120288,
+      "output_gib": 0.00011202692985534668,
+      "process_rss_gib": 0.0256195068359375,
+      "reason": "",
+      "timestamp_utc": "2026-09-10T00:03:20+00:00",
+      "used_memory_percent": 16.896079773134453
+    },
+    "limits": {
+      "max_load1": 30.0,
+      "max_output_gib": 1.0,
+      "max_process_rss_gib": 2.0,
+      "max_used_memory_percent": 85.0,
+      "min_available_memory_gib": 8.0,
+      "min_free_gib": 256.0
+    }
+  },
+  "method": {
+    "attackzoo_revision": "793f5d888901762831fe6e06696b96786e5211ab",
+    "matrix": "analises/preparacao_qp4/matriz_elegibilidade_rotulagem_restritiva_v1.csv",
+    "matrix_sha256": "d06be18345205b51defc07b5687fe4553246ebe0a3766479e913e5b65035ad83",
+    "mechanism": "analises/preparacao_qp4/caracterizar_limiares_agregados.py",
+    "mechanism_sha256": "8d53817e84a65e20d17e3702fbf88557c9555dc23c0e83a805eaa88d1b38bb69",
+    "overleaf_parent_revision": "ae384cb7e8db5dcf3321742f270b779d9a9de02f",
+    "plan": "analises/preparacao_qp4/plano_limiares_agregados_v1.json",
+    "plan_sha256": "25f20d6ebe02e139a01e0493d075d448e8faca797f0a7b87e8454b4f923cf935"
+  },
+  "result_id": "qp4_restrictive_aggregation_thresholds_v1",
+  "rules": [
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "candidates": [
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "distinct_destination_ports": 1000,
+              "ip_protocol_diversity": 3
+            },
+            "run02": {
+              "distinct_destination_ports": 1000,
+              "ip_protocol_diversity": 3
+            },
+            "run03": {
+              "distinct_destination_ports": 1000,
+              "ip_protocol_diversity": 3
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 2,
+            "run02": 2,
+            "run03": 2
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "distinct_destination_ports": 1,
+            "ip_protocol_diversity": 1
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 36,
+          "row_counts": {
+            "attack:recon_port_scanner_aggressive:tshark:L1:run01": {
+              "rows_in_active_phase": 7708,
+              "rows_read": 10528
+            },
+            "attack:recon_port_scanner_aggressive:tshark:L1:run02": {
+              "rows_in_active_phase": 7630,
+              "rows_read": 10344
+            },
+            "attack:recon_port_scanner_aggressive:tshark:L1:run03": {
+              "rows_in_active_phase": 7704,
+              "rows_read": 10573
+            },
+            "benign:http:high:tshark:run01": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:high:tshark:run02": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:high:tshark:run03": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:low:tshark:run01": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:low:tshark:run02": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:low:tshark:run03": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:medium:tshark:run01": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            },
+            "benign:http:medium:tshark:run02": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            },
+            "benign:http:medium:tshark:run03": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            }
+          },
+          "thresholds": {
+            "distinct_destination_ports": 2,
+            "ip_protocol_diversity": 2
+          },
+          "viable": true,
+          "window_seconds": 5
+        },
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "distinct_destination_ports": 1001,
+              "ip_protocol_diversity": 3
+            },
+            "run02": {
+              "distinct_destination_ports": 1001,
+              "ip_protocol_diversity": 3
+            },
+            "run03": {
+              "distinct_destination_ports": 1001,
+              "ip_protocol_diversity": 3
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 1,
+            "run02": 1,
+            "run03": 1
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "distinct_destination_ports": 1,
+            "ip_protocol_diversity": 1
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 18,
+          "row_counts": {
+            "attack:recon_port_scanner_aggressive:tshark:L1:run01": {
+              "rows_in_active_phase": 7708,
+              "rows_read": 10528
+            },
+            "attack:recon_port_scanner_aggressive:tshark:L1:run02": {
+              "rows_in_active_phase": 7630,
+              "rows_read": 10344
+            },
+            "attack:recon_port_scanner_aggressive:tshark:L1:run03": {
+              "rows_in_active_phase": 7704,
+              "rows_read": 10573
+            },
+            "benign:http:high:tshark:run01": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:high:tshark:run02": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:high:tshark:run03": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:low:tshark:run01": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:low:tshark:run02": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:low:tshark:run03": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:medium:tshark:run01": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            },
+            "benign:http:medium:tshark:run02": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            },
+            "benign:http:medium:tshark:run03": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            }
+          },
+          "thresholds": {
+            "distinct_destination_ports": 2,
+            "ip_protocol_diversity": 2
+          },
+          "viable": true,
+          "window_seconds": 10
+        },
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "distinct_destination_ports": 1001,
+              "ip_protocol_diversity": 3
+            },
+            "run02": {
+              "distinct_destination_ports": 1001,
+              "ip_protocol_diversity": 3
+            },
+            "run03": {
+              "distinct_destination_ports": 1001,
+              "ip_protocol_diversity": 3
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 1,
+            "run02": 1,
+            "run03": 1
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "distinct_destination_ports": 1,
+            "ip_protocol_diversity": 1
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 9,
+          "row_counts": {
+            "attack:recon_port_scanner_aggressive:tshark:L1:run01": {
+              "rows_in_active_phase": 7708,
+              "rows_read": 10528
+            },
+            "attack:recon_port_scanner_aggressive:tshark:L1:run02": {
+              "rows_in_active_phase": 7630,
+              "rows_read": 10344
+            },
+            "attack:recon_port_scanner_aggressive:tshark:L1:run03": {
+              "rows_in_active_phase": 7704,
+              "rows_read": 10573
+            },
+            "benign:http:high:tshark:run01": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:high:tshark:run02": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:high:tshark:run03": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:low:tshark:run01": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:low:tshark:run02": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:low:tshark:run03": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:medium:tshark:run01": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            },
+            "benign:http:medium:tshark:run02": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            },
+            "benign:http:medium:tshark:run03": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            }
+          },
+          "thresholds": {
+            "distinct_destination_ports": 2,
+            "ip_protocol_diversity": 2
+          },
+          "viable": true,
+          "window_seconds": 20
+        }
+      ],
+      "components": [
+        "distinct_destination_ports",
+        "ip_protocol_diversity"
+      ],
+      "extractor": "tshark",
+      "fields": [
+        "frame.time_epoch",
+        "ip.src",
+        "ip.dst",
+        "ip.proto",
+        "tcp.dstport",
+        "udp.dstport"
+      ],
+      "inputs": [
+        {
+          "case_id": "attack:recon_port_scanner_aggressive:tshark:L1:run01",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/features/tshark-http-recon_port_scanner_aggressive-L1-run01.csv",
+          "source_bytes": 1031651,
+          "source_sha256": "7cb758e69bf9298015b6ffe387ba01ccf43838141efec22b932f5e813a2f4c96",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/recon_port_scanner_aggressive/L1/run01/meta.json",
+          "timing_source_sha256": "50f9eaf90fcd6db429c04e2b9aeac8d6ece5e4c019e07e4a9c4bf351c916a36b"
+        },
+        {
+          "case_id": "attack:recon_port_scanner_aggressive:tshark:L1:run02",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/features/tshark-http-recon_port_scanner_aggressive-L1-run02.csv",
+          "source_bytes": 1012503,
+          "source_sha256": "0c94f49a59a80a4a6e95a60bd58667c3fb2618b8879398a8553120379e8b3ee6",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/recon_port_scanner_aggressive/L1/run02/meta.json",
+          "timing_source_sha256": "6ee287876c479fcde43812c505d75c363baadd86b6d7a4fd64f1a7dd0e3e1437"
+        },
+        {
+          "case_id": "attack:recon_port_scanner_aggressive:tshark:L1:run03",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/features/tshark-http-recon_port_scanner_aggressive-L1-run03.csv",
+          "source_bytes": 1030011,
+          "source_sha256": "b03b191aa3d2c101418c5fb97aa77a5e80154f2f7a12e4b3b1495349913c771f",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/recon_port_scanner_aggressive/L1/run03/meta.json",
+          "timing_source_sha256": "39e56ebd947e7f721390d06ab8e421a6f8420ab57a3c83783355842eb01b2a31"
+        },
+        {
+          "case_id": "benign:http:low:tshark:run01",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/http/low/run01.csv",
+          "source_bytes": 9776,
+          "source_sha256": "57d8a0f9bc31c3806d724155624da8f55e92f90326ff193067ba58fa5c6c11a8",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/low/run01/report.json",
+          "timing_source_sha256": "1ead367adb1edde22b89be6479cc931f111cb4662c047a74750100a12e748e5f"
+        },
+        {
+          "case_id": "benign:http:low:tshark:run02",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/http/low/run02.csv",
+          "source_bytes": 9776,
+          "source_sha256": "3ef68684e77e4c0e3926081469e9dbf777dc43102e6eb9526fd1111d11efb949",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/low/run02/report.json",
+          "timing_source_sha256": "4b3a1f9f4df15833d941715b3f59316d968bff9573b9c3270eda3dd5ef230318"
+        },
+        {
+          "case_id": "benign:http:low:tshark:run03",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/http/low/run03.csv",
+          "source_bytes": 9776,
+          "source_sha256": "b617258c0be8895216a5059463850376010b6a90ccaae49882d45c5712963c78",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/low/run03/report.json",
+          "timing_source_sha256": "adf74a97f77077bf6ed76406a69727ef8af2b8d3d5338369e75b41bad08838e9"
+        },
+        {
+          "case_id": "benign:http:medium:tshark:run01",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/http/medium/run01.csv",
+          "source_bytes": 19506,
+          "source_sha256": "3134bf48146d7bcb962a7a2c70057f299656cf184446911567eab9cfde01cfcf",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/medium/run01/report.json",
+          "timing_source_sha256": "624bf5821a785ef5267db1015fd2f18cae320012fd204d58fe2dae1fd77ad181"
+        },
+        {
+          "case_id": "benign:http:medium:tshark:run02",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/http/medium/run02.csv",
+          "source_bytes": 19506,
+          "source_sha256": "56b7c6d82bc14c885b613b56e439ff86ee0eb05e9e9b1d50af318598e769fc90",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/medium/run02/report.json",
+          "timing_source_sha256": "6a3b89da31d863fa6925eee2159a1f80118a8a5deb640f3e309ef2586533f77a"
+        },
+        {
+          "case_id": "benign:http:medium:tshark:run03",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/http/medium/run03.csv",
+          "source_bytes": 19506,
+          "source_sha256": "3c657758df7e2c94016613975533cd23cb356972e60d556241bb95bde7a7b1ff",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/medium/run03/report.json",
+          "timing_source_sha256": "93dca81b7a8630a392a6aaf607aec420857546d38b7bda37a483396bd7ccf3b3"
+        },
+        {
+          "case_id": "benign:http:high:tshark:run01",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/http/high/run01.csv",
+          "source_bytes": 38966,
+          "source_sha256": "c579d57e1b23b9615149e925032b37535b641a0f3d25257395b17ad4b6684ce6",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/high/run01/report.json",
+          "timing_source_sha256": "b84b86015e5c6d3d2baddf5e211c5fa9d61e85d6ba61d5597a8cdceeedf30b35"
+        },
+        {
+          "case_id": "benign:http:high:tshark:run02",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/http/high/run02.csv",
+          "source_bytes": 38966,
+          "source_sha256": "5dbf1707aac2239df9103cee543bc1f8d68fd7b164aec5845b2036ab1a142909",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/high/run02/report.json",
+          "timing_source_sha256": "7e9025547fffce4d016a415f490f19a7c6006a793ed039acf6cc375b20218358"
+        },
+        {
+          "case_id": "benign:http:high:tshark:run03",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/http/high/run03.csv",
+          "source_bytes": 38966,
+          "source_sha256": "1a202e53da446158f1dcf919f298df96033553823f94dfdd17f8a2bbc591eda4",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/high/run03/report.json",
+          "timing_source_sha256": "6c695870cbbafbf05e244256a723f4cd2dfcf85cb4b84a4d45ea0c81317f9e78"
+        }
+      ],
+      "interpretation": "full_declared_transport_support",
+      "missing_inputs": [],
+      "predicate": "distinct_destination_ports >= port_threshold OR ip_protocol_diversity >= protocol_threshold",
+      "rationale": "The multi-port trigger captures the main Nmap burst and the protocol-diversity trigger retains auxiliary probes; both limits are one above matched benign maxima.",
+      "sample_unit": "captured_frame",
+      "selection_evidence": {
+        "attack_case_maxima": {
+          "run01": {
+            "distinct_destination_ports": 1000,
+            "ip_protocol_diversity": 3
+          },
+          "run02": {
+            "distinct_destination_ports": 1000,
+            "ip_protocol_diversity": 3
+          },
+          "run03": {
+            "distinct_destination_ports": 1000,
+            "ip_protocol_diversity": 3
+          }
+        },
+        "attack_positive_windows_by_run": {
+          "run01": 2,
+          "run02": 2,
+          "run03": 2
+        },
+        "attack_runs_detected": [
+          "run01",
+          "run02",
+          "run03"
+        ],
+        "attack_runs_required": [
+          "run01",
+          "run02",
+          "run03"
+        ],
+        "benign_component_maxima": {
+          "distinct_destination_ports": 1,
+          "ip_protocol_diversity": 1
+        },
+        "benign_positive_windows": 0,
+        "benign_windows": 36,
+        "row_counts": {
+          "attack:recon_port_scanner_aggressive:tshark:L1:run01": {
+            "rows_in_active_phase": 7708,
+            "rows_read": 10528
+          },
+          "attack:recon_port_scanner_aggressive:tshark:L1:run02": {
+            "rows_in_active_phase": 7630,
+            "rows_read": 10344
+          },
+          "attack:recon_port_scanner_aggressive:tshark:L1:run03": {
+            "rows_in_active_phase": 7704,
+            "rows_read": 10573
+          },
+          "benign:http:high:tshark:run01": {
+            "rows_in_active_phase": 380,
+            "rows_read": 400
+          },
+          "benign:http:high:tshark:run02": {
+            "rows_in_active_phase": 380,
+            "rows_read": 400
+          },
+          "benign:http:high:tshark:run03": {
+            "rows_in_active_phase": 380,
+            "rows_read": 400
+          },
+          "benign:http:low:tshark:run01": {
+            "rows_in_active_phase": 100,
+            "rows_read": 100
+          },
+          "benign:http:low:tshark:run02": {
+            "rows_in_active_phase": 100,
+            "rows_read": 100
+          },
+          "benign:http:low:tshark:run03": {
+            "rows_in_active_phase": 100,
+            "rows_read": 100
+          },
+          "benign:http:medium:tshark:run01": {
+            "rows_in_active_phase": 200,
+            "rows_read": 200
+          },
+          "benign:http:medium:tshark:run02": {
+            "rows_in_active_phase": 200,
+            "rows_read": 200
+          },
+          "benign:http:medium:tshark:run03": {
+            "rows_in_active_phase": 200,
+            "rows_read": 200
+          }
+        },
+        "thresholds": {
+          "distinct_destination_ports": 2,
+          "ip_protocol_diversity": 2
+        },
+        "viable": true,
+        "window_seconds": 5
+      },
+      "status": "frozen",
+      "thresholds": {
+        "distinct_destination_ports": 2,
+        "ip_protocol_diversity": 2
+      },
+      "window": {
+        "type": "fixed_non_overlapping",
+        "unit": "seconds",
+        "value": 5
+      }
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "candidates": [
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "distinct_destination_ports": 1000,
+              "ip_protocol_diversity": 3
+            },
+            "run02": {
+              "distinct_destination_ports": 1000,
+              "ip_protocol_diversity": 3
+            },
+            "run03": {
+              "distinct_destination_ports": 1000,
+              "ip_protocol_diversity": 3
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 2,
+            "run02": 2,
+            "run03": 2
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "distinct_destination_ports": 1,
+            "ip_protocol_diversity": 1
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 36,
+          "row_counts": {
+            "attack:recon_port_scanner_aggressive:scapy:L1:run01": {
+              "rows_in_active_phase": 7708,
+              "rows_read": 10528
+            },
+            "attack:recon_port_scanner_aggressive:scapy:L1:run02": {
+              "rows_in_active_phase": 7630,
+              "rows_read": 10344
+            },
+            "attack:recon_port_scanner_aggressive:scapy:L1:run03": {
+              "rows_in_active_phase": 7704,
+              "rows_read": 10573
+            },
+            "benign:http:high:scapy:run01": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:high:scapy:run02": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:high:scapy:run03": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:low:scapy:run01": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:low:scapy:run02": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:low:scapy:run03": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:medium:scapy:run01": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            },
+            "benign:http:medium:scapy:run02": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            },
+            "benign:http:medium:scapy:run03": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            }
+          },
+          "thresholds": {
+            "distinct_destination_ports": 2,
+            "ip_protocol_diversity": 2
+          },
+          "viable": true,
+          "window_seconds": 5
+        },
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "distinct_destination_ports": 1001,
+              "ip_protocol_diversity": 3
+            },
+            "run02": {
+              "distinct_destination_ports": 1001,
+              "ip_protocol_diversity": 3
+            },
+            "run03": {
+              "distinct_destination_ports": 1001,
+              "ip_protocol_diversity": 3
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 1,
+            "run02": 1,
+            "run03": 1
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "distinct_destination_ports": 1,
+            "ip_protocol_diversity": 1
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 18,
+          "row_counts": {
+            "attack:recon_port_scanner_aggressive:scapy:L1:run01": {
+              "rows_in_active_phase": 7708,
+              "rows_read": 10528
+            },
+            "attack:recon_port_scanner_aggressive:scapy:L1:run02": {
+              "rows_in_active_phase": 7630,
+              "rows_read": 10344
+            },
+            "attack:recon_port_scanner_aggressive:scapy:L1:run03": {
+              "rows_in_active_phase": 7704,
+              "rows_read": 10573
+            },
+            "benign:http:high:scapy:run01": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:high:scapy:run02": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:high:scapy:run03": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:low:scapy:run01": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:low:scapy:run02": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:low:scapy:run03": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:medium:scapy:run01": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            },
+            "benign:http:medium:scapy:run02": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            },
+            "benign:http:medium:scapy:run03": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            }
+          },
+          "thresholds": {
+            "distinct_destination_ports": 2,
+            "ip_protocol_diversity": 2
+          },
+          "viable": true,
+          "window_seconds": 10
+        },
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "distinct_destination_ports": 1001,
+              "ip_protocol_diversity": 3
+            },
+            "run02": {
+              "distinct_destination_ports": 1001,
+              "ip_protocol_diversity": 3
+            },
+            "run03": {
+              "distinct_destination_ports": 1001,
+              "ip_protocol_diversity": 3
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 1,
+            "run02": 1,
+            "run03": 1
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "distinct_destination_ports": 1,
+            "ip_protocol_diversity": 1
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 9,
+          "row_counts": {
+            "attack:recon_port_scanner_aggressive:scapy:L1:run01": {
+              "rows_in_active_phase": 7708,
+              "rows_read": 10528
+            },
+            "attack:recon_port_scanner_aggressive:scapy:L1:run02": {
+              "rows_in_active_phase": 7630,
+              "rows_read": 10344
+            },
+            "attack:recon_port_scanner_aggressive:scapy:L1:run03": {
+              "rows_in_active_phase": 7704,
+              "rows_read": 10573
+            },
+            "benign:http:high:scapy:run01": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:high:scapy:run02": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:high:scapy:run03": {
+              "rows_in_active_phase": 380,
+              "rows_read": 400
+            },
+            "benign:http:low:scapy:run01": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:low:scapy:run02": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:low:scapy:run03": {
+              "rows_in_active_phase": 100,
+              "rows_read": 100
+            },
+            "benign:http:medium:scapy:run01": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            },
+            "benign:http:medium:scapy:run02": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            },
+            "benign:http:medium:scapy:run03": {
+              "rows_in_active_phase": 200,
+              "rows_read": 200
+            }
+          },
+          "thresholds": {
+            "distinct_destination_ports": 2,
+            "ip_protocol_diversity": 2
+          },
+          "viable": true,
+          "window_seconds": 20
+        }
+      ],
+      "components": [
+        "distinct_destination_ports",
+        "ip_protocol_diversity"
+      ],
+      "extractor": "scapy",
+      "fields": [
+        "time_epoch",
+        "ip_src",
+        "ip_dst",
+        "ip_proto",
+        "dst_port"
+      ],
+      "inputs": [
+        {
+          "case_id": "attack:recon_port_scanner_aggressive:scapy:L1:run01",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/features/scapy-http-recon_port_scanner_aggressive-L1-run01.csv",
+          "source_bytes": 732896,
+          "source_sha256": "e2df4e7065b7564ddeb8061e3ca5b1f97cdc6e5e2c977177f0462c58c9dddccf",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/recon_port_scanner_aggressive/L1/run01/meta.json",
+          "timing_source_sha256": "50f9eaf90fcd6db429c04e2b9aeac8d6ece5e4c019e07e4a9c4bf351c916a36b"
+        },
+        {
+          "case_id": "attack:recon_port_scanner_aggressive:scapy:L1:run02",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/features/scapy-http-recon_port_scanner_aggressive-L1-run02.csv",
+          "source_bytes": 719172,
+          "source_sha256": "c2fb9a8d5a3e37f6103443b40e94698dbd433914b83827e116a4ac4f092ebdcb",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/recon_port_scanner_aggressive/L1/run02/meta.json",
+          "timing_source_sha256": "6ee287876c479fcde43812c505d75c363baadd86b6d7a4fd64f1a7dd0e3e1437"
+        },
+        {
+          "case_id": "attack:recon_port_scanner_aggressive:scapy:L1:run03",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/features/scapy-http-recon_port_scanner_aggressive-L1-run03.csv",
+          "source_bytes": 728454,
+          "source_sha256": "c6361cbfcc093cb2464e592f4e96d06e3e78c83a30f0ebe543c405685bd8b864",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/recon_port_scanner_aggressive/L1/run03/meta.json",
+          "timing_source_sha256": "39e56ebd947e7f721390d06ab8e421a6f8420ab57a3c83783355842eb01b2a31"
+        },
+        {
+          "case_id": "benign:http:low:scapy:run01",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/http/low/run01.csv",
+          "source_bytes": 6864,
+          "source_sha256": "9c4dd17e22d2e74cc3e0946011f9342977ca481cb929e4f303af0ceffe538a7c",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/low/run01/report.json",
+          "timing_source_sha256": "1ead367adb1edde22b89be6479cc931f111cb4662c047a74750100a12e748e5f"
+        },
+        {
+          "case_id": "benign:http:low:scapy:run02",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/http/low/run02.csv",
+          "source_bytes": 6864,
+          "source_sha256": "0f4321c92080416e8a183808690a02f02129b1c4f24bb794fedcc51777796393",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/low/run02/report.json",
+          "timing_source_sha256": "4b3a1f9f4df15833d941715b3f59316d968bff9573b9c3270eda3dd5ef230318"
+        },
+        {
+          "case_id": "benign:http:low:scapy:run03",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/http/low/run03.csv",
+          "source_bytes": 6864,
+          "source_sha256": "1c47391c71179c3d2fe41b11beea45ea815da28f8861b1e5d092f2d87d5163a0",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/low/run03/report.json",
+          "timing_source_sha256": "adf74a97f77077bf6ed76406a69727ef8af2b8d3d5338369e75b41bad08838e9"
+        },
+        {
+          "case_id": "benign:http:medium:scapy:run01",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/http/medium/run01.csv",
+          "source_bytes": 13734,
+          "source_sha256": "8b4a3613a246fe7aad48289eb7bc6b5dd63a9bd5bb369dbe34d18b89bfe14adc",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/medium/run01/report.json",
+          "timing_source_sha256": "624bf5821a785ef5267db1015fd2f18cae320012fd204d58fe2dae1fd77ad181"
+        },
+        {
+          "case_id": "benign:http:medium:scapy:run02",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/http/medium/run02.csv",
+          "source_bytes": 13734,
+          "source_sha256": "ac461e40818ed0bba8149e88adb7d661e53f19a95e447315f5df7757ca455c77",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/medium/run02/report.json",
+          "timing_source_sha256": "6a3b89da31d863fa6925eee2159a1f80118a8a5deb640f3e309ef2586533f77a"
+        },
+        {
+          "case_id": "benign:http:medium:scapy:run03",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/http/medium/run03.csv",
+          "source_bytes": 13734,
+          "source_sha256": "01387a47f2f159717e14b933f641d86e96f28fa1ddfa31926452eaf8384164e6",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/medium/run03/report.json",
+          "timing_source_sha256": "93dca81b7a8630a392a6aaf607aec420857546d38b7bda37a483396bd7ccf3b3"
+        },
+        {
+          "case_id": "benign:http:high:scapy:run01",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/http/high/run01.csv",
+          "source_bytes": 27474,
+          "source_sha256": "e51edd94da1b702d11aafe7afa78681f0e4fc3cde20328dbab5d568cc9f894d8",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/high/run01/report.json",
+          "timing_source_sha256": "b84b86015e5c6d3d2baddf5e211c5fa9d61e85d6ba61d5597a8cdceeedf30b35"
+        },
+        {
+          "case_id": "benign:http:high:scapy:run02",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/http/high/run02.csv",
+          "source_bytes": 27474,
+          "source_sha256": "0a6d20481df4fbafccbb41624813d0621b9911e19bcb425839ff56d8d45dac02",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/high/run02/report.json",
+          "timing_source_sha256": "7e9025547fffce4d016a415f490f19a7c6006a793ed039acf6cc375b20218358"
+        },
+        {
+          "case_id": "benign:http:high:scapy:run03",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/http/high/run03.csv",
+          "source_bytes": 27474,
+          "source_sha256": "0c3d9369bf8380623f89a78b86ce2cf63dbbaadacb994c703974f0acaee2bda4",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/high/run03/report.json",
+          "timing_source_sha256": "6c695870cbbafbf05e244256a723f4cd2dfcf85cb4b84a4d45ea0c81317f9e78"
+        }
+      ],
+      "interpretation": "full_declared_transport_support",
+      "missing_inputs": [],
+      "predicate": "distinct_destination_ports >= port_threshold OR ip_protocol_diversity >= protocol_threshold",
+      "rationale": "The multi-port trigger captures the main Nmap burst and the protocol-diversity trigger retains auxiliary probes; both limits are one above matched benign maxima.",
+      "sample_unit": "parsed_packet",
+      "selection_evidence": {
+        "attack_case_maxima": {
+          "run01": {
+            "distinct_destination_ports": 1000,
+            "ip_protocol_diversity": 3
+          },
+          "run02": {
+            "distinct_destination_ports": 1000,
+            "ip_protocol_diversity": 3
+          },
+          "run03": {
+            "distinct_destination_ports": 1000,
+            "ip_protocol_diversity": 3
+          }
+        },
+        "attack_positive_windows_by_run": {
+          "run01": 2,
+          "run02": 2,
+          "run03": 2
+        },
+        "attack_runs_detected": [
+          "run01",
+          "run02",
+          "run03"
+        ],
+        "attack_runs_required": [
+          "run01",
+          "run02",
+          "run03"
+        ],
+        "benign_component_maxima": {
+          "distinct_destination_ports": 1,
+          "ip_protocol_diversity": 1
+        },
+        "benign_positive_windows": 0,
+        "benign_windows": 36,
+        "row_counts": {
+          "attack:recon_port_scanner_aggressive:scapy:L1:run01": {
+            "rows_in_active_phase": 7708,
+            "rows_read": 10528
+          },
+          "attack:recon_port_scanner_aggressive:scapy:L1:run02": {
+            "rows_in_active_phase": 7630,
+            "rows_read": 10344
+          },
+          "attack:recon_port_scanner_aggressive:scapy:L1:run03": {
+            "rows_in_active_phase": 7704,
+            "rows_read": 10573
+          },
+          "benign:http:high:scapy:run01": {
+            "rows_in_active_phase": 380,
+            "rows_read": 400
+          },
+          "benign:http:high:scapy:run02": {
+            "rows_in_active_phase": 380,
+            "rows_read": 400
+          },
+          "benign:http:high:scapy:run03": {
+            "rows_in_active_phase": 380,
+            "rows_read": 400
+          },
+          "benign:http:low:scapy:run01": {
+            "rows_in_active_phase": 100,
+            "rows_read": 100
+          },
+          "benign:http:low:scapy:run02": {
+            "rows_in_active_phase": 100,
+            "rows_read": 100
+          },
+          "benign:http:low:scapy:run03": {
+            "rows_in_active_phase": 100,
+            "rows_read": 100
+          },
+          "benign:http:medium:scapy:run01": {
+            "rows_in_active_phase": 200,
+            "rows_read": 200
+          },
+          "benign:http:medium:scapy:run02": {
+            "rows_in_active_phase": 200,
+            "rows_read": 200
+          },
+          "benign:http:medium:scapy:run03": {
+            "rows_in_active_phase": 200,
+            "rows_read": 200
+          }
+        },
+        "thresholds": {
+          "distinct_destination_ports": 2,
+          "ip_protocol_diversity": 2
+        },
+        "viable": true,
+        "window_seconds": 5
+      },
+      "status": "frozen",
+      "thresholds": {
+        "distinct_destination_ports": 2,
+        "ip_protocol_diversity": 2
+      },
+      "window": {
+        "type": "fixed_non_overlapping",
+        "unit": "seconds",
+        "value": 5
+      }
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "candidates": [
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "distinct_destination_ports": 1000
+            },
+            "run02": {
+              "distinct_destination_ports": 1000
+            },
+            "run03": {
+              "distinct_destination_ports": 1000
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 2,
+            "run02": 2,
+            "run03": 2
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "distinct_destination_ports": 1
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 36,
+          "row_counts": {
+            "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run01": {
+              "rows_in_active_phase": 2414,
+              "rows_read": 2725
+            },
+            "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run02": {
+              "rows_in_active_phase": 2414,
+              "rows_read": 2722
+            },
+            "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run03": {
+              "rows_in_active_phase": 2413,
+              "rows_read": 2715
+            },
+            "benign:http:high:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 38,
+              "rows_read": 40
+            },
+            "benign:http:high:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 38,
+              "rows_read": 40
+            },
+            "benign:http:high:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 38,
+              "rows_read": 40
+            },
+            "benign:http:low:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 10,
+              "rows_read": 10
+            },
+            "benign:http:low:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 10,
+              "rows_read": 10
+            },
+            "benign:http:low:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 10,
+              "rows_read": 10
+            },
+            "benign:http:medium:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 20,
+              "rows_read": 20
+            },
+            "benign:http:medium:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 20,
+              "rows_read": 20
+            },
+            "benign:http:medium:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 20,
+              "rows_read": 20
+            }
+          },
+          "thresholds": {
+            "distinct_destination_ports": 2
+          },
+          "viable": true,
+          "window_seconds": 5
+        },
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "distinct_destination_ports": 1000
+            },
+            "run02": {
+              "distinct_destination_ports": 1000
+            },
+            "run03": {
+              "distinct_destination_ports": 1000
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 1,
+            "run02": 1,
+            "run03": 1
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "distinct_destination_ports": 1
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 18,
+          "row_counts": {
+            "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run01": {
+              "rows_in_active_phase": 2414,
+              "rows_read": 2725
+            },
+            "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run02": {
+              "rows_in_active_phase": 2414,
+              "rows_read": 2722
+            },
+            "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run03": {
+              "rows_in_active_phase": 2413,
+              "rows_read": 2715
+            },
+            "benign:http:high:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 38,
+              "rows_read": 40
+            },
+            "benign:http:high:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 38,
+              "rows_read": 40
+            },
+            "benign:http:high:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 38,
+              "rows_read": 40
+            },
+            "benign:http:low:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 10,
+              "rows_read": 10
+            },
+            "benign:http:low:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 10,
+              "rows_read": 10
+            },
+            "benign:http:low:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 10,
+              "rows_read": 10
+            },
+            "benign:http:medium:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 20,
+              "rows_read": 20
+            },
+            "benign:http:medium:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 20,
+              "rows_read": 20
+            },
+            "benign:http:medium:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 20,
+              "rows_read": 20
+            }
+          },
+          "thresholds": {
+            "distinct_destination_ports": 2
+          },
+          "viable": true,
+          "window_seconds": 10
+        },
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "distinct_destination_ports": 1000
+            },
+            "run02": {
+              "distinct_destination_ports": 1000
+            },
+            "run03": {
+              "distinct_destination_ports": 1000
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 1,
+            "run02": 1,
+            "run03": 1
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "distinct_destination_ports": 1
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 9,
+          "row_counts": {
+            "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run01": {
+              "rows_in_active_phase": 2414,
+              "rows_read": 2725
+            },
+            "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run02": {
+              "rows_in_active_phase": 2414,
+              "rows_read": 2722
+            },
+            "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run03": {
+              "rows_in_active_phase": 2413,
+              "rows_read": 2715
+            },
+            "benign:http:high:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 38,
+              "rows_read": 40
+            },
+            "benign:http:high:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 38,
+              "rows_read": 40
+            },
+            "benign:http:high:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 38,
+              "rows_read": 40
+            },
+            "benign:http:low:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 10,
+              "rows_read": 10
+            },
+            "benign:http:low:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 10,
+              "rows_read": 10
+            },
+            "benign:http:low:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 10,
+              "rows_read": 10
+            },
+            "benign:http:medium:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 20,
+              "rows_read": 20
+            },
+            "benign:http:medium:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 20,
+              "rows_read": 20
+            },
+            "benign:http:medium:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 20,
+              "rows_read": 20
+            }
+          },
+          "thresholds": {
+            "distinct_destination_ports": 2
+          },
+          "viable": true,
+          "window_seconds": 20
+        }
+      ],
+      "components": [
+        "distinct_destination_ports"
+      ],
+      "extractor": "ntlflowlyzer",
+      "fields": [
+        "timestamp",
+        "src_ip",
+        "dst_ip",
+        "dst_port",
+        "protocol",
+        "fwd_syn_flag_counts"
+      ],
+      "inputs": [
+        {
+          "case_id": "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run01",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run01",
+          "source": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_l1_development/csvs/run01/ntlflowlyzer-http-recon_port_scanner_aggressive-L1-run01.csv",
+          "source_bytes": 4889820,
+          "source_sha256": "7bbc8328aec94c58ee95517616518a9503a9b867e36506f912b2b189c24a0d26",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/recon_port_scanner_aggressive/L1/run01/meta.json",
+          "timing_source_sha256": "50f9eaf90fcd6db429c04e2b9aeac8d6ece5e4c019e07e4a9c4bf351c916a36b"
+        },
+        {
+          "case_id": "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run02",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run02",
+          "source": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_l1_development/csvs/run02/ntlflowlyzer-http-recon_port_scanner_aggressive-L1-run02.csv",
+          "source_bytes": 4883725,
+          "source_sha256": "20bb7154adc7afe7ebb1a190f0d8e5e5041a6284efcd0f2aadee750be3451403",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/recon_port_scanner_aggressive/L1/run02/meta.json",
+          "timing_source_sha256": "6ee287876c479fcde43812c505d75c363baadd86b6d7a4fd64f1a7dd0e3e1437"
+        },
+        {
+          "case_id": "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run03",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run03",
+          "source": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_l1_development/csvs/run03/ntlflowlyzer-http-recon_port_scanner_aggressive-L1-run03.csv",
+          "source_bytes": 4874213,
+          "source_sha256": "0520bc569dcd14517de9939d33446cfc737979d2694d5dd6edc82fba54bc7d7d",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/recon_port_scanner_aggressive/L1/run03/meta.json",
+          "timing_source_sha256": "39e56ebd947e7f721390d06ab8e421a6f8420ab57a3c83783355842eb01b2a31"
+        },
+        {
+          "case_id": "benign:http:low:ntlflowlyzer:run01",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/http/low/run01.csv",
+          "source_bytes": 29292,
+          "source_sha256": "c2e30d76c1b0f88a58837479e6984508df08cfb27a2565b233e0818c1a8cbf50",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/low/run01/report.json",
+          "timing_source_sha256": "1ead367adb1edde22b89be6479cc931f111cb4662c047a74750100a12e748e5f"
+        },
+        {
+          "case_id": "benign:http:low:ntlflowlyzer:run02",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/http/low/run02.csv",
+          "source_bytes": 29227,
+          "source_sha256": "cc511da427e4b9ce5f5eb9fea3ed47dc3d4999a33cff9a93eb704b75bf3b42b2",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/low/run02/report.json",
+          "timing_source_sha256": "4b3a1f9f4df15833d941715b3f59316d968bff9573b9c3270eda3dd5ef230318"
+        },
+        {
+          "case_id": "benign:http:low:ntlflowlyzer:run03",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/http/low/run03.csv",
+          "source_bytes": 29244,
+          "source_sha256": "2cc86ea83aa6fa9c7f53f894ac3cdfd2d775f9d20db8fa62a6a8ef38710297a7",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/low/run03/report.json",
+          "timing_source_sha256": "adf74a97f77077bf6ed76406a69727ef8af2b8d3d5338369e75b41bad08838e9"
+        },
+        {
+          "case_id": "benign:http:medium:ntlflowlyzer:run01",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/http/medium/run01.csv",
+          "source_bytes": 50116,
+          "source_sha256": "958a5bb20005dcfb20dc9e53369bc5d0a00cc08308d3635f504146bca1f47859",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/medium/run01/report.json",
+          "timing_source_sha256": "624bf5821a785ef5267db1015fd2f18cae320012fd204d58fe2dae1fd77ad181"
+        },
+        {
+          "case_id": "benign:http:medium:ntlflowlyzer:run02",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/http/medium/run02.csv",
+          "source_bytes": 50125,
+          "source_sha256": "ee6be56a2887d4388c6dd446dc162e08170e53a4e41764b34ddb0da415f0bc90",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/medium/run02/report.json",
+          "timing_source_sha256": "6a3b89da31d863fa6925eee2159a1f80118a8a5deb640f3e309ef2586533f77a"
+        },
+        {
+          "case_id": "benign:http:medium:ntlflowlyzer:run03",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/http/medium/run03.csv",
+          "source_bytes": 50114,
+          "source_sha256": "38d9b7b3a08845560da41f09075e784781b54ae802e21be27dfa2d44e78843c4",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/medium/run03/report.json",
+          "timing_source_sha256": "93dca81b7a8630a392a6aaf607aec420857546d38b7bda37a483396bd7ccf3b3"
+        },
+        {
+          "case_id": "benign:http:high:ntlflowlyzer:run01",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/http/high/run01.csv",
+          "source_bytes": 91855,
+          "source_sha256": "2980e217d1de0c48f60c08505c0ca2ed2a136bb6d3889b6eabbc8bd4d58187af",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/high/run01/report.json",
+          "timing_source_sha256": "b84b86015e5c6d3d2baddf5e211c5fa9d61e85d6ba61d5597a8cdceeedf30b35"
+        },
+        {
+          "case_id": "benign:http:high:ntlflowlyzer:run02",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/http/high/run02.csv",
+          "source_bytes": 91966,
+          "source_sha256": "72a7042a47eb4e65a859d5dd0a666ae7cd547057cba6f0de7fbbcf9c08708ce1",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/high/run02/report.json",
+          "timing_source_sha256": "7e9025547fffce4d016a415f490f19a7c6006a793ed039acf6cc375b20218358"
+        },
+        {
+          "case_id": "benign:http:high:ntlflowlyzer:run03",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/http/high/run03.csv",
+          "source_bytes": 92002,
+          "source_sha256": "252d47218ae490cf76087080c8e9545c063cd351631758b1a4ae62b0dd625d1d",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/http/high/run03/report.json",
+          "timing_source_sha256": "6c695870cbbafbf05e244256a723f4cd2dfcf85cb4b84a4d45ea0c81317f9e78"
+        }
+      ],
+      "interpretation": "tcp_subset_only",
+      "missing_inputs": [],
+      "predicate": "distinct_destination_ports >= port_threshold",
+      "rationale": "The TCP-only flow track separates multi-port scanning from matched HTTP controls; UDP/ICMP and protocol diversity remain explicitly unavailable.",
+      "sample_unit": "flow_record",
+      "selection_evidence": {
+        "attack_case_maxima": {
+          "run01": {
+            "distinct_destination_ports": 1000
+          },
+          "run02": {
+            "distinct_destination_ports": 1000
+          },
+          "run03": {
+            "distinct_destination_ports": 1000
+          }
+        },
+        "attack_positive_windows_by_run": {
+          "run01": 2,
+          "run02": 2,
+          "run03": 2
+        },
+        "attack_runs_detected": [
+          "run01",
+          "run02",
+          "run03"
+        ],
+        "attack_runs_required": [
+          "run01",
+          "run02",
+          "run03"
+        ],
+        "benign_component_maxima": {
+          "distinct_destination_ports": 1
+        },
+        "benign_positive_windows": 0,
+        "benign_windows": 36,
+        "row_counts": {
+          "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run01": {
+            "rows_in_active_phase": 2414,
+            "rows_read": 2725
+          },
+          "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run02": {
+            "rows_in_active_phase": 2414,
+            "rows_read": 2722
+          },
+          "attack:recon_port_scanner_aggressive:ntlflowlyzer:L1:run03": {
+            "rows_in_active_phase": 2413,
+            "rows_read": 2715
+          },
+          "benign:http:high:ntlflowlyzer:run01": {
+            "rows_in_active_phase": 38,
+            "rows_read": 40
+          },
+          "benign:http:high:ntlflowlyzer:run02": {
+            "rows_in_active_phase": 38,
+            "rows_read": 40
+          },
+          "benign:http:high:ntlflowlyzer:run03": {
+            "rows_in_active_phase": 38,
+            "rows_read": 40
+          },
+          "benign:http:low:ntlflowlyzer:run01": {
+            "rows_in_active_phase": 10,
+            "rows_read": 10
+          },
+          "benign:http:low:ntlflowlyzer:run02": {
+            "rows_in_active_phase": 10,
+            "rows_read": 10
+          },
+          "benign:http:low:ntlflowlyzer:run03": {
+            "rows_in_active_phase": 10,
+            "rows_read": 10
+          },
+          "benign:http:medium:ntlflowlyzer:run01": {
+            "rows_in_active_phase": 20,
+            "rows_read": 20
+          },
+          "benign:http:medium:ntlflowlyzer:run02": {
+            "rows_in_active_phase": 20,
+            "rows_read": 20
+          },
+          "benign:http:medium:ntlflowlyzer:run03": {
+            "rows_in_active_phase": 20,
+            "rows_read": 20
+          }
+        },
+        "thresholds": {
+          "distinct_destination_ports": 2
+        },
+        "viable": true,
+        "window_seconds": 5
+      },
+      "status": "frozen",
+      "thresholds": {
+        "distinct_destination_ports": 2
+      },
+      "window": {
+        "type": "fixed_non_overlapping",
+        "unit": "seconds",
+        "value": 5
+      }
+    },
+    {
+      "attack_id": "bf_ssh",
+      "candidates": [
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "connection_starts": 27
+            },
+            "run02": {
+              "connection_starts": 27
+            },
+            "run03": {
+              "connection_starts": 27
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 4,
+            "run02": 4,
+            "run03": 4
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "connection_starts": 3
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 36,
+          "row_counts": {
+            "attack:bf_ssh:tshark:L1:run01": {
+              "rows_in_active_phase": 872,
+              "rows_read": 1194
+            },
+            "attack:bf_ssh:tshark:L1:run02": {
+              "rows_in_active_phase": 895,
+              "rows_read": 1218
+            },
+            "attack:bf_ssh:tshark:L1:run03": {
+              "rows_in_active_phase": 817,
+              "rows_read": 1188
+            },
+            "benign:ssh:high:tshark:run01": {
+              "rows_in_active_phase": 436,
+              "rows_read": 453
+            },
+            "benign:ssh:high:tshark:run02": {
+              "rows_in_active_phase": 432,
+              "rows_read": 508
+            },
+            "benign:ssh:high:tshark:run03": {
+              "rows_in_active_phase": 436,
+              "rows_read": 521
+            },
+            "benign:ssh:low:tshark:run01": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:low:tshark:run02": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:low:tshark:run03": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:medium:tshark:run01": {
+              "rows_in_active_phase": 300,
+              "rows_read": 376
+            },
+            "benign:ssh:medium:tshark:run02": {
+              "rows_in_active_phase": 304,
+              "rows_read": 389
+            },
+            "benign:ssh:medium:tshark:run03": {
+              "rows_in_active_phase": 306,
+              "rows_read": 389
+            }
+          },
+          "thresholds": {
+            "connection_starts": 4
+          },
+          "viable": true,
+          "window_seconds": 5
+        },
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "connection_starts": 37
+            },
+            "run02": {
+              "connection_starts": 37
+            },
+            "run03": {
+              "connection_starts": 37
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 2,
+            "run02": 2,
+            "run03": 2
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "connection_starts": 5
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 18,
+          "row_counts": {
+            "attack:bf_ssh:tshark:L1:run01": {
+              "rows_in_active_phase": 872,
+              "rows_read": 1194
+            },
+            "attack:bf_ssh:tshark:L1:run02": {
+              "rows_in_active_phase": 895,
+              "rows_read": 1218
+            },
+            "attack:bf_ssh:tshark:L1:run03": {
+              "rows_in_active_phase": 817,
+              "rows_read": 1188
+            },
+            "benign:ssh:high:tshark:run01": {
+              "rows_in_active_phase": 436,
+              "rows_read": 453
+            },
+            "benign:ssh:high:tshark:run02": {
+              "rows_in_active_phase": 432,
+              "rows_read": 508
+            },
+            "benign:ssh:high:tshark:run03": {
+              "rows_in_active_phase": 436,
+              "rows_read": 521
+            },
+            "benign:ssh:low:tshark:run01": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:low:tshark:run02": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:low:tshark:run03": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:medium:tshark:run01": {
+              "rows_in_active_phase": 300,
+              "rows_read": 376
+            },
+            "benign:ssh:medium:tshark:run02": {
+              "rows_in_active_phase": 304,
+              "rows_read": 389
+            },
+            "benign:ssh:medium:tshark:run03": {
+              "rows_in_active_phase": 306,
+              "rows_read": 389
+            }
+          },
+          "thresholds": {
+            "connection_starts": 6
+          },
+          "viable": true,
+          "window_seconds": 10
+        },
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "connection_starts": 57
+            },
+            "run02": {
+              "connection_starts": 57
+            },
+            "run03": {
+              "connection_starts": 57
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 1,
+            "run02": 1,
+            "run03": 1
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "connection_starts": 10
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 9,
+          "row_counts": {
+            "attack:bf_ssh:tshark:L1:run01": {
+              "rows_in_active_phase": 872,
+              "rows_read": 1194
+            },
+            "attack:bf_ssh:tshark:L1:run02": {
+              "rows_in_active_phase": 895,
+              "rows_read": 1218
+            },
+            "attack:bf_ssh:tshark:L1:run03": {
+              "rows_in_active_phase": 817,
+              "rows_read": 1188
+            },
+            "benign:ssh:high:tshark:run01": {
+              "rows_in_active_phase": 436,
+              "rows_read": 453
+            },
+            "benign:ssh:high:tshark:run02": {
+              "rows_in_active_phase": 432,
+              "rows_read": 508
+            },
+            "benign:ssh:high:tshark:run03": {
+              "rows_in_active_phase": 436,
+              "rows_read": 521
+            },
+            "benign:ssh:low:tshark:run01": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:low:tshark:run02": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:low:tshark:run03": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:medium:tshark:run01": {
+              "rows_in_active_phase": 300,
+              "rows_read": 376
+            },
+            "benign:ssh:medium:tshark:run02": {
+              "rows_in_active_phase": 304,
+              "rows_read": 389
+            },
+            "benign:ssh:medium:tshark:run03": {
+              "rows_in_active_phase": 306,
+              "rows_read": 389
+            }
+          },
+          "thresholds": {
+            "connection_starts": 11
+          },
+          "viable": true,
+          "window_seconds": 20
+        }
+      ],
+      "components": [
+        "connection_starts"
+      ],
+      "extractor": "tshark",
+      "fields": [
+        "frame.time_epoch",
+        "ip.src",
+        "ip.dst",
+        "tcp.srcport",
+        "tcp.dstport",
+        "tcp.flags"
+      ],
+      "inputs": [
+        {
+          "case_id": "attack:bf_ssh:tshark:L1:run01",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/features/tshark-ssh-bf_ssh-L1-run01.csv",
+          "source_bytes": 115206,
+          "source_sha256": "c4e483ddd37607d5d59b875befdadba81a559fbaa25a2b9907c00b6816ab7355",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/bf_ssh/L1/run01/meta.json",
+          "timing_source_sha256": "5832ed4eeda8ea10ac646446b80cce19815daed8405c0e691e55d9a5ad3fcf8b"
+        },
+        {
+          "case_id": "attack:bf_ssh:tshark:L1:run02",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/features/tshark-ssh-bf_ssh-L1-run02.csv",
+          "source_bytes": 117559,
+          "source_sha256": "3eb45b00f6e05ef4258f7e9d08a67cdd65f6fe9123ab7d51313581ce255debfe",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/bf_ssh/L1/run02/meta.json",
+          "timing_source_sha256": "efd3b72accec21de20883e6a8fc660e7fb859f270c580a3ffcf3e9bf8053105e"
+        },
+        {
+          "case_id": "attack:bf_ssh:tshark:L1:run03",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/features/tshark-ssh-bf_ssh-L1-run03.csv",
+          "source_bytes": 114622,
+          "source_sha256": "791e849b8dc7809dc68f1ea63fc43186fd04e6a2cb37860c4f3f19801e77a98e",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/bf_ssh/L1/run03/meta.json",
+          "timing_source_sha256": "829250b1cd04a4662b3e8d21059d09758750a7c3e73aa3eb1befceb7fd695181"
+        },
+        {
+          "case_id": "benign:ssh:low:tshark:run01",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/ssh/low/run01.csv",
+          "source_bytes": 17286,
+          "source_sha256": "9da5524cab71b0c093bdb9aa143352fc87079ba007cf59c401b3f7700410b4fc",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/low/run01/report.json",
+          "timing_source_sha256": "edb23bc563ca32ee7a87e9eba12c75c9a53940909300b39b066d72f4e7ff03b2"
+        },
+        {
+          "case_id": "benign:ssh:low:tshark:run02",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/ssh/low/run02.csv",
+          "source_bytes": 17286,
+          "source_sha256": "0318a9788dc5ff5faf5fcc2fd11f90470fdc971c55c499fa80b01a71afe11b3f",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/low/run02/report.json",
+          "timing_source_sha256": "3375d38c58ad6ac6313540e246a5f62fcf192a36a32efcdc0685b7f47287ff3c"
+        },
+        {
+          "case_id": "benign:ssh:low:tshark:run03",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/ssh/low/run03.csv",
+          "source_bytes": 17286,
+          "source_sha256": "4bdc68f593e61392b4cdcd092cd81a16ff625ae71f4aa5306aad790bf0d9ea94",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/low/run03/report.json",
+          "timing_source_sha256": "c44bdc65e2a057b2a6eb80f1b90aab7ca77fa1fda1756e9ba4c8af8d0a346a7e"
+        },
+        {
+          "case_id": "benign:ssh:medium:tshark:run01",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/ssh/medium/run01.csv",
+          "source_bytes": 36864,
+          "source_sha256": "8b3f6db28e0397d8c16909df8d6cfcdc8ddb9ad0da51842d039016b3bfee9fb9",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/medium/run01/report.json",
+          "timing_source_sha256": "417da13b0ce754b5e2579539dd7f88d2bdfc6fbb202e1385c656bc87e2954c90"
+        },
+        {
+          "case_id": "benign:ssh:medium:tshark:run02",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/ssh/medium/run02.csv",
+          "source_bytes": 38136,
+          "source_sha256": "2bb006e394b7574bcb739bee04b0de7436d0f37446389845af32806be5e95e86",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/medium/run02/report.json",
+          "timing_source_sha256": "22876edb54faa840e000a576a195f0ab9d6d7aa437d9e7f2299a25af877fa2a1"
+        },
+        {
+          "case_id": "benign:ssh:medium:tshark:run03",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/ssh/medium/run03.csv",
+          "source_bytes": 38136,
+          "source_sha256": "e3fc29be46f1feb9f52f13ae309c2f5b7f23df3a9b0cd9ad6306e902e7cfb68e",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/medium/run03/report.json",
+          "timing_source_sha256": "0f4f44e191a7e308ef38f5eca2a6bc1b6809cbf81f6bd1e6f984ef0d47894eeb"
+        },
+        {
+          "case_id": "benign:ssh:high:tshark:run01",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/ssh/high/run01.csv",
+          "source_bytes": 44418,
+          "source_sha256": "c31b1206eb0c282e5d9e1b9ec4f6e1a7b1d6672568c519ba30cae804bc713fd4",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/high/run01/report.json",
+          "timing_source_sha256": "7a3b47a546a5557a029a60986c075b1f2a99adffdb6e10601fc79d6911cded95"
+        },
+        {
+          "case_id": "benign:ssh:high:tshark:run02",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/ssh/high/run02.csv",
+          "source_bytes": 49794,
+          "source_sha256": "c0a4e24db2d91ac2b080251cebca5f3f74110372a7fe731a3c8500d5ce9ad80d",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/high/run02/report.json",
+          "timing_source_sha256": "1c68b46b8027e49e390b1a6ad3d23bad91fd580b0e336425301a3e01fcf1a35c"
+        },
+        {
+          "case_id": "benign:ssh:high:tshark:run03",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/ssh/high/run03.csv",
+          "source_bytes": 51066,
+          "source_sha256": "e91a0c9967937bdb9b42e1de5dc235475390ec6349ba50ab89bdbe8113546d39",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/high/run03/report.json",
+          "timing_source_sha256": "8fe816861bb53095cb870a7e4187198ad20d118e31900ab73c643cc4f71d1d4b"
+        }
+      ],
+      "interpretation": "full_declared_transport_support",
+      "missing_inputs": [],
+      "predicate": "connection_starts >= connection_threshold",
+      "rationale": "The smallest development-only threshold above every matched benign SSH window still identifies all three Hydra runs.",
+      "sample_unit": "captured_frame",
+      "selection_evidence": {
+        "attack_case_maxima": {
+          "run01": {
+            "connection_starts": 27
+          },
+          "run02": {
+            "connection_starts": 27
+          },
+          "run03": {
+            "connection_starts": 27
+          }
+        },
+        "attack_positive_windows_by_run": {
+          "run01": 4,
+          "run02": 4,
+          "run03": 4
+        },
+        "attack_runs_detected": [
+          "run01",
+          "run02",
+          "run03"
+        ],
+        "attack_runs_required": [
+          "run01",
+          "run02",
+          "run03"
+        ],
+        "benign_component_maxima": {
+          "connection_starts": 3
+        },
+        "benign_positive_windows": 0,
+        "benign_windows": 36,
+        "row_counts": {
+          "attack:bf_ssh:tshark:L1:run01": {
+            "rows_in_active_phase": 872,
+            "rows_read": 1194
+          },
+          "attack:bf_ssh:tshark:L1:run02": {
+            "rows_in_active_phase": 895,
+            "rows_read": 1218
+          },
+          "attack:bf_ssh:tshark:L1:run03": {
+            "rows_in_active_phase": 817,
+            "rows_read": 1188
+          },
+          "benign:ssh:high:tshark:run01": {
+            "rows_in_active_phase": 436,
+            "rows_read": 453
+          },
+          "benign:ssh:high:tshark:run02": {
+            "rows_in_active_phase": 432,
+            "rows_read": 508
+          },
+          "benign:ssh:high:tshark:run03": {
+            "rows_in_active_phase": 436,
+            "rows_read": 521
+          },
+          "benign:ssh:low:tshark:run01": {
+            "rows_in_active_phase": 176,
+            "rows_read": 176
+          },
+          "benign:ssh:low:tshark:run02": {
+            "rows_in_active_phase": 176,
+            "rows_read": 176
+          },
+          "benign:ssh:low:tshark:run03": {
+            "rows_in_active_phase": 176,
+            "rows_read": 176
+          },
+          "benign:ssh:medium:tshark:run01": {
+            "rows_in_active_phase": 300,
+            "rows_read": 376
+          },
+          "benign:ssh:medium:tshark:run02": {
+            "rows_in_active_phase": 304,
+            "rows_read": 389
+          },
+          "benign:ssh:medium:tshark:run03": {
+            "rows_in_active_phase": 306,
+            "rows_read": 389
+          }
+        },
+        "thresholds": {
+          "connection_starts": 4
+        },
+        "viable": true,
+        "window_seconds": 5
+      },
+      "status": "frozen",
+      "thresholds": {
+        "connection_starts": 4
+      },
+      "window": {
+        "type": "fixed_non_overlapping",
+        "unit": "seconds",
+        "value": 5
+      }
+    },
+    {
+      "attack_id": "bf_ssh",
+      "candidates": [
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "connection_starts": 27
+            },
+            "run02": {
+              "connection_starts": 27
+            },
+            "run03": {
+              "connection_starts": 27
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 4,
+            "run02": 4,
+            "run03": 4
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "connection_starts": 3
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 36,
+          "row_counts": {
+            "attack:bf_ssh:scapy:L1:run01": {
+              "rows_in_active_phase": 872,
+              "rows_read": 1194
+            },
+            "attack:bf_ssh:scapy:L1:run02": {
+              "rows_in_active_phase": 895,
+              "rows_read": 1218
+            },
+            "attack:bf_ssh:scapy:L1:run03": {
+              "rows_in_active_phase": 817,
+              "rows_read": 1188
+            },
+            "benign:ssh:high:scapy:run01": {
+              "rows_in_active_phase": 436,
+              "rows_read": 453
+            },
+            "benign:ssh:high:scapy:run02": {
+              "rows_in_active_phase": 432,
+              "rows_read": 508
+            },
+            "benign:ssh:high:scapy:run03": {
+              "rows_in_active_phase": 436,
+              "rows_read": 521
+            },
+            "benign:ssh:low:scapy:run01": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:low:scapy:run02": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:low:scapy:run03": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:medium:scapy:run01": {
+              "rows_in_active_phase": 300,
+              "rows_read": 376
+            },
+            "benign:ssh:medium:scapy:run02": {
+              "rows_in_active_phase": 304,
+              "rows_read": 389
+            },
+            "benign:ssh:medium:scapy:run03": {
+              "rows_in_active_phase": 306,
+              "rows_read": 389
+            }
+          },
+          "thresholds": {
+            "connection_starts": 4
+          },
+          "viable": true,
+          "window_seconds": 5
+        },
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "connection_starts": 37
+            },
+            "run02": {
+              "connection_starts": 37
+            },
+            "run03": {
+              "connection_starts": 37
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 2,
+            "run02": 2,
+            "run03": 2
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "connection_starts": 5
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 18,
+          "row_counts": {
+            "attack:bf_ssh:scapy:L1:run01": {
+              "rows_in_active_phase": 872,
+              "rows_read": 1194
+            },
+            "attack:bf_ssh:scapy:L1:run02": {
+              "rows_in_active_phase": 895,
+              "rows_read": 1218
+            },
+            "attack:bf_ssh:scapy:L1:run03": {
+              "rows_in_active_phase": 817,
+              "rows_read": 1188
+            },
+            "benign:ssh:high:scapy:run01": {
+              "rows_in_active_phase": 436,
+              "rows_read": 453
+            },
+            "benign:ssh:high:scapy:run02": {
+              "rows_in_active_phase": 432,
+              "rows_read": 508
+            },
+            "benign:ssh:high:scapy:run03": {
+              "rows_in_active_phase": 436,
+              "rows_read": 521
+            },
+            "benign:ssh:low:scapy:run01": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:low:scapy:run02": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:low:scapy:run03": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:medium:scapy:run01": {
+              "rows_in_active_phase": 300,
+              "rows_read": 376
+            },
+            "benign:ssh:medium:scapy:run02": {
+              "rows_in_active_phase": 304,
+              "rows_read": 389
+            },
+            "benign:ssh:medium:scapy:run03": {
+              "rows_in_active_phase": 306,
+              "rows_read": 389
+            }
+          },
+          "thresholds": {
+            "connection_starts": 6
+          },
+          "viable": true,
+          "window_seconds": 10
+        },
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "connection_starts": 57
+            },
+            "run02": {
+              "connection_starts": 57
+            },
+            "run03": {
+              "connection_starts": 57
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 1,
+            "run02": 1,
+            "run03": 1
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "connection_starts": 10
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 9,
+          "row_counts": {
+            "attack:bf_ssh:scapy:L1:run01": {
+              "rows_in_active_phase": 872,
+              "rows_read": 1194
+            },
+            "attack:bf_ssh:scapy:L1:run02": {
+              "rows_in_active_phase": 895,
+              "rows_read": 1218
+            },
+            "attack:bf_ssh:scapy:L1:run03": {
+              "rows_in_active_phase": 817,
+              "rows_read": 1188
+            },
+            "benign:ssh:high:scapy:run01": {
+              "rows_in_active_phase": 436,
+              "rows_read": 453
+            },
+            "benign:ssh:high:scapy:run02": {
+              "rows_in_active_phase": 432,
+              "rows_read": 508
+            },
+            "benign:ssh:high:scapy:run03": {
+              "rows_in_active_phase": 436,
+              "rows_read": 521
+            },
+            "benign:ssh:low:scapy:run01": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:low:scapy:run02": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:low:scapy:run03": {
+              "rows_in_active_phase": 176,
+              "rows_read": 176
+            },
+            "benign:ssh:medium:scapy:run01": {
+              "rows_in_active_phase": 300,
+              "rows_read": 376
+            },
+            "benign:ssh:medium:scapy:run02": {
+              "rows_in_active_phase": 304,
+              "rows_read": 389
+            },
+            "benign:ssh:medium:scapy:run03": {
+              "rows_in_active_phase": 306,
+              "rows_read": 389
+            }
+          },
+          "thresholds": {
+            "connection_starts": 11
+          },
+          "viable": true,
+          "window_seconds": 20
+        }
+      ],
+      "components": [
+        "connection_starts"
+      ],
+      "extractor": "scapy",
+      "fields": [
+        "time_epoch",
+        "ip_src",
+        "ip_dst",
+        "src_port",
+        "dst_port",
+        "tcp_flags"
+      ],
+      "inputs": [
+        {
+          "case_id": "attack:bf_ssh:scapy:L1:run01",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/features/scapy-ssh-bf_ssh-L1-run01.csv",
+          "source_bytes": 81188,
+          "source_sha256": "8da44c1b19ef83d0d9ae68ad3d65d369ae952ec79f53952b55f98142d5f9473f",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/bf_ssh/L1/run01/meta.json",
+          "timing_source_sha256": "5832ed4eeda8ea10ac646446b80cce19815daed8405c0e691e55d9a5ad3fcf8b"
+        },
+        {
+          "case_id": "attack:bf_ssh:scapy:L1:run02",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/features/scapy-ssh-bf_ssh-L1-run02.csv",
+          "source_bytes": 82862,
+          "source_sha256": "f29eb47ed7c66a694399f80feeab1820da2911171970877c1248de79359d6ee3",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/bf_ssh/L1/run02/meta.json",
+          "timing_source_sha256": "efd3b72accec21de20883e6a8fc660e7fb859f270c580a3ffcf3e9bf8053105e"
+        },
+        {
+          "case_id": "attack:bf_ssh:scapy:L1:run03",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/features/scapy-ssh-bf_ssh-L1-run03.csv",
+          "source_bytes": 80765,
+          "source_sha256": "bc267a3477ed16eb81af707bff94af486e72fd75e42b4131311359875b2fec5c",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/bf_ssh/L1/run03/meta.json",
+          "timing_source_sha256": "829250b1cd04a4662b3e8d21059d09758750a7c3e73aa3eb1befceb7fd695181"
+        },
+        {
+          "case_id": "benign:ssh:low:scapy:run01",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/ssh/low/run01.csv",
+          "source_bytes": 12154,
+          "source_sha256": "372326c780197386203d5b26e3fb8e50b289dd6650e42e9b25cc7eee2859b115",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/low/run01/report.json",
+          "timing_source_sha256": "edb23bc563ca32ee7a87e9eba12c75c9a53940909300b39b066d72f4e7ff03b2"
+        },
+        {
+          "case_id": "benign:ssh:low:scapy:run02",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/ssh/low/run02.csv",
+          "source_bytes": 12154,
+          "source_sha256": "157b392f84b2e069ba96734df4584b5867cf76b080c58010efce1b0d3ecee8a4",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/low/run02/report.json",
+          "timing_source_sha256": "3375d38c58ad6ac6313540e246a5f62fcf192a36a32efcdc0685b7f47287ff3c"
+        },
+        {
+          "case_id": "benign:ssh:low:scapy:run03",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/ssh/low/run03.csv",
+          "source_bytes": 12154,
+          "source_sha256": "be3141b8818cc41c7525fcbca27e50aa8e6e52d4a11f64b255cf0753ad12aaf8",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/low/run03/report.json",
+          "timing_source_sha256": "c44bdc65e2a057b2a6eb80f1b90aab7ca77fa1fda1756e9ba4c8af8d0a346a7e"
+        },
+        {
+          "case_id": "benign:ssh:medium:scapy:run01",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/ssh/medium/run01.csv",
+          "source_bytes": 26065,
+          "source_sha256": "f99c5c1e362c072c0a077302061dfd09f3e7c1df0bfdf63115e5acb7ee41add0",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/medium/run01/report.json",
+          "timing_source_sha256": "417da13b0ce754b5e2579539dd7f88d2bdfc6fbb202e1385c656bc87e2954c90"
+        },
+        {
+          "case_id": "benign:ssh:medium:scapy:run02",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/ssh/medium/run02.csv",
+          "source_bytes": 26982,
+          "source_sha256": "4dc51e31ca508bdcf38958eacbf1c31bbacaab781d8b0349a41374f76d8c829a",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/medium/run02/report.json",
+          "timing_source_sha256": "22876edb54faa840e000a576a195f0ab9d6d7aa437d9e7f2299a25af877fa2a1"
+        },
+        {
+          "case_id": "benign:ssh:medium:scapy:run03",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/ssh/medium/run03.csv",
+          "source_bytes": 26982,
+          "source_sha256": "d9de2363cc77a808253e3f6c3d4487f04426ccc6efc55b7155a402e25323c839",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/medium/run03/report.json",
+          "timing_source_sha256": "0f4f44e191a7e308ef38f5eca2a6bc1b6809cbf81f6bd1e6f984ef0d47894eeb"
+        },
+        {
+          "case_id": "benign:ssh:high:scapy:run01",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/ssh/high/run01.csv",
+          "source_bytes": 31311,
+          "source_sha256": "1847fe2355505faf766cee480924ab1aa97e451ed0dc323fc117cb6a6f29c8e1",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/high/run01/report.json",
+          "timing_source_sha256": "7a3b47a546a5557a029a60986c075b1f2a99adffdb6e10601fc79d6911cded95"
+        },
+        {
+          "case_id": "benign:ssh:high:scapy:run02",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/ssh/high/run02.csv",
+          "source_bytes": 35185,
+          "source_sha256": "99a0f253ec8424d87903ed98ea3e2409d52745ecd2292e327515392703ea890c",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/high/run02/report.json",
+          "timing_source_sha256": "1c68b46b8027e49e390b1a6ad3d23bad91fd580b0e336425301a3e01fcf1a35c"
+        },
+        {
+          "case_id": "benign:ssh:high:scapy:run03",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/ssh/high/run03.csv",
+          "source_bytes": 36102,
+          "source_sha256": "064fcecdd8d9182958e7a89471f8b022b26bc101782e34fbcedc88d2b3260650",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/high/run03/report.json",
+          "timing_source_sha256": "8fe816861bb53095cb870a7e4187198ad20d118e31900ab73c643cc4f71d1d4b"
+        }
+      ],
+      "interpretation": "full_declared_transport_support",
+      "missing_inputs": [],
+      "predicate": "connection_starts >= connection_threshold",
+      "rationale": "The smallest development-only threshold above every matched benign SSH window still identifies all three Hydra runs.",
+      "sample_unit": "parsed_packet",
+      "selection_evidence": {
+        "attack_case_maxima": {
+          "run01": {
+            "connection_starts": 27
+          },
+          "run02": {
+            "connection_starts": 27
+          },
+          "run03": {
+            "connection_starts": 27
+          }
+        },
+        "attack_positive_windows_by_run": {
+          "run01": 4,
+          "run02": 4,
+          "run03": 4
+        },
+        "attack_runs_detected": [
+          "run01",
+          "run02",
+          "run03"
+        ],
+        "attack_runs_required": [
+          "run01",
+          "run02",
+          "run03"
+        ],
+        "benign_component_maxima": {
+          "connection_starts": 3
+        },
+        "benign_positive_windows": 0,
+        "benign_windows": 36,
+        "row_counts": {
+          "attack:bf_ssh:scapy:L1:run01": {
+            "rows_in_active_phase": 872,
+            "rows_read": 1194
+          },
+          "attack:bf_ssh:scapy:L1:run02": {
+            "rows_in_active_phase": 895,
+            "rows_read": 1218
+          },
+          "attack:bf_ssh:scapy:L1:run03": {
+            "rows_in_active_phase": 817,
+            "rows_read": 1188
+          },
+          "benign:ssh:high:scapy:run01": {
+            "rows_in_active_phase": 436,
+            "rows_read": 453
+          },
+          "benign:ssh:high:scapy:run02": {
+            "rows_in_active_phase": 432,
+            "rows_read": 508
+          },
+          "benign:ssh:high:scapy:run03": {
+            "rows_in_active_phase": 436,
+            "rows_read": 521
+          },
+          "benign:ssh:low:scapy:run01": {
+            "rows_in_active_phase": 176,
+            "rows_read": 176
+          },
+          "benign:ssh:low:scapy:run02": {
+            "rows_in_active_phase": 176,
+            "rows_read": 176
+          },
+          "benign:ssh:low:scapy:run03": {
+            "rows_in_active_phase": 176,
+            "rows_read": 176
+          },
+          "benign:ssh:medium:scapy:run01": {
+            "rows_in_active_phase": 300,
+            "rows_read": 376
+          },
+          "benign:ssh:medium:scapy:run02": {
+            "rows_in_active_phase": 304,
+            "rows_read": 389
+          },
+          "benign:ssh:medium:scapy:run03": {
+            "rows_in_active_phase": 306,
+            "rows_read": 389
+          }
+        },
+        "thresholds": {
+          "connection_starts": 4
+        },
+        "viable": true,
+        "window_seconds": 5
+      },
+      "status": "frozen",
+      "thresholds": {
+        "connection_starts": 4
+      },
+      "window": {
+        "type": "fixed_non_overlapping",
+        "unit": "seconds",
+        "value": 5
+      }
+    },
+    {
+      "attack_id": "bf_ssh",
+      "candidates": [
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "connection_starts": 27
+            },
+            "run02": {
+              "connection_starts": 25
+            },
+            "run03": {
+              "connection_starts": 27
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 4,
+            "run02": 4,
+            "run03": 4
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "connection_starts": 3
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 36,
+          "row_counts": {
+            "attack:bf_ssh:ntlflowlyzer:L1:run01": {
+              "rows_in_active_phase": 114,
+              "rows_read": 190
+            },
+            "attack:bf_ssh:ntlflowlyzer:L1:run02": {
+              "rows_in_active_phase": 112,
+              "rows_read": 188
+            },
+            "attack:bf_ssh:ntlflowlyzer:L1:run03": {
+              "rows_in_active_phase": 102,
+              "rows_read": 178
+            },
+            "benign:ssh:high:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 20,
+              "rows_read": 22
+            },
+            "benign:ssh:high:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 19,
+              "rows_read": 21
+            },
+            "benign:ssh:high:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 20,
+              "rows_read": 23
+            },
+            "benign:ssh:low:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 8,
+              "rows_read": 8
+            },
+            "benign:ssh:low:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 8,
+              "rows_read": 8
+            },
+            "benign:ssh:low:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 8,
+              "rows_read": 8
+            },
+            "benign:ssh:medium:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 13,
+              "rows_read": 15
+            },
+            "benign:ssh:medium:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 14,
+              "rows_read": 17
+            },
+            "benign:ssh:medium:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 14,
+              "rows_read": 17
+            }
+          },
+          "thresholds": {
+            "connection_starts": 4
+          },
+          "viable": true,
+          "window_seconds": 5
+        },
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "connection_starts": 37
+            },
+            "run02": {
+              "connection_starts": 35
+            },
+            "run03": {
+              "connection_starts": 37
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 2,
+            "run02": 2,
+            "run03": 2
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "connection_starts": 5
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 18,
+          "row_counts": {
+            "attack:bf_ssh:ntlflowlyzer:L1:run01": {
+              "rows_in_active_phase": 114,
+              "rows_read": 190
+            },
+            "attack:bf_ssh:ntlflowlyzer:L1:run02": {
+              "rows_in_active_phase": 112,
+              "rows_read": 188
+            },
+            "attack:bf_ssh:ntlflowlyzer:L1:run03": {
+              "rows_in_active_phase": 102,
+              "rows_read": 178
+            },
+            "benign:ssh:high:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 20,
+              "rows_read": 22
+            },
+            "benign:ssh:high:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 19,
+              "rows_read": 21
+            },
+            "benign:ssh:high:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 20,
+              "rows_read": 23
+            },
+            "benign:ssh:low:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 8,
+              "rows_read": 8
+            },
+            "benign:ssh:low:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 8,
+              "rows_read": 8
+            },
+            "benign:ssh:low:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 8,
+              "rows_read": 8
+            },
+            "benign:ssh:medium:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 13,
+              "rows_read": 15
+            },
+            "benign:ssh:medium:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 14,
+              "rows_read": 17
+            },
+            "benign:ssh:medium:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 14,
+              "rows_read": 17
+            }
+          },
+          "thresholds": {
+            "connection_starts": 6
+          },
+          "viable": true,
+          "window_seconds": 10
+        },
+        {
+          "attack_case_maxima": {
+            "run01": {
+              "connection_starts": 57
+            },
+            "run02": {
+              "connection_starts": 55
+            },
+            "run03": {
+              "connection_starts": 57
+            }
+          },
+          "attack_positive_windows_by_run": {
+            "run01": 1,
+            "run02": 1,
+            "run03": 1
+          },
+          "attack_runs_detected": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "attack_runs_required": [
+            "run01",
+            "run02",
+            "run03"
+          ],
+          "benign_component_maxima": {
+            "connection_starts": 10
+          },
+          "benign_positive_windows": 0,
+          "benign_windows": 9,
+          "row_counts": {
+            "attack:bf_ssh:ntlflowlyzer:L1:run01": {
+              "rows_in_active_phase": 114,
+              "rows_read": 190
+            },
+            "attack:bf_ssh:ntlflowlyzer:L1:run02": {
+              "rows_in_active_phase": 112,
+              "rows_read": 188
+            },
+            "attack:bf_ssh:ntlflowlyzer:L1:run03": {
+              "rows_in_active_phase": 102,
+              "rows_read": 178
+            },
+            "benign:ssh:high:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 20,
+              "rows_read": 22
+            },
+            "benign:ssh:high:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 19,
+              "rows_read": 21
+            },
+            "benign:ssh:high:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 20,
+              "rows_read": 23
+            },
+            "benign:ssh:low:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 8,
+              "rows_read": 8
+            },
+            "benign:ssh:low:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 8,
+              "rows_read": 8
+            },
+            "benign:ssh:low:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 8,
+              "rows_read": 8
+            },
+            "benign:ssh:medium:ntlflowlyzer:run01": {
+              "rows_in_active_phase": 13,
+              "rows_read": 15
+            },
+            "benign:ssh:medium:ntlflowlyzer:run02": {
+              "rows_in_active_phase": 14,
+              "rows_read": 17
+            },
+            "benign:ssh:medium:ntlflowlyzer:run03": {
+              "rows_in_active_phase": 14,
+              "rows_read": 17
+            }
+          },
+          "thresholds": {
+            "connection_starts": 11
+          },
+          "viable": true,
+          "window_seconds": 20
+        }
+      ],
+      "components": [
+        "connection_starts"
+      ],
+      "extractor": "ntlflowlyzer",
+      "fields": [
+        "timestamp",
+        "flow_id",
+        "src_ip",
+        "src_port",
+        "dst_ip",
+        "dst_port",
+        "protocol",
+        "fwd_syn_flag_counts"
+      ],
+      "inputs": [
+        {
+          "case_id": "attack:bf_ssh:ntlflowlyzer:L1:run01",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run01",
+          "source": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run01/ntlflowlyzer-ssh-bf_ssh-L1-run01.csv",
+          "source_bytes": 360924,
+          "source_sha256": "d3d560f913ef830c0a7d89bb0501cb1a5b95a5430aefe1252763435ca898f402",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/bf_ssh/L1/run01/meta.json",
+          "timing_source_sha256": "5832ed4eeda8ea10ac646446b80cce19815daed8405c0e691e55d9a5ad3fcf8b"
+        },
+        {
+          "case_id": "attack:bf_ssh:ntlflowlyzer:L1:run02",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run02",
+          "source": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run02/ntlflowlyzer-ssh-bf_ssh-L1-run02.csv",
+          "source_bytes": 358645,
+          "source_sha256": "86aa50385c6a9b43c6e23555bf534b5aab4c0f1d43520584d50173e370b45628",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/bf_ssh/L1/run02/meta.json",
+          "timing_source_sha256": "efd3b72accec21de20883e6a8fc660e7fb859f270c580a3ffcf3e9bf8053105e"
+        },
+        {
+          "case_id": "attack:bf_ssh:ntlflowlyzer:L1:run03",
+          "condition": "attack_present",
+          "profile": null,
+          "run_id": "run03",
+          "source": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run03/ntlflowlyzer-ssh-bf_ssh-L1-run03.csv",
+          "source_bytes": 347863,
+          "source_sha256": "124e2f625806dde8825c655622481281240b6fa4155da0344b6f0dc83e22ceb6",
+          "timing_source": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/bf_ssh/L1/run03/meta.json",
+          "timing_source_sha256": "829250b1cd04a4662b3e8d21059d09758750a7c3e73aa3eb1befceb7fd695181"
+        },
+        {
+          "case_id": "benign:ssh:low:ntlflowlyzer:run01",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/ssh/low/run01.csv",
+          "source_bytes": 24494,
+          "source_sha256": "4a69279d2f8722c7f0e099176735285ea094e7703f5631e263addd98f02258df",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/low/run01/report.json",
+          "timing_source_sha256": "edb23bc563ca32ee7a87e9eba12c75c9a53940909300b39b066d72f4e7ff03b2"
+        },
+        {
+          "case_id": "benign:ssh:low:ntlflowlyzer:run02",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/ssh/low/run02.csv",
+          "source_bytes": 24492,
+          "source_sha256": "00ba631034589e287be33f5edf70f980e1538e25332fcc3c5c592a6595d6dbe0",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/low/run02/report.json",
+          "timing_source_sha256": "3375d38c58ad6ac6313540e246a5f62fcf192a36a32efcdc0685b7f47287ff3c"
+        },
+        {
+          "case_id": "benign:ssh:low:ntlflowlyzer:run03",
+          "condition": "benign_control",
+          "profile": "low",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/ssh/low/run03.csv",
+          "source_bytes": 24568,
+          "source_sha256": "d238e83eaa872af5e59dcaef8f6806395eaa015fdde05cf54f8ee4c92e8ce297",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/low/run03/report.json",
+          "timing_source_sha256": "c44bdc65e2a057b2a6eb80f1b90aab7ca77fa1fda1756e9ba4c8af8d0a346a7e"
+        },
+        {
+          "case_id": "benign:ssh:medium:ntlflowlyzer:run01",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/ssh/medium/run01.csv",
+          "source_bytes": 38670,
+          "source_sha256": "63defa55e83a0ab73b5319b1f359d3300f52c4ab246fd830df1bf96d5e22bdd3",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/medium/run01/report.json",
+          "timing_source_sha256": "417da13b0ce754b5e2579539dd7f88d2bdfc6fbb202e1385c656bc87e2954c90"
+        },
+        {
+          "case_id": "benign:ssh:medium:ntlflowlyzer:run02",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/ssh/medium/run02.csv",
+          "source_bytes": 42177,
+          "source_sha256": "f0122b95dbff95046a6c3422291afa80cc70115eb70cc150a7a4a68ce2f7c2d2",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/medium/run02/report.json",
+          "timing_source_sha256": "22876edb54faa840e000a576a195f0ab9d6d7aa437d9e7f2299a25af877fa2a1"
+        },
+        {
+          "case_id": "benign:ssh:medium:ntlflowlyzer:run03",
+          "condition": "benign_control",
+          "profile": "medium",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/ssh/medium/run03.csv",
+          "source_bytes": 42135,
+          "source_sha256": "5fe1f35561636b930f9fcd0c0a20c8d8b1971a8c0dc1fe649a5d7482c81c090b",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/medium/run03/report.json",
+          "timing_source_sha256": "0f4f44e191a7e308ef38f5eca2a6bc1b6809cbf81f6bd1e6f984ef0d47894eeb"
+        },
+        {
+          "case_id": "benign:ssh:high:ntlflowlyzer:run01",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run01",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/ssh/high/run01.csv",
+          "source_bytes": 52462,
+          "source_sha256": "c43a2b1af17d3a77ae1035648541c586f525844c7a3635a34b413ccf02a7a9bd",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/high/run01/report.json",
+          "timing_source_sha256": "7a3b47a546a5557a029a60986c075b1f2a99adffdb6e10601fc79d6911cded95"
+        },
+        {
+          "case_id": "benign:ssh:high:ntlflowlyzer:run02",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run02",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/ssh/high/run02.csv",
+          "source_bytes": 50715,
+          "source_sha256": "7e69ee0bd91af5502ddb950a5db9d1692fc7601d5e33523a81dc6429b03e62b3",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/high/run02/report.json",
+          "timing_source_sha256": "1c68b46b8027e49e390b1a6ad3d23bad91fd580b0e336425301a3e01fcf1a35c"
+        },
+        {
+          "case_id": "benign:ssh:high:ntlflowlyzer:run03",
+          "condition": "benign_control",
+          "profile": "high",
+          "run_id": "run03",
+          "source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/ssh/high/run03.csv",
+          "source_bytes": 54300,
+          "source_sha256": "f52a8b4c968d1afe7a31b6c83b65467c254150f3a92049a61cc4473d386835af",
+          "timing_source": "../attackzoo-sbseg26/experiments/benign_campaign_v1/ssh/high/run03/report.json",
+          "timing_source_sha256": "8fe816861bb53095cb870a7e4187198ad20d118e31900ab73c643cc4f71d1d4b"
+        }
+      ],
+      "interpretation": "full_declared_transport_support",
+      "missing_inputs": [],
+      "predicate": "connection_starts >= connection_threshold",
+      "rationale": "The smallest development-only threshold above every matched benign SSH window still identifies all three Hydra runs.",
+      "sample_unit": "flow_record",
+      "selection_evidence": {
+        "attack_case_maxima": {
+          "run01": {
+            "connection_starts": 27
+          },
+          "run02": {
+            "connection_starts": 25
+          },
+          "run03": {
+            "connection_starts": 27
+          }
+        },
+        "attack_positive_windows_by_run": {
+          "run01": 4,
+          "run02": 4,
+          "run03": 4
+        },
+        "attack_runs_detected": [
+          "run01",
+          "run02",
+          "run03"
+        ],
+        "attack_runs_required": [
+          "run01",
+          "run02",
+          "run03"
+        ],
+        "benign_component_maxima": {
+          "connection_starts": 3
+        },
+        "benign_positive_windows": 0,
+        "benign_windows": 36,
+        "row_counts": {
+          "attack:bf_ssh:ntlflowlyzer:L1:run01": {
+            "rows_in_active_phase": 114,
+            "rows_read": 190
+          },
+          "attack:bf_ssh:ntlflowlyzer:L1:run02": {
+            "rows_in_active_phase": 112,
+            "rows_read": 188
+          },
+          "attack:bf_ssh:ntlflowlyzer:L1:run03": {
+            "rows_in_active_phase": 102,
+            "rows_read": 178
+          },
+          "benign:ssh:high:ntlflowlyzer:run01": {
+            "rows_in_active_phase": 20,
+            "rows_read": 22
+          },
+          "benign:ssh:high:ntlflowlyzer:run02": {
+            "rows_in_active_phase": 19,
+            "rows_read": 21
+          },
+          "benign:ssh:high:ntlflowlyzer:run03": {
+            "rows_in_active_phase": 20,
+            "rows_read": 23
+          },
+          "benign:ssh:low:ntlflowlyzer:run01": {
+            "rows_in_active_phase": 8,
+            "rows_read": 8
+          },
+          "benign:ssh:low:ntlflowlyzer:run02": {
+            "rows_in_active_phase": 8,
+            "rows_read": 8
+          },
+          "benign:ssh:low:ntlflowlyzer:run03": {
+            "rows_in_active_phase": 8,
+            "rows_read": 8
+          },
+          "benign:ssh:medium:ntlflowlyzer:run01": {
+            "rows_in_active_phase": 13,
+            "rows_read": 15
+          },
+          "benign:ssh:medium:ntlflowlyzer:run02": {
+            "rows_in_active_phase": 14,
+            "rows_read": 17
+          },
+          "benign:ssh:medium:ntlflowlyzer:run03": {
+            "rows_in_active_phase": 14,
+            "rows_read": 17
+          }
+        },
+        "thresholds": {
+          "connection_starts": 4
+        },
+        "viable": true,
+        "window_seconds": 5
+      },
+      "status": "frozen",
+      "thresholds": {
+        "connection_starts": 4
+      },
+      "window": {
+        "type": "fixed_non_overlapping",
+        "unit": "seconds",
+        "value": 5
+      }
+    }
+  ],
+  "schema_version": 1,
+  "scope": {
+    "attacks": [
+      "recon_port_scanner_aggressive",
+      "bf_ssh"
+    ],
+    "benign_profiles": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "development_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "extractors": [
+      "tshark",
+      "scapy",
+      "ntlflowlyzer"
+    ],
+    "level": "L1"
+  },
+  "selection_policy": {
+    "anchor": "active_phase_start",
+    "candidate_window_seconds": [
+      5,
+      10,
+      20
+    ],
+    "selection": "Choose the shortest candidate window with zero positive benign development windows and at least one positive window in every adversarial development run.",
+    "threshold": "For each observable component, use one plus the maximum value observed in matched benign controls. No percentile or manual adjustment is allowed.",
+    "tie_breaker": "Candidate windows are evaluated in ascending order; the first viable candidate is frozen.",
+    "window_type": "fixed_non_overlapping"
+  },
+  "status": "complete",
+  "status_counts": {
+    "frozen": 6
+  },
+  "test_protection": {
+    "development_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "protected_test_run_accessed": false,
+    "validation_run_accessed": false
+  },
+  "timestamp_interpretation": {
+    "ntlflowlyzer_naive_timestamp_timezone": "America/Sao_Paulo",
+    "packet_epoch_fields": "UTC Unix epoch"
+  }
+}

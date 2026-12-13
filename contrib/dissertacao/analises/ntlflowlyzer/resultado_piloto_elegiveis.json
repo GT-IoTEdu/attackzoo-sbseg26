@@ -1,0 +1,573 @@
+{
+  "campaign_dir": "../attackzoo-sbseg26/experiments/all_5runs_4levels",
+  "campaign_id": "all_5runs_4levels",
+  "campaign_linktype_scan": {
+    "errors": [],
+    "linktype_counts": {
+      "276": 1200
+    },
+    "pcap_count": 1200,
+    "readable_header_count": 1200,
+    "timestamp_precision_counts": {
+      "microsecond": 1200
+    }
+  },
+  "generated_at_utc": "2026-08-21T17:16:09+00:00",
+  "interpretation_counts": {
+    "tcp_flows_recovered_after_sll2_conversion": 10,
+    "tcp_subset_recovered_non_tcp_ignored": 2
+  },
+  "level": "L1",
+  "method": {
+    "source_artifacts_modified": false,
+    "source_linktype": "DLT_LINUX_SLL2 (276)",
+    "synthetic_mac_addresses_used_for_parsing_only": true,
+    "temporary_linktype": "DLT_EN10MB (1)"
+  },
+  "ntlflowlyzer_command": [
+    "../attackzoo-sbseg26/.venv/bin/python",
+    "-m",
+    "NTLFlowLyzer"
+  ],
+  "ntlflowlyzer_python": "../attackzoo-sbseg26/.venv/bin/python",
+  "results": [
+    {
+      "attack_id": "bf_ssh",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 1194,
+          "packets": 1194,
+          "tcp": 1194
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_flows_recovered_after_sll2_conversion",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 360924,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 190,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "d3d560f913ef830c0a7d89bb0501cb1a5b95a5430aefe1252763435ca898f402",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 1194,
+          "reported_flows": 190,
+          "reported_input_packets": 1194,
+          "reported_ipv4_packets": 1194,
+          "reported_tcp_packets": 1194,
+          "reported_udp_packets": 0
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 158192,
+      "source_pcap": "bf_ssh/bf_ssh/L1/run01/ssh-bf_ssh-L1-run01.pcap",
+      "source_sha256": "76d8efa5bd7b6d529613936f4a3b8409c714aede4a14e6d20b88deb2f6c5b8db"
+    },
+    {
+      "attack_id": "dos_fin_flood",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 2436834,
+          "packets": 2436834,
+          "tcp": 2436834
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_flows_recovered_after_sll2_conversion",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 110695523,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 66036,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "0bf3ecd045b8b950c26de43c37e2d2c34fa549d101896bffcd892b7458b282e6",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 2436834,
+          "reported_flows": 66036,
+          "reported_input_packets": 2436834,
+          "reported_ipv4_packets": 2436834,
+          "reported_tcp_packets": 2436834,
+          "reported_udp_packets": 0
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 185433147,
+      "source_pcap": "dos_fin_flood/dos_fin_flood/L1/run01/http-dos_fin_flood-L1-run01.pcap",
+      "source_sha256": "d4e8dd1883a714b5d8185bcdd68ee112b91afc268867877252a9ac1cdd05fb9a"
+    },
+    {
+      "attack_id": "dos_http_slowloris",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 3303,
+          "packets": 3303,
+          "tcp": 3303
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_flows_recovered_after_sll2_conversion",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 723511,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 325,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "e7cccd929ffabf10f7c679da6d4390c7e1f8b6c48abfb4d536281afd1b9a7ace",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 3303,
+          "reported_flows": 325,
+          "reported_input_packets": 3303,
+          "reported_ipv4_packets": 3303,
+          "reported_tcp_packets": 3303,
+          "reported_udp_packets": 0
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 511599,
+      "source_pcap": "dos_http_slowloris/dos_http_slowloris/L1/run01/http-dos_http_slowloris-L1-run01.pcap",
+      "source_sha256": "5488fe32ed90e65a781929a163b3cfc9613b95e320b4142ea617f290e62e6c44"
+    },
+    {
+      "attack_id": "dos_syn_flood",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 3196,
+          "packets": 3196,
+          "tcp": 3196
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_flows_recovered_after_sll2_conversion",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 2353034,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 1555,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "44acfbb2bcbaabb286d8427133f70198554c62eaf3dbc3112220ec4de8ab9d81",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 3196,
+          "reported_flows": 1555,
+          "reported_input_packets": 3196,
+          "reported_ipv4_packets": 3196,
+          "reported_tcp_packets": 3196,
+          "reported_udp_packets": 0
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 474527,
+      "source_pcap": "dos_syn_flood/dos_syn_flood/L1/run01/http-dos_syn_flood-L1-run01.pcap",
+      "source_sha256": "ac9eadcbb9f3e9d2b5aaf01a39253809913bd89ef3b0acd3a0256e873da93f58"
+    },
+    {
+      "attack_id": "iot_mqtt_bruteforce",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 9954,
+          "packets": 9954,
+          "tcp": 9954
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_flows_recovered_after_sll2_conversion",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 2700585,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 1319,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "93fb937368e0f597c75b6baa7a0ccd95d99cd913e2844c648fa1784904ed172d",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 9954,
+          "reported_flows": 1319,
+          "reported_input_packets": 9954,
+          "reported_ipv4_packets": 9954,
+          "reported_tcp_packets": 9954,
+          "reported_udp_packets": 0
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 924609,
+      "source_pcap": "iot_mqtt_bruteforce/iot_mqtt_bruteforce/L1/run01/mqtt-iot_mqtt_bruteforce-L1-run01.pcap",
+      "source_sha256": "19b6ea90b4199206a8e68fae275d89e515ad7d500f56d9e06aef9611133ca573"
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 42858,
+          "packets": 42858,
+          "tcp": 42858
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_flows_recovered_after_sll2_conversion",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 8423951,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 3989,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "eaac9906ff2adf7d4acbca5c02e60d2ed891679b8a619a448c8c5020ad5a4857",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 42858,
+          "reported_flows": 3989,
+          "reported_input_packets": 42858,
+          "reported_ipv4_packets": 42858,
+          "reported_tcp_packets": 42858,
+          "reported_udp_packets": 0
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 4503753,
+      "source_pcap": "iot_mqtt_qos_amplification/iot_mqtt_qos_amplification/L1/run01/mqtt-iot_mqtt_qos_amplification-L1-run01.pcap",
+      "source_sha256": "581b006e4c0c993c2156cf71858d74f0356e2233b6b5b87a0c538eec856f7be0"
+    },
+    {
+      "attack_id": "recon_port_scanner_tcp",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "icmp": 10,
+          "ipv4": 9411,
+          "ipv6": 22,
+          "other_ethertype": 165,
+          "packets": 9598,
+          "tcp": 9403,
+          "udp": 14
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_subset_recovered_non_tcp_ignored",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 4679279,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 2627,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "d7fb5d985fb878da0f4933de11d85942fb12d2b6f30b80a8dd054a4ad13e3151",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 9598,
+          "reported_flows": 2627,
+          "reported_input_packets": 9598,
+          "reported_ipv4_packets": 9411,
+          "reported_tcp_packets": 9393,
+          "reported_udp_packets": 13
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 1564006,
+      "source_pcap": "recon_port_scanner_tcp/recon_port_scanner_tcp/L1/run01/http-recon_port_scanner_tcp-L1-run01.pcap",
+      "source_sha256": "56d74ed9dbb1cb0dd64292673688699c759b60b5128f6d0f14cb7cf7451dd6cb"
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "icmp": 26,
+          "ipv4": 14418,
+          "ipv6": 50,
+          "other_ethertype": 126,
+          "packets": 14594,
+          "tcp": 14375,
+          "udp": 58
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_subset_recovered_non_tcp_ignored",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 5372372,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 2935,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "33e5200768e05522f7375e8ebb19cfcca02009d1d13b9241994f6565a37b71f4",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 14594,
+          "reported_flows": 2935,
+          "reported_input_packets": 14594,
+          "reported_ipv4_packets": 14418,
+          "reported_tcp_packets": 14355,
+          "reported_udp_packets": 58
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 4583195,
+      "source_pcap": "recon_port_scanner_vuln/recon_port_scanner_vuln/L1/run01/http-recon_port_scanner_vuln-L1-run01.pcap",
+      "source_sha256": "45cf305256280dee70d2ea044d7176f6e8bb75c2f1c999f6b215e18d3d14eef7"
+    },
+    {
+      "attack_id": "php_lfi_enumeration",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 57770,
+          "packets": 57770,
+          "tcp": 57770
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_flows_recovered_after_sll2_conversion",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 21352518,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 10960,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "b7bf76fc37d74cdafb075fd0d5cfdd9cc5ccc2b95f059de52b4e174d705e548f",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 57770,
+          "reported_flows": 10960,
+          "reported_input_packets": 57770,
+          "reported_ipv4_packets": 57770,
+          "reported_tcp_packets": 57770,
+          "reported_udp_packets": 0
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 13136028,
+      "source_pcap": "php_lfi_enumeration/php_lfi_enumeration/L1/run01/http-php_lfi_enumeration-L1-run01.pcap",
+      "source_sha256": "6aa23d1dc950697b51ac3b42c2b6d381dd7ae9656c8adde585c84bebcf3f3330"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 4030,
+          "packets": 4030,
+          "tcp": 4030
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_flows_recovered_after_sll2_conversion",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 727447,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 279,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "eaf3c96e3ee81e0a8826787dd8c9951015bf78af1bd624d8659f507d5da6a7aa",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 4030,
+          "reported_flows": 279,
+          "reported_input_packets": 4030,
+          "reported_ipv4_packets": 4030,
+          "reported_tcp_packets": 4030,
+          "reported_udp_packets": 0
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 10247732,
+      "source_pcap": "web_https_heartbleed/web_https_heartbleed/L1/run01/https-web_https_heartbleed-L1-run01.pcap",
+      "source_sha256": "23c8ecb6cc98541fe664a6baf86e78df65717376ad11b5f2822145893babcf35"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 1643,
+          "packets": 1643,
+          "tcp": 1643
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_flows_recovered_after_sll2_conversion",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 639484,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 330,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "19648d261618183ff7b20264defa97ce32b5185211cd5d79a0d754cb00053ce9",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 1643,
+          "reported_flows": 330,
+          "reported_input_packets": 1643,
+          "reported_ipv4_packets": 1643,
+          "reported_tcp_packets": 1643,
+          "reported_udp_packets": 0
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 361018,
+      "source_pcap": "web_sql_injection/web_sql_injection/L1/run01/http-web_sql_injection-L1-run01.pcap",
+      "source_sha256": "999fb1ea78397d9e0c0a75600e98e74c66584cff8e4480b73ebb88dfbd5580c6"
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 2172,
+          "packets": 2172,
+          "tcp": 2172
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_flows_recovered_after_sll2_conversion",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 722558,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 371,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "39125a738f26c7b500049e71e985e048c758a91bee101e32e7195584853838df",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 2172,
+          "reported_flows": 371,
+          "reported_input_packets": 2172,
+          "reported_ipv4_packets": 2172,
+          "reported_tcp_packets": 2172,
+          "reported_udp_packets": 0
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 619101,
+      "source_pcap": "web_xss_scanner/web_xss_scanner/L1/run01/http-web_xss_scanner-L1-run01.pcap",
+      "source_sha256": "9282078aab04033340cf2c80e20cca14e3f19f752de9bbb92142d9d7198cf135"
+    }
+  ],
+  "run_id": "run01",
+  "schema_version": "1.0",
+  "selection": {
+    "file": "analises/ntlflowlyzer/amostra_piloto_elegiveis.json",
+    "manifest": {
+      "attacks": [
+        {
+          "attack_id": "bf_ssh",
+          "rationale": "Representa tentativas repetidas de autentica\u00e7\u00e3o em servi\u00e7o remoto TCP.",
+          "stratum": "brute_force_remote_access"
+        },
+        {
+          "attack_id": "dos_fin_flood",
+          "rationale": "Exercita o extrator com milh\u00f5es de segmentos TCP e PCAP de alto volume.",
+          "stratum": "transport_flood_high_volume"
+        },
+        {
+          "attack_id": "dos_http_slowloris",
+          "rationale": "Representa conex\u00f5es HTTP/TCP mantidas parcialmente abertas.",
+          "stratum": "application_dos_slow_connection"
+        },
+        {
+          "attack_id": "dos_syn_flood",
+          "rationale": "Representa flood TCP baseado na abertura de conex\u00f5es.",
+          "stratum": "transport_flood_connection_setup"
+        },
+        {
+          "attack_id": "iot_mqtt_bruteforce",
+          "rationale": "Representa abuso de autentica\u00e7\u00e3o no protocolo MQTT sobre TCP.",
+          "stratum": "iot_mqtt_authentication"
+        },
+        {
+          "attack_id": "iot_mqtt_qos_amplification",
+          "rationale": "Representa publica\u00e7\u00e3o MQTT com sem\u00e2ntica de QoS e maior volume de mensagens.",
+          "stratum": "iot_mqtt_message_amplification"
+        },
+        {
+          "attack_id": "recon_port_scanner_tcp",
+          "rationale": "Representa varredura TCP de portas por conex\u00e3o.",
+          "stratum": "reconnaissance_tcp_connect"
+        },
+        {
+          "attack_id": "recon_port_scanner_vuln",
+          "rationale": "Representa reconhecimento TCP com scripts de vulnerabilidade.",
+          "stratum": "reconnaissance_vulnerability_scripts"
+        },
+        {
+          "attack_id": "php_lfi_enumeration",
+          "rationale": "Representa enumera\u00e7\u00e3o de inclus\u00e3o de arquivos por requisi\u00e7\u00f5es HTTP.",
+          "stratum": "web_lfi_enumeration"
+        },
+        {
+          "attack_id": "web_https_heartbleed",
+          "rationale": "Representa abuso no protocolo TLS transportado por TCP.",
+          "stratum": "web_tls_protocol_abuse"
+        },
+        {
+          "attack_id": "web_sql_injection",
+          "rationale": "Representa inje\u00e7\u00e3o SQL conduzida por requisi\u00e7\u00f5es HTTP.",
+          "stratum": "web_injection"
+        },
+        {
+          "attack_id": "web_xss_scanner",
+          "rationale": "Representa varredura de XSS por requisi\u00e7\u00f5es HTTP.",
+          "stratum": "web_xss_scanning"
+        }
+      ],
+      "campaign_id": "all_5runs_4levels",
+      "level": "L1",
+      "run_id": "run01",
+      "sample_id": "ntlflowlyzer_eligible_stratified_v1",
+      "schema_version": "1.0",
+      "selection_basis": [
+        "Somente ataques classificados como eleg\u00edveis IPv4/TCP.",
+        "Cobertura das cinco categorias presentes entre os 23 ataques eleg\u00edveis.",
+        "Diversidade de comportamento: autentica\u00e7\u00e3o, floods de transporte e aplica\u00e7\u00e3o, MQTT, reconhecimento e ataques web.",
+        "Inclus\u00e3o de um PCAP de alto volume para observar estabilidade e custo de processamento."
+      ]
+    },
+    "sha256": "3e4aa6670bac891b4e04eda35bad3fa2cafdc20da2a201dd432ba82df11ad9ca"
+  },
+  "threads": 8,
+  "versions": {
+    "NTLFlowLyzer": "0.1.0",
+    "dpkt": "1.9.8"
+  }
+}

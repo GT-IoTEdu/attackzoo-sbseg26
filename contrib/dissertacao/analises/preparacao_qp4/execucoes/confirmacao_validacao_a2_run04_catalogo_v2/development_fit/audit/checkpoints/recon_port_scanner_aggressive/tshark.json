@@ -1,0 +1,61 @@
+{
+  "audited_at_utc": "2026-10-05T00:17:53+00:00",
+  "auditor_sha256": "d71844298ce845b4ae3e19853cab95b666cfacafb2b5b0fca8ca3b1eb265ce8d",
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "candidates": [
+    {
+      "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+      "logical_status": "alias_of_full_reference",
+      "model_id": "candidate-bf89cee1e246ef94",
+      "status": "approved"
+    }
+  ],
+  "development_only_fit": true,
+  "errors": [],
+  "file_fingerprints": [
+    {
+      "bytes": 6302,
+      "mtime_ns": 1791157697395690846,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/tshark/checkpoint.json"
+    },
+    {
+      "bytes": 1866,
+      "mtime_ns": 1791157697370690763,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/tshark/model_records/candidate-bf89cee1e246ef94.json"
+    },
+    {
+      "bytes": 1949,
+      "mtime_ns": 1791157697368690757,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/tshark/model_records/full_reference.json"
+    },
+    {
+      "bytes": 169166,
+      "mtime_ns": 1791157697364690743,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/tshark/models/full_reference.joblib"
+    },
+    {
+      "bytes": 15543,
+      "mtime_ns": 1791157695717685273,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/tshark/transformer.json"
+    }
+  ],
+  "fit_manifest_sha256": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+  "fitter_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "full_reference": {
+    "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+    "model_id": "full_reference",
+    "model_semantic_sha256": "62ce7685deb0fb7087a52d7ee0f023946b2eb26c23e2210e623a8b88844ea2a2",
+    "model_sha256": "dbce54fa6a5ff851f751036a92cbc6f428665c77b785554d5f3b79f1d4f4a547",
+    "status": "approved",
+    "training_matrix_sha256": "2038ca94d668df8867df858b50cc312dc1b1816f0c395389336d7966e40b9213"
+  },
+  "pair_checkpoint_sha256": "41b3be8e3960821cfb47be5f477728c644551582c67a421a3d3704d28b13698f",
+  "pair_identity": "recon_port_scanner_aggressive/tshark",
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "approved",
+  "transformer_sha256": "e001a5d3157a47349d9eafb09f4b8cb3f0e33c8bb7132402f97b4192af03d12d",
+  "validation_values_accessed": false
+}

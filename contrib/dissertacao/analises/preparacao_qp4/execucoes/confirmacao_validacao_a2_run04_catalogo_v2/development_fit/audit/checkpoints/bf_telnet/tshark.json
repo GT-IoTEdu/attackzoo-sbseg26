@@ -1,0 +1,61 @@
+{
+  "audited_at_utc": "2026-10-05T00:02:59+00:00",
+  "auditor_sha256": "d71844298ce845b4ae3e19853cab95b666cfacafb2b5b0fca8ca3b1eb265ce8d",
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "candidates": [
+    {
+      "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+      "logical_status": "alias_of_full_reference",
+      "model_id": "candidate-bf89cee1e246ef94",
+      "status": "approved"
+    }
+  ],
+  "development_only_fit": true,
+  "errors": [],
+  "file_fingerprints": [
+    {
+      "bytes": 5781,
+      "mtime_ns": 1791156779110647063,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/checkpoint.json"
+    },
+    {
+      "bytes": 1826,
+      "mtime_ns": 1791156779097647021,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/model_records/candidate-bf89cee1e246ef94.json"
+    },
+    {
+      "bytes": 1910,
+      "mtime_ns": 1791156779082646971,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/model_records/full_reference.json"
+    },
+    {
+      "bytes": 146467,
+      "mtime_ns": 1791156779078646958,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/models/full_reference.joblib"
+    },
+    {
+      "bytes": 13657,
+      "mtime_ns": 1791156777642642235,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/transformer.json"
+    }
+  ],
+  "fit_manifest_sha256": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+  "fitter_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "full_reference": {
+    "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+    "model_id": "full_reference",
+    "model_semantic_sha256": "a211aa99a7aa48a44a673e40921bc00da60c3a0466199b585daf17fa134e54b7",
+    "model_sha256": "2c2b37ec3fd32cfefe22c72a7c800bf3e017fc7c2e3609701ede9bbe41fc3b58",
+    "status": "approved",
+    "training_matrix_sha256": "25689f0f05319f3e10e45cfef2b214468c0d84f3e6d5f00419beaf1a59782213"
+  },
+  "pair_checkpoint_sha256": "aacb3dd77786c5edd89fb136990bc712bb37f1ca2d34cacc8b1cde6786cabb1f",
+  "pair_identity": "bf_telnet/tshark",
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "approved",
+  "transformer_sha256": "ab15595b938c68b381527720160fe3e1d3ed1b0c1b1f157d1705f3a926d97ddd",
+  "validation_values_accessed": false
+}

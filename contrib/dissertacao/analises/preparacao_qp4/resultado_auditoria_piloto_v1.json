@@ -1,0 +1,686 @@
+{
+  "audited_at_utc": "2026-09-08T17:51:38+00:00",
+  "audited_tasks": 20,
+  "bytes": 1086057,
+  "errors": [],
+  "expected_tasks": 20,
+  "pilot_status": "completed",
+  "pipeline_id": "qp4_preparation_pilot_run01_v1",
+  "reports": [
+    {
+      "bytes": 115440,
+      "domains": {
+        "condition": {
+          "attack_present": 10528
+        },
+        "extractor": {
+          "tshark": 10528
+        },
+        "label_scheme": {
+          "permissive": 10528
+        },
+        "phase": {
+          "attack": 7708,
+          "cooldown": 1317,
+          "warmup": 1503
+        },
+        "provenance": {
+          "attacker_generated": 7593,
+          "indeterminate": 2935
+        },
+        "row_label": {
+          "attack": 7593,
+          "indeterminate": 2935
+        },
+        "run_id": {
+          "run01": 10528
+        }
+      },
+      "identity": "tshark/attack/recon_port_scanner_aggressive/L1/run01",
+      "included_rows": 7593,
+      "rows": 10528,
+      "status": "valid"
+    },
+    {
+      "bytes": 185937,
+      "domains": {
+        "condition": {
+          "attack_present": 22951
+        },
+        "extractor": {
+          "tshark": 22951
+        },
+        "label_scheme": {
+          "permissive": 22951
+        },
+        "phase": {
+          "attack": 12443,
+          "cooldown": 5248,
+          "warmup": 5260
+        },
+        "provenance": {
+          "attacker_generated": 282,
+          "indeterminate": 22669
+        },
+        "row_label": {
+          "attack": 282,
+          "indeterminate": 22669
+        },
+        "run_id": {
+          "run01": 22951
+        }
+      },
+      "identity": "tshark/attack/net_arp_spoof/L1/run01",
+      "included_rows": 282,
+      "rows": 22951,
+      "status": "valid"
+    },
+    {
+      "bytes": 27786,
+      "domains": {
+        "condition": {
+          "attack_present": 1643
+        },
+        "extractor": {
+          "tshark": 1643
+        },
+        "label_scheme": {
+          "permissive": 1643
+        },
+        "phase": {
+          "attack": 871,
+          "cooldown": 392,
+          "warmup": 380
+        },
+        "provenance": {
+          "attacker_generated": 444,
+          "indeterminate": 772,
+          "target_response": 427
+        },
+        "row_label": {
+          "attack": 871,
+          "indeterminate": 772
+        },
+        "run_id": {
+          "run01": 1643
+        }
+      },
+      "identity": "tshark/attack/web_sql_injection/L1/run01",
+      "included_rows": 871,
+      "rows": 1643,
+      "status": "valid"
+    },
+    {
+      "bytes": 24854,
+      "domains": {
+        "condition": {
+          "attack_present": 1194
+        },
+        "extractor": {
+          "tshark": 1194
+        },
+        "label_scheme": {
+          "permissive": 1194
+        },
+        "phase": {
+          "attack": 872,
+          "cooldown": 161,
+          "warmup": 161
+        },
+        "provenance": {
+          "attacker_generated": 427,
+          "indeterminate": 322,
+          "target_response": 445
+        },
+        "row_label": {
+          "attack": 872,
+          "indeterminate": 322
+        },
+        "run_id": {
+          "run01": 1194
+        }
+      },
+      "identity": "tshark/attack/bf_ssh/L1/run01",
+      "included_rows": 872,
+      "rows": 1194,
+      "status": "valid"
+    },
+    {
+      "bytes": 59757,
+      "domains": {
+        "condition": {
+          "attack_present": 5138
+        },
+        "extractor": {
+          "tshark": 5138
+        },
+        "label_scheme": {
+          "permissive": 5138
+        },
+        "phase": {
+          "attack": 2771,
+          "cooldown": 1214,
+          "warmup": 1153
+        },
+        "provenance": {
+          "attacker_generated": 284,
+          "indeterminate": 4854
+        },
+        "row_label": {
+          "attack": 284,
+          "indeterminate": 4854
+        },
+        "run_id": {
+          "run01": 5138
+        }
+      },
+      "identity": "tshark/attack/exf_dns_tunneling/L1/run01",
+      "included_rows": 284,
+      "rows": 5138,
+      "status": "valid"
+    },
+    {
+      "bytes": 46685,
+      "domains": {
+        "condition": {
+          "attack_present": 3196
+        },
+        "extractor": {
+          "tshark": 3196
+        },
+        "label_scheme": {
+          "permissive": 3196
+        },
+        "phase": {
+          "attack": 2308,
+          "cooldown": 508,
+          "warmup": 380
+        },
+        "provenance": {
+          "attacker_generated": 1644,
+          "indeterminate": 888,
+          "target_response": 664
+        },
+        "row_label": {
+          "attack": 2308,
+          "indeterminate": 888
+        },
+        "run_id": {
+          "run01": 3196
+        }
+      },
+      "identity": "tshark/attack/dos_syn_flood/L1/run01",
+      "included_rows": 2308,
+      "rows": 3196,
+      "status": "valid"
+    },
+    {
+      "bytes": 41458,
+      "domains": {
+        "condition": {
+          "attack_present": 3409
+        },
+        "extractor": {
+          "tshark": 3409
+        },
+        "label_scheme": {
+          "permissive": 3409
+        },
+        "phase": {
+          "attack": 2230,
+          "cooldown": 603,
+          "warmup": 576
+        },
+        "provenance": {
+          "attacker_generated": 1197,
+          "indeterminate": 1179,
+          "target_response": 1033
+        },
+        "row_label": {
+          "attack": 2230,
+          "indeterminate": 1179
+        },
+        "run_id": {
+          "run01": 3409
+        }
+      },
+      "identity": "tshark/attack/iot_mqtt_lwt_abuse/L1/run01",
+      "included_rows": 2230,
+      "rows": 3409,
+      "status": "valid"
+    },
+    {
+      "bytes": 15338,
+      "domains": {
+        "condition": {
+          "benign_control": 200
+        },
+        "extractor": {
+          "tshark": 200
+        },
+        "label_scheme": {
+          "permissive": 200
+        },
+        "phase": {
+          "attack": 200
+        },
+        "provenance": {
+          "benign_probe_or_client": 200
+        },
+        "row_label": {
+          "benign": 200
+        },
+        "run_id": {
+          "run01": 200
+        }
+      },
+      "identity": "tshark/benign/http/medium/run01",
+      "included_rows": 200,
+      "rows": 200,
+      "status": "valid"
+    },
+    {
+      "bytes": 15456,
+      "domains": {
+        "condition": {
+          "benign_control": 212
+        },
+        "extractor": {
+          "tshark": 212
+        },
+        "label_scheme": {
+          "permissive": 212
+        },
+        "phase": {
+          "attack": 212
+        },
+        "provenance": {
+          "benign_probe_or_client": 212
+        },
+        "row_label": {
+          "benign": 212
+        },
+        "run_id": {
+          "run01": 212
+        }
+      },
+      "identity": "tshark/benign/mqtt/medium/run01",
+      "included_rows": 212,
+      "rows": 212,
+      "status": "valid"
+    },
+    {
+      "bytes": 16764,
+      "domains": {
+        "condition": {
+          "benign_control": 376
+        },
+        "extractor": {
+          "tshark": 376
+        },
+        "label_scheme": {
+          "permissive": 376
+        },
+        "phase": {
+          "attack": 304,
+          "cooldown": 72
+        },
+        "provenance": {
+          "benign_probe_or_client": 304,
+          "indeterminate": 72
+        },
+        "row_label": {
+          "benign": 304,
+          "indeterminate": 72
+        },
+        "run_id": {
+          "run01": 376
+        }
+      },
+      "identity": "tshark/benign/ssh/medium/run01",
+      "included_rows": 304,
+      "rows": 376,
+      "status": "valid"
+    },
+    {
+      "bytes": 113351,
+      "domains": {
+        "condition": {
+          "attack_present": 10528
+        },
+        "extractor": {
+          "scapy": 10528
+        },
+        "label_scheme": {
+          "permissive": 10528
+        },
+        "phase": {
+          "attack": 7708,
+          "cooldown": 1317,
+          "warmup": 1503
+        },
+        "provenance": {
+          "attacker_generated": 7576,
+          "indeterminate": 2952
+        },
+        "row_label": {
+          "attack": 7576,
+          "indeterminate": 2952
+        },
+        "run_id": {
+          "run01": 10528
+        }
+      },
+      "identity": "scapy/attack/recon_port_scanner_aggressive/L1/run01",
+      "included_rows": 7576,
+      "rows": 10528,
+      "status": "valid"
+    },
+    {
+      "bytes": 185498,
+      "domains": {
+        "condition": {
+          "attack_present": 22951
+        },
+        "extractor": {
+          "scapy": 22951
+        },
+        "label_scheme": {
+          "permissive": 22951
+        },
+        "phase": {
+          "attack": 12443,
+          "cooldown": 5248,
+          "warmup": 5260
+        },
+        "provenance": {
+          "indeterminate": 22951
+        },
+        "row_label": {
+          "indeterminate": 22951
+        },
+        "run_id": {
+          "run01": 22951
+        }
+      },
+      "identity": "scapy/attack/net_arp_spoof/L1/run01",
+      "included_rows": 0,
+      "rows": 22951,
+      "status": "valid"
+    },
+    {
+      "bytes": 26500,
+      "domains": {
+        "condition": {
+          "attack_present": 1643
+        },
+        "extractor": {
+          "scapy": 1643
+        },
+        "label_scheme": {
+          "permissive": 1643
+        },
+        "phase": {
+          "attack": 871,
+          "cooldown": 392,
+          "warmup": 380
+        },
+        "provenance": {
+          "attacker_generated": 444,
+          "indeterminate": 772,
+          "target_response": 427
+        },
+        "row_label": {
+          "attack": 871,
+          "indeterminate": 772
+        },
+        "run_id": {
+          "run01": 1643
+        }
+      },
+      "identity": "scapy/attack/web_sql_injection/L1/run01",
+      "included_rows": 871,
+      "rows": 1643,
+      "status": "valid"
+    },
+    {
+      "bytes": 23642,
+      "domains": {
+        "condition": {
+          "attack_present": 1194
+        },
+        "extractor": {
+          "scapy": 1194
+        },
+        "label_scheme": {
+          "permissive": 1194
+        },
+        "phase": {
+          "attack": 872,
+          "cooldown": 161,
+          "warmup": 161
+        },
+        "provenance": {
+          "attacker_generated": 427,
+          "indeterminate": 322,
+          "target_response": 445
+        },
+        "row_label": {
+          "attack": 872,
+          "indeterminate": 322
+        },
+        "run_id": {
+          "run01": 1194
+        }
+      },
+      "identity": "scapy/attack/bf_ssh/L1/run01",
+      "included_rows": 872,
+      "rows": 1194,
+      "status": "valid"
+    },
+    {
+      "bytes": 58412,
+      "domains": {
+        "condition": {
+          "attack_present": 5138
+        },
+        "extractor": {
+          "scapy": 5138
+        },
+        "label_scheme": {
+          "permissive": 5138
+        },
+        "phase": {
+          "attack": 2771,
+          "cooldown": 1214,
+          "warmup": 1153
+        },
+        "provenance": {
+          "attacker_generated": 284,
+          "indeterminate": 4854
+        },
+        "row_label": {
+          "attack": 284,
+          "indeterminate": 4854
+        },
+        "run_id": {
+          "run01": 5138
+        }
+      },
+      "identity": "scapy/attack/exf_dns_tunneling/L1/run01",
+      "included_rows": 284,
+      "rows": 5138,
+      "status": "valid"
+    },
+    {
+      "bytes": 45309,
+      "domains": {
+        "condition": {
+          "attack_present": 3196
+        },
+        "extractor": {
+          "scapy": 3196
+        },
+        "label_scheme": {
+          "permissive": 3196
+        },
+        "phase": {
+          "attack": 2308,
+          "cooldown": 508,
+          "warmup": 380
+        },
+        "provenance": {
+          "attacker_generated": 1644,
+          "indeterminate": 888,
+          "target_response": 664
+        },
+        "row_label": {
+          "attack": 2308,
+          "indeterminate": 888
+        },
+        "run_id": {
+          "run01": 3196
+        }
+      },
+      "identity": "scapy/attack/dos_syn_flood/L1/run01",
+      "included_rows": 2308,
+      "rows": 3196,
+      "status": "valid"
+    },
+    {
+      "bytes": 40021,
+      "domains": {
+        "condition": {
+          "attack_present": 3409
+        },
+        "extractor": {
+          "scapy": 3409
+        },
+        "label_scheme": {
+          "permissive": 3409
+        },
+        "phase": {
+          "attack": 2230,
+          "cooldown": 603,
+          "warmup": 576
+        },
+        "provenance": {
+          "attacker_generated": 1197,
+          "indeterminate": 1179,
+          "target_response": 1033
+        },
+        "row_label": {
+          "attack": 2230,
+          "indeterminate": 1179
+        },
+        "run_id": {
+          "run01": 3409
+        }
+      },
+      "identity": "scapy/attack/iot_mqtt_lwt_abuse/L1/run01",
+      "included_rows": 2230,
+      "rows": 3409,
+      "status": "valid"
+    },
+    {
+      "bytes": 14106,
+      "domains": {
+        "condition": {
+          "benign_control": 200
+        },
+        "extractor": {
+          "scapy": 200
+        },
+        "label_scheme": {
+          "permissive": 200
+        },
+        "phase": {
+          "attack": 200
+        },
+        "provenance": {
+          "benign_probe_or_client": 200
+        },
+        "row_label": {
+          "benign": 200
+        },
+        "run_id": {
+          "run01": 200
+        }
+      },
+      "identity": "scapy/benign/http/medium/run01",
+      "included_rows": 200,
+      "rows": 200,
+      "status": "valid"
+    },
+    {
+      "bytes": 14217,
+      "domains": {
+        "condition": {
+          "benign_control": 212
+        },
+        "extractor": {
+          "scapy": 212
+        },
+        "label_scheme": {
+          "permissive": 212
+        },
+        "phase": {
+          "attack": 212
+        },
+        "provenance": {
+          "benign_probe_or_client": 212
+        },
+        "row_label": {
+          "benign": 212
+        },
+        "run_id": {
+          "run01": 212
+        }
+      },
+      "identity": "scapy/benign/mqtt/medium/run01",
+      "included_rows": 212,
+      "rows": 212,
+      "status": "valid"
+    },
+    {
+      "bytes": 15526,
+      "domains": {
+        "condition": {
+          "benign_control": 376
+        },
+        "extractor": {
+          "scapy": 376
+        },
+        "label_scheme": {
+          "permissive": 376
+        },
+        "phase": {
+          "attack": 304,
+          "cooldown": 72
+        },
+        "provenance": {
+          "benign_probe_or_client": 304,
+          "indeterminate": 72
+        },
+        "row_label": {
+          "benign": 304,
+          "indeterminate": 72
+        },
+        "run_id": {
+          "run01": 376
+        }
+      },
+      "identity": "scapy/benign/ssh/medium/run01",
+      "included_rows": 304,
+      "rows": 376,
+      "status": "valid"
+    }
+  ],
+  "rows": 97694,
+  "schema_version": 1,
+  "selection_id": "qp4_preparation_pilot_run01_v1",
+  "status": "completed",
+  "warnings": [
+    "scapy/attack/net_arp_spoof/L1/run01: no analysis-included rows; extractor/protocol pair is structurally unavailable in this pilot"
+  ]
+}

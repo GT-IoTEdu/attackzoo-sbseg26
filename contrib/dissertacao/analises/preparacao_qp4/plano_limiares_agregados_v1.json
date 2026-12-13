@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "plan_id": "qp4_restrictive_aggregation_thresholds_v1",
+  "status": "frozen_before_characterization",
+  "frozen_on": "2026-09-09",
+  "scope": {
+    "level": "L1",
+    "development_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "benign_profiles": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "attacks": [
+      "recon_port_scanner_aggressive",
+      "bf_ssh"
+    ],
+    "extractors": [
+      "tshark",
+      "scapy",
+      "ntlflowlyzer"
+    ]
+  },
+  "aggregation": {
+    "window_type": "fixed_non_overlapping",
+    "anchor": "active_phase_start",
+    "candidate_window_seconds": [
+      5,
+      10,
+      20
+    ],
+    "selection": "Choose the shortest candidate window with zero positive benign development windows and at least one positive window in every adversarial development run.",
+    "threshold": "For each observable component, use one plus the maximum value observed in matched benign controls. No percentile or manual adjustment is allowed.",
+    "tie_breaker": "Candidate windows are evaluated in ascending order; the first viable candidate is frozen."
+  },
+  "timestamp_interpretation": {
+    "packet_epoch_fields": "UTC Unix epoch",
+    "ntlflowlyzer_naive_timestamp_timezone": "America/Sao_Paulo"
+  },
+  "rules": {
+    "recon_port_scanner_aggressive": {
+      "service": "http",
+      "packet_extractors": {
+        "extractors": [
+          "tshark",
+          "scapy"
+        ],
+        "eligible_rows": "Rows in the active phase whose destination IP equals the recorded target.",
+        "components": [
+          {
+            "field": "distinct_destination_ports",
+            "unit": "distinct TCP or UDP destination ports per window"
+          },
+          {
+            "field": "ip_protocol_diversity",
+            "unit": "distinct observed IPv4 protocol numbers per window"
+          }
+        ],
+        "predicate": "distinct_destination_ports >= port_threshold OR ip_protocol_diversity >= protocol_threshold",
+        "rationale": "The multi-port component detects the main TCP scan burst; protocol diversity retains the auxiliary probes without requiring every scan window to be multi-protocol."
+      },
+      "ntlflowlyzer": {
+        "extractors": [
+          "ntlflowlyzer"
+        ],
+        "eligible_rows": "Client-initiated TCP flows starting in the active phase, directed to the recorded target and containing at least one forward SYN.",
+        "components": [
+          {
+            "field": "distinct_destination_ports",
+            "unit": "distinct TCP destination ports per window"
+          }
+        ],
+        "predicate": "distinct_destination_ports >= port_threshold",
+        "rationale": "NTLFlowLyzer 0.1.0 exposes only the TCP subset. Protocol diversity is structurally unavailable and must not be imputed; UDP and ICMP remain outside this track."
+      }
+    },
+    "bf_ssh": {
+      "service": "ssh",
+      "all_extractors": {
+        "extractors": [
+          "tshark",
+          "scapy",
+          "ntlflowlyzer"
+        ],
+        "eligible_rows": "Distinct client-initiated TCP connections or flows starting in the active phase and directed to the recorded service port, with SYN present and ACK absent at the connection start.",
+        "components": [
+          {
+            "field": "connection_starts",
+            "unit": "distinct client connection starts per window"
+          }
+        ],
+        "predicate": "connection_starts >= connection_threshold",
+        "rationale": "Repeated connection starts separate Hydra's burst from the matched benign SSH workload without using encrypted credentials or authentication outcomes."
+      }
+    }
+  },
+  "ntlflowlyzer_partial_input": {
+    "attack_id": "recon_port_scanner_aggressive",
+    "eligibility": "partial",
+    "output_directory": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_l1_development",
+    "required_interpretation": "tcp_subset_only"
+  },
+  "guardrails": {
+    "max_output_gib": 1.0,
+    "min_free_gib": 256.0,
+    "max_load1": 30.0,
+    "min_available_memory_gib": 8.0,
+    "max_used_memory_percent": 85.0,
+    "max_process_rss_gib": 2.0
+  },
+  "protection": {
+    "development_only": true,
+    "validation_run_used": false,
+    "protected_test_run_used": false,
+    "classifier_metrics_used": false
+  }
+}

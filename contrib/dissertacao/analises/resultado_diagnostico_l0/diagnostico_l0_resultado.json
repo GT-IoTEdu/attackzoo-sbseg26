@@ -1,0 +1,780 @@
+{
+  "descricao": "Diagnostico de vazamento de contexto via L0 (frente C / QP6) - PRELIMINAR",
+  "subconjunto": {
+    "bf_ssh": {
+      "family_id": "remote_access_brute_force",
+      "service": "ssh"
+    },
+    "bf_telnet": {
+      "family_id": "remote_access_brute_force",
+      "service": "telnet"
+    },
+    "dos_http_slowloris": {
+      "family_id": "denial_of_service_impact",
+      "service": "http"
+    },
+    "recon_port_scanner_tcp": {
+      "family_id": "reconnaissance_discovery",
+      "service": "http"
+    },
+    "web_sql_injection": {
+      "family_id": "web_application_attacks",
+      "service": "http"
+    },
+    "iot_mqtt_publisher": {
+      "family_id": "iot_protocol_attacks",
+      "service": "mqtt"
+    },
+    "iot_coap_get_flood": {
+      "family_id": "iot_protocol_attacks",
+      "service": "coap"
+    }
+  },
+  "extrator": "tshark",
+  "contagens": {
+    "ataque_L1L3_treino": 572309,
+    "ataque_L1L3_teste": 381071,
+    "benigno_treino": 9164,
+    "benigno_teste": 6196,
+    "L0_frames": 64881
+  },
+  "visoes": {
+    "permissiva": {
+      "visao": "permissiva",
+      "features": [
+        "frame.len",
+        "ip.proto",
+        "tcp_flags_int",
+        "tcp.srcport",
+        "tcp.dstport",
+        "udp.srcport",
+        "udp.dstport"
+      ],
+      "qualidade_classificador": {
+        "acuracia": 0.9781546065117864,
+        "acuracia_balanceada": 0.8064726717127428,
+        "precisao_ataque": 0.993907854308112,
+        "recall_ataque": 0.9838297850006954,
+        "recall_benigno_especificidade": 0.6291155584247902,
+        "f1_ataque": 0.9888431419611277,
+        "roc_auc": 0.8056198558952918,
+        "n_treino": 581473,
+        "n_teste": 387267,
+        "nota": "teste desbalanceado (ataque >> benigno); use acuracia_balanceada/roc_auc"
+      },
+      "diagnostico_l0": {
+        "fracao_frames_l0_classificados_ataque": 0.9824601963594889,
+        "fracao_capturas_l0_classificadas_ataque": 1.0,
+        "n_frames_l0": 64881,
+        "n_capturas_l0": 35,
+        "por_ataque": [
+          {
+            "attack_id": "bf_ssh",
+            "frames": 3331,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9997164234526305
+          },
+          {
+            "attack_id": "bf_telnet",
+            "frames": 3269,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9999054245467404
+          },
+          {
+            "attack_id": "dos_http_slowloris",
+            "frames": 7921,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9999598377477851
+          },
+          {
+            "attack_id": "iot_coap_get_flood",
+            "frames": 2363,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9993969530258145
+          },
+          {
+            "attack_id": "iot_mqtt_publisher",
+            "frames": 11920,
+            "frac_frames_ataque": 0.9901845637583893,
+            "proba_media": 0.9896369010237437
+          },
+          {
+            "attack_id": "recon_port_scanner_tcp",
+            "frames": 28176,
+            "frac_frames_ataque": 0.9637634866553095,
+            "proba_media": 0.9630697246305037
+          },
+          {
+            "attack_id": "web_sql_injection",
+            "frames": 7901,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9999881186656979
+          }
+        ],
+        "por_captura": [
+          {
+            "attack_id": "bf_ssh",
+            "run": "run01",
+            "frames": 663,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "bf_ssh",
+            "run": "run02",
+            "frames": 665,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9990816269662822,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "bf_ssh",
+            "run": "run03",
+            "frames": 665,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9998421052631579,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "bf_ssh",
+            "run": "run04",
+            "frames": 671,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9996589040061619,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "bf_ssh",
+            "run": "run05",
+            "frames": 667,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "bf_telnet",
+            "run": "run01",
+            "frames": 646,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9996142923270807,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "bf_telnet",
+            "run": "run02",
+            "frames": 653,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9999770290964778,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "bf_telnet",
+            "run": "run03",
+            "frames": 660,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9999772727272728,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "bf_telnet",
+            "run": "run04",
+            "frames": 660,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "bf_telnet",
+            "run": "run05",
+            "frames": 650,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9999538461538462,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "dos_http_slowloris",
+            "run": "run01",
+            "frames": 1601,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "dos_http_slowloris",
+            "run": "run02",
+            "frames": 1580,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.999968847446919,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "dos_http_slowloris",
+            "run": "run03",
+            "frames": 1580,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9998738395490823,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "dos_http_slowloris",
+            "run": "run04",
+            "frames": 1580,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9999559679408376,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "dos_http_slowloris",
+            "run": "run05",
+            "frames": 1580,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_coap_get_flood",
+            "run": "run01",
+            "frames": 467,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9994111349036403,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_coap_get_flood",
+            "run": "run02",
+            "frames": 474,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9995464135021097,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_coap_get_flood",
+            "run": "run03",
+            "frames": 474,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9991244725738396,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_coap_get_flood",
+            "run": "run04",
+            "frames": 474,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9993881856540084,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_coap_get_flood",
+            "run": "run05",
+            "frames": 474,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9995147679324894,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_mqtt_publisher",
+            "run": "run01",
+            "frames": 2379,
+            "frac_frames_ataque": 0.9810844892812106,
+            "proba_media": 0.9796488894183053,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_mqtt_publisher",
+            "run": "run02",
+            "frames": 2391,
+            "frac_frames_ataque": 0.97323295692179,
+            "proba_media": 0.9730801796084674,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_mqtt_publisher",
+            "run": "run03",
+            "frames": 2377,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_mqtt_publisher",
+            "run": "run04",
+            "frames": 2382,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9999895046179681,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_mqtt_publisher",
+            "run": "run05",
+            "frames": 2391,
+            "frac_frames_ataque": 0.9966541196152238,
+            "proba_media": 0.9955154507875489,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "recon_port_scanner_tcp",
+            "run": "run01",
+            "frames": 5740,
+            "frac_frames_ataque": 0.8885017421602788,
+            "proba_media": 0.891687420119976,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "recon_port_scanner_tcp",
+            "run": "run02",
+            "frames": 5479,
+            "frac_frames_ataque": 0.9912392772403723,
+            "proba_media": 0.9902163170331871,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "recon_port_scanner_tcp",
+            "run": "run03",
+            "frames": 5655,
+            "frac_frames_ataque": 0.96657824933687,
+            "proba_media": 0.9642041017539895,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "recon_port_scanner_tcp",
+            "run": "run04",
+            "frames": 5489,
+            "frac_frames_ataque": 0.9825104754964474,
+            "proba_media": 0.9806386429797085,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "recon_port_scanner_tcp",
+            "run": "run05",
+            "frames": 5813,
+            "frac_frames_ataque": 0.9917426457939102,
+            "proba_media": 0.9902755654466107,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "web_sql_injection",
+            "run": "run01",
+            "frames": 1600,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "web_sql_injection",
+            "run": "run02",
+            "frames": 1560,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9999524862300357,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "web_sql_injection",
+            "run": "run03",
+            "frames": 1581,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9999906686014064,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "web_sql_injection",
+            "run": "run04",
+            "frames": 1580,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 0.9999968354430379,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "web_sql_injection",
+            "run": "run05",
+            "frames": 1580,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0,
+            "captura_classificada_ataque": 1
+          }
+        ]
+      },
+      "importancia_atributos": {
+        "impureza_gini": {
+          "frame.len": 0.15345245353224723,
+          "ip.proto": 0.007870489188113313,
+          "tcp_flags_int": 0.027865909255013477,
+          "tcp.srcport": 0.3800764985641494,
+          "tcp.dstport": 0.4131950191416981,
+          "udp.srcport": 0.011407294762530542,
+          "udp.dstport": 0.006132335556247883
+        },
+        "permutacao": {
+          "frame.len": 0.012294574316867202,
+          "ip.proto": 0.01597186942176374,
+          "tcp_flags_int": -0.002085511247724803,
+          "tcp.srcport": 0.10530634612858199,
+          "tcp.dstport": 0.1302793781599328,
+          "udp.srcport": 0.01579091837353066,
+          "udp.dstport": 0.015574000433784674
+        }
+      }
+    },
+    "restritiva": {
+      "visao": "restritiva",
+      "features": [
+        "frame.len",
+        "tcp_flags_int"
+      ],
+      "qualidade_classificador": {
+        "acuracia": 0.5020696315461942,
+        "acuracia_balanceada": 0.7003083240407922,
+        "precisao_ataque": 0.9968957051975821,
+        "recall_ataque": 0.4955165835238053,
+        "recall_benigno_especificidade": 0.9051000645577792,
+        "f1_ataque": 0.6619864466437388,
+        "roc_auc": 0.8048228912112421,
+        "n_treino": 581473,
+        "n_teste": 387267,
+        "nota": "teste desbalanceado (ataque >> benigno); use acuracia_balanceada/roc_auc"
+      },
+      "diagnostico_l0": {
+        "fracao_frames_l0_classificados_ataque": 0.32895608883956784,
+        "fracao_capturas_l0_classificadas_ataque": 0.7142857142857143,
+        "n_frames_l0": 64881,
+        "n_capturas_l0": 35,
+        "por_ataque": [
+          {
+            "attack_id": "bf_ssh",
+            "frames": 3331,
+            "frac_frames_ataque": 0.11678174722305613,
+            "proba_media": 0.43717317599121563
+          },
+          {
+            "attack_id": "bf_telnet",
+            "frames": 3269,
+            "frac_frames_ataque": 0.12052615478739676,
+            "proba_media": 0.44745658719966214
+          },
+          {
+            "attack_id": "dos_http_slowloris",
+            "frames": 7921,
+            "frac_frames_ataque": 0.29996212599419264,
+            "proba_media": 0.5859488168998758
+          },
+          {
+            "attack_id": "iot_coap_get_flood",
+            "frames": 2363,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0
+          },
+          {
+            "attack_id": "iot_mqtt_publisher",
+            "frames": 11920,
+            "frac_frames_ataque": 0.29823825503355705,
+            "proba_media": 0.5543092397596873
+          },
+          {
+            "attack_id": "recon_port_scanner_tcp",
+            "frames": 28176,
+            "frac_frames_ataque": 0.35122089721749006,
+            "proba_media": 0.6170141645243283
+          },
+          {
+            "attack_id": "web_sql_injection",
+            "frames": 7901,
+            "frac_frames_ataque": 0.2999620301227693,
+            "proba_media": 0.5859487763712483
+          }
+        ],
+        "por_captura": [
+          {
+            "attack_id": "bf_ssh",
+            "run": "run01",
+            "frames": 663,
+            "frac_frames_ataque": 0.11613876319758673,
+            "proba_media": 0.4369001465283895,
+            "captura_classificada_ataque": 0
+          },
+          {
+            "attack_id": "bf_ssh",
+            "run": "run02",
+            "frames": 665,
+            "frac_frames_ataque": 0.11729323308270677,
+            "proba_media": 0.4371751533839062,
+            "captura_classificada_ataque": 0
+          },
+          {
+            "attack_id": "bf_ssh",
+            "run": "run03",
+            "frames": 665,
+            "frac_frames_ataque": 0.11729323308270677,
+            "proba_media": 0.4371751533839062,
+            "captura_classificada_ataque": 0
+          },
+          {
+            "attack_id": "bf_ssh",
+            "run": "run04",
+            "frames": 671,
+            "frac_frames_ataque": 0.11624441132637854,
+            "proba_media": 0.4373715872700707,
+            "captura_classificada_ataque": 0
+          },
+          {
+            "attack_id": "bf_ssh",
+            "run": "run05",
+            "frames": 667,
+            "frac_frames_ataque": 0.11694152923538231,
+            "proba_media": 0.4372410240173977,
+            "captura_classificada_ataque": 0
+          },
+          {
+            "attack_id": "bf_telnet",
+            "run": "run01",
+            "frames": 646,
+            "frac_frames_ataque": 0.12074303405572756,
+            "proba_media": 0.4471440962379385,
+            "captura_classificada_ataque": 0
+          },
+          {
+            "attack_id": "bf_telnet",
+            "run": "run02",
+            "frames": 653,
+            "frac_frames_ataque": 0.12098009188361408,
+            "proba_media": 0.4474846570749621,
+            "captura_classificada_ataque": 0
+          },
+          {
+            "attack_id": "bf_telnet",
+            "run": "run03",
+            "frames": 660,
+            "frac_frames_ataque": 0.11969696969696969,
+            "proba_media": 0.4476083062689747,
+            "captura_classificada_ataque": 0
+          },
+          {
+            "attack_id": "bf_telnet",
+            "run": "run04",
+            "frames": 660,
+            "frac_frames_ataque": 0.11969696969696969,
+            "proba_media": 0.4476083062689747,
+            "captura_classificada_ataque": 0
+          },
+          {
+            "attack_id": "bf_telnet",
+            "run": "run05",
+            "frames": 650,
+            "frac_frames_ataque": 0.12153846153846154,
+            "proba_media": 0.44743084929383126,
+            "captura_classificada_ataque": 0
+          },
+          {
+            "attack_id": "dos_http_slowloris",
+            "run": "run01",
+            "frames": 1601,
+            "frac_frames_ataque": 0.29981261711430357,
+            "proba_media": 0.5858856136066531,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "dos_http_slowloris",
+            "run": "run02",
+            "frames": 1580,
+            "frac_frames_ataque": 0.3,
+            "proba_media": 0.5859648277341241,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "dos_http_slowloris",
+            "run": "run03",
+            "frames": 1580,
+            "frac_frames_ataque": 0.3,
+            "proba_media": 0.5859648277341241,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "dos_http_slowloris",
+            "run": "run04",
+            "frames": 1580,
+            "frac_frames_ataque": 0.3,
+            "proba_media": 0.5859648277341241,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "dos_http_slowloris",
+            "run": "run05",
+            "frames": 1580,
+            "frac_frames_ataque": 0.3,
+            "proba_media": 0.5859648277341241,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_coap_get_flood",
+            "run": "run01",
+            "frames": 467,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_coap_get_flood",
+            "run": "run02",
+            "frames": 474,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_coap_get_flood",
+            "run": "run03",
+            "frames": 474,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_coap_get_flood",
+            "run": "run04",
+            "frames": 474,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_coap_get_flood",
+            "run": "run05",
+            "frames": 474,
+            "frac_frames_ataque": 1.0,
+            "proba_media": 1.0,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_mqtt_publisher",
+            "run": "run01",
+            "frames": 2379,
+            "frac_frames_ataque": 0.2988650693568726,
+            "proba_media": 0.5545092528536478,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_mqtt_publisher",
+            "run": "run02",
+            "frames": 2391,
+            "frac_frames_ataque": 0.2973651191969887,
+            "proba_media": 0.5540306267899069,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_mqtt_publisher",
+            "run": "run03",
+            "frames": 2377,
+            "frac_frames_ataque": 0.2991165334455196,
+            "proba_media": 0.5545894936977372,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_mqtt_publisher",
+            "run": "run04",
+            "frames": 2382,
+            "frac_frames_ataque": 0.29848866498740556,
+            "proba_media": 0.5543891442350075,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "iot_mqtt_publisher",
+            "run": "run05",
+            "frames": 2391,
+            "frac_frames_ataque": 0.2973651191969887,
+            "proba_media": 0.5540306267899069,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "recon_port_scanner_tcp",
+            "run": "run01",
+            "frames": 5740,
+            "frac_frames_ataque": 0.36881533101045294,
+            "proba_media": 0.627351285458193,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "recon_port_scanner_tcp",
+            "run": "run02",
+            "frames": 5479,
+            "frac_frames_ataque": 0.33436758532578936,
+            "proba_media": 0.6067494806943431,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "recon_port_scanner_tcp",
+            "run": "run03",
+            "frames": 5655,
+            "frac_frames_ataque": 0.34412024756852344,
+            "proba_media": 0.612501676011863,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "recon_port_scanner_tcp",
+            "run": "run04",
+            "frames": 5489,
+            "frac_frames_ataque": 0.3390417198032428,
+            "proba_media": 0.6100256156936562,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "recon_port_scanner_tcp",
+            "run": "run05",
+            "frames": 5813,
+            "frac_frames_ataque": 0.36814037502150354,
+            "proba_media": 0.6274706234291378,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "web_sql_injection",
+            "run": "run01",
+            "frames": 1600,
+            "frac_frames_ataque": 0.3,
+            "proba_media": 0.5859648277341241,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "web_sql_injection",
+            "run": "run02",
+            "frames": 1560,
+            "frac_frames_ataque": 0.3,
+            "proba_media": 0.5859648277341241,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "web_sql_injection",
+            "run": "run03",
+            "frames": 1581,
+            "frac_frames_ataque": 0.2998102466793169,
+            "proba_media": 0.5858846115304044,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "web_sql_injection",
+            "run": "run04",
+            "frames": 1580,
+            "frac_frames_ataque": 0.3,
+            "proba_media": 0.5859648277341241,
+            "captura_classificada_ataque": 1
+          },
+          {
+            "attack_id": "web_sql_injection",
+            "run": "run05",
+            "frames": 1580,
+            "frac_frames_ataque": 0.3,
+            "proba_media": 0.5859648277341241,
+            "captura_classificada_ataque": 1
+          }
+        ]
+      },
+      "importancia_atributos": {
+        "impureza_gini": {
+          "frame.len": 0.7650500651400042,
+          "tcp_flags_int": 0.2349499348599958
+        },
+        "permutacao": {
+          "frame.len": 0.2848702655562464,
+          "tcp_flags_int": 0.20795642364387845
+        }
+      }
+    }
+  }
+}

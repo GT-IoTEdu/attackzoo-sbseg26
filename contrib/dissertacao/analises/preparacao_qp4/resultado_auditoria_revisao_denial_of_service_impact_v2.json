@@ -1,0 +1,572 @@
+{
+  "audit_id": "qp4_restrictive_eligibility_denial_of_service_impact_v2_audit",
+  "audited_at_utc": "2026-09-12T23:16:19+00:00",
+  "checks": [
+    {
+      "check": "source_inventory_sha256",
+      "ok": true
+    },
+    {
+      "check": "source_pilot_compatibility_sha256",
+      "ok": true
+    },
+    {
+      "check": "source_plan_sha256",
+      "ok": true
+    },
+    {
+      "check": "review_status",
+      "ok": true
+    },
+    {
+      "check": "development_scope",
+      "ok": true
+    },
+    {
+      "check": "family_cardinality",
+      "ok": true
+    },
+    {
+      "check": "new_review_cardinality",
+      "ok": true
+    },
+    {
+      "check": "protected_splits_untouched",
+      "ok": true
+    },
+    {
+      "check": "inventory_family_cardinality",
+      "ok": true
+    },
+    {
+      "check": "review_ids_partition_family",
+      "ok": true
+    },
+    {
+      "check": "review_ids_unique",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "inherited_pilot_pairs_approved",
+      "ok": true
+    },
+    {
+      "check": "inherited_decisions_match",
+      "detail": {
+        "observed": {
+          "ntlflowlyzer": "eligible_direct",
+          "scapy": "eligible_direct",
+          "tshark": "eligible_direct"
+        }
+      },
+      "ok": true
+    }
+  ],
+  "mechanism": "analises/preparacao_qp4/auditar_revisao_familia_elegibilidade_v2.py",
+  "mechanism_sha256": "c78da708de851d86b65dd08ed25e321d43a61695f936968399c71926d56d025c",
+  "review": "analises/preparacao_qp4/revisao_elegibilidade_denial_of_service_impact_v2.json",
+  "review_sha256": "ce9802b0ca6b48c2e3a86f3f91fc2bfe0f9dc52f99114bf4c61ad2de442ce342",
+  "schema_version": 1,
+  "status": "approved",
+  "summary": {
+    "checks_failed": 0,
+    "checks_passed": 132,
+    "checks_total": 132,
+    "decision_counts": {
+      "eligible_after_aggregation": 10,
+      "eligible_direct": 12,
+      "structurally_unavailable_current_schema": 2
+    },
+    "failures": [],
+    "family_attacks": 8,
+    "family_pairs": 24,
+    "inherited_pairs": 3,
+    "new_pairs_reviewed": 21
+  },
+  "test_protection": {
+    "allowed_observational_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "protected_artifacts_opened": 0,
+    "protected_test_run_accessed": false,
+    "validation_run_accessed": false
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "audited_at_utc": "2026-10-05T00:02:58+00:00",
+  "auditor_sha256": "d71844298ce845b4ae3e19853cab95b666cfacafb2b5b0fca8ca3b1eb265ce8d",
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "candidates": [
+    {
+      "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+      "logical_status": "alias_of_full_reference",
+      "model_id": "candidate-9de249b3ffa1885c",
+      "status": "approved"
+    }
+  ],
+  "development_only_fit": true,
+  "errors": [],
+  "file_fingerprints": [
+    {
+      "bytes": 5735,
+      "mtime_ns": 1791156777598642090,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/checkpoint.json"
+    },
+    {
+      "bytes": 1824,
+      "mtime_ns": 1791156777586642051,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/model_records/candidate-9de249b3ffa1885c.json"
+    },
+    {
+      "bytes": 1908,
+      "mtime_ns": 1791156777584642044,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/model_records/full_reference.json"
+    },
+    {
+      "bytes": 146467,
+      "mtime_ns": 1791156777581642034,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/models/full_reference.joblib"
+    },
+    {
+      "bytes": 13511,
+      "mtime_ns": 1791156776122637236,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/transformer.json"
+    }
+  ],
+  "fit_manifest_sha256": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+  "fitter_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "full_reference": {
+    "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+    "model_id": "full_reference",
+    "model_semantic_sha256": "a211aa99a7aa48a44a673e40921bc00da60c3a0466199b585daf17fa134e54b7",
+    "model_sha256": "2c2b37ec3fd32cfefe22c72a7c800bf3e017fc7c2e3609701ede9bbe41fc3b58",
+    "status": "approved",
+    "training_matrix_sha256": "900608bbbcbed40aca4f7c0f829a5fb32a915f6f30c846f977f24cade10093ed"
+  },
+  "pair_checkpoint_sha256": "995a91cb0f2098e20ade6a0a65f852506d27146c783ecb667113f161f3ccfbbd",
+  "pair_identity": "bf_telnet/scapy",
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "approved",
+  "transformer_sha256": "015aee64d91b73f9e417a285f4102f0a6aac0c6e0506325cef0c5818cb0d7029",
+  "validation_values_accessed": false
+}

@@ -1,0 +1,712 @@
+{
+  "auditor": "analises/preparacao_qp4/auditar_regras_parametros_catalogo_v2.py",
+  "auditor_sha256": "134145c6f4956a1fb1f3e923d39b5e36dd4bf46976d9db46047397fc2d991085",
+  "checks": [
+    {
+      "check": "frozen_hash:plano_regras_parametros_restritivos_catalogo_v2.json",
+      "detail": "f95fd491f80a96b957effb8d0c651205bbd959d3ad64eb07ac9f06b4fb4bc7e4",
+      "passed": true
+    },
+    {
+      "check": "frozen_hash:inventario_fontes_regras_parametros_catalogo_v2.json",
+      "detail": "70c85bfc932fff3ff2a50d7b361b7448638bfc04b74f8b12799058c98db4229a",
+      "passed": true
+    },
+    {
+      "check": "frozen_hash:resultado_auditoria_inventario_fontes_regras_parametros_catalogo_v2.json",
+      "detail": "2a3fb59a859fa6290645b90153c4170e96eb9d5296336e3904cef17b73d46de1",
+      "passed": true
+    },
+    {
+      "check": "frozen_hash:limiares_agregados_restritivos_v1.json",
+      "detail": "776eaf956293ad9dbcb931ab71735efc2becf84c6c5649a3cda6a9e405ed60f9",
+      "passed": true
+    },
+    {
+      "check": "mechanism_hash",
+      "detail": "505e3881dfa5bb59df5fdef91b2af0303c52ea73a4f6f64a3cd14a58166ca6d1",
+      "passed": true
+    },
+    {
+      "check": "partial_audit",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "partial_audit_hash",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "exact_63_pair_partition",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "result_status",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "decision_partition",
+      "detail": {
+        "characterized_catalog_v2": 45,
+        "formalized_catalog_v2": 9,
+        "imported_frozen_pilot": 9
+      },
+      "passed": true
+    },
+    {
+      "check": "group_cardinalities",
+      "detail": {
+        "expected": {
+          "connection_attempt_burst": 9,
+          "destination_host_diversity": 2,
+          "destination_port_diversity": 14,
+          "direct_tcp_flag_signature": 12,
+          "fixed_size_datagram_flood": 2,
+          "large_datagram_pressure": 2,
+          "request_burst": 2,
+          "service_enumeration_burst": 3,
+          "short_connection_activity": 6,
+          "slow_connection_pressure": 3,
+          "volumetric_packet_rate": 8
+        },
+        "observed": {
+          "connection_attempt_burst": 9,
+          "destination_host_diversity": 2,
+          "destination_port_diversity": 14,
+          "direct_tcp_flag_signature": 12,
+          "fixed_size_datagram_flood": 2,
+          "large_datagram_pressure": 2,
+          "request_burst": 2,
+          "service_enumeration_burst": 3,
+          "short_connection_activity": 6,
+          "slow_connection_pressure": 3,
+          "volumetric_packet_rate": 8
+        }
+      },
+      "passed": true
+    },
+    {
+      "check": "inherited_direct:tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "inherited_direct:scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "inherited_direct:ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "inherited_aggregation:recon_port_scanner_aggressive/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "inherited_aggregation:recon_port_scanner_aggressive/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "inherited_aggregation:recon_port_scanner_aggressive/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "inherited_aggregation:bf_ssh/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "inherited_aggregation:bf_ssh/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "inherited_aggregation:bf_ssh/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:bf_telnet/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:bf_telnet/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:bf_telnet/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:bf_telnet/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:bf_telnet/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:bf_telnet/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_gate:dos_fin_flood/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_meaning:dos_fin_flood/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_gate:dos_fin_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_meaning:dos_fin_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_gate:dos_fin_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_meaning:dos_fin_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:dos_http_simple/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:dos_http_simple/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:dos_http_simple/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:dos_http_simple/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:dos_http_simple/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:dos_http_simple/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:dos_http_slowloris/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:dos_http_slowloris/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:dos_http_slowloris/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:dos_http_slowloris/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:dos_http_slowloris/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:dos_http_slowloris/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:dos_icmp_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:dos_icmp_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:dos_icmp_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:dos_icmp_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_gate:dos_psh_flood/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_meaning:dos_psh_flood/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_gate:dos_psh_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_meaning:dos_psh_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_gate:dos_psh_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_meaning:dos_psh_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_gate:dos_rst_flood/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_meaning:dos_rst_flood/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_gate:dos_rst_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_meaning:dos_rst_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_gate:dos_rst_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "direct_meaning:dos_rst_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:dos_udp_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:dos_udp_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:dos_udp_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:dos_udp_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_coap_get_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_coap_get_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_coap_get_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_coap_get_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_mqtt_bruteforce/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_mqtt_bruteforce/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_mqtt_bruteforce/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_mqtt_bruteforce/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_mqtt_bruteforce/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_mqtt_bruteforce/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_mqtt_publisher/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_mqtt_publisher/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_mqtt_publisher/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_mqtt_publisher/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_mqtt_publisher/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_mqtt_publisher/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_xrce_dds_udp_dos/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_xrce_dds_udp_dos/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_xrce_dds_udp_dos/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_xrce_dds_udp_dos/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_zenoh_pico_keepalive_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_zenoh_pico_keepalive_flood/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_zenoh_pico_keepalive_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_zenoh_pico_keepalive_flood/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_zenoh_pico_memory_exhaustion/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_zenoh_pico_memory_exhaustion/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:iot_zenoh_pico_memory_exhaustion/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:iot_zenoh_pico_memory_exhaustion/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_ping_sweep/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_ping_sweep/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_ping_sweep/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_ping_sweep/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_port_scanner_os/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_port_scanner_os/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_port_scanner_os/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_port_scanner_os/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_port_scanner_os/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_port_scanner_os/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_port_scanner_tcp/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_port_scanner_tcp/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_port_scanner_tcp/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_port_scanner_tcp/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_port_scanner_tcp/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_port_scanner_tcp/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_port_scanner_udp/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_port_scanner_udp/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_port_scanner_udp/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_port_scanner_udp/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_port_scanner_vuln/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_port_scanner_vuln/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_port_scanner_vuln/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_port_scanner_vuln/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_port_scanner_vuln/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_port_scanner_vuln/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_smb_enum/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_smb_enum/ntlflowlyzer",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_smb_enum/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_smb_enum/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_smb_enum/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_smb_enum/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_snmp_scanner/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_snmp_scanner/scapy",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "aggregation_selection:recon_snmp_scanner/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "development_cases:recon_snmp_scanner/tshark",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "all_observed_sources_authorized_and_physical",
+      "detail": {
+        "unique_sources": 330
+      },
+      "passed": true
+    },
+    {
+      "check": "split_protection",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "partial_tcp_interpretation",
+      "detail": null,
+      "passed": true
+    }
+  ],
+  "checks_failed": 0,
+  "checks_passed": 131,
+  "checks_total": 131,
+  "failures": [],
+  "generated_at_utc": "2026-09-13T13:32:16+00:00",
+  "result": "analises/preparacao_qp4/regras_parametros_restritivos_catalogo_v2.json",
+  "result_sha256": "1e5cf3f0a19a8dcab50d93deedcc35eeb3e93029602deed931d0c2b8723188df",
+  "schema_version": 1,
+  "status": "approved",
+  "test_protection": {
+    "development_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "protected_test_run_accessed": false,
+    "validation_run_accessed": false
+  }
+}

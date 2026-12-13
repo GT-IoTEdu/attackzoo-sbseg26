@@ -1,0 +1,45 @@
+{
+  "class_rows": {
+    "attack": 26355,
+    "benign": 2220
+  },
+  "completed_at_utc": "2026-10-04T23:46:49+00:00",
+  "development_only_fit": true,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "estimators": 300,
+  "feature_order": [
+    "frame_len"
+  ],
+  "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "model_bytes": 89167,
+  "model_id": "full_reference",
+  "model_parameters": {
+    "bootstrap": true,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "n_estimators": 300,
+    "n_jobs": 4,
+    "random_state": 20260901
+  },
+  "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/scapy/models/full_reference.joblib",
+  "model_semantic_sha256": "cda4bb538403d62288373a312f9e4fa66cc1a8b1ac4b450cea64c3d2c9872c4b",
+  "model_sha256": "f40951cb543b3c801f0a9a366e20bae92281303869c6a054e44abd162195c093",
+  "pair_identity": "iot_mqtt_bruteforce/scapy",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "sample_weight_sum": 28575.000000000004,
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "training_matrix_sha256": "fc89d99c2bbd3b75ea53c53ec576c1f3e97db39ba7d4f5bcb7208d05525a9851",
+  "training_rows": 28575,
+  "transformer_sha256": "0056a088d77be128512ecfee112b758bee1b08f0709c0ddd24b7c076bb09c15f",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

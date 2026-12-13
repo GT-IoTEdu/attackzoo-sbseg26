@@ -1,0 +1,101 @@
+{
+  "attack_id": "recon_port_scanner_vuln",
+  "candidate_record_paths": [
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/scapy/model_records/candidate-9de249b3ffa1885c.json"
+  ],
+  "candidate_record_sha256": {
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/scapy/model_records/candidate-9de249b3ffa1885c.json": "0f6a9b322ed996de78c89a775795dc440ef24edb08c6f77476f7d95c28d5cd4b"
+  },
+  "candidate_records": 1,
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "class_rows": {
+    "attack": 38730,
+    "benign": 2100
+  },
+  "completed_at_utc": "2026-10-04T23:49:16+00:00",
+  "development_only_fit": true,
+  "distinct_fitted_models": 1,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "extractor": "scapy",
+  "family_id": "reconnaissance_discovery",
+  "file_fingerprints": [
+    {
+      "bytes": 1852,
+      "mtime_ns": 1791157756935888544,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/scapy/model_records/candidate-9de249b3ffa1885c.json"
+    },
+    {
+      "bytes": 1925,
+      "mtime_ns": 1791157756918888488,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/scapy/model_records/full_reference.json"
+    },
+    {
+      "bytes": 143843,
+      "mtime_ns": 1791157756897888418,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/scapy/models/full_reference.joblib"
+    },
+    {
+      "bytes": 14917,
+      "mtime_ns": 1791157755504883796,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/scapy/transformer.json"
+    }
+  ],
+  "full_reference_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/scapy/model_records/full_reference.json",
+  "full_reference_record_sha256": "b62846861a1360585aa0efae40cc3c68416bd016f3266bf45778c5591f28be64",
+  "matched_benign_service": "http",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "pair_identity": "recon_port_scanner_vuln/scapy",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "rows": 40830,
+  "sample_order": [
+    "attack/scapy/recon_port_scanner_vuln/L1/run01",
+    "attack/scapy/recon_port_scanner_vuln/L1/run02",
+    "attack/scapy/recon_port_scanner_vuln/L1/run03",
+    "attack/scapy/recon_port_scanner_vuln/L2/run01",
+    "attack/scapy/recon_port_scanner_vuln/L2/run02",
+    "attack/scapy/recon_port_scanner_vuln/L2/run03",
+    "attack/scapy/recon_port_scanner_vuln/L3/run01",
+    "attack/scapy/recon_port_scanner_vuln/L3/run02",
+    "attack/scapy/recon_port_scanner_vuln/L3/run03",
+    "benign/scapy/http/low/run01",
+    "benign/scapy/http/low/run02",
+    "benign/scapy/http/low/run03",
+    "benign/scapy/http/medium/run01",
+    "benign/scapy/http/medium/run02",
+    "benign/scapy/http/medium/run03",
+    "benign/scapy/http/high/run01",
+    "benign/scapy/http/high/run02",
+    "benign/scapy/http/high/run03"
+  ],
+  "sample_sha256_by_artifact": {
+    "attack/scapy/recon_port_scanner_vuln/L1/run01": "db219abfb5a6b77839e42a4c97c06a4f4735ed89ade32f0e7cba14734615f961",
+    "attack/scapy/recon_port_scanner_vuln/L1/run02": "9b2f76d782cd702ba82bf1c4f6f5e72927628db1675de184c10bd874300c5841",
+    "attack/scapy/recon_port_scanner_vuln/L1/run03": "6d305501be7db93b05b08158a74962bb6d50f15abcb94c33d2002341539c1be7",
+    "attack/scapy/recon_port_scanner_vuln/L2/run01": "916ef2c90d455d53ce86ca2590f9f3219a0a870ee08f5459fbe208ea212d9ae7",
+    "attack/scapy/recon_port_scanner_vuln/L2/run02": "3dd9edfcefb9d52cdcde3c9e63dd1be5727a12f260d798ac4ed8c3db953a0805",
+    "attack/scapy/recon_port_scanner_vuln/L2/run03": "89244beeb22f1d5f8541d9212197fbf3f815f44f1d5e9172e737fefaa9af56fc",
+    "attack/scapy/recon_port_scanner_vuln/L3/run01": "2802d7b3dcb4efc49f8fe3c1f1fe96fcdbf0844ae72287943dca0129e2014010",
+    "attack/scapy/recon_port_scanner_vuln/L3/run02": "f2a493afb819d18fadbe2b7fbfcfd28450521da73ef6a318c2b19190c7ec36f8",
+    "attack/scapy/recon_port_scanner_vuln/L3/run03": "097bf81d1bf2d3fb68be718a4991f6d6035adca9799842d0cf4007921f5d214a",
+    "benign/scapy/http/high/run01": "201f472495190876a9858ec5da1b6cf0add722114d01d239e926a69daef6645f",
+    "benign/scapy/http/high/run02": "201f472495190876a9858ec5da1b6cf0add722114d01d239e926a69daef6645f",
+    "benign/scapy/http/high/run03": "201f472495190876a9858ec5da1b6cf0add722114d01d239e926a69daef6645f",
+    "benign/scapy/http/low/run01": "323817f5cd97a0ffd73401748a1288b8b18a8baf740cc2888320b720fd6378cb",
+    "benign/scapy/http/low/run02": "323817f5cd97a0ffd73401748a1288b8b18a8baf740cc2888320b720fd6378cb",
+    "benign/scapy/http/low/run03": "323817f5cd97a0ffd73401748a1288b8b18a8baf740cc2888320b720fd6378cb",
+    "benign/scapy/http/medium/run01": "ed334eb4177095e22f0a5494c0ebf4e9668f80bdc81420ae93bb1c367a078f16",
+    "benign/scapy/http/medium/run02": "ed334eb4177095e22f0a5494c0ebf4e9668f80bdc81420ae93bb1c367a078f16",
+    "benign/scapy/http/medium/run03": "ed334eb4177095e22f0a5494c0ebf4e9668f80bdc81420ae93bb1c367a078f16"
+  },
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "transformer_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/scapy/transformer.json",
+  "transformer_sha256": "59c075c11b9d84c9615685e7f5c50eb2293c9e4a124d086fa802955c928ced4f",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

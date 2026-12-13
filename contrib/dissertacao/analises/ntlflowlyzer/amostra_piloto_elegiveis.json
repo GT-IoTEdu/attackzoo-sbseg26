@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "ntlflowlyzer_eligible_stratified_v1",
+  "campaign_id": "all_5runs_4levels",
+  "level": "L1",
+  "run_id": "run01",
+  "selection_basis": [
+    "Somente ataques classificados como elegíveis IPv4/TCP.",
+    "Cobertura das cinco categorias presentes entre os 23 ataques elegíveis.",
+    "Diversidade de comportamento: autenticação, floods de transporte e aplicação, MQTT, reconhecimento e ataques web.",
+    "Inclusão de um PCAP de alto volume para observar estabilidade e custo de processamento."
+  ],
+  "attacks": [
+    {
+      "attack_id": "bf_ssh",
+      "stratum": "brute_force_remote_access",
+      "rationale": "Representa tentativas repetidas de autenticação em serviço remoto TCP."
+    },
+    {
+      "attack_id": "dos_fin_flood",
+      "stratum": "transport_flood_high_volume",
+      "rationale": "Exercita o extrator com milhões de segmentos TCP e PCAP de alto volume."
+    },
+    {
+      "attack_id": "dos_http_slowloris",
+      "stratum": "application_dos_slow_connection",
+      "rationale": "Representa conexões HTTP/TCP mantidas parcialmente abertas."
+    },
+    {
+      "attack_id": "dos_syn_flood",
+      "stratum": "transport_flood_connection_setup",
+      "rationale": "Representa flood TCP baseado na abertura de conexões."
+    },
+    {
+      "attack_id": "iot_mqtt_bruteforce",
+      "stratum": "iot_mqtt_authentication",
+      "rationale": "Representa abuso de autenticação no protocolo MQTT sobre TCP."
+    },
+    {
+      "attack_id": "iot_mqtt_qos_amplification",
+      "stratum": "iot_mqtt_message_amplification",
+      "rationale": "Representa publicação MQTT com semântica de QoS e maior volume de mensagens."
+    },
+    {
+      "attack_id": "recon_port_scanner_tcp",
+      "stratum": "reconnaissance_tcp_connect",
+      "rationale": "Representa varredura TCP de portas por conexão."
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "stratum": "reconnaissance_vulnerability_scripts",
+      "rationale": "Representa reconhecimento TCP com scripts de vulnerabilidade."
+    },
+    {
+      "attack_id": "php_lfi_enumeration",
+      "stratum": "web_lfi_enumeration",
+      "rationale": "Representa enumeração de inclusão de arquivos por requisições HTTP."
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "stratum": "web_tls_protocol_abuse",
+      "rationale": "Representa abuso no protocolo TLS transportado por TCP."
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "stratum": "web_injection",
+      "rationale": "Representa injeção SQL conduzida por requisições HTTP."
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "stratum": "web_xss_scanning",
+      "rationale": "Representa varredura de XSS por requisições HTTP."
+    }
+  ]
+}

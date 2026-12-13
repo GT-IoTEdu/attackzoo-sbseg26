@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "review_id": "qp4_restrictive_eligibility_remote_access_brute_force_v2",
+  "status": "reviewed",
+  "reviewed_on": "2026-09-12",
+  "family_id": "remote_access_brute_force",
+  "scope": {
+    "family_attacks": 2,
+    "family_pairs": 6,
+    "inherited_pilot_attacks": ["bf_ssh"],
+    "inherited_pilot_pairs": 3,
+    "newly_reviewed_attacks": 1,
+    "newly_reviewed_pairs": 3,
+    "level": "L1",
+    "development_runs": ["run01", "run02", "run03"]
+  },
+  "sources": {
+    "plan": {"path": "analises/preparacao_qp4/plano_matriz_elegibilidade_restritiva_catalogo_v2.json", "sha256": "86dbb31bb90fe279d283e7aab24b838926a4e99bed2b6d2dd2683f23c46bb7d8"},
+    "inventory": {"path": "analises/preparacao_qp4/inventario_evidencias_elegibilidade_catalogo_v2.json", "sha256": "ecb7f17c870e190cf7f4af5efb53c5cc672d6dea32e4cc330919638b322af946"},
+    "pilot_compatibility": {"path": "analises/preparacao_qp4/resultado_compatibilidade_piloto_catalogo_v2.json", "sha256": "4b9b56b701e27dd894cdfac2b9f3cab0783443e8d01eda645c09b4e76eb971df"}
+  },
+  "method": {
+    "review_unit": "all_three_extractors_for_one_attack",
+    "decision_order": ["generator semantics", "declared and observed development protocols", "current extractor fields", "direction and aggregation feasibility", "explicit structural limitations"],
+    "thresholds_selected": false,
+    "enrichment_performed": false,
+    "reextraction_performed": false,
+    "classifier_results_used": false,
+    "ids_results_used": false
+  },
+  "inherited_pilot_pairs": {
+    "source": "pilot_compatibility pairs whose attack_id is bf_ssh",
+    "expected_decisions": {
+      "tshark": "eligible_after_aggregation",
+      "scapy": "eligible_after_aggregation",
+      "ntlflowlyzer": "eligible_after_aggregation"
+    }
+  },
+  "reviews": [
+    {
+      "attack_id": "bf_telnet",
+      "generator_semantics": "Hydra tests 100 generated passwords for the root account against the Telnet service on TCP/2323.",
+      "development_observation": "TCP was observed in all three runs, with 2,443, 2,434 and 2,412 active-window frames and exactly 222 recovered NTL flows per run.",
+      "extractors": {
+        "tshark": {
+          "sample_unit": "captured_frame",
+          "transport_support": "full",
+          "available_evidence": "timestamp, IPv4 direction, TCP/2323 endpoints and exact TCP flags",
+          "missing_evidence": "authentication outcome and attack identity at individual-frame level",
+          "decision": "eligible_after_aggregation",
+          "aggregation_required": true,
+          "reextraction_required": false,
+          "enrichment_required": false,
+          "candidate_rule": "Group distinct client-initiated TCP connections to the Telnet endpoint in a frozen window and require a development-only count threshold.",
+          "limitations": "The rule identifies a connection-attempt burst, not a particular password or successful login."
+        },
+        "scapy": {
+          "sample_unit": "parsed_packet",
+          "transport_support": "full",
+          "available_evidence": "timestamp, IPv4 direction, TCP/2323 endpoints and symbolic TCP flags",
+          "missing_evidence": "Telnet authentication content/outcome and attack identity at individual-packet level",
+          "decision": "eligible_after_aggregation",
+          "aggregation_required": true,
+          "reextraction_required": false,
+          "enrichment_required": false,
+          "candidate_rule": "Group distinct client-initiated TCP connections to the Telnet endpoint in a frozen window and require a development-only count threshold.",
+          "limitations": "The rule identifies a connection-attempt burst, not a particular password or successful login."
+        },
+        "ntlflowlyzer": {
+          "sample_unit": "flow_record",
+          "transport_support": "full",
+          "available_evidence": "three complete reextractions with flow endpoints, TCP/2323, direction, duration, packet counts and TCP flag counts",
+          "missing_evidence": "Telnet authentication content/outcome and attack identity at individual-flow level",
+          "decision": "eligible_after_aggregation",
+          "aggregation_required": true,
+          "reextraction_required": false,
+          "enrichment_required": false,
+          "candidate_rule": "Group distinct client-initiated flows to TCP/2323 in a frozen window and require a development-only count threshold.",
+          "limitations": "The rule identifies repeated client flows; server responses remain measurements within each bidirectional flow."
+        }
+      }
+    }
+  ],
+  "test_protection": {
+    "allowed_observational_runs": ["run01", "run02", "run03"],
+    "validation_run_accessed": false,
+    "protected_test_run_accessed": false,
+    "protected_artifacts_opened": 0
+  }
+}

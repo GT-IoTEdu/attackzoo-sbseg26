@@ -1,0 +1,64 @@
+{
+  "audit_id": "qp4_restrictive_aggregation_thresholds_audit_v1",
+  "audited_at_utc": "2026-09-10T00:05:21+00:00",
+  "checks": [
+    {
+      "check": "result_status_complete",
+      "ok": true
+    },
+    {
+      "check": "six_rules_frozen",
+      "ok": true
+    },
+    {
+      "check": "plan_sha256",
+      "ok": true
+    },
+    {
+      "check": "matrix_sha256",
+      "ok": true
+    },
+    {
+      "check": "mechanism_sha256",
+      "ok": true
+    },
+    {
+      "check": "development_scope_only",
+      "ok": true
+    },
+    {
+      "check": "all_input_hashes",
+      "detail": {
+        "failures": [],
+        "hashes_checked": 144
+      },
+      "ok": true
+    },
+    {
+      "check": "rules_reproduced",
+      "ok": true
+    },
+    {
+      "check": "scope_reproduced",
+      "ok": true
+    },
+    {
+      "check": "selection_policy_reproduced",
+      "ok": true
+    },
+    {
+      "check": "timestamp_interpretation_reproduced",
+      "ok": true
+    }
+  ],
+  "result": "analises/preparacao_qp4/limiares_agregados_restritivos_v1.json",
+  "result_sha256": "776eaf956293ad9dbcb931ab71735efc2becf84c6c5649a3cda6a9e405ed60f9",
+  "schema_version": 1,
+  "status": "approved",
+  "summary": {
+    "checks": 11,
+    "failed": 0,
+    "failed_checks": [],
+    "passed": 11
+  }
+}

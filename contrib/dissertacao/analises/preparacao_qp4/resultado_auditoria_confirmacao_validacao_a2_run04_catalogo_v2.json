@@ -1,0 +1,592 @@
+{
+  "applicator": {
+    "path": "analises/preparacao_qp4/aplicar_pipelines_confirmacao_validacao_a2_run04_catalogo_v2.py",
+    "sha256": "017d9d37c9ed0dd19390b2cfe095a8eaad4f360700181b3e6a8f477a38c2f955"
+  },
+  "approved_pairs": 59,
+  "audit_id": "qp4_a2_run04_confirmation_catalog_v2_audit",
+  "audited_at_utc": "2026-10-05T10:25:30+00:00",
+  "audited_pairs": 59,
+  "auditor": {
+    "path": "analises/preparacao_qp4/auditar_confirmacao_validacao_a2_run04_catalogo_v2.py",
+    "sha256": "d61236d9db4ae68d89d3c29488e19b6862fdea50469c8a5dc5f5d3c0bf4724a9"
+  },
+  "confirmation_manifest_sha256": "0606910b045e26643d10d447bfb40b31d6d7ade1fe670cfb0d704d2f96090d5f",
+  "correction": {
+    "affected_pairs_rerun": 59,
+    "cause": "nondeterministic_random_forest_probability_reduction_with_parallel_inference",
+    "fitted_model_hyperparameters_changed": false,
+    "invalidated_first_pass_applicator_sha256": "44523b7b7fcc7134877bf3e1938a7d90ec8da7bef81a945c4ebac59d4c920e58",
+    "invalidated_first_pass_manifest_sha256": "42141c6eff683fe1fabb9242261c113777c7edc500c7d2fedcc410cfef632d38",
+    "round": 1,
+    "rules_thresholds_features_or_cases_changed": false
+  },
+  "correction_round": 1,
+  "errors": 0,
+  "expected_pairs": 59,
+  "independent_recomputation": {
+    "acceptance": true,
+    "bootstrap": true,
+    "final_choices": true,
+    "manifest_aggregation": true,
+    "metrics": true,
+    "predictions": true,
+    "presence": true,
+    "transformations": true
+  },
+  "normative_hashes": {
+    "environment": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+    "fit_audit": "c2f579c8238198aff1bfe1bbf863fc9b99baf4c9c01dddb511077c7393391215",
+    "fit_manifest": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+    "plan": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+    "plan_audit": "6682b4c00c0bcd630a2956e048e71a1332d55fa471fef561e24265c845d6bfe7",
+    "validation_audit": "df32209d59110ee54d654e4ae81b88a6f4303e9c6b57939fbbadb7b6da9f504a",
+    "validation_manifest": "7b5854d993bde9d5e22d8e242e841dfb57378ff2fc838743d9eeed17b6138b41"
+  },
+  "prediction_execution": {
+    "deterministic_tree_probability_reduction": true,
+    "fitted_model_n_jobs": 4,
+    "inference_n_jobs": 1,
+    "model_refit": false
+  },
+  "records": [
+    {
+      "application_checkpoint_sha256": "d23c52a8a2a58b174e969d44734d4177f6c2de982f6b6ffa2871dac1aff153e8",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/bf_ssh/ntlflowlyzer.json",
+      "checkpoint_sha256": "04f024478a6de32dbc50f63d3f7aa9b57b744a1fe19229fffb7a0682edaca4ee",
+      "errors": [],
+      "pair_identity": "bf_ssh/ntlflowlyzer",
+      "semantic_result_sha256": "290cc489fd8d4d009687b1d6f4c3f46f0c5e6b4131dcdb0a275846b38690bb38",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "cc5fe60729581fd7803365fa3cd769609aec5af1119c7b84bf69260d500f9056",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/bf_ssh/scapy.json",
+      "checkpoint_sha256": "72944d99c4dbe04532555c7c2e3cd588515ae2c94d140df0b24f3b26f643e455",
+      "errors": [],
+      "pair_identity": "bf_ssh/scapy",
+      "semantic_result_sha256": "fe56d1c643f14d6f7e577576cf46ce1f3f87488807efeaa228b3a97506238e23",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "ae56d2ccbcec47fd302d0caf2ec36a9d7ca39f9e5fa020980b023ea0caae9394",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/bf_ssh/tshark.json",
+      "checkpoint_sha256": "cae33a39cd2c82a129fd56941862e61646fc33380ccab1dd485342157d5a387c",
+      "errors": [],
+      "pair_identity": "bf_ssh/tshark",
+      "semantic_result_sha256": "dc23afb33c055e79ee1036760813caf1e6e84b33fad1f08739a185657fbed26a",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "27723839a37af8eecbbff9932840f750c92dfb94ad01d20f82a5950be3a08073",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/bf_telnet/ntlflowlyzer.json",
+      "checkpoint_sha256": "a2b1b5e52817c4a79818992e59406236f98a5ae9dfe07b8c5e41da9a1179d985",
+      "errors": [],
+      "pair_identity": "bf_telnet/ntlflowlyzer",
+      "semantic_result_sha256": "7bdf728ed45adf1f0628c7cbcbea6b3a09e284ca9f10989e7748c865cbb3410b",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "bf911cde699b142b810fa86e23f0b351d65f582b586402b6e123373cc3a4301f",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/bf_telnet/scapy.json",
+      "checkpoint_sha256": "c57d4cf833cb8dd75b64210ec6d9b0c8300731d6136862cba39214ab68052838",
+      "errors": [],
+      "pair_identity": "bf_telnet/scapy",
+      "semantic_result_sha256": "d6dacfd53a0fce8459c7e384a501eecf36e4e3d21b61ece39e0ef4c1c97a9016",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "ff40de3f47ead8a64626900cbcc9c0a75e547ec192ca334f818d0dddbaef3154",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/bf_telnet/tshark.json",
+      "checkpoint_sha256": "1460218a11431bea246e3a25ffefc734a22108613e8523b4251fd9a2ba06a4ef",
+      "errors": [],
+      "pair_identity": "bf_telnet/tshark",
+      "semantic_result_sha256": "d0dd566208a871a6ff2e46d5a23cc1fa6a763c20c20f666ebff1ce6d1a96632b",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "4722aa1995944852697881dc39ae189f6ef502bccdeef2fc77eac81d633dd7c5",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_fin_flood/ntlflowlyzer.json",
+      "checkpoint_sha256": "5b405fdbf2c37972bafc430fffd078e2525ae9fb4073e58d20e723d18d9ef533",
+      "errors": [],
+      "pair_identity": "dos_fin_flood/ntlflowlyzer",
+      "semantic_result_sha256": "035ba8dc8ac68234cea943774027741da263a12b7460b44d4a5b73eaefd068df",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "e57a0df6bbee5e9b74532e7795891ac92437a41f00e56262e8873f4e3be5f462",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_fin_flood/scapy.json",
+      "checkpoint_sha256": "9ab36926e31c449c40c9e00871742c5609355d40f93260a0be8240d79ecac1c0",
+      "errors": [],
+      "pair_identity": "dos_fin_flood/scapy",
+      "semantic_result_sha256": "acd1f0e79d70180292d4486bf9270008094900ba689cecefecb8d5bebf593405",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "337e9e29b2610fc5bbca741824d461a6aec5c55619089b62534617f686b6e512",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_fin_flood/tshark.json",
+      "checkpoint_sha256": "f8c3dddce91efd42401df0d89c48a3a914687b223caaadb726b040eb81400a0a",
+      "errors": [],
+      "pair_identity": "dos_fin_flood/tshark",
+      "semantic_result_sha256": "292be41e56683b395d4aabf30bcacc12feff6dd6fb2ddc87ca7d50cbb99a0181",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "1f636bb6b57ce4c49a5ad7828a01e30f3cd776e7528c12aa4a4be76a5c7904aa",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_http_simple/ntlflowlyzer.json",
+      "checkpoint_sha256": "163bccc2db9b36e67ca014b3068f0df18682b8cc1aeec4893592b57bfda931c1",
+      "errors": [],
+      "pair_identity": "dos_http_simple/ntlflowlyzer",
+      "semantic_result_sha256": "5be31bccb97119145a09a057bc1a903656e7df3856b38ca89f65cd1348ec0ea1",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "53d73a8dc3cd5e2ef397526fad0b0afeeccfd2310c3f87206bb538cdbdae79ad",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_http_simple/scapy.json",
+      "checkpoint_sha256": "57a32804c6246355bbbadc4f2bc56a537b129346a93bce2f855950792fcd7f75",
+      "errors": [],
+      "pair_identity": "dos_http_simple/scapy",
+      "semantic_result_sha256": "c76ea08bd32790e3ecfaca19a238fc81d95de3433c24445711ec54593d5bd678",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "7066f0ea2e65fb7f743ec4768a1eb2ca7453b890ebbf208a82e84edc5048a64e",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_http_simple/tshark.json",
+      "checkpoint_sha256": "49ee366f8d5fb66a28ade00d73b8c4e76b4911de86d4c4019d5b4d89aca27d74",
+      "errors": [],
+      "pair_identity": "dos_http_simple/tshark",
+      "semantic_result_sha256": "5c26ccfd1dcb6bb6726528dc316685fef266962caadc5d2861be564fbdd56392",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "51b092459b71fa7b92f8fd04e77b56ef0ee022f7ea42da55ef8ec3a7fb736629",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_http_slowloris/ntlflowlyzer.json",
+      "checkpoint_sha256": "868c336a82ff7a4aa9c2e27f2b8e2b965e2410f10b84719377e9a080ba972094",
+      "errors": [],
+      "pair_identity": "dos_http_slowloris/ntlflowlyzer",
+      "semantic_result_sha256": "a431b8fef296c841307bdcbe8f1fb9ca22491176017c2e8849dc5cba47addb4e",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "7c2d54f65306712b56b9a9f51b4b846469709a0f90f4a2cada3386a680ccba4d",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_http_slowloris/scapy.json",
+      "checkpoint_sha256": "dacb99cd99e8dbc05b650a434292aa03a8e494cfcba8ea3af63be083f445ee2f",
+      "errors": [],
+      "pair_identity": "dos_http_slowloris/scapy",
+      "semantic_result_sha256": "6c3153d3618c81443738f6107c1e298ec28dc8185099b2f00ba7b9e974939a8b",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "fdf449307ca9141de2441fe9b1992d1905f2a788c20ec71bd13d78c6dd5596c1",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_http_slowloris/tshark.json",
+      "checkpoint_sha256": "a52d281832f27ccb06cec21d2fa8e8a64f4c64937f3f4cb152ad144242e1452b",
+      "errors": [],
+      "pair_identity": "dos_http_slowloris/tshark",
+      "semantic_result_sha256": "be3dddc688e9af6864a0778106b43a538e2b3fc441342b2f5f5d7b0084a5b0c0",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "dfe4bac7caea8453a4c1f5b25bd1e20f1e28475a64f86964aca501448f4a0617",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_icmp_flood/scapy.json",
+      "checkpoint_sha256": "7a88845c9e5021cb84cd444cbf8680ff806924f269a08114730c9cdf9219fac5",
+      "errors": [],
+      "pair_identity": "dos_icmp_flood/scapy",
+      "semantic_result_sha256": "1176bfcd1a09236efae1595d1435bcafa0bb4986fe48db539e3a1e82afc43861",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "ec951717a085181505245e40752419dcf6ad0f41438be10cde43abb650861581",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_icmp_flood/tshark.json",
+      "checkpoint_sha256": "ad06171d747b20eed96a924c02947d7220613cf97ebd94205878f48cb310347c",
+      "errors": [],
+      "pair_identity": "dos_icmp_flood/tshark",
+      "semantic_result_sha256": "8c832613adcffadd38ad17eee60356ab78eb711fbc2819624d768737085fd58e",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "b4d536411d5569ffeb4d94f21ae36caf445076fb7764ddb930476b6ffd5d684b",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_psh_flood/ntlflowlyzer.json",
+      "checkpoint_sha256": "ea6e97a1bb2d2b480919722971584a6c9d5763452883d2a9e5db05b95bb8fe94",
+      "errors": [],
+      "pair_identity": "dos_psh_flood/ntlflowlyzer",
+      "semantic_result_sha256": "3ba3dcc59b9df0274e2535639960f1ee3a98e8f82b31a63027461ceddaba5c5e",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "2c50ef9e7476816e69c403d7dcb6522566b582f95f7559f985086ecb4e1f19db",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_psh_flood/scapy.json",
+      "checkpoint_sha256": "6f0d8837e4ae6893f4bf370c39d115573e6e09e5c0df1d75f8c4f02af82aa61f",
+      "errors": [],
+      "pair_identity": "dos_psh_flood/scapy",
+      "semantic_result_sha256": "2968ec16522ab575006a2ffb85035e50a89d462bc08c288e993125739696c8df",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "0a19b2536e5fd584aafbafaa8ba691d5c5cbed8ebc3e332c60104f97e10f2809",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_psh_flood/tshark.json",
+      "checkpoint_sha256": "5353f1d4362e7c376438f53608a699ae3fa1684638e4649ebc8cfe2780995264",
+      "errors": [],
+      "pair_identity": "dos_psh_flood/tshark",
+      "semantic_result_sha256": "3bb2e67bbe2140fce6992448a62aa984e0662634f73f59d0b391c1741cbfae2f",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "c811413a2f31184b7965b8957df5f187539ca206040514af0c9362fa4972e6bf",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_rst_flood/ntlflowlyzer.json",
+      "checkpoint_sha256": "0af1816550c7e80ef9a9f37fcc7dbb6eb9877d867b47fca8b6723aeb75c375b3",
+      "errors": [],
+      "pair_identity": "dos_rst_flood/ntlflowlyzer",
+      "semantic_result_sha256": "160eefd189d4040e3c0be32349bfc73518926a7e82558d0c47205a404ca88154",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "52549c587a5085e040a0f6903740ef8d4297f90d88e4929ad3ee94e4f76c2204",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_rst_flood/scapy.json",
+      "checkpoint_sha256": "0d0c5f80643de78127c0fd81986aef2161c9cbc16a773b70516125f36520d2d7",
+      "errors": [],
+      "pair_identity": "dos_rst_flood/scapy",
+      "semantic_result_sha256": "8c98c2ebbd50d6024a11f27ee618dcab513bf7090e9f473f5d18e2ca59f30062",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "3460ae046b22781f4b48139a75e2728ae3642f49d5f886a040dd5ff76354af92",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_rst_flood/tshark.json",
+      "checkpoint_sha256": "a0048577519ccdfb3dc3207600b129cd195af77db82f60883c6600a0187ae287",
+      "errors": [],
+      "pair_identity": "dos_rst_flood/tshark",
+      "semantic_result_sha256": "9e04f0646ee28fc4e3240a900b1abae47474c0cad7f0f520f92adb7754d1b6db",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "0f372e337365c59c51973244b407f5827db640c08ee8c583c7b23a44f392a5ed",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_syn_flood/ntlflowlyzer.json",
+      "checkpoint_sha256": "a9e136ed8bd988862ede05e31bf062666afa98aa9f861a2944c2467e547825f8",
+      "errors": [],
+      "pair_identity": "dos_syn_flood/ntlflowlyzer",
+      "semantic_result_sha256": "956146397b8ef130337ff9643ab0f1fa535b772fd46f5d03ab9714e8eff69a07",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "be90c69bd48b6f25be086512afa8f71da2038979f0c3bf1e4c4cb6c0d9e00f9c",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_syn_flood/scapy.json",
+      "checkpoint_sha256": "0156b37aa47f1b9fa771bc7873df70a60b449da8d55e78148379f5a60a84c0e1",
+      "errors": [],
+      "pair_identity": "dos_syn_flood/scapy",
+      "semantic_result_sha256": "c75b3ad1dcdcd1e0249d68ede7f25bc2c84bff36a77b773c5955854cbca3b492",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "75adc687953720d74e20cae11cdcfc985ff79188f34158ed2a2b8037c27d2f57",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_syn_flood/tshark.json",
+      "checkpoint_sha256": "4c46300ba722b6c11b9c66c4b6af1a1712713006390b1f319b732247631e6698",
+      "errors": [],
+      "pair_identity": "dos_syn_flood/tshark",
+      "semantic_result_sha256": "273572c6feec19e1fc1a021062516a9d2965fa011fb634b3eace577ccdbd4d7c",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "ff784da1a711c0a42dcb70f04702c3c57b0fd98eabe55d752d6fa19b40143544",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_udp_flood/scapy.json",
+      "checkpoint_sha256": "53fc58078d16c2608ce3198d15c1e7e2953eea3439e21ac3c07c03836540b08f",
+      "errors": [],
+      "pair_identity": "dos_udp_flood/scapy",
+      "semantic_result_sha256": "4467644892cc09a42d3cf7f1569d69c4fa835248c97d27c73767b78336fd230c",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "1f1b38d5b5b2affab249f02f1084f1c75af9d5b5e9ee4ba66a1b0559efc51eda",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/dos_udp_flood/tshark.json",
+      "checkpoint_sha256": "12f51565d2f0a2b18d9b6db30feeb289e2127785632c1ff498e1a81c49838c0e",
+      "errors": [],
+      "pair_identity": "dos_udp_flood/tshark",
+      "semantic_result_sha256": "b75b6006c98c012751f1140788cc16148fc9cce8293b1deaea4d07c22b341585",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "294200f4b7209c172b9d4a89c193f421deae3429133bc153171a4f2943730cab",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/iot_coap_get_flood/scapy.json",
+      "checkpoint_sha256": "604ccfd27a097c9a181d769d6b9c9b6d5d082b78e04cc3d12a5ed99612f911ab",
+      "errors": [],
+      "pair_identity": "iot_coap_get_flood/scapy",
+      "semantic_result_sha256": "9eb896d5ac16a063b520d332e771617b6d000a7b198b1299e3a077207343b56c",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "8481b112f428e3fc52a9bd5d8f530048c4e4d6a82f1a8bc0ce8260754051eaf2",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/iot_coap_get_flood/tshark.json",
+      "checkpoint_sha256": "459dc4c48d7ef8bdec674426c8d0813dd817dd4ef38852824aa7e7abbecbcc53",
+      "errors": [],
+      "pair_identity": "iot_coap_get_flood/tshark",
+      "semantic_result_sha256": "a3f4de5fc1f620558478e18b67620a930c6f80c36c613078635cb17470030e69",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "0763ba19ac80d63ac34f06b03785fb8504c7c33823a4634b8e52faa56641761a",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/iot_mqtt_bruteforce/ntlflowlyzer.json",
+      "checkpoint_sha256": "88f265f7ee3759deec9f015e9e8e9b83b40fe62264db41dd547069a468af043e",
+      "errors": [],
+      "pair_identity": "iot_mqtt_bruteforce/ntlflowlyzer",
+      "semantic_result_sha256": "63c7f031dcf59fd97037ae581ed2636607f9992f856dd55c142b3b43ad27f539",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "a486bc27d921e980d061b9cf9e202188465c031229f88e573686030b61b3b5cf",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/iot_mqtt_bruteforce/scapy.json",
+      "checkpoint_sha256": "1c8d1d185518624d89e9680901786d44228f043bbe98a6e69c847ebd593cf863",
+      "errors": [],
+      "pair_identity": "iot_mqtt_bruteforce/scapy",
+      "semantic_result_sha256": "72b04347c5b4a6b22825e9740007334bf84760fa7878a2b453332865d1fe981c",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "4b3840b7d0d71f9f62d75433b00813676783f7dce11c9d7e3f1f71f370afa84d",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/iot_mqtt_bruteforce/tshark.json",
+      "checkpoint_sha256": "3e09cec6cb805a763ec099d6498cfbd31f6caca782cf547543edea856de54c90",
+      "errors": [],
+      "pair_identity": "iot_mqtt_bruteforce/tshark",
+      "semantic_result_sha256": "dd80cdeeaf45577c6423784dde5f0880689d4d6ee91dfcfc788d07f962122971",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "c61c6f2becb7faede167dd51d35d390ef8879b9083e4821b479a2ebdea62b0f9",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/iot_mqtt_publisher/ntlflowlyzer.json",
+      "checkpoint_sha256": "030624b4d9401387a4723e25e49de6179169fadc18789b40a6ed9c58309367e9",
+      "errors": [],
+      "pair_identity": "iot_mqtt_publisher/ntlflowlyzer",
+      "semantic_result_sha256": "d8048a67c845a5303b0e8e0588fe869f4f4c6b759d455d7f032f332819582106",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "176a86ff9888ac6f7debbf2b6f7da063b4dbaf90ab792413e3435c417812a007",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/iot_mqtt_publisher/scapy.json",
+      "checkpoint_sha256": "2f7c8fbb0fbe69232901e4187f3bd197e6bd3b715bec2b31c09ce5de9b9d4087",
+      "errors": [],
+      "pair_identity": "iot_mqtt_publisher/scapy",
+      "semantic_result_sha256": "df826264a67ee228bc5fa3ce04da840f9ac3bc358fadfead3b077005cbbbb55f",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "ba32172b52102825ccfbbf9ff207d22d38c947474ea3ac683764257c9bdcc59d",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/iot_mqtt_publisher/tshark.json",
+      "checkpoint_sha256": "84e857f69e250aa5a449dfceceb2fb607037e76b73c95374c79162381e3c0e63",
+      "errors": [],
+      "pair_identity": "iot_mqtt_publisher/tshark",
+      "semantic_result_sha256": "a5e3a7e9737579d3357681506e098f0b353520b8b5c80424ad8811326a28dc14",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "b8875a40c734cf3d481dc63a326f972a8c0c2a43f3b65e6ef90a98efab25a898",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/iot_xrce_dds_udp_dos/scapy.json",
+      "checkpoint_sha256": "4c9d62a1c87957f2f56507409970a9f150d741728006aa855e73cce11eef4dc2",
+      "errors": [],
+      "pair_identity": "iot_xrce_dds_udp_dos/scapy",
+      "semantic_result_sha256": "4b56e2b97f2557f32e05b1593004ccffd7021e7be1e9985f685412d8164ad3bf",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "842e48a5bea47fd2b0b853086e4e177f5b396073654ed864520e70339ee44298",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/iot_xrce_dds_udp_dos/tshark.json",
+      "checkpoint_sha256": "b6cd25b3568fa660ce7f9fb9cfbfd50832f1137f7cf7306876ff7a7f7e639a29",
+      "errors": [],
+      "pair_identity": "iot_xrce_dds_udp_dos/tshark",
+      "semantic_result_sha256": "7e37e8f2d0875b4460cb5a5e3e3a0cb2335d76ca6fe0a8d6c028514f4537c224",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "d072c034d43640ebfe3988ed4d95fa713369f2ea878a22383efe80ed5f5d779f",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_ping_sweep/scapy.json",
+      "checkpoint_sha256": "f9ca46c044724b540504ee07a87df473f0ef07a9331bc8fc4eb206c073ce10eb",
+      "errors": [],
+      "pair_identity": "recon_ping_sweep/scapy",
+      "semantic_result_sha256": "79f533a43c210f2688d57ed574ede58799abc6aec84bfbafce48bac480059e49",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "740dbfd7527cf9c7e21008cd304e448861471fdef6656c5f8396803a8e950b37",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_ping_sweep/tshark.json",
+      "checkpoint_sha256": "a499c1ef478e0f1fdebd820c4c65839e07f4c41f48674b737db96a6825a1b41d",
+      "errors": [],
+      "pair_identity": "recon_ping_sweep/tshark",
+      "semantic_result_sha256": "2ea7df2dcf896f63c7080bc3b86f9eb014a2751e4cc4f8d8e88b66edf495f38a",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "13257745573463e7325760859cef52a92fcbd1e330c8550cf5263710edd166b5",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_aggressive/ntlflowlyzer.json",
+      "checkpoint_sha256": "d3111b700934bd2a22f3f71c3925bb4ff7e85bb414e71e8ea2917c2c1b31e128",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_aggressive/ntlflowlyzer",
+      "semantic_result_sha256": "ac4bae48fa035114d8752f2255c68508b893797817780891e05585b3f5bcdfb2",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "ff359c4e4ba540b43615da3a0daf3df29e266882eb1447cb6adf207ee79491e7",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_aggressive/scapy.json",
+      "checkpoint_sha256": "0db0b8729047fe735942e470298797d37eb842b2c49806c7d3ea6ab23766ee39",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_aggressive/scapy",
+      "semantic_result_sha256": "8268d70c2ec3d9919543c6c4590701e17b6b5fdd389513b5cdb8293b2fbc1a55",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "a62b1fd67ebb0db3e826f1b49600461c4fcd536cc401031b67b754c56ea966ac",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_aggressive/tshark.json",
+      "checkpoint_sha256": "2a53ec649d96b70f38587a915049ba0958df9c4a29a332964d7aafff47176ea8",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_aggressive/tshark",
+      "semantic_result_sha256": "b500ae7f6712aa263969d881c3be3af3ed568b86c35e3563492b407f6cdd5da2",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "4c0ad9a8892fba21e7ffd60af10749de6e74f7b8cca1c2a465120e2b1e089659",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_os/ntlflowlyzer.json",
+      "checkpoint_sha256": "fc8709339fc12f86b5df1c4b82bdd1c6eba679c4cfbf359432e0f7ed91eb1257",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_os/ntlflowlyzer",
+      "semantic_result_sha256": "43b1984a8180973a3f592dac7e463c6308503c3a1671b67afbc1c184e7c58809",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "1293bbb83ed92960fd1dd70f07e146fdbd83d4f74064d9d9bf334f9366584c9b",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_os/scapy.json",
+      "checkpoint_sha256": "7bf38a21498380a97d410f0a7855d21cf62e4c61a317d8704c4a4b4c5fa0264a",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_os/scapy",
+      "semantic_result_sha256": "6735a3bbca732e05fc8d74793127199edabb7231122113ee524d3ff6f95627b0",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "78242ee4cf5dd73245604f5951521be28f5d6937e23459813c848fd217f15b5a",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_os/tshark.json",
+      "checkpoint_sha256": "beaacb033ae63f484db5f300ef7ce26ceebab0e7353e874f7f2f2c2188435179",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_os/tshark",
+      "semantic_result_sha256": "65493c30eef350bd8ae62bc2f0841d265d908daf58704078a3ba582e2ba22776",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "0270dff56c2635d68e9af95175038a674aeee29b8a1bb6d885cec597dc87dab6",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_tcp/ntlflowlyzer.json",
+      "checkpoint_sha256": "04f49204f1feb963e68dc93a8302e274c5605b5d834929b70ec5315cdeca7a73",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_tcp/ntlflowlyzer",
+      "semantic_result_sha256": "555192fc289f70b55f00a1e291b2217a818ca802c7aeee242488fe6edae9f5dc",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "b2cb884e06b3ad83430042556cfbca63536fec5683ab33b80ad0ff4ec480e0e4",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_tcp/scapy.json",
+      "checkpoint_sha256": "0768a4664f1862a442531199c476cd47b9fbba991cf69fb82f2475becb98cba2",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_tcp/scapy",
+      "semantic_result_sha256": "9e038e576f8d5cd669e63a89abf24bfe64643bb91b13db5ec59e0923e45db3b5",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "84bc64ebb154ed8ccd508b06c100b8b87ea85676bcc1795046d218842ad82646",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_tcp/tshark.json",
+      "checkpoint_sha256": "1b571b650c0aec9bf4728df1aef57c7ccd0132a34d3a76ff245c408003aa3775",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_tcp/tshark",
+      "semantic_result_sha256": "4b495684a30e9df29f229494aaf20f8b1634e6211a33ecf50e5924532e694edd",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "d2d9406bfb6cf712054e7e575c2b1ab5c59faae6a0a25d64bfd4c445609f4738",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_udp/scapy.json",
+      "checkpoint_sha256": "66c49c0f46a0cac8abfd4bab2196cfaff6c0f3f082858dc846ff265b9ac8fec7",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_udp/scapy",
+      "semantic_result_sha256": "77c7f2c580972df740ff5f63bb70fec089b7b78df8273cd0887d19c852bf3983",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "7755b6ed514b8c6c205ea94046efd3234442827e005df583b513c93599fd9b90",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_udp/tshark.json",
+      "checkpoint_sha256": "cfcf13756bd8ae9e8ee8ce728ae4384c27262c343929aa0b388efc2598c188fd",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_udp/tshark",
+      "semantic_result_sha256": "97f2b393b042842074aa64e0ecc0dd68fad745c16a2c2e6f73933d39b384a282",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "8077a2a3d9ef0399d63741aef8e8a13c536c8b571ac7e6359bfafad5023adc7f",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_vuln/ntlflowlyzer.json",
+      "checkpoint_sha256": "1e380a0f34dc4f3af8eeed0fb137b40a8ef8b504d7729a08143af38c49bdcaa0",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_vuln/ntlflowlyzer",
+      "semantic_result_sha256": "f0cbcbdb133433162ea314fe5bc9bbe60aab0b295b163e6db3e7c8e3170e0260",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "e9eaa3bfd018fb9b8f06e2f558989319f025b18f878c73d7808ed3a9d4898c38",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_vuln/scapy.json",
+      "checkpoint_sha256": "0ffd898df9f9510a5067a545fb23c9fe4f193da86a3c55e03b0e3283bc595117",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_vuln/scapy",
+      "semantic_result_sha256": "24d011e49fc9edb09a3d543fbf11e2afc134da2fc1541cd8c9edb06c627a6a04",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "12d2c12e292bc25ad96cebe8c206d5bbaa76f5d1728d451f12eacf3020fc7d26",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_port_scanner_vuln/tshark.json",
+      "checkpoint_sha256": "a12fa6008ad2d841752aa15d2ae528dc6f6a55e68ff7e31d72c25c49e7b3f8dd",
+      "errors": [],
+      "pair_identity": "recon_port_scanner_vuln/tshark",
+      "semantic_result_sha256": "fe3633c887683949111decf1ffb0b1ecdec33889ee33e193fc770af6de216e7e",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "c7ea0176e3c6074c2af962068eca6f83a12d9b5231be1bec622fbc11e4a29b29",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_smb_enum/ntlflowlyzer.json",
+      "checkpoint_sha256": "cb8e4129e1797e8e4a52336cd2d80008607ef2e709f4b03954c52ddf65162546",
+      "errors": [],
+      "pair_identity": "recon_smb_enum/ntlflowlyzer",
+      "semantic_result_sha256": "a15ae9e6221d7ec46f799a5c3d79727241a836f5a82441286ecd358c6832921f",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "b226872443b492667a75c3977806f0d9061fc30fd4aa88133ebd5b85a7dc46a8",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_smb_enum/scapy.json",
+      "checkpoint_sha256": "caef48d957f839ee826ac1b4730902ac8660b9798872860945003525f3d37fb0",
+      "errors": [],
+      "pair_identity": "recon_smb_enum/scapy",
+      "semantic_result_sha256": "bd0a43b848045484bd4893ebb4bf8e068eb7d2e78ac93ef5b606f4e0c3d1e562",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "6ee046ea818da9ead2b70711dadbe33714f4115e8f45f9030d52e9be1fb68e6d",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_smb_enum/tshark.json",
+      "checkpoint_sha256": "bf9c7f97868fbdc5ebf5698cb8d465f23d845b262dd3989a83b7146929c874bd",
+      "errors": [],
+      "pair_identity": "recon_smb_enum/tshark",
+      "semantic_result_sha256": "f036ae55176d12c1cd82099ccc49b940743383a2e8868b967db1bb099fb07d59",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "7ea6e44f73eb8e29d79b29c6ea925b525b8412bbde9e0bbe8804e48b767c4270",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_snmp_scanner/scapy.json",
+      "checkpoint_sha256": "c6d27b3402d9a2be18590bec6a8141f8a843a93e7d6f3924ef99888e03db43e2",
+      "errors": [],
+      "pair_identity": "recon_snmp_scanner/scapy",
+      "semantic_result_sha256": "230839d5c96357b9da3bc1c6a812321ffeaa40a324eb95b6b64f459dfc8c3496",
+      "status": "approved"
+    },
+    {
+      "application_checkpoint_sha256": "943c79e7bd54a73bc009930e5544f892bb26b7c06e82a0ec0533ee8feea0b58e",
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/audit/checkpoints/recon_snmp_scanner/tshark.json",
+      "checkpoint_sha256": "07d88e46d02fa014c3970dcea9c34c07291e62373dca3564427c7b0d51918092",
+      "errors": [],
+      "pair_identity": "recon_snmp_scanner/tshark",
+      "semantic_result_sha256": "47e5aaf9d9a80e39e1bf121ce03ed75b6aad297a55a947d06b484a695afaafa4",
+      "status": "approved"
+    }
+  ],
+  "rejected_pairs": 0,
+  "run04_model_fit": false,
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "approved",
+  "validation_rows_used_for_fit": 0,
+  "validation_values_accessed": true
+}

@@ -1,0 +1,249 @@
+{
+  "attempts_by_service": {
+    "coap": 175,
+    "http": 175,
+    "https": 175,
+    "mqtt": 175,
+    "smb": 175,
+    "ssh": 105,
+    "telnet": 105,
+    "xrce-dds": 105,
+    "zenoh": 105
+  },
+  "audited_at_utc": "2026-09-07T12:30:20.774973+00:00",
+  "campaign_dir": "/home/leonardo/Dissertacao/attackzoo-sbseg26/experiments/benign_campaign_v1",
+  "campaign_id": "benign_campaign_v1",
+  "errors": [],
+  "expected_cases": 135,
+  "observed_cases": 135,
+  "pcap_bytes": 5844886,
+  "pcap_packets": 31404,
+  "schema_version": 1,
+  "status": "completed",
+  "status_counts": {
+    "completed": 135
+  },
+  "successes_by_service": {
+    "coap": 175,
+    "http": 175,
+    "https": 175,
+    "mqtt": 0,
+    "smb": 175,
+    "ssh": 0,
+    "telnet": 105,
+    "xrce-dds": 105,
+    "zenoh": 105
+  },
+  "totals_by_profile": {
+    "high": {
+      "attempts": 700,
+      "pcap_bytes": 3190580,
+      "pcap_packets": 17080,
+      "successes": 550
+    },
+    "low": {
+      "attempts": 205,
+      "pcap_bytes": 888328,
+      "pcap_packets": 4776,
+      "successes": 160
+    },
+    "medium": {
+      "attempts": 390,
+      "pcap_bytes": 1765978,
+      "pcap_packets": 9548,
+      "successes": 305
+    }
+  },
+  "totals_by_service_profile": {
+    "coap/high": {
+      "attempts": 100,
+      "cases": 5,
+      "pcap_bytes": 49120,
+      "pcap_packets": 400,
+      "successes": 100
+    },
+    "coap/low": {
+      "attempts": 25,
+      "cases": 5,
+      "pcap_bytes": 12370,
+      "pcap_packets": 100,
+      "successes": 25
+    },
+    "coap/medium": {
+      "attempts": 50,
+      "cases": 5,
+      "pcap_bytes": 24620,
+      "pcap_packets": 200,
+      "successes": 50
+    },
+    "http/high": {
+      "attempts": 100,
+      "cases": 5,
+      "pcap_bytes": 278520,
+      "pcap_packets": 2000,
+      "successes": 100
+    },
+    "http/low": {
+      "attempts": 25,
+      "cases": 5,
+      "pcap_bytes": 69720,
+      "pcap_packets": 500,
+      "successes": 25
+    },
+    "http/medium": {
+      "attempts": 50,
+      "cases": 5,
+      "pcap_bytes": 139320,
+      "pcap_packets": 1000,
+      "successes": 50
+    },
+    "https/high": {
+      "attempts": 100,
+      "cases": 5,
+      "pcap_bytes": 786048,
+      "pcap_packets": 3106,
+      "successes": 100
+    },
+    "https/low": {
+      "attempts": 25,
+      "cases": 5,
+      "pcap_bytes": 196558,
+      "pcap_packets": 776,
+      "successes": 25
+    },
+    "https/medium": {
+      "attempts": 50,
+      "cases": 5,
+      "pcap_bytes": 393348,
+      "pcap_packets": 1556,
+      "successes": 50
+    },
+    "mqtt/high": {
+      "attempts": 100,
+      "cases": 5,
+      "pcap_bytes": 200232,
+      "pcap_packets": 2124,
+      "successes": 0
+    },
+    "mqtt/low": {
+      "attempts": 25,
+      "cases": 5,
+      "pcap_bytes": 50060,
+      "pcap_packets": 530,
+      "successes": 0
+    },
+    "mqtt/medium": {
+      "attempts": 50,
+      "cases": 5,
+      "pcap_bytes": 100352,
+      "pcap_packets": 1064,
+      "successes": 0
+    },
+    "smb/high": {
+      "attempts": 100,
+      "cases": 5,
+      "pcap_bytes": 1146120,
+      "pcap_packets": 5200,
+      "successes": 100
+    },
+    "smb/low": {
+      "attempts": 25,
+      "cases": 5,
+      "pcap_bytes": 286620,
+      "pcap_packets": 1300,
+      "successes": 25
+    },
+    "smb/medium": {
+      "attempts": 50,
+      "cases": 5,
+      "pcap_bytes": 573120,
+      "pcap_packets": 2600,
+      "successes": 50
+    },
+    "ssh/high": {
+      "attempts": 50,
+      "cases": 5,
+      "pcap_bytes": 571720,
+      "pcap_packets": 2530,
+      "successes": 0
+    },
+    "ssh/low": {
+      "attempts": 20,
+      "cases": 5,
+      "pcap_bytes": 209080,
+      "pcap_packets": 880,
+      "successes": 0
+    },
+    "ssh/medium": {
+      "attempts": 35,
+      "cases": 5,
+      "pcap_bytes": 424640,
+      "pcap_packets": 1932,
+      "successes": 0
+    },
+    "telnet/high": {
+      "attempts": 50,
+      "cases": 5,
+      "pcap_bytes": 94820,
+      "pcap_packets": 1000,
+      "successes": 50
+    },
+    "telnet/low": {
+      "attempts": 20,
+      "cases": 5,
+      "pcap_bytes": 38000,
+      "pcap_packets": 400,
+      "successes": 20
+    },
+    "telnet/medium": {
+      "attempts": 35,
+      "cases": 5,
+      "pcap_bytes": 66410,
+      "pcap_packets": 700,
+      "successes": 35
+    },
+    "xrce-dds/high": {
+      "attempts": 50,
+      "cases": 5,
+      "pcap_bytes": 8520,
+      "pcap_packets": 100,
+      "successes": 50
+    },
+    "xrce-dds/low": {
+      "attempts": 20,
+      "cases": 5,
+      "pcap_bytes": 3480,
+      "pcap_packets": 40,
+      "successes": 20
+    },
+    "xrce-dds/medium": {
+      "attempts": 35,
+      "cases": 5,
+      "pcap_bytes": 6000,
+      "pcap_packets": 70,
+      "successes": 35
+    },
+    "zenoh/high": {
+      "attempts": 50,
+      "cases": 5,
+      "pcap_bytes": 55480,
+      "pcap_packets": 620,
+      "successes": 50
+    },
+    "zenoh/low": {
+      "attempts": 20,
+      "cases": 5,
+      "pcap_bytes": 22440,
+      "pcap_packets": 250,
+      "successes": 20
+    },
+    "zenoh/medium": {
+      "attempts": 35,
+      "cases": 5,
+      "pcap_bytes": 38168,
+      "pcap_packets": 426,
+      "successes": 35
+    }
+  },
+  "unique_pcap_hashes": 135
+}

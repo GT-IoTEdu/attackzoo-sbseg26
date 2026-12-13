@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "plan_id": "qp4_restrictive_label_materialization_pilot_v1",
+  "status": "frozen_before_materialization",
+  "frozen_on": "2026-09-09",
+  "scope": {
+    "selection": "analises/preparacao_qp4/amostra_piloto_run01_v1.json",
+    "level": "L1",
+    "run_id": "run01",
+    "benign_profile": "medium",
+    "extractors": [
+      "tshark",
+      "scapy",
+      "ntlflowlyzer"
+    ],
+    "expected_attack_pairs": 21,
+    "expected_materialized_attack_pairs": 9,
+    "expected_unavailable_attack_pairs": 12,
+    "expected_deduplicated_benign_controls": 6
+  },
+  "normative_inputs": {
+    "eligibility_matrix": "analises/preparacao_qp4/matriz_elegibilidade_rotulagem_restritiva_v1.csv",
+    "aggregation_thresholds": "analises/preparacao_qp4/limiares_agregados_restritivos_v1.json",
+    "protocol": "protocolo/configuracao_analitica_v1.json",
+    "taxonomy": "protocolo/taxonomia_ataques.csv"
+  },
+  "label_contract": {
+    "label_scheme": "restrictive",
+    "attack_positive_label": "attack",
+    "benign_active_label": "benign",
+    "benign_active_interval": "Use client_started_at_utc through client_finished_at_utc, identical to the permissive pilot; fall back to nominal timing only when these fields are absent.",
+    "non_evidenced_label": "indeterminate",
+    "analysis_included": "Only restrictive attack positives/responses and active benign controls are included.",
+    "unavailable_policy": "Write an auditable report without a Parquet artifact; never impute, borrow another extractor or relabel by time alone.",
+    "flow_provenance": "A bidirectional NTLFlowLyzer row follows its initiating side; target responses remain measurements inside the flow."
+  },
+  "row_semantics": {
+    "recon_port_scanner_aggressive": {
+      "packet_attack": "Rows directed to the target inside a positive aggregate window.",
+      "packet_response": "Rows sourced by the target inside the same positive aggregate window.",
+      "flow_attack": "Client-initiated TCP flows directed to the target inside a positive aggregate window.",
+      "flow_limitation": "The NTLFlowLyzer artifact is TCP-only; UDP/ICMP are absent and not imputed."
+    },
+    "bf_ssh": {
+      "packet_attack": "TCP rows directed to the target SSH endpoint inside a positive connection-burst window.",
+      "packet_response": "TCP rows sourced by the target SSH endpoint inside the same positive window.",
+      "flow_attack": "Client-initiated TCP flows directed to the target SSH endpoint inside a positive window."
+    },
+    "dos_syn_flood": {
+      "packet_attack": "Active TCP rows directed to the target with SYN set and ACK unset.",
+      "packet_response": "Active TCP rows sourced by the target with SYN and ACK set.",
+      "flow_attack": "Active client-initiated TCP flows directed to the target with forward SYN and no forward ACK."
+    }
+  },
+  "restrictive_feature_policy": {
+    "remove_absolute_identifiers": true,
+    "remove_service_ports_and_protocol": true,
+    "metadata_not_predictors": [
+      "source_row_number",
+      "time_relative_seconds",
+      "phase",
+      "condition",
+      "provenance",
+      "row_label",
+      "label_scheme",
+      "analysis_included",
+      "attack_id",
+      "family_id",
+      "level",
+      "run_id",
+      "campaign_id",
+      "service_id",
+      "extractor",
+      "eligibility_decision"
+    ]
+  },
+  "guardrails": {
+    "max_output_gib": 100.0,
+    "min_free_gib": 256.0,
+    "max_load1": 30.0,
+    "min_available_memory_gib": 8.0,
+    "max_used_memory_percent": 85.0,
+    "max_process_rss_gib": 8.0
+  },
+  "protection": {
+    "development_only": true,
+    "validation_accessed": false,
+    "protected_test_accessed": false
+  }
+}

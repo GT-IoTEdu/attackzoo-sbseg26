@@ -12,7 +12,7 @@ detecção da exaustão DHCP no teste protegido:
 2. a política `B7_Net::DHCP_Starvation` das regras novas ficou inerte, porque o evento DHCP do Zeek mudou de
    protótipo e o corpo dela foi comentado.
 
-Na F2 (`artefatos/diti_cluster/DITI_RESULTADO.md`), com a imagem corrigida, as regras institucionais detectaram o
+Na F2 (`artefatos/cluster_ufrgs/CLUSTER_UFRGS_RESULTADO.md`), com a imagem corrigida, as regras institucionais detectaram o
 ataque nos três motores. As regras novas não foram avaliadas nessas capturas.
 
 ## O que não muda
@@ -31,7 +31,7 @@ ataque nos três motores. As regras novas não foram avaliadas nessas capturas.
 ## Dados
 
 - **Ataque (10 capturas):** as capturas do alvo da exaustão DHCP na F2, com a imagem corrigida: 5 no Docker
-  (`braco_docker_l2/diti-l2-go-go-dhcp/r1–r5`) e 5 no cluster (`braco_diti_l2/diti-l2-go-go-dhcp/mesmo-no/r1–r5`).
+  (`braco_docker_l2/ufrgs-l2-go-go-dhcp/r1–r5`) e 5 no cluster (`braco_ufrgs_l2/ufrgs-l2-go-go-dhcp/mesmo-no/r1–r5`).
   São usadas as capturas inteiras do par, que contêm só esse ataque e o tráfego de fundo do par.
 - **Benigno (288 capturas):** campanha de infraestrutura (9, com DHCP legítimo) e sua variante com DNS (6); campanha
   de aplicação (135) e sua variante com DNS exposto (135); T-Rex (3).

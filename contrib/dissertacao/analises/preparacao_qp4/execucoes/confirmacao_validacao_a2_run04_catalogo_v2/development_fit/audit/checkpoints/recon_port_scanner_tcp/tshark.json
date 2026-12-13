@@ -1,0 +1,61 @@
+{
+  "audited_at_utc": "2026-10-05T00:18:31+00:00",
+  "auditor_sha256": "d71844298ce845b4ae3e19853cab95b666cfacafb2b5b0fca8ca3b1eb265ce8d",
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "candidates": [
+    {
+      "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+      "logical_status": "alias_of_full_reference",
+      "model_id": "candidate-bf89cee1e246ef94",
+      "status": "approved"
+    }
+  ],
+  "development_only_fit": true,
+  "errors": [],
+  "file_fingerprints": [
+    {
+      "bytes": 6106,
+      "mtime_ns": 1791157736410820402,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/checkpoint.json"
+    },
+    {
+      "bytes": 1852,
+      "mtime_ns": 1791157736384820316,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/model_records/candidate-bf89cee1e246ef94.json"
+    },
+    {
+      "bytes": 1925,
+      "mtime_ns": 1791157736382820309,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/model_records/full_reference.json"
+    },
+    {
+      "bytes": 115792,
+      "mtime_ns": 1791157736377820293,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/models/full_reference.joblib"
+    },
+    {
+      "bytes": 14989,
+      "mtime_ns": 1791157734988815681,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/transformer.json"
+    }
+  ],
+  "fit_manifest_sha256": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+  "fitter_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "full_reference": {
+    "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+    "model_id": "full_reference",
+    "model_semantic_sha256": "f53fc2abe39b1d0bb6dee41672bcc7b28576b4adeee1a7180387eb8c3306e175",
+    "model_sha256": "97e3f60050a5bd023f0a61ed986df64a06500053731304fd8463745d6f85eff1",
+    "status": "approved",
+    "training_matrix_sha256": "56a53ae250fa321cb3481fcc3dc8050ae8de0a4e0505d27dc781a5ebe1113b62"
+  },
+  "pair_checkpoint_sha256": "36e59c3cdc983e0f685da1a109f756b8c3567cdbca2f2bb607cea9dc8664651b",
+  "pair_identity": "recon_port_scanner_tcp/tshark",
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "approved",
+  "transformer_sha256": "6b833d819f030607c41892c24c4fe147c057bd1c1e2a300daa96fd124c27fc91",
+  "validation_values_accessed": false
+}

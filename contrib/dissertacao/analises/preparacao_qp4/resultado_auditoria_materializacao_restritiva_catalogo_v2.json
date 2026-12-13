@@ -1,0 +1,4005 @@
+{
+  "allow_partial": false,
+  "audit_id": "qp4_restrictive_label_materialization_catalog_v2_audit",
+  "audited_at_utc": "2026-09-13T22:41:34+00:00",
+  "audited_tasks": 378,
+  "bytes": 1159548848,
+  "errors": [],
+  "expected_tasks": 378,
+  "included_rows": 118285060,
+  "manifest_sha256": "b239022c4528d7edb7d10173518c1174d15020fd9d48a9a7b296114072aaf1b0",
+  "materialization_status": "completed",
+  "reports": [
+    {
+      "bytes": 305314,
+      "identity": "attack/ntlflowlyzer/bf_ssh/L1/run01",
+      "included_rows": 57,
+      "label_counts": {
+        "attack": 57,
+        "indeterminate": 133
+      },
+      "rows": 190,
+      "status": "approved"
+    },
+    {
+      "bytes": 304412,
+      "identity": "attack/ntlflowlyzer/bf_ssh/L1/run02",
+      "included_rows": 55,
+      "label_counts": {
+        "attack": 55,
+        "indeterminate": 133
+      },
+      "rows": 188,
+      "status": "approved"
+    },
+    {
+      "bytes": 303549,
+      "identity": "attack/ntlflowlyzer/bf_ssh/L1/run03",
+      "included_rows": 57,
+      "label_counts": {
+        "attack": 57,
+        "indeterminate": 121
+      },
+      "rows": 178,
+      "status": "approved"
+    },
+    {
+      "bytes": 323549,
+      "identity": "attack/ntlflowlyzer/bf_telnet/L1/run01",
+      "included_rows": 72,
+      "label_counts": {
+        "attack": 72,
+        "indeterminate": 150
+      },
+      "rows": 222,
+      "status": "approved"
+    },
+    {
+      "bytes": 320953,
+      "identity": "attack/ntlflowlyzer/bf_telnet/L1/run02",
+      "included_rows": 72,
+      "label_counts": {
+        "attack": 72,
+        "indeterminate": 150
+      },
+      "rows": 222,
+      "status": "approved"
+    },
+    {
+      "bytes": 322845,
+      "identity": "attack/ntlflowlyzer/bf_telnet/L1/run03",
+      "included_rows": 72,
+      "label_counts": {
+        "attack": 72,
+        "indeterminate": 150
+      },
+      "rows": 222,
+      "status": "approved"
+    },
+    {
+      "bytes": 4265557,
+      "identity": "attack/ntlflowlyzer/dos_fin_flood/L1/run01",
+      "included_rows": 65534,
+      "label_counts": {
+        "attack": 65534,
+        "indeterminate": 502
+      },
+      "rows": 66036,
+      "status": "approved"
+    },
+    {
+      "bytes": 4360030,
+      "identity": "attack/ntlflowlyzer/dos_fin_flood/L1/run02",
+      "included_rows": 65542,
+      "label_counts": {
+        "attack": 65542,
+        "indeterminate": 321
+      },
+      "rows": 65863,
+      "status": "approved"
+    },
+    {
+      "bytes": 4318258,
+      "identity": "attack/ntlflowlyzer/dos_fin_flood/L1/run03",
+      "included_rows": 65545,
+      "label_counts": {
+        "attack": 65545,
+        "indeterminate": 311
+      },
+      "rows": 65856,
+      "status": "approved"
+    },
+    {
+      "bytes": 381857,
+      "identity": "attack/ntlflowlyzer/dos_http_simple/L1/run01",
+      "included_rows": 262,
+      "label_counts": {
+        "attack": 262,
+        "indeterminate": 420
+      },
+      "rows": 682,
+      "status": "approved"
+    },
+    {
+      "bytes": 380809,
+      "identity": "attack/ntlflowlyzer/dos_http_simple/L1/run02",
+      "included_rows": 261,
+      "label_counts": {
+        "attack": 261,
+        "indeterminate": 417
+      },
+      "rows": 678,
+      "status": "approved"
+    },
+    {
+      "bytes": 382337,
+      "identity": "attack/ntlflowlyzer/dos_http_simple/L1/run03",
+      "included_rows": 264,
+      "label_counts": {
+        "attack": 264,
+        "indeterminate": 416
+      },
+      "rows": 680,
+      "status": "approved"
+    },
+    {
+      "bytes": 343798,
+      "identity": "attack/ntlflowlyzer/dos_http_slowloris/L1/run01",
+      "included_rows": 160,
+      "label_counts": {
+        "attack": 160,
+        "indeterminate": 165
+      },
+      "rows": 325,
+      "status": "approved"
+    },
+    {
+      "bytes": 347131,
+      "identity": "attack/ntlflowlyzer/dos_http_slowloris/L1/run02",
+      "included_rows": 162,
+      "label_counts": {
+        "attack": 162,
+        "indeterminate": 159
+      },
+      "rows": 321,
+      "status": "approved"
+    },
+    {
+      "bytes": 345660,
+      "identity": "attack/ntlflowlyzer/dos_http_slowloris/L1/run03",
+      "included_rows": 162,
+      "label_counts": {
+        "attack": 162,
+        "indeterminate": 159
+      },
+      "rows": 321,
+      "status": "approved"
+    },
+    {
+      "bytes": 4532167,
+      "identity": "attack/ntlflowlyzer/dos_psh_flood/L1/run01",
+      "included_rows": 65681,
+      "label_counts": {
+        "attack": 65681,
+        "indeterminate": 318
+      },
+      "rows": 65999,
+      "status": "approved"
+    },
+    {
+      "bytes": 4632933,
+      "identity": "attack/ntlflowlyzer/dos_psh_flood/L1/run02",
+      "included_rows": 65490,
+      "label_counts": {
+        "attack": 65490,
+        "indeterminate": 318
+      },
+      "rows": 65808,
+      "status": "approved"
+    },
+    {
+      "bytes": 4255464,
+      "identity": "attack/ntlflowlyzer/dos_psh_flood/L1/run03",
+      "included_rows": 65494,
+      "label_counts": {
+        "attack": 65494,
+        "indeterminate": 318
+      },
+      "rows": 65812,
+      "status": "approved"
+    },
+    {
+      "bytes": 74608622,
+      "identity": "attack/ntlflowlyzer/dos_rst_flood/L1/run01",
+      "included_rows": 2442114,
+      "label_counts": {
+        "attack": 2442114,
+        "indeterminate": 4614
+      },
+      "rows": 2446728,
+      "status": "approved"
+    },
+    {
+      "bytes": 68069350,
+      "identity": "attack/ntlflowlyzer/dos_rst_flood/L1/run02",
+      "included_rows": 2215395,
+      "label_counts": {
+        "attack": 2215395,
+        "indeterminate": 16448
+      },
+      "rows": 2231843,
+      "status": "approved"
+    },
+    {
+      "bytes": 76717924,
+      "identity": "attack/ntlflowlyzer/dos_rst_flood/L1/run03",
+      "included_rows": 2505073,
+      "label_counts": {
+        "attack": 2505073,
+        "indeterminate": 16574
+      },
+      "rows": 2521647,
+      "status": "approved"
+    },
+    {
+      "bytes": 443301,
+      "identity": "attack/ntlflowlyzer/dos_syn_flood/L1/run01",
+      "included_rows": 1237,
+      "label_counts": {
+        "attack": 1237,
+        "indeterminate": 318
+      },
+      "rows": 1555,
+      "status": "approved"
+    },
+    {
+      "bytes": 468713,
+      "identity": "attack/ntlflowlyzer/dos_syn_flood/L1/run02",
+      "included_rows": 1443,
+      "label_counts": {
+        "attack": 1443,
+        "indeterminate": 396
+      },
+      "rows": 1839,
+      "status": "approved"
+    },
+    {
+      "bytes": 471737,
+      "identity": "attack/ntlflowlyzer/dos_syn_flood/L1/run03",
+      "included_rows": 1429,
+      "label_counts": {
+        "attack": 1429,
+        "indeterminate": 404
+      },
+      "rows": 1833,
+      "status": "approved"
+    },
+    {
+      "bytes": 461994,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_bruteforce/L1/run01",
+      "included_rows": 291,
+      "label_counts": {
+        "attack": 291,
+        "indeterminate": 1028
+      },
+      "rows": 1319,
+      "status": "approved"
+    },
+    {
+      "bytes": 457634,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_bruteforce/L1/run02",
+      "included_rows": 290,
+      "label_counts": {
+        "attack": 290,
+        "indeterminate": 1033
+      },
+      "rows": 1323,
+      "status": "approved"
+    },
+    {
+      "bytes": 472025,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_bruteforce/L1/run03",
+      "included_rows": 288,
+      "label_counts": {
+        "attack": 288,
+        "indeterminate": 1032
+      },
+      "rows": 1320,
+      "status": "approved"
+    },
+    {
+      "bytes": 694742,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_publisher/L1/run01",
+      "included_rows": 1036,
+      "label_counts": {
+        "attack": 1036,
+        "indeterminate": 3276
+      },
+      "rows": 4312,
+      "status": "approved"
+    },
+    {
+      "bytes": 713282,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_publisher/L1/run02",
+      "included_rows": 1040,
+      "label_counts": {
+        "attack": 1040,
+        "indeterminate": 3274
+      },
+      "rows": 4314,
+      "status": "approved"
+    },
+    {
+      "bytes": 710063,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_publisher/L1/run03",
+      "included_rows": 1033,
+      "label_counts": {
+        "attack": 1033,
+        "indeterminate": 3271
+      },
+      "rows": 4304,
+      "status": "approved"
+    },
+    {
+      "bytes": 479071,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_aggressive/L1/run01",
+      "included_rows": 1084,
+      "label_counts": {
+        "attack": 1084,
+        "indeterminate": 1641
+      },
+      "rows": 2725,
+      "status": "approved"
+    },
+    {
+      "bytes": 476127,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_aggressive/L1/run02",
+      "included_rows": 1084,
+      "label_counts": {
+        "attack": 1084,
+        "indeterminate": 1638
+      },
+      "rows": 2722,
+      "status": "approved"
+    },
+    {
+      "bytes": 483480,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_aggressive/L1/run03",
+      "included_rows": 1084,
+      "label_counts": {
+        "attack": 1084,
+        "indeterminate": 1631
+      },
+      "rows": 2715,
+      "status": "approved"
+    },
+    {
+      "bytes": 474849,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_os/L1/run01",
+      "included_rows": 1018,
+      "label_counts": {
+        "attack": 1018,
+        "indeterminate": 1703
+      },
+      "rows": 2721,
+      "status": "approved"
+    },
+    {
+      "bytes": 482796,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_os/L1/run02",
+      "included_rows": 1017,
+      "label_counts": {
+        "attack": 1017,
+        "indeterminate": 1706
+      },
+      "rows": 2723,
+      "status": "approved"
+    },
+    {
+      "bytes": 482880,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_os/L1/run03",
+      "included_rows": 1017,
+      "label_counts": {
+        "attack": 1017,
+        "indeterminate": 1717
+      },
+      "rows": 2734,
+      "status": "approved"
+    },
+    {
+      "bytes": 456644,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_tcp/L1/run01",
+      "included_rows": 1004,
+      "label_counts": {
+        "attack": 1004,
+        "indeterminate": 1623
+      },
+      "rows": 2627,
+      "status": "approved"
+    },
+    {
+      "bytes": 456713,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_tcp/L1/run02",
+      "included_rows": 1004,
+      "label_counts": {
+        "attack": 1004,
+        "indeterminate": 1635
+      },
+      "rows": 2639,
+      "status": "approved"
+    },
+    {
+      "bytes": 459035,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_tcp/L1/run03",
+      "included_rows": 1005,
+      "label_counts": {
+        "attack": 1005,
+        "indeterminate": 1636
+      },
+      "rows": 2641,
+      "status": "approved"
+    },
+    {
+      "bytes": 564604,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_vuln/L1/run01",
+      "included_rows": 1027,
+      "label_counts": {
+        "attack": 1027,
+        "indeterminate": 1908
+      },
+      "rows": 2935,
+      "status": "approved"
+    },
+    {
+      "bytes": 559634,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_vuln/L1/run02",
+      "included_rows": 1016,
+      "label_counts": {
+        "attack": 1016,
+        "indeterminate": 1911
+      },
+      "rows": 2927,
+      "status": "approved"
+    },
+    {
+      "bytes": 560471,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_vuln/L1/run03",
+      "included_rows": 1017,
+      "label_counts": {
+        "attack": 1017,
+        "indeterminate": 1915
+      },
+      "rows": 2932,
+      "status": "approved"
+    },
+    {
+      "bytes": 358647,
+      "identity": "attack/ntlflowlyzer/recon_smb_enum/L1/run01",
+      "included_rows": 64,
+      "label_counts": {
+        "attack": 64,
+        "indeterminate": 310
+      },
+      "rows": 374,
+      "status": "approved"
+    },
+    {
+      "bytes": 356104,
+      "identity": "attack/ntlflowlyzer/recon_smb_enum/L1/run02",
+      "included_rows": 64,
+      "label_counts": {
+        "attack": 64,
+        "indeterminate": 309
+      },
+      "rows": 373,
+      "status": "approved"
+    },
+    {
+      "bytes": 357590,
+      "identity": "attack/ntlflowlyzer/recon_smb_enum/L1/run03",
+      "included_rows": 64,
+      "label_counts": {
+        "attack": 64,
+        "indeterminate": 310
+      },
+      "rows": 374,
+      "status": "approved"
+    },
+    {
+      "bytes": 22746,
+      "identity": "attack/scapy/bf_ssh/L1/run01",
+      "included_rows": 872,
+      "label_counts": {
+        "attack": 872,
+        "indeterminate": 322
+      },
+      "rows": 1194,
+      "status": "approved"
+    },
+    {
+      "bytes": 22801,
+      "identity": "attack/scapy/bf_ssh/L1/run02",
+      "included_rows": 895,
+      "label_counts": {
+        "attack": 895,
+        "indeterminate": 323
+      },
+      "rows": 1218,
+      "status": "approved"
+    },
+    {
+      "bytes": 22595,
+      "identity": "attack/scapy/bf_ssh/L1/run03",
+      "included_rows": 817,
+      "label_counts": {
+        "attack": 817,
+        "indeterminate": 371
+      },
+      "rows": 1188,
+      "status": "approved"
+    },
+    {
+      "bytes": 34203,
+      "identity": "attack/scapy/bf_telnet/L1/run01",
+      "included_rows": 2443,
+      "label_counts": {
+        "attack": 2443,
+        "indeterminate": 375
+      },
+      "rows": 2818,
+      "status": "approved"
+    },
+    {
+      "bytes": 33580,
+      "identity": "attack/scapy/bf_telnet/L1/run02",
+      "included_rows": 2434,
+      "label_counts": {
+        "attack": 2434,
+        "indeterminate": 372
+      },
+      "rows": 2806,
+      "status": "approved"
+    },
+    {
+      "bytes": 33585,
+      "identity": "attack/scapy/bf_telnet/L1/run03",
+      "included_rows": 2412,
+      "label_counts": {
+        "attack": 2412,
+        "indeterminate": 370
+      },
+      "rows": 2782,
+      "status": "approved"
+    },
+    {
+      "bytes": 16395670,
+      "identity": "attack/scapy/dos_fin_flood/L1/run01",
+      "included_rows": 2429087,
+      "label_counts": {
+        "attack": 2429087,
+        "indeterminate": 7747
+      },
+      "rows": 2436834,
+      "status": "approved"
+    },
+    {
+      "bytes": 14810765,
+      "identity": "attack/scapy/dos_fin_flood/L1/run02",
+      "included_rows": 2195365,
+      "label_counts": {
+        "attack": 2195365,
+        "indeterminate": 14568
+      },
+      "rows": 2209933,
+      "status": "approved"
+    },
+    {
+      "bytes": 14162683,
+      "identity": "attack/scapy/dos_fin_flood/L1/run03",
+      "included_rows": 2103140,
+      "label_counts": {
+        "attack": 2103140,
+        "indeterminate": 13744
+      },
+      "rows": 2116884,
+      "status": "approved"
+    },
+    {
+      "bytes": 36796,
+      "identity": "attack/scapy/dos_http_simple/L1/run01",
+      "included_rows": 2620,
+      "label_counts": {
+        "attack": 2620,
+        "indeterminate": 790
+      },
+      "rows": 3410,
+      "status": "approved"
+    },
+    {
+      "bytes": 36636,
+      "identity": "attack/scapy/dos_http_simple/L1/run02",
+      "included_rows": 2610,
+      "label_counts": {
+        "attack": 2610,
+        "indeterminate": 780
+      },
+      "rows": 3390,
+      "status": "approved"
+    },
+    {
+      "bytes": 36713,
+      "identity": "attack/scapy/dos_http_simple/L1/run03",
+      "included_rows": 2640,
+      "label_counts": {
+        "attack": 2640,
+        "indeterminate": 760
+      },
+      "rows": 3400,
+      "status": "approved"
+    },
+    {
+      "bytes": 35381,
+      "identity": "attack/scapy/dos_http_slowloris/L1/run01",
+      "included_rows": 2026,
+      "label_counts": {
+        "attack": 2026,
+        "indeterminate": 1277
+      },
+      "rows": 3303,
+      "status": "approved"
+    },
+    {
+      "bytes": 35607,
+      "identity": "attack/scapy/dos_http_slowloris/L1/run02",
+      "included_rows": 2038,
+      "label_counts": {
+        "attack": 2038,
+        "indeterminate": 1239
+      },
+      "rows": 3277,
+      "status": "approved"
+    },
+    {
+      "bytes": 35655,
+      "identity": "attack/scapy/dos_http_slowloris/L1/run03",
+      "included_rows": 2042,
+      "label_counts": {
+        "attack": 2042,
+        "indeterminate": 1239
+      },
+      "rows": 3281,
+      "status": "approved"
+    },
+    {
+      "bytes": 34318149,
+      "identity": "attack/scapy/dos_icmp_flood/L1/run01",
+      "included_rows": 5253654,
+      "label_counts": {
+        "attack": 5253654,
+        "indeterminate": 142058
+      },
+      "rows": 5395712,
+      "status": "approved"
+    },
+    {
+      "bytes": 30911154,
+      "identity": "attack/scapy/dos_icmp_flood/L1/run02",
+      "included_rows": 4812175,
+      "label_counts": {
+        "attack": 4812175,
+        "indeterminate": 50445
+      },
+      "rows": 4862620,
+      "status": "approved"
+    },
+    {
+      "bytes": 33169589,
+      "identity": "attack/scapy/dos_icmp_flood/L1/run03",
+      "included_rows": 5135570,
+      "label_counts": {
+        "attack": 5135570,
+        "indeterminate": 66265
+      },
+      "rows": 5201835,
+      "status": "approved"
+    },
+    {
+      "bytes": 16032816,
+      "identity": "attack/scapy/dos_psh_flood/L1/run01",
+      "included_rows": 2380054,
+      "label_counts": {
+        "attack": 2380054,
+        "indeterminate": 7413
+      },
+      "rows": 2387467,
+      "status": "approved"
+    },
+    {
+      "bytes": 16559498,
+      "identity": "attack/scapy/dos_psh_flood/L1/run02",
+      "included_rows": 2447532,
+      "label_counts": {
+        "attack": 2447532,
+        "indeterminate": 16947
+      },
+      "rows": 2464479,
+      "status": "approved"
+    },
+    {
+      "bytes": 16819176,
+      "identity": "attack/scapy/dos_psh_flood/L1/run03",
+      "included_rows": 2485627,
+      "label_counts": {
+        "attack": 2485627,
+        "indeterminate": 15155
+      },
+      "rows": 2500782,
+      "status": "approved"
+    },
+    {
+      "bytes": 16468794,
+      "identity": "attack/scapy/dos_rst_flood/L1/run01",
+      "included_rows": 2442376,
+      "label_counts": {
+        "attack": 2442376,
+        "indeterminate": 5732
+      },
+      "rows": 2448108,
+      "status": "approved"
+    },
+    {
+      "bytes": 14985047,
+      "identity": "attack/scapy/dos_rst_flood/L1/run02",
+      "included_rows": 2215657,
+      "label_counts": {
+        "attack": 2215657,
+        "indeterminate": 17568
+      },
+      "rows": 2233225,
+      "status": "approved"
+    },
+    {
+      "bytes": 16971042,
+      "identity": "attack/scapy/dos_rst_flood/L1/run03",
+      "included_rows": 2505342,
+      "label_counts": {
+        "attack": 2505342,
+        "indeterminate": 17687
+      },
+      "rows": 2523029,
+      "status": "approved"
+    },
+    {
+      "bytes": 37775,
+      "identity": "attack/scapy/dos_syn_flood/L1/run01",
+      "included_rows": 1661,
+      "label_counts": {
+        "attack": 1661,
+        "indeterminate": 1535
+      },
+      "rows": 3196,
+      "status": "approved"
+    },
+    {
+      "bytes": 40343,
+      "identity": "attack/scapy/dos_syn_flood/L1/run02",
+      "included_rows": 1947,
+      "label_counts": {
+        "attack": 1947,
+        "indeterminate": 1584
+      },
+      "rows": 3531,
+      "status": "approved"
+    },
+    {
+      "bytes": 40687,
+      "identity": "attack/scapy/dos_syn_flood/L1/run03",
+      "included_rows": 1996,
+      "label_counts": {
+        "attack": 1996,
+        "indeterminate": 1579
+      },
+      "rows": 3575,
+      "status": "approved"
+    },
+    {
+      "bytes": 11036780,
+      "identity": "attack/scapy/dos_udp_flood/L1/run01",
+      "included_rows": 1592026,
+      "label_counts": {
+        "attack": 1592026,
+        "indeterminate": 5166
+      },
+      "rows": 1597192,
+      "status": "approved"
+    },
+    {
+      "bytes": 11728459,
+      "identity": "attack/scapy/dos_udp_flood/L1/run02",
+      "included_rows": 1689532,
+      "label_counts": {
+        "attack": 1689532,
+        "indeterminate": 8687
+      },
+      "rows": 1698219,
+      "status": "approved"
+    },
+    {
+      "bytes": 11597337,
+      "identity": "attack/scapy/dos_udp_flood/L1/run03",
+      "included_rows": 1673467,
+      "label_counts": {
+        "attack": 1673467,
+        "indeterminate": 8653
+      },
+      "rows": 1682120,
+      "status": "approved"
+    },
+    {
+      "bytes": 91829,
+      "identity": "attack/scapy/iot_coap_get_flood/L1/run01",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 91809,
+      "identity": "attack/scapy/iot_coap_get_flood/L1/run02",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 91830,
+      "identity": "attack/scapy/iot_coap_get_flood/L1/run03",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 79640,
+      "identity": "attack/scapy/iot_mqtt_bruteforce/L1/run01",
+      "included_rows": 2928,
+      "label_counts": {
+        "attack": 2928,
+        "indeterminate": 7026
+      },
+      "rows": 9954,
+      "status": "approved"
+    },
+    {
+      "bytes": 79750,
+      "identity": "attack/scapy/iot_mqtt_bruteforce/L1/run02",
+      "included_rows": 2930,
+      "label_counts": {
+        "attack": 2930,
+        "indeterminate": 7012
+      },
+      "rows": 9942,
+      "status": "approved"
+    },
+    {
+      "bytes": 80011,
+      "identity": "attack/scapy/iot_mqtt_bruteforce/L1/run03",
+      "included_rows": 2927,
+      "label_counts": {
+        "attack": 2927,
+        "indeterminate": 7020
+      },
+      "rows": 9947,
+      "status": "approved"
+    },
+    {
+      "bytes": 232713,
+      "identity": "attack/scapy/iot_mqtt_publisher/L1/run01",
+      "included_rows": 10444,
+      "label_counts": {
+        "attack": 10444,
+        "indeterminate": 21972
+      },
+      "rows": 32416,
+      "status": "approved"
+    },
+    {
+      "bytes": 233267,
+      "identity": "attack/scapy/iot_mqtt_publisher/L1/run02",
+      "included_rows": 10439,
+      "label_counts": {
+        "attack": 10439,
+        "indeterminate": 21982
+      },
+      "rows": 32421,
+      "status": "approved"
+    },
+    {
+      "bytes": 232826,
+      "identity": "attack/scapy/iot_mqtt_publisher/L1/run03",
+      "included_rows": 10436,
+      "label_counts": {
+        "attack": 10436,
+        "indeterminate": 21950
+      },
+      "rows": 32386,
+      "status": "approved"
+    },
+    {
+      "bytes": 35414594,
+      "identity": "attack/scapy/iot_xrce_dds_udp_dos/L1/run01",
+      "included_rows": 1798577,
+      "label_counts": {
+        "attack": 1798577,
+        "indeterminate": 3576036
+      },
+      "rows": 5374613,
+      "status": "approved"
+    },
+    {
+      "bytes": 35888833,
+      "identity": "attack/scapy/iot_xrce_dds_udp_dos/L1/run02",
+      "included_rows": 1814190,
+      "label_counts": {
+        "attack": 1814190,
+        "indeterminate": 3638608
+      },
+      "rows": 5452798,
+      "status": "approved"
+    },
+    {
+      "bytes": 35613226,
+      "identity": "attack/scapy/iot_xrce_dds_udp_dos/L1/run03",
+      "included_rows": 1790836,
+      "label_counts": {
+        "attack": 1790836,
+        "indeterminate": 3612532
+      },
+      "rows": 5403368,
+      "status": "approved"
+    },
+    {
+      "bytes": 19047348,
+      "identity": "attack/scapy/iot_zenoh_pico_keepalive_flood/L1/run01",
+      "included_rows": 2959539,
+      "label_counts": {
+        "attack": 2959539,
+        "indeterminate": 11015
+      },
+      "rows": 2970554,
+      "status": "approved"
+    },
+    {
+      "bytes": 16531311,
+      "identity": "attack/scapy/iot_zenoh_pico_keepalive_flood/L1/run02",
+      "included_rows": 2562326,
+      "label_counts": {
+        "attack": 2562326,
+        "indeterminate": 36899
+      },
+      "rows": 2599225,
+      "status": "approved"
+    },
+    {
+      "bytes": 18692876,
+      "identity": "attack/scapy/iot_zenoh_pico_keepalive_flood/L1/run03",
+      "included_rows": 2879022,
+      "label_counts": {
+        "attack": 2879022,
+        "indeterminate": 28910
+      },
+      "rows": 2907932,
+      "status": "approved"
+    },
+    {
+      "bytes": 83221,
+      "identity": "attack/scapy/iot_zenoh_pico_memory_exhaustion/L1/run01",
+      "included_rows": 7558,
+      "label_counts": {
+        "attack": 7558,
+        "indeterminate": 1857
+      },
+      "rows": 9415,
+      "status": "approved"
+    },
+    {
+      "bytes": 82844,
+      "identity": "attack/scapy/iot_zenoh_pico_memory_exhaustion/L1/run02",
+      "included_rows": 7635,
+      "label_counts": {
+        "attack": 7635,
+        "indeterminate": 1859
+      },
+      "rows": 9494,
+      "status": "approved"
+    },
+    {
+      "bytes": 83610,
+      "identity": "attack/scapy/iot_zenoh_pico_memory_exhaustion/L1/run03",
+      "included_rows": 7599,
+      "label_counts": {
+        "attack": 7599,
+        "indeterminate": 1862
+      },
+      "rows": 9461,
+      "status": "approved"
+    },
+    {
+      "bytes": 383172,
+      "identity": "attack/scapy/recon_ping_sweep/L1/run01",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 59300
+      },
+      "rows": 59344,
+      "status": "approved"
+    },
+    {
+      "bytes": 421821,
+      "identity": "attack/scapy/recon_ping_sweep/L1/run02",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 65749
+      },
+      "rows": 65793,
+      "status": "approved"
+    },
+    {
+      "bytes": 413355,
+      "identity": "attack/scapy/recon_ping_sweep/L1/run03",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 64394
+      },
+      "rows": 64438,
+      "status": "approved"
+    },
+    {
+      "bytes": 84157,
+      "identity": "attack/scapy/recon_port_scanner_aggressive/L1/run01",
+      "included_rows": 5604,
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 4924
+      },
+      "rows": 10528,
+      "status": "approved"
+    },
+    {
+      "bytes": 82717,
+      "identity": "attack/scapy/recon_port_scanner_aggressive/L1/run02",
+      "included_rows": 5604,
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 4740
+      },
+      "rows": 10344,
+      "status": "approved"
+    },
+    {
+      "bytes": 84381,
+      "identity": "attack/scapy/recon_port_scanner_aggressive/L1/run03",
+      "included_rows": 5604,
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 4969
+      },
+      "rows": 10573,
+      "status": "approved"
+    },
+    {
+      "bytes": 83822,
+      "identity": "attack/scapy/recon_port_scanner_os/L1/run01",
+      "included_rows": 5030,
+      "label_counts": {
+        "attack": 5030,
+        "indeterminate": 5503
+      },
+      "rows": 10533,
+      "status": "approved"
+    },
+    {
+      "bytes": 93372,
+      "identity": "attack/scapy/recon_port_scanner_os/L1/run02",
+      "included_rows": 5024,
+      "label_counts": {
+        "attack": 5024,
+        "indeterminate": 6747
+      },
+      "rows": 11771,
+      "status": "approved"
+    },
+    {
+      "bytes": 95149,
+      "identity": "attack/scapy/recon_port_scanner_os/L1/run03",
+      "included_rows": 5024,
+      "label_counts": {
+        "attack": 5024,
+        "indeterminate": 6947
+      },
+      "rows": 11971,
+      "status": "approved"
+    },
+    {
+      "bytes": 77103,
+      "identity": "attack/scapy/recon_port_scanner_tcp/L1/run01",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5514
+      },
+      "rows": 9598,
+      "status": "approved"
+    },
+    {
+      "bytes": 79270,
+      "identity": "attack/scapy/recon_port_scanner_tcp/L1/run02",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5800
+      },
+      "rows": 9884,
+      "status": "approved"
+    },
+    {
+      "bytes": 81371,
+      "identity": "attack/scapy/recon_port_scanner_tcp/L1/run03",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5978
+      },
+      "rows": 10062,
+      "status": "approved"
+    },
+    {
+      "bytes": 55558,
+      "identity": "attack/scapy/recon_port_scanner_udp/L1/run01",
+      "included_rows": 1224,
+      "label_counts": {
+        "attack": 1224,
+        "indeterminate": 4804
+      },
+      "rows": 6028,
+      "status": "approved"
+    },
+    {
+      "bytes": 55247,
+      "identity": "attack/scapy/recon_port_scanner_udp/L1/run02",
+      "included_rows": 1134,
+      "label_counts": {
+        "attack": 1134,
+        "indeterminate": 4866
+      },
+      "rows": 6000,
+      "status": "approved"
+    },
+    {
+      "bytes": 59836,
+      "identity": "attack/scapy/recon_port_scanner_udp/L1/run03",
+      "included_rows": 2166,
+      "label_counts": {
+        "attack": 2166,
+        "indeterminate": 4411
+      },
+      "rows": 6577,
+      "status": "approved"
+    },
+    {
+      "bytes": 111751,
+      "identity": "attack/scapy/recon_port_scanner_vuln/L1/run01",
+      "included_rows": 4516,
+      "label_counts": {
+        "attack": 4516,
+        "indeterminate": 10078
+      },
+      "rows": 14594,
+      "status": "approved"
+    },
+    {
+      "bytes": 122837,
+      "identity": "attack/scapy/recon_port_scanner_vuln/L1/run02",
+      "included_rows": 4250,
+      "label_counts": {
+        "attack": 4250,
+        "indeterminate": 11789
+      },
+      "rows": 16039,
+      "status": "approved"
+    },
+    {
+      "bytes": 121794,
+      "identity": "attack/scapy/recon_port_scanner_vuln/L1/run03",
+      "included_rows": 4296,
+      "label_counts": {
+        "attack": 4296,
+        "indeterminate": 11606
+      },
+      "rows": 15902,
+      "status": "approved"
+    },
+    {
+      "bytes": 55492,
+      "identity": "attack/scapy/recon_smb_enum/L1/run01",
+      "included_rows": 1952,
+      "label_counts": {
+        "attack": 1952,
+        "indeterminate": 3821
+      },
+      "rows": 5773,
+      "status": "approved"
+    },
+    {
+      "bytes": 55845,
+      "identity": "attack/scapy/recon_smb_enum/L1/run02",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 3889
+      },
+      "rows": 5823,
+      "status": "approved"
+    },
+    {
+      "bytes": 56704,
+      "identity": "attack/scapy/recon_smb_enum/L1/run03",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 3999
+      },
+      "rows": 5933,
+      "status": "approved"
+    },
+    {
+      "bytes": 53643,
+      "identity": "attack/scapy/recon_snmp_scanner/L1/run01",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5584
+      },
+      "rows": 5824,
+      "status": "approved"
+    },
+    {
+      "bytes": 54771,
+      "identity": "attack/scapy/recon_snmp_scanner/L1/run02",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5708
+      },
+      "rows": 5948,
+      "status": "approved"
+    },
+    {
+      "bytes": 54828,
+      "identity": "attack/scapy/recon_snmp_scanner/L1/run03",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5757
+      },
+      "rows": 5997,
+      "status": "approved"
+    },
+    {
+      "bytes": 22756,
+      "identity": "attack/tshark/bf_ssh/L1/run01",
+      "included_rows": 872,
+      "label_counts": {
+        "attack": 872,
+        "indeterminate": 322
+      },
+      "rows": 1194,
+      "status": "approved"
+    },
+    {
+      "bytes": 22811,
+      "identity": "attack/tshark/bf_ssh/L1/run02",
+      "included_rows": 895,
+      "label_counts": {
+        "attack": 895,
+        "indeterminate": 323
+      },
+      "rows": 1218,
+      "status": "approved"
+    },
+    {
+      "bytes": 22605,
+      "identity": "attack/tshark/bf_ssh/L1/run03",
+      "included_rows": 817,
+      "label_counts": {
+        "attack": 817,
+        "indeterminate": 371
+      },
+      "rows": 1188,
+      "status": "approved"
+    },
+    {
+      "bytes": 34213,
+      "identity": "attack/tshark/bf_telnet/L1/run01",
+      "included_rows": 2443,
+      "label_counts": {
+        "attack": 2443,
+        "indeterminate": 375
+      },
+      "rows": 2818,
+      "status": "approved"
+    },
+    {
+      "bytes": 33590,
+      "identity": "attack/tshark/bf_telnet/L1/run02",
+      "included_rows": 2434,
+      "label_counts": {
+        "attack": 2434,
+        "indeterminate": 372
+      },
+      "rows": 2806,
+      "status": "approved"
+    },
+    {
+      "bytes": 33595,
+      "identity": "attack/tshark/bf_telnet/L1/run03",
+      "included_rows": 2412,
+      "label_counts": {
+        "attack": 2412,
+        "indeterminate": 370
+      },
+      "rows": 2782,
+      "status": "approved"
+    },
+    {
+      "bytes": 16396283,
+      "identity": "attack/tshark/dos_fin_flood/L1/run01",
+      "included_rows": 2429087,
+      "label_counts": {
+        "attack": 2429087,
+        "indeterminate": 7747
+      },
+      "rows": 2436834,
+      "status": "approved"
+    },
+    {
+      "bytes": 14811324,
+      "identity": "attack/tshark/dos_fin_flood/L1/run02",
+      "included_rows": 2195365,
+      "label_counts": {
+        "attack": 2195365,
+        "indeterminate": 14568
+      },
+      "rows": 2209933,
+      "status": "approved"
+    },
+    {
+      "bytes": 14163217,
+      "identity": "attack/tshark/dos_fin_flood/L1/run03",
+      "included_rows": 2103140,
+      "label_counts": {
+        "attack": 2103140,
+        "indeterminate": 13744
+      },
+      "rows": 2116884,
+      "status": "approved"
+    },
+    {
+      "bytes": 36807,
+      "identity": "attack/tshark/dos_http_simple/L1/run01",
+      "included_rows": 2620,
+      "label_counts": {
+        "attack": 2620,
+        "indeterminate": 790
+      },
+      "rows": 3410,
+      "status": "approved"
+    },
+    {
+      "bytes": 36647,
+      "identity": "attack/tshark/dos_http_simple/L1/run02",
+      "included_rows": 2610,
+      "label_counts": {
+        "attack": 2610,
+        "indeterminate": 780
+      },
+      "rows": 3390,
+      "status": "approved"
+    },
+    {
+      "bytes": 36724,
+      "identity": "attack/tshark/dos_http_simple/L1/run03",
+      "included_rows": 2640,
+      "label_counts": {
+        "attack": 2640,
+        "indeterminate": 760
+      },
+      "rows": 3400,
+      "status": "approved"
+    },
+    {
+      "bytes": 35390,
+      "identity": "attack/tshark/dos_http_slowloris/L1/run01",
+      "included_rows": 2026,
+      "label_counts": {
+        "attack": 2026,
+        "indeterminate": 1277
+      },
+      "rows": 3303,
+      "status": "approved"
+    },
+    {
+      "bytes": 35616,
+      "identity": "attack/tshark/dos_http_slowloris/L1/run02",
+      "included_rows": 2038,
+      "label_counts": {
+        "attack": 2038,
+        "indeterminate": 1239
+      },
+      "rows": 3277,
+      "status": "approved"
+    },
+    {
+      "bytes": 35664,
+      "identity": "attack/tshark/dos_http_slowloris/L1/run03",
+      "included_rows": 2042,
+      "label_counts": {
+        "attack": 2042,
+        "indeterminate": 1239
+      },
+      "rows": 3281,
+      "status": "approved"
+    },
+    {
+      "bytes": 34319337,
+      "identity": "attack/tshark/dos_icmp_flood/L1/run01",
+      "included_rows": 5253654,
+      "label_counts": {
+        "attack": 5253654,
+        "indeterminate": 142058
+      },
+      "rows": 5395712,
+      "status": "approved"
+    },
+    {
+      "bytes": 30912228,
+      "identity": "attack/tshark/dos_icmp_flood/L1/run02",
+      "included_rows": 4812175,
+      "label_counts": {
+        "attack": 4812175,
+        "indeterminate": 50445
+      },
+      "rows": 4862620,
+      "status": "approved"
+    },
+    {
+      "bytes": 33170739,
+      "identity": "attack/tshark/dos_icmp_flood/L1/run03",
+      "included_rows": 5135570,
+      "label_counts": {
+        "attack": 5135570,
+        "indeterminate": 66265
+      },
+      "rows": 5201835,
+      "status": "approved"
+    },
+    {
+      "bytes": 16033416,
+      "identity": "attack/tshark/dos_psh_flood/L1/run01",
+      "included_rows": 2380054,
+      "label_counts": {
+        "attack": 2380054,
+        "indeterminate": 7413
+      },
+      "rows": 2387467,
+      "status": "approved"
+    },
+    {
+      "bytes": 16560119,
+      "identity": "attack/tshark/dos_psh_flood/L1/run02",
+      "included_rows": 2447532,
+      "label_counts": {
+        "attack": 2447532,
+        "indeterminate": 16947
+      },
+      "rows": 2464479,
+      "status": "approved"
+    },
+    {
+      "bytes": 16819810,
+      "identity": "attack/tshark/dos_psh_flood/L1/run03",
+      "included_rows": 2485627,
+      "label_counts": {
+        "attack": 2485627,
+        "indeterminate": 15155
+      },
+      "rows": 2500782,
+      "status": "approved"
+    },
+    {
+      "bytes": 16469411,
+      "identity": "attack/tshark/dos_rst_flood/L1/run01",
+      "included_rows": 2442376,
+      "label_counts": {
+        "attack": 2442376,
+        "indeterminate": 5732
+      },
+      "rows": 2448108,
+      "status": "approved"
+    },
+    {
+      "bytes": 14985610,
+      "identity": "attack/tshark/dos_rst_flood/L1/run02",
+      "included_rows": 2215657,
+      "label_counts": {
+        "attack": 2215657,
+        "indeterminate": 17568
+      },
+      "rows": 2233225,
+      "status": "approved"
+    },
+    {
+      "bytes": 16971680,
+      "identity": "attack/tshark/dos_rst_flood/L1/run03",
+      "included_rows": 2505342,
+      "label_counts": {
+        "attack": 2505342,
+        "indeterminate": 17687
+      },
+      "rows": 2523029,
+      "status": "approved"
+    },
+    {
+      "bytes": 37784,
+      "identity": "attack/tshark/dos_syn_flood/L1/run01",
+      "included_rows": 1661,
+      "label_counts": {
+        "attack": 1661,
+        "indeterminate": 1535
+      },
+      "rows": 3196,
+      "status": "approved"
+    },
+    {
+      "bytes": 40352,
+      "identity": "attack/tshark/dos_syn_flood/L1/run02",
+      "included_rows": 1947,
+      "label_counts": {
+        "attack": 1947,
+        "indeterminate": 1584
+      },
+      "rows": 3531,
+      "status": "approved"
+    },
+    {
+      "bytes": 40696,
+      "identity": "attack/tshark/dos_syn_flood/L1/run03",
+      "included_rows": 1996,
+      "label_counts": {
+        "attack": 1996,
+        "indeterminate": 1579
+      },
+      "rows": 3575,
+      "status": "approved"
+    },
+    {
+      "bytes": 11037244,
+      "identity": "attack/tshark/dos_udp_flood/L1/run01",
+      "included_rows": 1592026,
+      "label_counts": {
+        "attack": 1592026,
+        "indeterminate": 5166
+      },
+      "rows": 1597192,
+      "status": "approved"
+    },
+    {
+      "bytes": 11728952,
+      "identity": "attack/tshark/dos_udp_flood/L1/run02",
+      "included_rows": 1689532,
+      "label_counts": {
+        "attack": 1689532,
+        "indeterminate": 8687
+      },
+      "rows": 1698219,
+      "status": "approved"
+    },
+    {
+      "bytes": 11597830,
+      "identity": "attack/tshark/dos_udp_flood/L1/run03",
+      "included_rows": 1673467,
+      "label_counts": {
+        "attack": 1673467,
+        "indeterminate": 8653
+      },
+      "rows": 1682120,
+      "status": "approved"
+    },
+    {
+      "bytes": 91839,
+      "identity": "attack/tshark/iot_coap_get_flood/L1/run01",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 91819,
+      "identity": "attack/tshark/iot_coap_get_flood/L1/run02",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 91840,
+      "identity": "attack/tshark/iot_coap_get_flood/L1/run03",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 79650,
+      "identity": "attack/tshark/iot_mqtt_bruteforce/L1/run01",
+      "included_rows": 2928,
+      "label_counts": {
+        "attack": 2928,
+        "indeterminate": 7026
+      },
+      "rows": 9954,
+      "status": "approved"
+    },
+    {
+      "bytes": 79760,
+      "identity": "attack/tshark/iot_mqtt_bruteforce/L1/run02",
+      "included_rows": 2930,
+      "label_counts": {
+        "attack": 2930,
+        "indeterminate": 7012
+      },
+      "rows": 9942,
+      "status": "approved"
+    },
+    {
+      "bytes": 80021,
+      "identity": "attack/tshark/iot_mqtt_bruteforce/L1/run03",
+      "included_rows": 2927,
+      "label_counts": {
+        "attack": 2927,
+        "indeterminate": 7020
+      },
+      "rows": 9947,
+      "status": "approved"
+    },
+    {
+      "bytes": 232727,
+      "identity": "attack/tshark/iot_mqtt_publisher/L1/run01",
+      "included_rows": 10444,
+      "label_counts": {
+        "attack": 10444,
+        "indeterminate": 21972
+      },
+      "rows": 32416,
+      "status": "approved"
+    },
+    {
+      "bytes": 233281,
+      "identity": "attack/tshark/iot_mqtt_publisher/L1/run02",
+      "included_rows": 10439,
+      "label_counts": {
+        "attack": 10439,
+        "indeterminate": 21982
+      },
+      "rows": 32421,
+      "status": "approved"
+    },
+    {
+      "bytes": 232840,
+      "identity": "attack/tshark/iot_mqtt_publisher/L1/run03",
+      "included_rows": 10436,
+      "label_counts": {
+        "attack": 10436,
+        "indeterminate": 21950
+      },
+      "rows": 32386,
+      "status": "approved"
+    },
+    {
+      "bytes": 35415886,
+      "identity": "attack/tshark/iot_xrce_dds_udp_dos/L1/run01",
+      "included_rows": 1798577,
+      "label_counts": {
+        "attack": 1798577,
+        "indeterminate": 3576036
+      },
+      "rows": 5374613,
+      "status": "approved"
+    },
+    {
+      "bytes": 35890145,
+      "identity": "attack/tshark/iot_xrce_dds_udp_dos/L1/run02",
+      "included_rows": 1814190,
+      "label_counts": {
+        "attack": 1814190,
+        "indeterminate": 3638608
+      },
+      "rows": 5452798,
+      "status": "approved"
+    },
+    {
+      "bytes": 35614530,
+      "identity": "attack/tshark/iot_xrce_dds_udp_dos/L1/run03",
+      "included_rows": 1790836,
+      "label_counts": {
+        "attack": 1790836,
+        "indeterminate": 3612532
+      },
+      "rows": 5403368,
+      "status": "approved"
+    },
+    {
+      "bytes": 19048094,
+      "identity": "attack/tshark/iot_zenoh_pico_keepalive_flood/L1/run01",
+      "included_rows": 2959539,
+      "label_counts": {
+        "attack": 2959539,
+        "indeterminate": 11015
+      },
+      "rows": 2970554,
+      "status": "approved"
+    },
+    {
+      "bytes": 16531961,
+      "identity": "attack/tshark/iot_zenoh_pico_keepalive_flood/L1/run02",
+      "included_rows": 2562326,
+      "label_counts": {
+        "attack": 2562326,
+        "indeterminate": 36899
+      },
+      "rows": 2599225,
+      "status": "approved"
+    },
+    {
+      "bytes": 18693610,
+      "identity": "attack/tshark/iot_zenoh_pico_keepalive_flood/L1/run03",
+      "included_rows": 2879022,
+      "label_counts": {
+        "attack": 2879022,
+        "indeterminate": 28910
+      },
+      "rows": 2907932,
+      "status": "approved"
+    },
+    {
+      "bytes": 83232,
+      "identity": "attack/tshark/iot_zenoh_pico_memory_exhaustion/L1/run01",
+      "included_rows": 7558,
+      "label_counts": {
+        "attack": 7558,
+        "indeterminate": 1857
+      },
+      "rows": 9415,
+      "status": "approved"
+    },
+    {
+      "bytes": 82855,
+      "identity": "attack/tshark/iot_zenoh_pico_memory_exhaustion/L1/run02",
+      "included_rows": 7635,
+      "label_counts": {
+        "attack": 7635,
+        "indeterminate": 1859
+      },
+      "rows": 9494,
+      "status": "approved"
+    },
+    {
+      "bytes": 83621,
+      "identity": "attack/tshark/iot_zenoh_pico_memory_exhaustion/L1/run03",
+      "included_rows": 7599,
+      "label_counts": {
+        "attack": 7599,
+        "indeterminate": 1862
+      },
+      "rows": 9461,
+      "status": "approved"
+    },
+    {
+      "bytes": 383190,
+      "identity": "attack/tshark/recon_ping_sweep/L1/run01",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 59300
+      },
+      "rows": 59344,
+      "status": "approved"
+    },
+    {
+      "bytes": 421843,
+      "identity": "attack/tshark/recon_ping_sweep/L1/run02",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 65749
+      },
+      "rows": 65793,
+      "status": "approved"
+    },
+    {
+      "bytes": 413377,
+      "identity": "attack/tshark/recon_ping_sweep/L1/run03",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 64394
+      },
+      "rows": 64438,
+      "status": "approved"
+    },
+    {
+      "bytes": 84168,
+      "identity": "attack/tshark/recon_port_scanner_aggressive/L1/run01",
+      "included_rows": 5604,
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 4924
+      },
+      "rows": 10528,
+      "status": "approved"
+    },
+    {
+      "bytes": 82728,
+      "identity": "attack/tshark/recon_port_scanner_aggressive/L1/run02",
+      "included_rows": 5604,
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 4740
+      },
+      "rows": 10344,
+      "status": "approved"
+    },
+    {
+      "bytes": 84392,
+      "identity": "attack/tshark/recon_port_scanner_aggressive/L1/run03",
+      "included_rows": 5604,
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 4969
+      },
+      "rows": 10573,
+      "status": "approved"
+    },
+    {
+      "bytes": 83831,
+      "identity": "attack/tshark/recon_port_scanner_os/L1/run01",
+      "included_rows": 5030,
+      "label_counts": {
+        "attack": 5030,
+        "indeterminate": 5503
+      },
+      "rows": 10533,
+      "status": "approved"
+    },
+    {
+      "bytes": 93381,
+      "identity": "attack/tshark/recon_port_scanner_os/L1/run02",
+      "included_rows": 5024,
+      "label_counts": {
+        "attack": 5024,
+        "indeterminate": 6747
+      },
+      "rows": 11771,
+      "status": "approved"
+    },
+    {
+      "bytes": 95158,
+      "identity": "attack/tshark/recon_port_scanner_os/L1/run03",
+      "included_rows": 5024,
+      "label_counts": {
+        "attack": 5024,
+        "indeterminate": 6947
+      },
+      "rows": 11971,
+      "status": "approved"
+    },
+    {
+      "bytes": 77116,
+      "identity": "attack/tshark/recon_port_scanner_tcp/L1/run01",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5514
+      },
+      "rows": 9598,
+      "status": "approved"
+    },
+    {
+      "bytes": 79283,
+      "identity": "attack/tshark/recon_port_scanner_tcp/L1/run02",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5800
+      },
+      "rows": 9884,
+      "status": "approved"
+    },
+    {
+      "bytes": 81384,
+      "identity": "attack/tshark/recon_port_scanner_tcp/L1/run03",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5978
+      },
+      "rows": 10062,
+      "status": "approved"
+    },
+    {
+      "bytes": 55568,
+      "identity": "attack/tshark/recon_port_scanner_udp/L1/run01",
+      "included_rows": 1224,
+      "label_counts": {
+        "attack": 1224,
+        "indeterminate": 4804
+      },
+      "rows": 6028,
+      "status": "approved"
+    },
+    {
+      "bytes": 55257,
+      "identity": "attack/tshark/recon_port_scanner_udp/L1/run02",
+      "included_rows": 1134,
+      "label_counts": {
+        "attack": 1134,
+        "indeterminate": 4866
+      },
+      "rows": 6000,
+      "status": "approved"
+    },
+    {
+      "bytes": 59846,
+      "identity": "attack/tshark/recon_port_scanner_udp/L1/run03",
+      "included_rows": 2166,
+      "label_counts": {
+        "attack": 2166,
+        "indeterminate": 4411
+      },
+      "rows": 6577,
+      "status": "approved"
+    },
+    {
+      "bytes": 111760,
+      "identity": "attack/tshark/recon_port_scanner_vuln/L1/run01",
+      "included_rows": 4516,
+      "label_counts": {
+        "attack": 4516,
+        "indeterminate": 10078
+      },
+      "rows": 14594,
+      "status": "approved"
+    },
+    {
+      "bytes": 122846,
+      "identity": "attack/tshark/recon_port_scanner_vuln/L1/run02",
+      "included_rows": 4250,
+      "label_counts": {
+        "attack": 4250,
+        "indeterminate": 11789
+      },
+      "rows": 16039,
+      "status": "approved"
+    },
+    {
+      "bytes": 121803,
+      "identity": "attack/tshark/recon_port_scanner_vuln/L1/run03",
+      "included_rows": 4296,
+      "label_counts": {
+        "attack": 4296,
+        "indeterminate": 11606
+      },
+      "rows": 15902,
+      "status": "approved"
+    },
+    {
+      "bytes": 55502,
+      "identity": "attack/tshark/recon_smb_enum/L1/run01",
+      "included_rows": 1952,
+      "label_counts": {
+        "attack": 1952,
+        "indeterminate": 3821
+      },
+      "rows": 5773,
+      "status": "approved"
+    },
+    {
+      "bytes": 55855,
+      "identity": "attack/tshark/recon_smb_enum/L1/run02",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 3889
+      },
+      "rows": 5823,
+      "status": "approved"
+    },
+    {
+      "bytes": 56714,
+      "identity": "attack/tshark/recon_smb_enum/L1/run03",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 3999
+      },
+      "rows": 5933,
+      "status": "approved"
+    },
+    {
+      "bytes": 53635,
+      "identity": "attack/tshark/recon_snmp_scanner/L1/run01",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5584
+      },
+      "rows": 5824,
+      "status": "approved"
+    },
+    {
+      "bytes": 54794,
+      "identity": "attack/tshark/recon_snmp_scanner/L1/run02",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5708
+      },
+      "rows": 5948,
+      "status": "approved"
+    },
+    {
+      "bytes": 54830,
+      "identity": "attack/tshark/recon_snmp_scanner/L1/run03",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5757
+      },
+      "rows": 5997,
+      "status": "approved"
+    },
+    {
+      "bytes": 261774,
+      "identity": "benign/ntlflowlyzer/http/high/run01",
+      "included_rows": 40,
+      "label_counts": {
+        "benign": 40
+      },
+      "rows": 40,
+      "status": "approved"
+    },
+    {
+      "bytes": 261801,
+      "identity": "benign/ntlflowlyzer/http/high/run02",
+      "included_rows": 40,
+      "label_counts": {
+        "benign": 40
+      },
+      "rows": 40,
+      "status": "approved"
+    },
+    {
+      "bytes": 261412,
+      "identity": "benign/ntlflowlyzer/http/high/run03",
+      "included_rows": 40,
+      "label_counts": {
+        "benign": 40
+      },
+      "rows": 40,
+      "status": "approved"
+    },
+    {
+      "bytes": 255546,
+      "identity": "benign/ntlflowlyzer/http/low/run01",
+      "included_rows": 10,
+      "label_counts": {
+        "benign": 10
+      },
+      "rows": 10,
+      "status": "approved"
+    },
+    {
+      "bytes": 255454,
+      "identity": "benign/ntlflowlyzer/http/low/run02",
+      "included_rows": 10,
+      "label_counts": {
+        "benign": 10
+      },
+      "rows": 10,
+      "status": "approved"
+    },
+    {
+      "bytes": 255429,
+      "identity": "benign/ntlflowlyzer/http/low/run03",
+      "included_rows": 10,
+      "label_counts": {
+        "benign": 10
+      },
+      "rows": 10,
+      "status": "approved"
+    },
+    {
+      "bytes": 257760,
+      "identity": "benign/ntlflowlyzer/http/medium/run01",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 258027,
+      "identity": "benign/ntlflowlyzer/http/medium/run02",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 257829,
+      "identity": "benign/ntlflowlyzer/http/medium/run03",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 265521,
+      "identity": "benign/ntlflowlyzer/mqtt/high/run01",
+      "included_rows": 42,
+      "label_counts": {
+        "benign": 42
+      },
+      "rows": 42,
+      "status": "approved"
+    },
+    {
+      "bytes": 264434,
+      "identity": "benign/ntlflowlyzer/mqtt/high/run02",
+      "included_rows": 40,
+      "label_counts": {
+        "benign": 40
+      },
+      "rows": 40,
+      "status": "approved"
+    },
+    {
+      "bytes": 265580,
+      "identity": "benign/ntlflowlyzer/mqtt/high/run03",
+      "included_rows": 41,
+      "label_counts": {
+        "benign": 41
+      },
+      "rows": 41,
+      "status": "approved"
+    },
+    {
+      "bytes": 256453,
+      "identity": "benign/ntlflowlyzer/mqtt/low/run01",
+      "included_rows": 10,
+      "label_counts": {
+        "benign": 10
+      },
+      "rows": 10,
+      "status": "approved"
+    },
+    {
+      "bytes": 256352,
+      "identity": "benign/ntlflowlyzer/mqtt/low/run02",
+      "included_rows": 10,
+      "label_counts": {
+        "benign": 10
+      },
+      "rows": 10,
+      "status": "approved"
+    },
+    {
+      "bytes": 256595,
+      "identity": "benign/ntlflowlyzer/mqtt/low/run03",
+      "included_rows": 10,
+      "label_counts": {
+        "benign": 10
+      },
+      "rows": 10,
+      "status": "approved"
+    },
+    {
+      "bytes": 260055,
+      "identity": "benign/ntlflowlyzer/mqtt/medium/run01",
+      "included_rows": 21,
+      "label_counts": {
+        "benign": 21
+      },
+      "rows": 21,
+      "status": "approved"
+    },
+    {
+      "bytes": 260322,
+      "identity": "benign/ntlflowlyzer/mqtt/medium/run02",
+      "included_rows": 21,
+      "label_counts": {
+        "benign": 21
+      },
+      "rows": 21,
+      "status": "approved"
+    },
+    {
+      "bytes": 259159,
+      "identity": "benign/ntlflowlyzer/mqtt/medium/run03",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 261735,
+      "identity": "benign/ntlflowlyzer/smb/high/run01",
+      "included_rows": 40,
+      "label_counts": {
+        "benign": 40
+      },
+      "rows": 40,
+      "status": "approved"
+    },
+    {
+      "bytes": 261855,
+      "identity": "benign/ntlflowlyzer/smb/high/run02",
+      "included_rows": 40,
+      "label_counts": {
+        "benign": 40
+      },
+      "rows": 40,
+      "status": "approved"
+    },
+    {
+      "bytes": 261492,
+      "identity": "benign/ntlflowlyzer/smb/high/run03",
+      "included_rows": 40,
+      "label_counts": {
+        "benign": 40
+      },
+      "rows": 40,
+      "status": "approved"
+    },
+    {
+      "bytes": 255581,
+      "identity": "benign/ntlflowlyzer/smb/low/run01",
+      "included_rows": 10,
+      "label_counts": {
+        "benign": 10
+      },
+      "rows": 10,
+      "status": "approved"
+    },
+    {
+      "bytes": 255584,
+      "identity": "benign/ntlflowlyzer/smb/low/run02",
+      "included_rows": 10,
+      "label_counts": {
+        "benign": 10
+      },
+      "rows": 10,
+      "status": "approved"
+    },
+    {
+      "bytes": 255650,
+      "identity": "benign/ntlflowlyzer/smb/low/run03",
+      "included_rows": 10,
+      "label_counts": {
+        "benign": 10
+      },
+      "rows": 10,
+      "status": "approved"
+    },
+    {
+      "bytes": 258059,
+      "identity": "benign/ntlflowlyzer/smb/medium/run01",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 258064,
+      "identity": "benign/ntlflowlyzer/smb/medium/run02",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 257952,
+      "identity": "benign/ntlflowlyzer/smb/medium/run03",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 260893,
+      "identity": "benign/ntlflowlyzer/ssh/high/run01",
+      "included_rows": 21,
+      "label_counts": {
+        "benign": 21,
+        "indeterminate": 1
+      },
+      "rows": 22,
+      "status": "approved"
+    },
+    {
+      "bytes": 261803,
+      "identity": "benign/ntlflowlyzer/ssh/high/run02",
+      "included_rows": 19,
+      "label_counts": {
+        "benign": 19,
+        "indeterminate": 2
+      },
+      "rows": 21,
+      "status": "approved"
+    },
+    {
+      "bytes": 263061,
+      "identity": "benign/ntlflowlyzer/ssh/high/run03",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20,
+        "indeterminate": 3
+      },
+      "rows": 23,
+      "status": "approved"
+    },
+    {
+      "bytes": 255387,
+      "identity": "benign/ntlflowlyzer/ssh/low/run01",
+      "included_rows": 8,
+      "label_counts": {
+        "benign": 8
+      },
+      "rows": 8,
+      "status": "approved"
+    },
+    {
+      "bytes": 255355,
+      "identity": "benign/ntlflowlyzer/ssh/low/run02",
+      "included_rows": 8,
+      "label_counts": {
+        "benign": 8
+      },
+      "rows": 8,
+      "status": "approved"
+    },
+    {
+      "bytes": 255380,
+      "identity": "benign/ntlflowlyzer/ssh/low/run03",
+      "included_rows": 8,
+      "label_counts": {
+        "benign": 8
+      },
+      "rows": 8,
+      "status": "approved"
+    },
+    {
+      "bytes": 259792,
+      "identity": "benign/ntlflowlyzer/ssh/medium/run01",
+      "included_rows": 13,
+      "label_counts": {
+        "benign": 13,
+        "indeterminate": 2
+      },
+      "rows": 15,
+      "status": "approved"
+    },
+    {
+      "bytes": 261312,
+      "identity": "benign/ntlflowlyzer/ssh/medium/run02",
+      "included_rows": 14,
+      "label_counts": {
+        "benign": 14,
+        "indeterminate": 3
+      },
+      "rows": 17,
+      "status": "approved"
+    },
+    {
+      "bytes": 261292,
+      "identity": "benign/ntlflowlyzer/ssh/medium/run03",
+      "included_rows": 14,
+      "label_counts": {
+        "benign": 14,
+        "indeterminate": 3
+      },
+      "rows": 17,
+      "status": "approved"
+    },
+    {
+      "bytes": 258071,
+      "identity": "benign/ntlflowlyzer/telnet/high/run01",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 257900,
+      "identity": "benign/ntlflowlyzer/telnet/high/run02",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 257953,
+      "identity": "benign/ntlflowlyzer/telnet/high/run03",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 254804,
+      "identity": "benign/ntlflowlyzer/telnet/low/run01",
+      "included_rows": 8,
+      "label_counts": {
+        "benign": 8
+      },
+      "rows": 8,
+      "status": "approved"
+    },
+    {
+      "bytes": 254835,
+      "identity": "benign/ntlflowlyzer/telnet/low/run02",
+      "included_rows": 8,
+      "label_counts": {
+        "benign": 8
+      },
+      "rows": 8,
+      "status": "approved"
+    },
+    {
+      "bytes": 254819,
+      "identity": "benign/ntlflowlyzer/telnet/low/run03",
+      "included_rows": 8,
+      "label_counts": {
+        "benign": 8
+      },
+      "rows": 8,
+      "status": "approved"
+    },
+    {
+      "bytes": 256492,
+      "identity": "benign/ntlflowlyzer/telnet/medium/run01",
+      "included_rows": 14,
+      "label_counts": {
+        "benign": 14
+      },
+      "rows": 14,
+      "status": "approved"
+    },
+    {
+      "bytes": 256440,
+      "identity": "benign/ntlflowlyzer/telnet/medium/run02",
+      "included_rows": 14,
+      "label_counts": {
+        "benign": 14
+      },
+      "rows": 14,
+      "status": "approved"
+    },
+    {
+      "bytes": 256401,
+      "identity": "benign/ntlflowlyzer/telnet/medium/run03",
+      "included_rows": 14,
+      "label_counts": {
+        "benign": 14
+      },
+      "rows": 14,
+      "status": "approved"
+    },
+    {
+      "bytes": 14785,
+      "identity": "benign/scapy/coap/high/run01",
+      "included_rows": 80,
+      "label_counts": {
+        "benign": 80
+      },
+      "rows": 80,
+      "status": "approved"
+    },
+    {
+      "bytes": 14793,
+      "identity": "benign/scapy/coap/high/run02",
+      "included_rows": 80,
+      "label_counts": {
+        "benign": 80
+      },
+      "rows": 80,
+      "status": "approved"
+    },
+    {
+      "bytes": 14788,
+      "identity": "benign/scapy/coap/high/run03",
+      "included_rows": 80,
+      "label_counts": {
+        "benign": 80
+      },
+      "rows": 80,
+      "status": "approved"
+    },
+    {
+      "bytes": 14313,
+      "identity": "benign/scapy/coap/low/run01",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 14311,
+      "identity": "benign/scapy/coap/low/run02",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 14312,
+      "identity": "benign/scapy/coap/low/run03",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 14455,
+      "identity": "benign/scapy/coap/medium/run01",
+      "included_rows": 40,
+      "label_counts": {
+        "benign": 40
+      },
+      "rows": 40,
+      "status": "approved"
+    },
+    {
+      "bytes": 14456,
+      "identity": "benign/scapy/coap/medium/run02",
+      "included_rows": 40,
+      "label_counts": {
+        "benign": 40
+      },
+      "rows": 40,
+      "status": "approved"
+    },
+    {
+      "bytes": 14454,
+      "identity": "benign/scapy/coap/medium/run03",
+      "included_rows": 40,
+      "label_counts": {
+        "benign": 40
+      },
+      "rows": 40,
+      "status": "approved"
+    },
+    {
+      "bytes": 16656,
+      "identity": "benign/scapy/http/high/run01",
+      "included_rows": 400,
+      "label_counts": {
+        "benign": 400
+      },
+      "rows": 400,
+      "status": "approved"
+    },
+    {
+      "bytes": 16665,
+      "identity": "benign/scapy/http/high/run02",
+      "included_rows": 400,
+      "label_counts": {
+        "benign": 400
+      },
+      "rows": 400,
+      "status": "approved"
+    },
+    {
+      "bytes": 16671,
+      "identity": "benign/scapy/http/high/run03",
+      "included_rows": 400,
+      "label_counts": {
+        "benign": 400
+      },
+      "rows": 400,
+      "status": "approved"
+    },
+    {
+      "bytes": 14839,
+      "identity": "benign/scapy/http/low/run01",
+      "included_rows": 100,
+      "label_counts": {
+        "benign": 100
+      },
+      "rows": 100,
+      "status": "approved"
+    },
+    {
+      "bytes": 14847,
+      "identity": "benign/scapy/http/low/run02",
+      "included_rows": 100,
+      "label_counts": {
+        "benign": 100
+      },
+      "rows": 100,
+      "status": "approved"
+    },
+    {
+      "bytes": 14846,
+      "identity": "benign/scapy/http/low/run03",
+      "included_rows": 100,
+      "label_counts": {
+        "benign": 100
+      },
+      "rows": 100,
+      "status": "approved"
+    },
+    {
+      "bytes": 15446,
+      "identity": "benign/scapy/http/medium/run01",
+      "included_rows": 200,
+      "label_counts": {
+        "benign": 200
+      },
+      "rows": 200,
+      "status": "approved"
+    },
+    {
+      "bytes": 15445,
+      "identity": "benign/scapy/http/medium/run02",
+      "included_rows": 200,
+      "label_counts": {
+        "benign": 200
+      },
+      "rows": 200,
+      "status": "approved"
+    },
+    {
+      "bytes": 15446,
+      "identity": "benign/scapy/http/medium/run03",
+      "included_rows": 200,
+      "label_counts": {
+        "benign": 200
+      },
+      "rows": 200,
+      "status": "approved"
+    },
+    {
+      "bytes": 16825,
+      "identity": "benign/scapy/mqtt/high/run01",
+      "included_rows": 430,
+      "label_counts": {
+        "benign": 430
+      },
+      "rows": 430,
+      "status": "approved"
+    },
+    {
+      "bytes": 16783,
+      "identity": "benign/scapy/mqtt/high/run02",
+      "included_rows": 420,
+      "label_counts": {
+        "benign": 420
+      },
+      "rows": 420,
+      "status": "approved"
+    },
+    {
+      "bytes": 16776,
+      "identity": "benign/scapy/mqtt/high/run03",
+      "included_rows": 422,
+      "label_counts": {
+        "benign": 422
+      },
+      "rows": 422,
+      "status": "approved"
+    },
+    {
+      "bytes": 14840,
+      "identity": "benign/scapy/mqtt/low/run01",
+      "included_rows": 104,
+      "label_counts": {
+        "benign": 104
+      },
+      "rows": 104,
+      "status": "approved"
+    },
+    {
+      "bytes": 14848,
+      "identity": "benign/scapy/mqtt/low/run02",
+      "included_rows": 102,
+      "label_counts": {
+        "benign": 102
+      },
+      "rows": 102,
+      "status": "approved"
+    },
+    {
+      "bytes": 14841,
+      "identity": "benign/scapy/mqtt/low/run03",
+      "included_rows": 104,
+      "label_counts": {
+        "benign": 104
+      },
+      "rows": 104,
+      "status": "approved"
+    },
+    {
+      "bytes": 15518,
+      "identity": "benign/scapy/mqtt/medium/run01",
+      "included_rows": 212,
+      "label_counts": {
+        "benign": 212
+      },
+      "rows": 212,
+      "status": "approved"
+    },
+    {
+      "bytes": 15507,
+      "identity": "benign/scapy/mqtt/medium/run02",
+      "included_rows": 212,
+      "label_counts": {
+        "benign": 212
+      },
+      "rows": 212,
+      "status": "approved"
+    },
+    {
+      "bytes": 15513,
+      "identity": "benign/scapy/mqtt/medium/run03",
+      "included_rows": 214,
+      "label_counts": {
+        "benign": 214
+      },
+      "rows": 214,
+      "status": "approved"
+    },
+    {
+      "bytes": 20846,
+      "identity": "benign/scapy/smb/high/run01",
+      "included_rows": 1040,
+      "label_counts": {
+        "benign": 1040
+      },
+      "rows": 1040,
+      "status": "approved"
+    },
+    {
+      "bytes": 20701,
+      "identity": "benign/scapy/smb/high/run02",
+      "included_rows": 1040,
+      "label_counts": {
+        "benign": 1040
+      },
+      "rows": 1040,
+      "status": "approved"
+    },
+    {
+      "bytes": 20689,
+      "identity": "benign/scapy/smb/high/run03",
+      "included_rows": 1040,
+      "label_counts": {
+        "benign": 1040
+      },
+      "rows": 1040,
+      "status": "approved"
+    },
+    {
+      "bytes": 15905,
+      "identity": "benign/scapy/smb/low/run01",
+      "included_rows": 260,
+      "label_counts": {
+        "benign": 260
+      },
+      "rows": 260,
+      "status": "approved"
+    },
+    {
+      "bytes": 15905,
+      "identity": "benign/scapy/smb/low/run02",
+      "included_rows": 260,
+      "label_counts": {
+        "benign": 260
+      },
+      "rows": 260,
+      "status": "approved"
+    },
+    {
+      "bytes": 15936,
+      "identity": "benign/scapy/smb/low/run03",
+      "included_rows": 260,
+      "label_counts": {
+        "benign": 260
+      },
+      "rows": 260,
+      "status": "approved"
+    },
+    {
+      "bytes": 17607,
+      "identity": "benign/scapy/smb/medium/run01",
+      "included_rows": 520,
+      "label_counts": {
+        "benign": 520
+      },
+      "rows": 520,
+      "status": "approved"
+    },
+    {
+      "bytes": 17607,
+      "identity": "benign/scapy/smb/medium/run02",
+      "included_rows": 520,
+      "label_counts": {
+        "benign": 520
+      },
+      "rows": 520,
+      "status": "approved"
+    },
+    {
+      "bytes": 17599,
+      "identity": "benign/scapy/smb/medium/run03",
+      "included_rows": 520,
+      "label_counts": {
+        "benign": 520
+      },
+      "rows": 520,
+      "status": "approved"
+    },
+    {
+      "bytes": 17250,
+      "identity": "benign/scapy/ssh/high/run01",
+      "included_rows": 444,
+      "label_counts": {
+        "benign": 444,
+        "indeterminate": 9
+      },
+      "rows": 453,
+      "status": "approved"
+    },
+    {
+      "bytes": 17547,
+      "identity": "benign/scapy/ssh/high/run02",
+      "included_rows": 436,
+      "label_counts": {
+        "benign": 436,
+        "indeterminate": 72
+      },
+      "rows": 508,
+      "status": "approved"
+    },
+    {
+      "bytes": 17749,
+      "identity": "benign/scapy/ssh/high/run03",
+      "included_rows": 440,
+      "label_counts": {
+        "benign": 440,
+        "indeterminate": 81
+      },
+      "rows": 521,
+      "status": "approved"
+    },
+    {
+      "bytes": 15380,
+      "identity": "benign/scapy/ssh/low/run01",
+      "included_rows": 176,
+      "label_counts": {
+        "benign": 176
+      },
+      "rows": 176,
+      "status": "approved"
+    },
+    {
+      "bytes": 15381,
+      "identity": "benign/scapy/ssh/low/run02",
+      "included_rows": 176,
+      "label_counts": {
+        "benign": 176
+      },
+      "rows": 176,
+      "status": "approved"
+    },
+    {
+      "bytes": 15385,
+      "identity": "benign/scapy/ssh/low/run03",
+      "included_rows": 176,
+      "label_counts": {
+        "benign": 176
+      },
+      "rows": 176,
+      "status": "approved"
+    },
+    {
+      "bytes": 16739,
+      "identity": "benign/scapy/ssh/medium/run01",
+      "included_rows": 304,
+      "label_counts": {
+        "benign": 304,
+        "indeterminate": 72
+      },
+      "rows": 376,
+      "status": "approved"
+    },
+    {
+      "bytes": 16870,
+      "identity": "benign/scapy/ssh/medium/run02",
+      "included_rows": 308,
+      "label_counts": {
+        "benign": 308,
+        "indeterminate": 81
+      },
+      "rows": 389,
+      "status": "approved"
+    },
+    {
+      "bytes": 16865,
+      "identity": "benign/scapy/ssh/medium/run03",
+      "included_rows": 308,
+      "label_counts": {
+        "benign": 308,
+        "indeterminate": 81
+      },
+      "rows": 389,
+      "status": "approved"
+    },
+    {
+      "bytes": 15504,
+      "identity": "benign/scapy/telnet/high/run01",
+      "included_rows": 200,
+      "label_counts": {
+        "benign": 200
+      },
+      "rows": 200,
+      "status": "approved"
+    },
+    {
+      "bytes": 15499,
+      "identity": "benign/scapy/telnet/high/run02",
+      "included_rows": 200,
+      "label_counts": {
+        "benign": 200
+      },
+      "rows": 200,
+      "status": "approved"
+    },
+    {
+      "bytes": 15509,
+      "identity": "benign/scapy/telnet/high/run03",
+      "included_rows": 200,
+      "label_counts": {
+        "benign": 200
+      },
+      "rows": 200,
+      "status": "approved"
+    },
+    {
+      "bytes": 14771,
+      "identity": "benign/scapy/telnet/low/run01",
+      "included_rows": 80,
+      "label_counts": {
+        "benign": 80
+      },
+      "rows": 80,
+      "status": "approved"
+    },
+    {
+      "bytes": 14773,
+      "identity": "benign/scapy/telnet/low/run02",
+      "included_rows": 80,
+      "label_counts": {
+        "benign": 80
+      },
+      "rows": 80,
+      "status": "approved"
+    },
+    {
+      "bytes": 14776,
+      "identity": "benign/scapy/telnet/low/run03",
+      "included_rows": 80,
+      "label_counts": {
+        "benign": 80
+      },
+      "rows": 80,
+      "status": "approved"
+    },
+    {
+      "bytes": 15185,
+      "identity": "benign/scapy/telnet/medium/run01",
+      "included_rows": 140,
+      "label_counts": {
+        "benign": 140
+      },
+      "rows": 140,
+      "status": "approved"
+    },
+    {
+      "bytes": 15195,
+      "identity": "benign/scapy/telnet/medium/run02",
+      "included_rows": 140,
+      "label_counts": {
+        "benign": 140
+      },
+      "rows": 140,
+      "status": "approved"
+    },
+    {
+      "bytes": 15181,
+      "identity": "benign/scapy/telnet/medium/run03",
+      "included_rows": 140,
+      "label_counts": {
+        "benign": 140
+      },
+      "rows": 140,
+      "status": "approved"
+    },
+    {
+      "bytes": 14365,
+      "identity": "benign/scapy/xrce-dds/high/run01",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 14366,
+      "identity": "benign/scapy/xrce-dds/high/run02",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 14365,
+      "identity": "benign/scapy/xrce-dds/high/run03",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 14238,
+      "identity": "benign/scapy/xrce-dds/low/run01",
+      "included_rows": 8,
+      "label_counts": {
+        "benign": 8
+      },
+      "rows": 8,
+      "status": "approved"
+    },
+    {
+      "bytes": 14238,
+      "identity": "benign/scapy/xrce-dds/low/run02",
+      "included_rows": 8,
+      "label_counts": {
+        "benign": 8
+      },
+      "rows": 8,
+      "status": "approved"
+    },
+    {
+      "bytes": 14237,
+      "identity": "benign/scapy/xrce-dds/low/run03",
+      "included_rows": 8,
+      "label_counts": {
+        "benign": 8
+      },
+      "rows": 8,
+      "status": "approved"
+    },
+    {
+      "bytes": 14327,
+      "identity": "benign/scapy/xrce-dds/medium/run01",
+      "included_rows": 14,
+      "label_counts": {
+        "benign": 14
+      },
+      "rows": 14,
+      "status": "approved"
+    },
+    {
+      "bytes": 14329,
+      "identity": "benign/scapy/xrce-dds/medium/run02",
+      "included_rows": 14,
+      "label_counts": {
+        "benign": 14
+      },
+      "rows": 14,
+      "status": "approved"
+    },
+    {
+      "bytes": 14329,
+      "identity": "benign/scapy/xrce-dds/medium/run03",
+      "included_rows": 14,
+      "label_counts": {
+        "benign": 14
+      },
+      "rows": 14,
+      "status": "approved"
+    },
+    {
+      "bytes": 15009,
+      "identity": "benign/scapy/zenoh/high/run01",
+      "included_rows": 122,
+      "label_counts": {
+        "benign": 122
+      },
+      "rows": 122,
+      "status": "approved"
+    },
+    {
+      "bytes": 15017,
+      "identity": "benign/scapy/zenoh/high/run02",
+      "included_rows": 124,
+      "label_counts": {
+        "benign": 124
+      },
+      "rows": 124,
+      "status": "approved"
+    },
+    {
+      "bytes": 15014,
+      "identity": "benign/scapy/zenoh/high/run03",
+      "included_rows": 124,
+      "label_counts": {
+        "benign": 124
+      },
+      "rows": 124,
+      "status": "approved"
+    },
+    {
+      "bytes": 14480,
+      "identity": "benign/scapy/zenoh/low/run01",
+      "included_rows": 48,
+      "label_counts": {
+        "benign": 48
+      },
+      "rows": 48,
+      "status": "approved"
+    },
+    {
+      "bytes": 14505,
+      "identity": "benign/scapy/zenoh/low/run02",
+      "included_rows": 50,
+      "label_counts": {
+        "benign": 50
+      },
+      "rows": 50,
+      "status": "approved"
+    },
+    {
+      "bytes": 14505,
+      "identity": "benign/scapy/zenoh/low/run03",
+      "included_rows": 50,
+      "label_counts": {
+        "benign": 50
+      },
+      "rows": 50,
+      "status": "approved"
+    },
+    {
+      "bytes": 14827,
+      "identity": "benign/scapy/zenoh/medium/run01",
+      "included_rows": 84,
+      "label_counts": {
+        "benign": 84
+      },
+      "rows": 84,
+      "status": "approved"
+    },
+    {
+      "bytes": 14840,
+      "identity": "benign/scapy/zenoh/medium/run02",
+      "included_rows": 86,
+      "label_counts": {
+        "benign": 86
+      },
+      "rows": 86,
+      "status": "approved"
+    },
+    {
+      "bytes": 14851,
+      "identity": "benign/scapy/zenoh/medium/run03",
+      "included_rows": 88,
+      "label_counts": {
+        "benign": 88
+      },
+      "rows": 88,
+      "status": "approved"
+    },
+    {
+      "bytes": 14790,
+      "identity": "benign/tshark/coap/high/run01",
+      "included_rows": 80,
+      "label_counts": {
+        "benign": 80
+      },
+      "rows": 80,
+      "status": "approved"
+    },
+    {
+      "bytes": 14798,
+      "identity": "benign/tshark/coap/high/run02",
+      "included_rows": 80,
+      "label_counts": {
+        "benign": 80
+      },
+      "rows": 80,
+      "status": "approved"
+    },
+    {
+      "bytes": 14793,
+      "identity": "benign/tshark/coap/high/run03",
+      "included_rows": 80,
+      "label_counts": {
+        "benign": 80
+      },
+      "rows": 80,
+      "status": "approved"
+    },
+    {
+      "bytes": 14318,
+      "identity": "benign/tshark/coap/low/run01",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 14316,
+      "identity": "benign/tshark/coap/low/run02",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 14317,
+      "identity": "benign/tshark/coap/low/run03",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 14460,
+      "identity": "benign/tshark/coap/medium/run01",
+      "included_rows": 40,
+      "label_counts": {
+        "benign": 40
+      },
+      "rows": 40,
+      "status": "approved"
+    },
+    {
+      "bytes": 14461,
+      "identity": "benign/tshark/coap/medium/run02",
+      "included_rows": 40,
+      "label_counts": {
+        "benign": 40
+      },
+      "rows": 40,
+      "status": "approved"
+    },
+    {
+      "bytes": 14459,
+      "identity": "benign/tshark/coap/medium/run03",
+      "included_rows": 40,
+      "label_counts": {
+        "benign": 40
+      },
+      "rows": 40,
+      "status": "approved"
+    },
+    {
+      "bytes": 16661,
+      "identity": "benign/tshark/http/high/run01",
+      "included_rows": 400,
+      "label_counts": {
+        "benign": 400
+      },
+      "rows": 400,
+      "status": "approved"
+    },
+    {
+      "bytes": 16670,
+      "identity": "benign/tshark/http/high/run02",
+      "included_rows": 400,
+      "label_counts": {
+        "benign": 400
+      },
+      "rows": 400,
+      "status": "approved"
+    },
+    {
+      "bytes": 16676,
+      "identity": "benign/tshark/http/high/run03",
+      "included_rows": 400,
+      "label_counts": {
+        "benign": 400
+      },
+      "rows": 400,
+      "status": "approved"
+    },
+    {
+      "bytes": 14844,
+      "identity": "benign/tshark/http/low/run01",
+      "included_rows": 100,
+      "label_counts": {
+        "benign": 100
+      },
+      "rows": 100,
+      "status": "approved"
+    },
+    {
+      "bytes": 14852,
+      "identity": "benign/tshark/http/low/run02",
+      "included_rows": 100,
+      "label_counts": {
+        "benign": 100
+      },
+      "rows": 100,
+      "status": "approved"
+    },
+    {
+      "bytes": 14851,
+      "identity": "benign/tshark/http/low/run03",
+      "included_rows": 100,
+      "label_counts": {
+        "benign": 100
+      },
+      "rows": 100,
+      "status": "approved"
+    },
+    {
+      "bytes": 15451,
+      "identity": "benign/tshark/http/medium/run01",
+      "included_rows": 200,
+      "label_counts": {
+        "benign": 200
+      },
+      "rows": 200,
+      "status": "approved"
+    },
+    {
+      "bytes": 15450,
+      "identity": "benign/tshark/http/medium/run02",
+      "included_rows": 200,
+      "label_counts": {
+        "benign": 200
+      },
+      "rows": 200,
+      "status": "approved"
+    },
+    {
+      "bytes": 15451,
+      "identity": "benign/tshark/http/medium/run03",
+      "included_rows": 200,
+      "label_counts": {
+        "benign": 200
+      },
+      "rows": 200,
+      "status": "approved"
+    },
+    {
+      "bytes": 16830,
+      "identity": "benign/tshark/mqtt/high/run01",
+      "included_rows": 430,
+      "label_counts": {
+        "benign": 430
+      },
+      "rows": 430,
+      "status": "approved"
+    },
+    {
+      "bytes": 16788,
+      "identity": "benign/tshark/mqtt/high/run02",
+      "included_rows": 420,
+      "label_counts": {
+        "benign": 420
+      },
+      "rows": 420,
+      "status": "approved"
+    },
+    {
+      "bytes": 16781,
+      "identity": "benign/tshark/mqtt/high/run03",
+      "included_rows": 422,
+      "label_counts": {
+        "benign": 422
+      },
+      "rows": 422,
+      "status": "approved"
+    },
+    {
+      "bytes": 14845,
+      "identity": "benign/tshark/mqtt/low/run01",
+      "included_rows": 104,
+      "label_counts": {
+        "benign": 104
+      },
+      "rows": 104,
+      "status": "approved"
+    },
+    {
+      "bytes": 14853,
+      "identity": "benign/tshark/mqtt/low/run02",
+      "included_rows": 102,
+      "label_counts": {
+        "benign": 102
+      },
+      "rows": 102,
+      "status": "approved"
+    },
+    {
+      "bytes": 14846,
+      "identity": "benign/tshark/mqtt/low/run03",
+      "included_rows": 104,
+      "label_counts": {
+        "benign": 104
+      },
+      "rows": 104,
+      "status": "approved"
+    },
+    {
+      "bytes": 15523,
+      "identity": "benign/tshark/mqtt/medium/run01",
+      "included_rows": 212,
+      "label_counts": {
+        "benign": 212
+      },
+      "rows": 212,
+      "status": "approved"
+    },
+    {
+      "bytes": 15512,
+      "identity": "benign/tshark/mqtt/medium/run02",
+      "included_rows": 212,
+      "label_counts": {
+        "benign": 212
+      },
+      "rows": 212,
+      "status": "approved"
+    },
+    {
+      "bytes": 15518,
+      "identity": "benign/tshark/mqtt/medium/run03",
+      "included_rows": 214,
+      "label_counts": {
+        "benign": 214
+      },
+      "rows": 214,
+      "status": "approved"
+    },
+    {
+      "bytes": 20851,
+      "identity": "benign/tshark/smb/high/run01",
+      "included_rows": 1040,
+      "label_counts": {
+        "benign": 1040
+      },
+      "rows": 1040,
+      "status": "approved"
+    },
+    {
+      "bytes": 20706,
+      "identity": "benign/tshark/smb/high/run02",
+      "included_rows": 1040,
+      "label_counts": {
+        "benign": 1040
+      },
+      "rows": 1040,
+      "status": "approved"
+    },
+    {
+      "bytes": 20694,
+      "identity": "benign/tshark/smb/high/run03",
+      "included_rows": 1040,
+      "label_counts": {
+        "benign": 1040
+      },
+      "rows": 1040,
+      "status": "approved"
+    },
+    {
+      "bytes": 15910,
+      "identity": "benign/tshark/smb/low/run01",
+      "included_rows": 260,
+      "label_counts": {
+        "benign": 260
+      },
+      "rows": 260,
+      "status": "approved"
+    },
+    {
+      "bytes": 15910,
+      "identity": "benign/tshark/smb/low/run02",
+      "included_rows": 260,
+      "label_counts": {
+        "benign": 260
+      },
+      "rows": 260,
+      "status": "approved"
+    },
+    {
+      "bytes": 15941,
+      "identity": "benign/tshark/smb/low/run03",
+      "included_rows": 260,
+      "label_counts": {
+        "benign": 260
+      },
+      "rows": 260,
+      "status": "approved"
+    },
+    {
+      "bytes": 17612,
+      "identity": "benign/tshark/smb/medium/run01",
+      "included_rows": 520,
+      "label_counts": {
+        "benign": 520
+      },
+      "rows": 520,
+      "status": "approved"
+    },
+    {
+      "bytes": 17612,
+      "identity": "benign/tshark/smb/medium/run02",
+      "included_rows": 520,
+      "label_counts": {
+        "benign": 520
+      },
+      "rows": 520,
+      "status": "approved"
+    },
+    {
+      "bytes": 17604,
+      "identity": "benign/tshark/smb/medium/run03",
+      "included_rows": 520,
+      "label_counts": {
+        "benign": 520
+      },
+      "rows": 520,
+      "status": "approved"
+    },
+    {
+      "bytes": 17255,
+      "identity": "benign/tshark/ssh/high/run01",
+      "included_rows": 444,
+      "label_counts": {
+        "benign": 444,
+        "indeterminate": 9
+      },
+      "rows": 453,
+      "status": "approved"
+    },
+    {
+      "bytes": 17552,
+      "identity": "benign/tshark/ssh/high/run02",
+      "included_rows": 436,
+      "label_counts": {
+        "benign": 436,
+        "indeterminate": 72
+      },
+      "rows": 508,
+      "status": "approved"
+    },
+    {
+      "bytes": 17754,
+      "identity": "benign/tshark/ssh/high/run03",
+      "included_rows": 440,
+      "label_counts": {
+        "benign": 440,
+        "indeterminate": 81
+      },
+      "rows": 521,
+      "status": "approved"
+    },
+    {
+      "bytes": 15385,
+      "identity": "benign/tshark/ssh/low/run01",
+      "included_rows": 176,
+      "label_counts": {
+        "benign": 176
+      },
+      "rows": 176,
+      "status": "approved"
+    },
+    {
+      "bytes": 15386,
+      "identity": "benign/tshark/ssh/low/run02",
+      "included_rows": 176,
+      "label_counts": {
+        "benign": 176
+      },
+      "rows": 176,
+      "status": "approved"
+    },
+    {
+      "bytes": 15390,
+      "identity": "benign/tshark/ssh/low/run03",
+      "included_rows": 176,
+      "label_counts": {
+        "benign": 176
+      },
+      "rows": 176,
+      "status": "approved"
+    },
+    {
+      "bytes": 16744,
+      "identity": "benign/tshark/ssh/medium/run01",
+      "included_rows": 304,
+      "label_counts": {
+        "benign": 304,
+        "indeterminate": 72
+      },
+      "rows": 376,
+      "status": "approved"
+    },
+    {
+      "bytes": 16875,
+      "identity": "benign/tshark/ssh/medium/run02",
+      "included_rows": 308,
+      "label_counts": {
+        "benign": 308,
+        "indeterminate": 81
+      },
+      "rows": 389,
+      "status": "approved"
+    },
+    {
+      "bytes": 16870,
+      "identity": "benign/tshark/ssh/medium/run03",
+      "included_rows": 308,
+      "label_counts": {
+        "benign": 308,
+        "indeterminate": 81
+      },
+      "rows": 389,
+      "status": "approved"
+    },
+    {
+      "bytes": 15509,
+      "identity": "benign/tshark/telnet/high/run01",
+      "included_rows": 200,
+      "label_counts": {
+        "benign": 200
+      },
+      "rows": 200,
+      "status": "approved"
+    },
+    {
+      "bytes": 15504,
+      "identity": "benign/tshark/telnet/high/run02",
+      "included_rows": 200,
+      "label_counts": {
+        "benign": 200
+      },
+      "rows": 200,
+      "status": "approved"
+    },
+    {
+      "bytes": 15514,
+      "identity": "benign/tshark/telnet/high/run03",
+      "included_rows": 200,
+      "label_counts": {
+        "benign": 200
+      },
+      "rows": 200,
+      "status": "approved"
+    },
+    {
+      "bytes": 14776,
+      "identity": "benign/tshark/telnet/low/run01",
+      "included_rows": 80,
+      "label_counts": {
+        "benign": 80
+      },
+      "rows": 80,
+      "status": "approved"
+    },
+    {
+      "bytes": 14778,
+      "identity": "benign/tshark/telnet/low/run02",
+      "included_rows": 80,
+      "label_counts": {
+        "benign": 80
+      },
+      "rows": 80,
+      "status": "approved"
+    },
+    {
+      "bytes": 14781,
+      "identity": "benign/tshark/telnet/low/run03",
+      "included_rows": 80,
+      "label_counts": {
+        "benign": 80
+      },
+      "rows": 80,
+      "status": "approved"
+    },
+    {
+      "bytes": 15190,
+      "identity": "benign/tshark/telnet/medium/run01",
+      "included_rows": 140,
+      "label_counts": {
+        "benign": 140
+      },
+      "rows": 140,
+      "status": "approved"
+    },
+    {
+      "bytes": 15200,
+      "identity": "benign/tshark/telnet/medium/run02",
+      "included_rows": 140,
+      "label_counts": {
+        "benign": 140
+      },
+      "rows": 140,
+      "status": "approved"
+    },
+    {
+      "bytes": 15186,
+      "identity": "benign/tshark/telnet/medium/run03",
+      "included_rows": 140,
+      "label_counts": {
+        "benign": 140
+      },
+      "rows": 140,
+      "status": "approved"
+    },
+    {
+      "bytes": 14370,
+      "identity": "benign/tshark/xrce-dds/high/run01",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 14371,
+      "identity": "benign/tshark/xrce-dds/high/run02",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 14370,
+      "identity": "benign/tshark/xrce-dds/high/run03",
+      "included_rows": 20,
+      "label_counts": {
+        "benign": 20
+      },
+      "rows": 20,
+      "status": "approved"
+    },
+    {
+      "bytes": 14243,
+      "identity": "benign/tshark/xrce-dds/low/run01",
+      "included_rows": 8,
+      "label_counts": {
+        "benign": 8
+      },
+      "rows": 8,
+      "status": "approved"
+    },
+    {
+      "bytes": 14243,
+      "identity": "benign/tshark/xrce-dds/low/run02",
+      "included_rows": 8,
+      "label_counts": {
+        "benign": 8
+      },
+      "rows": 8,
+      "status": "approved"
+    },
+    {
+      "bytes": 14242,
+      "identity": "benign/tshark/xrce-dds/low/run03",
+      "included_rows": 8,
+      "label_counts": {
+        "benign": 8
+      },
+      "rows": 8,
+      "status": "approved"
+    },
+    {
+      "bytes": 14332,
+      "identity": "benign/tshark/xrce-dds/medium/run01",
+      "included_rows": 14,
+      "label_counts": {
+        "benign": 14
+      },
+      "rows": 14,
+      "status": "approved"
+    },
+    {
+      "bytes": 14334,
+      "identity": "benign/tshark/xrce-dds/medium/run02",
+      "included_rows": 14,
+      "label_counts": {
+        "benign": 14
+      },
+      "rows": 14,
+      "status": "approved"
+    },
+    {
+      "bytes": 14334,
+      "identity": "benign/tshark/xrce-dds/medium/run03",
+      "included_rows": 14,
+      "label_counts": {
+        "benign": 14
+      },
+      "rows": 14,
+      "status": "approved"
+    },
+    {
+      "bytes": 15014,
+      "identity": "benign/tshark/zenoh/high/run01",
+      "included_rows": 122,
+      "label_counts": {
+        "benign": 122
+      },
+      "rows": 122,
+      "status": "approved"
+    },
+    {
+      "bytes": 15022,
+      "identity": "benign/tshark/zenoh/high/run02",
+      "included_rows": 124,
+      "label_counts": {
+        "benign": 124
+      },
+      "rows": 124,
+      "status": "approved"
+    },
+    {
+      "bytes": 15019,
+      "identity": "benign/tshark/zenoh/high/run03",
+      "included_rows": 124,
+      "label_counts": {
+        "benign": 124
+      },
+      "rows": 124,
+      "status": "approved"
+    },
+    {
+      "bytes": 14485,
+      "identity": "benign/tshark/zenoh/low/run01",
+      "included_rows": 48,
+      "label_counts": {
+        "benign": 48
+      },
+      "rows": 48,
+      "status": "approved"
+    },
+    {
+      "bytes": 14510,
+      "identity": "benign/tshark/zenoh/low/run02",
+      "included_rows": 50,
+      "label_counts": {
+        "benign": 50
+      },
+      "rows": 50,
+      "status": "approved"
+    },
+    {
+      "bytes": 14510,
+      "identity": "benign/tshark/zenoh/low/run03",
+      "included_rows": 50,
+      "label_counts": {
+        "benign": 50
+      },
+      "rows": 50,
+      "status": "approved"
+    },
+    {
+      "bytes": 14832,
+      "identity": "benign/tshark/zenoh/medium/run01",
+      "included_rows": 84,
+      "label_counts": {
+        "benign": 84
+      },
+      "rows": 84,
+      "status": "approved"
+    },
+    {
+      "bytes": 14845,
+      "identity": "benign/tshark/zenoh/medium/run02",
+      "included_rows": 86,
+      "label_counts": {
+        "benign": 86
+      },
+      "rows": 86,
+      "status": "approved"
+    },
+    {
+      "bytes": 14856,
+      "identity": "benign/tshark/zenoh/medium/run03",
+      "included_rows": 88,
+      "label_counts": {
+        "benign": 88
+      },
+      "rows": 88,
+      "status": "approved"
+    }
+  ],
+  "rows": 141862920,
+  "schema_version": 1,
+  "status": "approved",
+  "summary_sha256": "d23c1cbc1dec31f9b67a37260ba107e35b42bc1de1940ac3ebd8bc28120e0bde"
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "campaign_id": "benign_campaign_v1",
+  "frozen_on": "2026-09-06",
+  "attackzoo_corpus_commit": "be02d1ce61df4d8349c2c7a1bfea588d897bd07f",
+  "network": "bridge",
+  "capture_interface": "any",
+  "timing_seconds": {
+    "warmup": 10,
+    "active": 20,
+    "cooldown": 10
+  },
+  "repetitions": 5,
+  "client": {
+    "image_tag": "client-super:latest",
+    "image_id": "sha256:9b6a86d89107ca0ea1b4d41f8366ef3e27f28eeebe863b948843fc12d44aa1b1",
+    "dockerfile_sha256": "220efb858c9c92cabdf57ad8464cbee4e95a53629b0d904b707c09791c868277",
+    "program_sha256": "ebb0a3b835d1042960ce1c5b6c36a7dc0bd4e0660e832011fd0e426e875ead1d"
+  },
+  "profiles": {
+    "low": {"max_accesses": 5, "interval_seconds": 4},
+    "medium": {"max_accesses": 10, "interval_seconds": 2},
+    "high": {"max_accesses": 20, "interval_seconds": 1}
+  },
+  "services": {
+    "http": {
+      "client_service": "http", "container": "server-http-server", "port": 80,
+      "image_id": "sha256:2097059f31892d00c96b50e2c52e1a3cc26dbdb3d08e31bdd25a5cb186946248"
+    },
+    "https": {
+      "client_service": "https", "container": "server-ssl-heartbleed", "port": 443,
+      "image_id": "sha256:b992d900cac9ff30f8e2f923f7304a96fc1399cba95940634bce2b5d7e216bc7"
+    },
+    "ssh": {
+      "client_service": "ssh", "container": "server-ssh-server", "port": 22,
+      "image_id": "sha256:755b535167f55f54082bb9fbd8f839f58d89a93d91a162f29a88eef405e326e7"
+    },
+    "telnet": {
+      "client_service": "telnet", "container": "server-telnet-server", "port": 23,
+      "image_id": "sha256:d0bede928df48adedeb3fa498e7128fa6e518878c305104367eadaa02876f065"
+    },
+    "smb": {
+      "client_service": "smb", "container": "server-smb-server", "port": 445,
+      "image_id": "sha256:ef2bf461b72cff0f6bdf3f1bae232df8678402a582c389478363031d6b74173a"
+    },
+    "mqtt": {
+      "client_service": "mqtt", "container": "server-mqtt-broker", "port": 1883,
+      "image_id": "sha256:da4e8472e160b89eead798213da03d14030c253973e9bba481323c274135b1f9"
+    },
+    "coap": {
+      "client_service": "coap", "container": "server-coap-server", "port": 5683,
+      "image_id": "sha256:63005dd6bdfe3c823f5dd2d585f711066730b7c78b4e72b08115457ca2e85fc5"
+    },
+    "xrce-dds": {
+      "client_service": "xrce-dds", "container": "server-xrce-dds-agent", "port": 8888,
+      "image_id": "sha256:61b910ae236c67d3bcc0313036dfe453cbc0f90b8a1b56dd2173d6fd109c0df4"
+    },
+    "zenoh": {
+      "client_service": "zenoh", "container": "server-zenoh-router", "port": 7447,
+      "image_id": "sha256:45037ef1e3692231a4126225726e4535480529d50028f6bd9ead9cc64d18af04"
+    }
+  },
+  "planned_cases": 135,
+  "acceptance": {
+    "client_returncode": 0,
+    "minimum_attempts": 1,
+    "require_nonempty_pcap": true,
+    "failed_attempts_are_retained": true
+  }
+}

@@ -1,0 +1,17 @@
+% Gerado por consolidar_resultados_finais_a2_catalogo_v2.py.
+\begin{table}[htbp]
+\centering
+\caption{Variação descritiva das métricas entre validação e teste final.}
+\label{tab:frente-c-delta-validacao-teste}
+\small
+\begin{tabularx}{\textwidth}{@{}Zrrrr@{}}
+\toprule
+\textbf{Extrator} & $\Delta$ \textbf{Acurácia balanceada} & $\Delta$ \textbf{Macro-F1} & $\Delta$ \textbf{MCC} & $\Delta$ \textbf{PR-AUC} \\
+\midrule
+NTLFlowLyzer & +0,000000 & +0,000000 & +0,000000 & +0,000031 \\
+Scapy & +0,000545 & +0,000425 & +0,000789 & +0,000316 \\
+TShark & +0,000545 & +0,000425 & +0,000789 & +0,000316 \\
+\bottomrule
+\end{tabularx}
+\legend{Fonte: Elaborado pelo autor. Cada diferença corresponde a \texttt{run05} menos \texttt{run04}, após macroagregação por par e extrator. Valores arredondados a seis casas decimais. As diferenças são descritivas e não foram usadas para alterar os pipelines.}
+\end{table}

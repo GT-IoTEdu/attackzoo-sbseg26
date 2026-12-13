@@ -1,0 +1,202 @@
+{
+  "attack_id": "recon_port_scanner_tcp",
+  "candidate_record_paths": [
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-204547b6f532e83c.json",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-2dcfc9c1b5d0d282.json",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-38111e677068663c.json",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-693775e0000f8ee7.json",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-6c4a5b27fe7f069a.json",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-a00e53189584fa31.json",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-dfd8a877d476feea.json",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-ecc3bb4113e32ae9.json",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-fd057c55c63c7450.json"
+  ],
+  "candidate_record_sha256": {
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-204547b6f532e83c.json": "93d075ebedcf67d55060ab9cfe7b1571fb8fa2165be60a5e70fd63a38ada29a8",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-2dcfc9c1b5d0d282.json": "886f3ae9088fd64d3f8c16dfd4703c4fc24fddcd3b945573d20575cc277cfd1d",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-38111e677068663c.json": "10846b52042d52363b556efb2c94c8a6132931e1c0e9577367265359294e725a",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-693775e0000f8ee7.json": "59a0b1d3b9364cbd22d93ef8144c792490e6699e6059dc8e9d5a1e5274915fd0",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-6c4a5b27fe7f069a.json": "d710b40e405540b0d39e5962bf7b78fab29319c972a2950f9dc49441c4c0dd30",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-a00e53189584fa31.json": "62c8994202c8f977bf35e86fbb78c09a5626d7553c9608e81b90492788bfaf7d",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-dfd8a877d476feea.json": "5f10846d6d8e6e76f6e06d842b03797d69a16aacae37392b4ed23fae3aefb421",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-ecc3bb4113e32ae9.json": "680bad08f3e9351d907f9af297832574be36461a080776055ac47a92f071d934",
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-fd057c55c63c7450.json": "f03be1d915f815fe16f831193caef880c44e323ada17b03e87ef259409b3a2f6"
+  },
+  "candidate_records": 9,
+  "candidate_status_counts": {
+    "completed": 9
+  },
+  "class_rows": {
+    "attack": 9037,
+    "benign": 210
+  },
+  "completed_at_utc": "2026-10-04T23:48:53+00:00",
+  "development_only_fit": true,
+  "distinct_fitted_models": 10,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "extractor": "ntlflowlyzer",
+  "family_id": "reconnaissance_discovery",
+  "file_fingerprints": [
+    {
+      "bytes": 2149,
+      "mtime_ns": 1791157722422773956,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-204547b6f532e83c.json"
+    },
+    {
+      "bytes": 2282,
+      "mtime_ns": 1791157723818778592,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-2dcfc9c1b5d0d282.json"
+    },
+    {
+      "bytes": 2129,
+      "mtime_ns": 1791157725271783417,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-38111e677068663c.json"
+    },
+    {
+      "bytes": 2614,
+      "mtime_ns": 1791157726747788318,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-693775e0000f8ee7.json"
+    },
+    {
+      "bytes": 2330,
+      "mtime_ns": 1791157728046792631,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-6c4a5b27fe7f069a.json"
+    },
+    {
+      "bytes": 2603,
+      "mtime_ns": 1791157729459797323,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-a00e53189584fa31.json"
+    },
+    {
+      "bytes": 2162,
+      "mtime_ns": 1791157730811801812,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-dfd8a877d476feea.json"
+    },
+    {
+      "bytes": 2319,
+      "mtime_ns": 1791157732116806145,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-ecc3bb4113e32ae9.json"
+    },
+    {
+      "bytes": 2594,
+      "mtime_ns": 1791157733461810611,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-fd057c55c63c7450.json"
+    },
+    {
+      "bytes": 9866,
+      "mtime_ns": 1791157721049769397,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/full_reference.json"
+    },
+    {
+      "bytes": 47273,
+      "mtime_ns": 1791157722418773943,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/models/candidate-204547b6f532e83c.joblib"
+    },
+    {
+      "bytes": 94520,
+      "mtime_ns": 1791157723799778529,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/models/candidate-2dcfc9c1b5d0d282.joblib"
+    },
+    {
+      "bytes": 95006,
+      "mtime_ns": 1791157725255783364,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/models/candidate-38111e677068663c.joblib"
+    },
+    {
+      "bytes": 75387,
+      "mtime_ns": 1791157726733788271,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/models/candidate-693775e0000f8ee7.joblib"
+    },
+    {
+      "bytes": 57391,
+      "mtime_ns": 1791157728042792618,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/models/candidate-6c4a5b27fe7f069a.joblib"
+    },
+    {
+      "bytes": 76964,
+      "mtime_ns": 1791157729436797246,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/models/candidate-a00e53189584fa31.joblib"
+    },
+    {
+      "bytes": 64452,
+      "mtime_ns": 1791157730808801802,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/models/candidate-dfd8a877d476feea.joblib"
+    },
+    {
+      "bytes": 49489,
+      "mtime_ns": 1791157732113806135,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/models/candidate-ecc3bb4113e32ae9.joblib"
+    },
+    {
+      "bytes": 111569,
+      "mtime_ns": 1791157733456810594,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/models/candidate-fd057c55c63c7450.joblib"
+    },
+    {
+      "bytes": 49892,
+      "mtime_ns": 1791157721027769324,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/models/full_reference.joblib"
+    },
+    {
+      "bytes": 360073,
+      "mtime_ns": 1791157719528764347,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/transformer.json"
+    }
+  ],
+  "full_reference_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/full_reference.json",
+  "full_reference_record_sha256": "6650b99469123c2bb2d2ee18b4a5227a519d10e938f67c4873227a0d2c6cca91",
+  "matched_benign_service": "http",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "pair_identity": "recon_port_scanner_tcp/ntlflowlyzer",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "rows": 9247,
+  "sample_order": [
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L1/run01",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L1/run02",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L1/run03",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L2/run01",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L2/run02",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L2/run03",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L3/run01",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L3/run02",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L3/run03",
+    "benign/ntlflowlyzer/http/low/run01",
+    "benign/ntlflowlyzer/http/low/run02",
+    "benign/ntlflowlyzer/http/low/run03",
+    "benign/ntlflowlyzer/http/medium/run01",
+    "benign/ntlflowlyzer/http/medium/run02",
+    "benign/ntlflowlyzer/http/medium/run03",
+    "benign/ntlflowlyzer/http/high/run01",
+    "benign/ntlflowlyzer/http/high/run02",
+    "benign/ntlflowlyzer/http/high/run03"
+  ],
+  "sample_sha256_by_artifact": {
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L1/run01": "ed0e0fd8c0cae86178714e534e2f162f4d0151cba7162bdc7f0751ea53d0e12d",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L1/run02": "daf3e73537d5e107e9391866a3a2732414d9c62605f76c674fff54c28e0f3c51",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L1/run03": "da44621dc7956166190c7ff8132fd274c58809758a943ba54a1c41f02779abce",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L2/run01": "369604237f5bafe9273306e24a1c316e1088242b5ae4f10e81e53274b5d5b702",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L2/run02": "925dc67a3d437751cb492aadf41599122f9f904aea28c0c91a3de33bd4b273f2",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L2/run03": "f6f892df66a7efe77c8fdee2c512c3e51acb8747f155822e14b419001d92cbf9",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L3/run01": "2f8fbe795d77676d508d61f68782c2535cece2528b7ce93c41d54083c560140a",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L3/run02": "43ae6309eabfbfffca3dc02e95e134496c0a6b6d2cd8276408808b67c36eced5",
+    "attack/ntlflowlyzer/recon_port_scanner_tcp/L3/run03": "fc2888108502114f99c340337e4c03d6a183d3affbfe72f575dbf631387c3534",
+    "benign/ntlflowlyzer/http/high/run01": "f8e213fc9635c58287b0fb7947b28418427cb7553eb94035907898dcc99066d1",
+    "benign/ntlflowlyzer/http/high/run02": "8eb3b1991b6b9594c2a9b75980b593f1b240b06c9fdabeaf2ad15d2059e29d81",
+    "benign/ntlflowlyzer/http/high/run03": "be326cd45ad8cd569345ccacdc31411de0c2efc79ec2c5f626d7291b99af596c",
+    "benign/ntlflowlyzer/http/low/run01": "282a57ddc88d0042e77d65afec36c74d03858758e1afea96928a68151e2f94fd",
+    "benign/ntlflowlyzer/http/low/run02": "9fd947f15d46f56838107f970e35abfdc1fdc76ef526cdd1494132a6e8c1ca5f",
+    "benign/ntlflowlyzer/http/low/run03": "f2167b7e85649c8b17cc4ccf4168fd3fb2608dbb7f43b5938cc7857c1bd8c56d",
+    "benign/ntlflowlyzer/http/medium/run01": "e006e2b8412bddd74e102b001ef651cf5c2b5d46dbdad3a5c08da2d3a1bc79b2",
+    "benign/ntlflowlyzer/http/medium/run02": "c452714a9084e1b89b8f26f03ebb4036b2cc275c8ca2a2ed5a74e1bc15c370cd",
+    "benign/ntlflowlyzer/http/medium/run03": "d3a887f9a7da76d227e96ec75ce483cfff61d8333dd85e44aa9119e96cf33876"
+  },
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "transformer_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/transformer.json",
+  "transformer_sha256": "7ef7fb07b30c5fc2463c50a75bec3de35400161bd293e53ae8d88128ddbeba45",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

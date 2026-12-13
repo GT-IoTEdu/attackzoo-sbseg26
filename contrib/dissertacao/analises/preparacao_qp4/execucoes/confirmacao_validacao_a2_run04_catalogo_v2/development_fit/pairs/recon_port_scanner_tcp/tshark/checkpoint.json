@@ -1,0 +1,101 @@
+{
+  "attack_id": "recon_port_scanner_tcp",
+  "candidate_record_paths": [
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/model_records/candidate-bf89cee1e246ef94.json"
+  ],
+  "candidate_record_sha256": {
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/model_records/candidate-bf89cee1e246ef94.json": "9b40ec25cc6659aa12067f5b52fc165c6c039d79744c07ccac503553ac7f88fe"
+  },
+  "candidate_records": 1,
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "class_rows": {
+    "attack": 36756,
+    "benign": 2100
+  },
+  "completed_at_utc": "2026-10-04T23:48:56+00:00",
+  "development_only_fit": true,
+  "distinct_fitted_models": 1,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "extractor": "tshark",
+  "family_id": "reconnaissance_discovery",
+  "file_fingerprints": [
+    {
+      "bytes": 1852,
+      "mtime_ns": 1791157736384820316,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/model_records/candidate-bf89cee1e246ef94.json"
+    },
+    {
+      "bytes": 1925,
+      "mtime_ns": 1791157736382820309,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/model_records/full_reference.json"
+    },
+    {
+      "bytes": 115792,
+      "mtime_ns": 1791157736377820293,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/models/full_reference.joblib"
+    },
+    {
+      "bytes": 14989,
+      "mtime_ns": 1791157734988815681,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/transformer.json"
+    }
+  ],
+  "full_reference_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/model_records/full_reference.json",
+  "full_reference_record_sha256": "a1f70d40d55c6b00cad7e127235dc4b00ddf3759e1d9cd6307dee83cb8790416",
+  "matched_benign_service": "http",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "pair_identity": "recon_port_scanner_tcp/tshark",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "rows": 38856,
+  "sample_order": [
+    "attack/tshark/recon_port_scanner_tcp/L1/run01",
+    "attack/tshark/recon_port_scanner_tcp/L1/run02",
+    "attack/tshark/recon_port_scanner_tcp/L1/run03",
+    "attack/tshark/recon_port_scanner_tcp/L2/run01",
+    "attack/tshark/recon_port_scanner_tcp/L2/run02",
+    "attack/tshark/recon_port_scanner_tcp/L2/run03",
+    "attack/tshark/recon_port_scanner_tcp/L3/run01",
+    "attack/tshark/recon_port_scanner_tcp/L3/run02",
+    "attack/tshark/recon_port_scanner_tcp/L3/run03",
+    "benign/tshark/http/low/run01",
+    "benign/tshark/http/low/run02",
+    "benign/tshark/http/low/run03",
+    "benign/tshark/http/medium/run01",
+    "benign/tshark/http/medium/run02",
+    "benign/tshark/http/medium/run03",
+    "benign/tshark/http/high/run01",
+    "benign/tshark/http/high/run02",
+    "benign/tshark/http/high/run03"
+  ],
+  "sample_sha256_by_artifact": {
+    "attack/tshark/recon_port_scanner_tcp/L1/run01": "8f269f346bcc7a1e357bfa4007422efcd2360d4e929d1a9074fef97059a4e00d",
+    "attack/tshark/recon_port_scanner_tcp/L1/run02": "b7079107f09de22b31f40011e584a4d8b6f2d4a03e47d6ff9e0eb27e6cb7cf8a",
+    "attack/tshark/recon_port_scanner_tcp/L1/run03": "721d3f8657619c63e271f3019e9e0966cfb81e01de7bb3a411aca28f725a99ea",
+    "attack/tshark/recon_port_scanner_tcp/L2/run01": "7901859beda09954478cb5f1741149694226d0a9f83669a1875ec5f861c12cf6",
+    "attack/tshark/recon_port_scanner_tcp/L2/run02": "ac84a5bb7ecaa22f9c02bd4b01b1fb5798c9215ce4bfb381da61c204759d27fc",
+    "attack/tshark/recon_port_scanner_tcp/L2/run03": "5a1e3c29af018cf23a9dcd4b06bbc57410b5e98b22ac0ed4ba0dd1a1f85ee38a",
+    "attack/tshark/recon_port_scanner_tcp/L3/run01": "4a84969df78f5fa7a4c255c30f9770824e383c46c93ae4328878dc3e03f932d6",
+    "attack/tshark/recon_port_scanner_tcp/L3/run02": "c44e387a1ebaed42ba7191a841076d18a0c2e1a752b3f2b28358ee9adb0bde51",
+    "attack/tshark/recon_port_scanner_tcp/L3/run03": "2916a274defb69395d7ee20176d9ca10cf214734be25b1708f1ff737149a4927",
+    "benign/tshark/http/high/run01": "ae5c5ba6cdeae16f76d2f051641551dee0103a7dc413ef13d05452f3c78cdb7b",
+    "benign/tshark/http/high/run02": "ae5c5ba6cdeae16f76d2f051641551dee0103a7dc413ef13d05452f3c78cdb7b",
+    "benign/tshark/http/high/run03": "ae5c5ba6cdeae16f76d2f051641551dee0103a7dc413ef13d05452f3c78cdb7b",
+    "benign/tshark/http/low/run01": "e7304cf11fac45e8592cbb17690f69a3a6ce58772e32a9ac7bec888480147332",
+    "benign/tshark/http/low/run02": "e7304cf11fac45e8592cbb17690f69a3a6ce58772e32a9ac7bec888480147332",
+    "benign/tshark/http/low/run03": "e7304cf11fac45e8592cbb17690f69a3a6ce58772e32a9ac7bec888480147332",
+    "benign/tshark/http/medium/run01": "0fb92256c6ce5c9985db04ba1fe80652f17b99e43e10c35b079dff666d4f389d",
+    "benign/tshark/http/medium/run02": "0fb92256c6ce5c9985db04ba1fe80652f17b99e43e10c35b079dff666d4f389d",
+    "benign/tshark/http/medium/run03": "0fb92256c6ce5c9985db04ba1fe80652f17b99e43e10c35b079dff666d4f389d"
+  },
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "transformer_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/transformer.json",
+  "transformer_sha256": "6b833d819f030607c41892c24c4fe147c057bd1c1e2a300daa96fd124c27fc91",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

@@ -1,0 +1,978 @@
+{
+  "audit_id": "qp4_a2_run04_validation_source_metadata_inventory_audit_catalog_v2",
+  "audited_at_utc": "2026-09-28T22:47:22+00:00",
+  "auditor_sha256": "5f857397dd7788d90548bc617c229b426a13181a5e01807d23c7dc03913297ec",
+  "builder_sha256": "88ee01447b70d9d7b850f59960f1a2e62ee611515c66a841f7c4bceba5e914c1",
+  "checks": [
+    {
+      "identity": "attack/bf_ssh/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_ssh/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_ssh/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_ssh/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_ssh/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_ssh/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_ssh/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_ssh/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_ssh/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_telnet/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_telnet/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_telnet/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_telnet/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_telnet/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_telnet/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_telnet/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_telnet/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/bf_telnet/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_fin_flood/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_fin_flood/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_fin_flood/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_fin_flood/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_fin_flood/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_fin_flood/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_fin_flood/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_fin_flood/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_fin_flood/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_simple/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_simple/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_simple/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_simple/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_simple/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_simple/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_simple/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_simple/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_simple/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_slowloris/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_slowloris/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_slowloris/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_slowloris/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_slowloris/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_slowloris/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_slowloris/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_slowloris/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_http_slowloris/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_icmp_flood/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_icmp_flood/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_icmp_flood/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_icmp_flood/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_icmp_flood/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_icmp_flood/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_psh_flood/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_psh_flood/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_psh_flood/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_psh_flood/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_psh_flood/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_psh_flood/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_psh_flood/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_psh_flood/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_psh_flood/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_rst_flood/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_rst_flood/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_rst_flood/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_rst_flood/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_rst_flood/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_rst_flood/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_rst_flood/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_rst_flood/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_rst_flood/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_syn_flood/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_syn_flood/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_syn_flood/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_syn_flood/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_syn_flood/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_syn_flood/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_syn_flood/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_syn_flood/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_syn_flood/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_udp_flood/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_udp_flood/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_udp_flood/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_udp_flood/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_udp_flood/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/dos_udp_flood/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_coap_get_flood/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_coap_get_flood/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_coap_get_flood/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_coap_get_flood/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_coap_get_flood/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_coap_get_flood/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_bruteforce/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_bruteforce/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_bruteforce/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_bruteforce/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_bruteforce/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_bruteforce/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_bruteforce/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_bruteforce/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_bruteforce/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_publisher/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_publisher/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_publisher/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_publisher/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_publisher/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_publisher/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_publisher/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_publisher/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_mqtt_publisher/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_xrce_dds_udp_dos/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_xrce_dds_udp_dos/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_xrce_dds_udp_dos/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_xrce_dds_udp_dos/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_xrce_dds_udp_dos/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/iot_xrce_dds_udp_dos/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_ping_sweep/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_ping_sweep/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_ping_sweep/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_ping_sweep/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_ping_sweep/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_ping_sweep/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_aggressive/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_aggressive/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_aggressive/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_aggressive/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_aggressive/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_aggressive/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_aggressive/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_aggressive/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_aggressive/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_os/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_os/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_os/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_os/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_os/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_os/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_os/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_os/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_os/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_tcp/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_tcp/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_tcp/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_tcp/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_tcp/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_tcp/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_tcp/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_tcp/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_tcp/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_udp/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_udp/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_udp/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_udp/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_udp/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_udp/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_vuln/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_vuln/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_vuln/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_vuln/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_vuln/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_vuln/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_vuln/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_vuln/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_port_scanner_vuln/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_smb_enum/ntlflowlyzer/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_smb_enum/ntlflowlyzer/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_smb_enum/ntlflowlyzer/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_smb_enum/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_smb_enum/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_smb_enum/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_smb_enum/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_smb_enum/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_smb_enum/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_snmp_scanner/scapy/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_snmp_scanner/scapy/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_snmp_scanner/scapy/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_snmp_scanner/tshark/L1/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_snmp_scanner/tshark/L2/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "attack/recon_snmp_scanner/tshark/L3/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/coap/scapy/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/coap/scapy/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/coap/scapy/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/coap/tshark/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/coap/tshark/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/coap/tshark/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/http/ntlflowlyzer/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/http/ntlflowlyzer/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/http/ntlflowlyzer/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/http/scapy/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/http/scapy/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/http/scapy/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/http/tshark/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/http/tshark/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/http/tshark/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/mqtt/ntlflowlyzer/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/mqtt/ntlflowlyzer/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/mqtt/ntlflowlyzer/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/mqtt/scapy/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/mqtt/scapy/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/mqtt/scapy/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/mqtt/tshark/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/mqtt/tshark/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/mqtt/tshark/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/smb/ntlflowlyzer/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/smb/ntlflowlyzer/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/smb/ntlflowlyzer/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/smb/scapy/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/smb/scapy/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/smb/scapy/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/smb/tshark/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/smb/tshark/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/smb/tshark/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/ssh/ntlflowlyzer/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/ssh/ntlflowlyzer/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/ssh/ntlflowlyzer/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/ssh/scapy/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/ssh/scapy/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/ssh/scapy/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/ssh/tshark/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/ssh/tshark/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/ssh/tshark/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/telnet/ntlflowlyzer/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/telnet/ntlflowlyzer/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/telnet/ntlflowlyzer/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/telnet/scapy/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/telnet/scapy/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/telnet/scapy/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/telnet/tshark/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/telnet/tshark/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/telnet/tshark/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/xrce-dds/scapy/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/xrce-dds/scapy/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/xrce-dds/scapy/medium/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/xrce-dds/tshark/high/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/xrce-dds/tshark/low/run04",
+      "status": "approved"
+    },
+    {
+      "identity": "benign/xrce-dds/tshark/medium/run04",
+      "status": "approved"
+    }
+  ],
+  "errors": [],
+  "inventory": {
+    "path": "analises/preparacao_qp4/inventario_fontes_validacao_a2_run04_catalogo_v2.json",
+    "sha256": "a00d2e82919352b94eb901cebd1fa8b4613782d368c206ca5d0bd54306f934da"
+  },
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "schema_version": 1,
+  "source_policy": {
+    "feature_values_scanned": false,
+    "only_metadata_recomputed": [
+      "exists",
+      "bytes",
+      "sha256"
+    ],
+    "schemas_scanned": false,
+    "source_bytes_read_only_for_sha256": true
+  },
+  "split_protection": {
+    "excluded_pair_paths_constructed": false,
+    "run04_feature_values_parsed": false,
+    "run04_schemas_parsed": false,
+    "run04_source_bytes_read_for_sha256": true,
+    "run05_accessed": false,
+    "run05_paths_constructed": false,
+    "validation_run": "run04"
+  },
+  "status": "approved",
+  "summary": {
+    "approved_sources": 234,
+    "checkpoints_reused_this_run": 0,
+    "errors": 0,
+    "rejected_sources": 0,
+    "sources": 234
+  }
+}

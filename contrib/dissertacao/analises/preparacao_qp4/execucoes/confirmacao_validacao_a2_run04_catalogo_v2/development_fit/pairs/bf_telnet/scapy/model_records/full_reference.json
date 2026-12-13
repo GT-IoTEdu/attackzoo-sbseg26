@@ -1,0 +1,45 @@
+{
+  "class_rows": {
+    "attack": 21620,
+    "benign": 1260
+  },
+  "completed_at_utc": "2026-10-04T23:32:57+00:00",
+  "development_only_fit": true,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "estimators": 300,
+  "feature_order": [
+    "frame_len"
+  ],
+  "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "model_bytes": 146467,
+  "model_id": "full_reference",
+  "model_parameters": {
+    "bootstrap": true,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "n_estimators": 300,
+    "n_jobs": 4,
+    "random_state": 20260901
+  },
+  "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/models/full_reference.joblib",
+  "model_semantic_sha256": "a211aa99a7aa48a44a673e40921bc00da60c3a0466199b585daf17fa134e54b7",
+  "model_sha256": "2c2b37ec3fd32cfefe22c72a7c800bf3e017fc7c2e3609701ede9bbe41fc3b58",
+  "pair_identity": "bf_telnet/scapy",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "sample_weight_sum": 22879.999999999996,
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "training_matrix_sha256": "900608bbbcbed40aca4f7c0f829a5fb32a915f6f30c846f977f24cade10093ed",
+  "training_rows": 22880,
+  "transformer_sha256": "015aee64d91b73f9e417a285f4102f0a6aac0c6e0506325cef0c5818cb0d7029",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

@@ -1,0 +1,61 @@
+{
+  "audited_at_utc": "2026-10-05T00:18:32+00:00",
+  "auditor_sha256": "d71844298ce845b4ae3e19853cab95b666cfacafb2b5b0fca8ca3b1eb265ce8d",
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "candidates": [
+    {
+      "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+      "logical_status": "alias_of_full_reference",
+      "model_id": "candidate-9de249b3ffa1885c",
+      "status": "approved"
+    }
+  ],
+  "development_only_fit": true,
+  "errors": [],
+  "file_fingerprints": [
+    {
+      "bytes": 6060,
+      "mtime_ns": 1791157737716824739,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_udp/scapy/checkpoint.json"
+    },
+    {
+      "bytes": 1850,
+      "mtime_ns": 1791157737690824652,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_udp/scapy/model_records/candidate-9de249b3ffa1885c.json"
+    },
+    {
+      "bytes": 1934,
+      "mtime_ns": 1791157737689824649,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_udp/scapy/model_records/full_reference.json"
+    },
+    {
+      "bytes": 152330,
+      "mtime_ns": 1791157737686824639,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_udp/scapy/models/full_reference.joblib"
+    },
+    {
+      "bytes": 14862,
+      "mtime_ns": 1791157736445820519,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_udp/scapy/transformer.json"
+    }
+  ],
+  "fit_manifest_sha256": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+  "fitter_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "full_reference": {
+    "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+    "model_id": "full_reference",
+    "model_semantic_sha256": "9c0007434a849aad71dc914eb1e12ab840a91c13d732aba14b39a2c2b31ffaab",
+    "model_sha256": "0c009387e0804d6de84b61d9493fc440426a59a7e3ce1a9586b39cf34e6989b4",
+    "status": "approved",
+    "training_matrix_sha256": "4c621e5eccd2aefb919264521f9ed19bdf4aa5a82c74485000a7b12cca7ff212"
+  },
+  "pair_checkpoint_sha256": "6d351d8f1a89156394a4b8d93ae17ef980d5bbda767243e1643205d3fff4fe23",
+  "pair_identity": "recon_port_scanner_udp/scapy",
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "approved",
+  "transformer_sha256": "198a9608913153abc8912d7f3296fb5f02e38e8d9518161625c555215bc8faf0",
+  "validation_values_accessed": false
+}

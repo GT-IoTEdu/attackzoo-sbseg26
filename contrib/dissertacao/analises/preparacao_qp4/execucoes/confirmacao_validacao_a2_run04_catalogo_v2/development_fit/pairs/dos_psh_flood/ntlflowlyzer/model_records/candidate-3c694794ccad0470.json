@@ -1,0 +1,52 @@
+{
+  "class_rows": {
+    "attack": 589624,
+    "benign": 210
+  },
+  "completed_at_utc": "2026-10-04T23:39:43+00:00",
+  "development_only_fit": true,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "estimators": 300,
+  "feature_order": [
+    "cov_fwd_packets_delta_time",
+    "cov_packets_delta_time",
+    "duration",
+    "fwd_packets_IAT_max",
+    "fwd_packets_IAT_mean"
+  ],
+  "feature_set_sha256": "3c694794ccad0470825ca2fa7ba08d7c1fdfa7c6823d23edd7de188148cb2111",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "model_bytes": 80097,
+  "model_id": "candidate-3c694794ccad0470",
+  "model_parameters": {
+    "bootstrap": true,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "n_estimators": 300,
+    "n_jobs": 4,
+    "random_state": 20260901
+  },
+  "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_psh_flood/ntlflowlyzer/models/candidate-3c694794ccad0470.joblib",
+  "model_semantic_sha256": "e3c12405166136451014823b216896d37e941e68fbdfa3e2946bbf83abe12315",
+  "model_sha256": "73d0c4c9be633ffb2b2f17308d69d2e34eb9a3952814b4dba92efde00a936789",
+  "origin_aliases": [
+    "mutual_information:top5"
+  ],
+  "pair_identity": "dos_psh_flood/ntlflowlyzer",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "sample_weight_sum": 589834.0000000001,
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "training_matrix_sha256": "5d531d672bbf09b5010b02147feca8a462eb06cf600d860012af734c72741108",
+  "training_rows": 589834,
+  "transformer_sha256": "70068be46e6d4318bcde62e90d494a2302bfaadb8daca0f950538dd76dfc0402",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

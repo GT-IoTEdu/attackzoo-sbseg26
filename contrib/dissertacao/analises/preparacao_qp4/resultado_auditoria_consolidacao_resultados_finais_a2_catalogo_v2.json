@@ -1,0 +1,93 @@
+{
+  "artifacts": [
+    {
+      "bytes": 20966,
+      "path": "analises/preparacao_qp4/resultados_finais_a2_por_par_catalogo_v2.csv",
+      "sha256": "c06dc6de465dcf088c70042df0a440184804da275c887e04c9f53473477d33dc"
+    },
+    {
+      "bytes": 7868,
+      "path": "analises/preparacao_qp4/catalogo_atributos_finais_a2_catalogo_v2.csv",
+      "sha256": "36254d25e165b960da940c60c359dd63b820c1548578e8d9fee1b379714fdf6e"
+    },
+    {
+      "bytes": 878,
+      "path": "analises/preparacao_qp4/TABELA_RESULTADOS_TESTE_FINAL_A2_POR_EXTRATOR_CATALOGO_V2.tex",
+      "sha256": "b6443b6386488bf716bc1d65d1bd52e73f45cba77a5bf79a56155fe59fbc4c98"
+    },
+    {
+      "bytes": 912,
+      "path": "analises/preparacao_qp4/TABELA_DELTA_VALIDACAO_TESTE_A2_POR_EXTRATOR_CATALOGO_V2.tex",
+      "sha256": "f8b70138d4c02d53c8011b4a97f6ec8f4ba4ba59b264e84e88402d3383d88642"
+    },
+    {
+      "bytes": 1123,
+      "path": "analises/preparacao_qp4/TABELA_ATRIBUTOS_RECORRENTES_A2_CATALOGO_V2.tex",
+      "sha256": "58ff878d3e6eb1573d60677d8c286e0b76d7fb1c02757de8088d26b4c6028ce6"
+    },
+    {
+      "bytes": 2264,
+      "path": "analises/preparacao_qp4/RESULTADO_CONSOLIDACAO_FINAL_A2_CATALOGO_V2.md",
+      "sha256": "9f60b6e07c98780b5cde06f0eaa835f572cdf793242a0ae253b26ca0a18dce74"
+    }
+  ],
+  "audit_id": "qp6_a2_final_results_consolidation_audit_v2",
+  "auditor": {
+    "path": "analises/preparacao_qp4/auditar_consolidacao_resultados_finais_a2_catalogo_v2.py",
+    "sha256": "d0f51e131cb9f07096bb649fffb770255bff0c3b429ddb4dfece2537a29e3406"
+  },
+  "builder": {
+    "path": "analises/preparacao_qp4/consolidar_resultados_finais_a2_catalogo_v2.py",
+    "sha256": "bbc9ee0b494d800113a007dfc296ee53c97e0cd6462d20fdddeac95abeb3277e"
+  },
+  "checks": {
+    "artifact_exact_bytes": true,
+    "artifact_manifest": true,
+    "builder_mechanism_hash": true,
+    "cross_extractor_reconciliation": true,
+    "independent_attribute_reconstruction": true,
+    "independent_group_reconstruction": true,
+    "independent_pair_reconstruction": true,
+    "no_new_inference": true,
+    "no_test_based_decision": true,
+    "normative_source_hashes": true,
+    "source_approval_chain": true
+  },
+  "consolidation": {
+    "path": "analises/preparacao_qp4/consolidacao_resultados_finais_a2_catalogo_v2.json",
+    "sha256": "7feb3276acb50916bdf76eeacc3d8d03d8e3de8f7e44784976198b60995e75c4"
+  },
+  "contract": {
+    "cross_extractor_row_pooling": false,
+    "cross_pair_model_fitting": false,
+    "descriptive_only": true,
+    "feature_selection": false,
+    "historical_directory_number": "qp4",
+    "model_fit": false,
+    "new_inference": false,
+    "research_question_current_number": "QP6",
+    "source_scope": "versioned_audited_manifests_only",
+    "test_based_decision": false,
+    "threshold_recalibration": false
+  },
+  "counts": {
+    "attributes": 23,
+    "pairs": 59,
+    "semantic_sections": 11,
+    "side_artifacts": 6
+  },
+  "errors": [],
+  "generated_at_utc": "2026-10-11T14:52:09+00:00",
+  "normative_hashes": {
+    "confirmation_plan": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+    "confirmation_plan_audit": "6682b4c00c0bcd630a2956e048e71a1332d55fa471fef561e24265c845d6bfe7",
+    "selection_audit": "069fb5cacff6356575bc1d64d415ad0aa22e03db26b4e23205120bc532f4e154",
+    "selection_manifest": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+    "test_audit": "ce81d390151be2310da58fdbfe7117b0cbfeac7dc4f30094e0ef779b0d239697",
+    "test_manifest": "959596d0de6a16fc386707d5b813f7718668417dd86a107bed4f4a94a08ab5f9",
+    "validation_audit": "5d9260d81d4c0b6154206ed555d362c0ff10a58cf0297c87ea480a3a776d1afd",
+    "validation_manifest": "0606910b045e26643d10d447bfb40b31d6d7ade1fe670cfb0d704d2f96090d5f"
+  },
+  "schema_version": 1,
+  "status": "approved"
+}

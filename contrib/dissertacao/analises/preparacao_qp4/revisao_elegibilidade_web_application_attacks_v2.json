@@ -1,0 +1,454 @@
+{
+  "family_id": "web_application_attacks",
+  "inherited_pilot_pairs": {
+    "expected_decisions": {
+      "ntlflowlyzer": "structurally_unavailable_current_schema",
+      "scapy": "structurally_unavailable_current_schema",
+      "tshark": "structurally_unavailable_current_schema"
+    },
+    "source": "pilot_compatibility pairs whose attack_id is web_sql_injection"
+  },
+  "method": {
+    "classifier_results_used": false,
+    "enrichment_performed": false,
+    "ids_results_used": false,
+    "mechanism": "analises/preparacao_qp4/construir_revisao_web_application_attacks_v2.py",
+    "mechanism_sha256": "04bdeaa04a7b8837542eec7b9c554e60ad5b4d533c4b4cc69cc52883ed4eb9b3",
+    "reextraction_performed": false,
+    "review_unit": "all_three_extractors_for_one_attack",
+    "thresholds_selected": false
+  },
+  "review_id": "qp4_restrictive_eligibility_web_application_attacks_v2",
+  "reviewed_on": "2026-09-12",
+  "reviews": [
+    {
+      "attack_id": "php_lfi_enumeration",
+      "development_observation": "All runs contain a large HTTP/TCP burst, but no requested path or payload field is extracted.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "TCP flow endpoints, ports, timing, volume and flag statistics",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Traffic rate identifies generic web activity, not local-file inclusion.",
+          "missing_evidence": "HTTP URI/content semantics; flow volume alone does not identify LFI",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "full"
+        },
+        "scapy": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IPv4 direction, L4 ports and TCP flags",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Traffic rate identifies generic web activity, not local-file inclusion.",
+          "missing_evidence": "HTTP parsing, URI/path, response status and an LFI payload marker",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IP direction, TCP/UDP ports, TCP flags and generic protocol display",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Traffic rate identifies generic web activity, not local-file inclusion.",
+          "missing_evidence": "HTTP method, URI/path, response status and an LFI payload marker",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "The LFI enumerator sends a payload dictionary through HTTP requests."
+    },
+    {
+      "attack_id": "web_dir_enumeration",
+      "development_observation": "Hundreds of thousands of HTTP-displayed frames occur in every run, without URI or request fields.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "TCP flow endpoints, ports, timing, volume and flag statistics",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "A high HTTP rate can also represent load or denial-of-service traffic.",
+          "missing_evidence": "request/URI semantics; flow counts do not establish directory enumeration",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "full"
+        },
+        "scapy": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IPv4 direction, L4 ports and TCP flags",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "A high HTTP rate can also represent load or denial-of-service traffic.",
+          "missing_evidence": "HTTP parsing, request direction and distinct-path evidence",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IP direction, TCP/UDP ports, TCP flags and generic protocol display",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "A high HTTP rate can also represent load or denial-of-service traffic.",
+          "missing_evidence": "HTTP request marker, method, URI and distinct-path evidence",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "Gobuster enumerates a wordlist of HTTP paths."
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "development_observation": "TLS versions are displayed in all three runs, but heartbeat type, length and payload are absent.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "TCP flow endpoints, ports, timing, volume and flag statistics",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "TLS traffic on port 8443 does not identify exploitation.",
+          "missing_evidence": "TLS heartbeat semantics; TCP flow statistics cannot prove Heartbleed",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "full"
+        },
+        "scapy": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IPv4 direction, L4 ports and TCP flags",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "TLS traffic on port 8443 does not identify exploitation.",
+          "missing_evidence": "TLS record and heartbeat decoding",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IP direction, TCP/UDP ports, TCP flags and generic protocol display",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "TLS traffic on port 8443 does not identify exploitation.",
+          "missing_evidence": "TLS heartbeat message type, declared length, payload and over-read response evidence",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "The generator sends crafted TLS heartbeat requests and tests for an over-read response."
+    },
+    {
+      "attack_id": "web_idor_path_traversal",
+      "development_observation": "HTTP/TCP is consistent across runs, but paths and response semantics are absent.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "TCP flow endpoints, ports, timing, volume and flag statistics",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Generic HTTP requests do not establish path traversal or IDOR.",
+          "missing_evidence": "HTTP path/content semantics; flow behavior cannot prove traversal",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "full"
+        },
+        "scapy": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IPv4 direction, L4 ports and TCP flags",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Generic HTTP requests do not establish path traversal or IDOR.",
+          "missing_evidence": "HTTP parsing, traversal tokens and response semantics",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IP direction, TCP/UDP ports, TCP flags and generic protocol display",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Generic HTTP requests do not establish path traversal or IDOR.",
+          "missing_evidence": "HTTP method, URI/path, traversal tokens and response status/body evidence",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "Ffuf substitutes path-traversal/LFI payloads into HTTP paths."
+    },
+    {
+      "attack_id": "web_idor_url_parameter",
+      "development_observation": "HTTP/TCP is consistent across runs, but parameter names, values and responses are absent.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "TCP flow endpoints, ports, timing, volume and flag statistics",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Generic HTTP requests do not establish object enumeration.",
+          "missing_evidence": "HTTP query/content semantics; flow behavior cannot prove IDOR",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "full"
+        },
+        "scapy": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IPv4 direction, L4 ports and TCP flags",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Generic HTTP requests do not establish object enumeration.",
+          "missing_evidence": "HTTP parsing, query parameters and response semantics",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IP direction, TCP/UDP ports, TCP flags and generic protocol display",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Generic HTTP requests do not establish object enumeration.",
+          "missing_evidence": "HTTP URI/query parameters, request method and response status/content",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "Ffuf varies an HTTP URL parameter to enumerate object identifiers."
+    },
+    {
+      "attack_id": "web_post_bruteforce",
+      "development_observation": "A repeatable HTTP/TCP burst exists, but method, login endpoint and authentication result are absent.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "TCP flow endpoints, ports, timing, volume and flag statistics",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Unlike SSH connection attempts, generic HTTP traffic does not expose authentication attempts.",
+          "missing_evidence": "HTTP authentication semantics; connection counts do not prove brute force",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "full"
+        },
+        "scapy": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IPv4 direction, L4 ports and TCP flags",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Unlike SSH connection attempts, generic HTTP traffic does not expose authentication attempts.",
+          "missing_evidence": "HTTP parsing, POST/login semantics and authentication outcome",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IP direction, TCP/UDP ports, TCP flags and generic protocol display",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Unlike SSH connection attempts, generic HTTP traffic does not expose authentication attempts.",
+          "missing_evidence": "HTTP method, login URI, submitted credential field and authentication outcome",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "Ffuf sends repeated credential candidates in HTTP POST requests."
+    },
+    {
+      "attack_id": "web_simple_scanner",
+      "development_observation": "A large and deterministic HTTP/TCP trace exists, but individual probe semantics are absent.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "TCP flow endpoints, ports, timing, volume and flag statistics",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Request volume alone is not a vulnerability-scanner signature.",
+          "missing_evidence": "HTTP probe semantics; flow volume cannot identify Nikto scanning",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "full"
+        },
+        "scapy": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IPv4 direction, L4 ports and TCP flags",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Request volume alone is not a vulnerability-scanner signature.",
+          "missing_evidence": "HTTP parsing and application request/response fields",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IP direction, TCP/UDP ports, TCP flags and generic protocol display",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Request volume alone is not a vulnerability-scanner signature.",
+          "missing_evidence": "HTTP method, URI, headers/user-agent and response status/content",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "Nikto sends a catalog of web-server vulnerability probes."
+    },
+    {
+      "attack_id": "web_wide_scanner",
+      "development_observation": "Every run contains exactly 800 baseline HTTP/TCP rows; the declared UDP component and additional adversarial traffic were not observed.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "only a potential TCP subset is supported",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "No positive attack evidence can be separated from the baseline trace.",
+          "missing_evidence": "a current partial reextraction and any observable SpiderFoot-specific evidence",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "partial"
+        },
+        "scapy": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IPv4 direction, L4 ports and TCP flags",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "No positive attack evidence can be separated from the baseline trace.",
+          "missing_evidence": "observable attack traffic and application/module semantics",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IP direction, TCP/UDP ports, TCP flags and generic protocol display",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "No positive attack evidence can be separated from the baseline trace.",
+          "missing_evidence": "observable attack traffic, HTTP request semantics, module identity and the declared UDP component",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "SpiderFoot combines web requests with auxiliary modules, including DNS/UDP."
+    },
+    {
+      "attack_id": "web_xss_scanner",
+      "development_observation": "HTTP/TCP is observed in all runs, but payloads, injection points and response evidence are absent.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "TCP flow endpoints, ports, timing, volume and flag statistics",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Generic HTTP traffic does not establish XSS probing.",
+          "missing_evidence": "HTTP/XSS semantics; flow behavior cannot prove an injection scan",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "full"
+        },
+        "scapy": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IPv4 direction, L4 ports and TCP flags",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Generic HTTP traffic does not establish XSS probing.",
+          "missing_evidence": "HTTP parsing, XSS payload and response/reflection evidence",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": false,
+          "available_evidence": "timestamps, IP direction, TCP/UDP ports, TCP flags and generic protocol display",
+          "candidate_rule": "No restrictive rule with the current representation; add the missing application fields before reconsideration.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": true,
+          "limitations": "Generic HTTP traffic does not establish XSS probing.",
+          "missing_evidence": "HTTP URI/query/body, XSS payload marker and response/reflection evidence",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "Dalfox injects XSS payloads through HTTP requests and interprets responses."
+    }
+  ],
+  "schema_version": 1,
+  "scope": {
+    "development_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "family_attacks": 10,
+    "family_pairs": 30,
+    "inherited_pilot_attacks": [
+      "web_sql_injection"
+    ],
+    "inherited_pilot_pairs": 3,
+    "level": "L1",
+    "newly_reviewed_attacks": 9,
+    "newly_reviewed_pairs": 27
+  },
+  "sources": {
+    "inventory": {
+      "path": "analises/preparacao_qp4/inventario_evidencias_elegibilidade_catalogo_v2.json",
+      "sha256": "ecb7f17c870e190cf7f4af5efb53c5cc672d6dea32e4cc330919638b322af946"
+    },
+    "pilot_compatibility": {
+      "path": "analises/preparacao_qp4/resultado_compatibilidade_piloto_catalogo_v2.json",
+      "sha256": "4b9b56b701e27dd894cdfac2b9f3cab0783443e8d01eda645c09b4e76eb971df"
+    },
+    "plan": {
+      "path": "analises/preparacao_qp4/plano_matriz_elegibilidade_restritiva_catalogo_v2.json",
+      "sha256": "86dbb31bb90fe279d283e7aab24b838926a4e99bed2b6d2dd2683f23c46bb7d8"
+    }
+  },
+  "status": "reviewed",
+  "test_protection": {
+    "allowed_observational_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "protected_artifacts_opened": 0,
+    "protected_test_run_accessed": false,
+    "validation_run_accessed": false
+  }
+}

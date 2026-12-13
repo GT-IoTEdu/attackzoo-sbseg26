@@ -1,0 +1,5323 @@
+{
+  "approved_tasks": 378,
+  "audit_id": "qp4_restrictive_label_materialization_development_levels_catalog_v2_audit",
+  "audited_at_utc": "2026-09-27T15:47:42+00:00",
+  "audited_tasks": 378,
+  "bytes": 2261261261,
+  "code_hashes": {
+    "characterizer_sha256": "505e3881dfa5bb59df5fdef91b2af0303c52ea73a4f6f64a3cd14a58166ca6d1",
+    "materializer_sha256": "0fedbcda7e24118af22810c4212d45d0274a4c8be6f6994e0e58a9cca83d4c6f",
+    "shared_materializer_sha256": "4ad0959d5ab0618b5013531cc25853a320007f46b7e8570ad613cebaee5d1dc6"
+  },
+  "errors": [],
+  "expected_tasks": 378,
+  "extension_plan_sha256": "7057d0ea000a099d703147f8be89346c01b850e9d218bf932702de6bb9552e50",
+  "included_rows": 232199800,
+  "inventory_sha256": "b0b460a0f29eef8c2d1a4ca936b2b8e404a1b1d3d7dcb618060933078a274149",
+  "l1_materialization_audit_sha256": "0e2316510724834431e488447ac8606bcb6010ea63fc96344b6adc7b83d61211",
+  "manifest_sha256": "3e830cdc3cddfd305b907d0cd05a0d1532328befaf41a4ab8af740fbdfae4b5a",
+  "materialization_statuses": {
+    "completed": 378
+  },
+  "records": [
+    {
+      "bytes": 304210,
+      "identity": "attack/ntlflowlyzer/bf_ssh/L2/run01",
+      "included_rows": 57,
+      "label_counts": {
+        "attack": 57,
+        "indeterminate": 120
+      },
+      "materialization_status": "completed",
+      "output_sha256": "57b0092322bcbf3b730e7f3453a8422012601dfc6e951202681a7747d22d360f",
+      "report_sha256": "9c2a6db6db42df965a6fb3427c101a4826893f7c76d605bee22bbefb7ad561c5",
+      "rows": 177,
+      "status": "approved"
+    },
+    {
+      "bytes": 303451,
+      "identity": "attack/ntlflowlyzer/bf_ssh/L2/run02",
+      "included_rows": 57,
+      "label_counts": {
+        "attack": 57,
+        "indeterminate": 133
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f500f0abb0945917fb498ee596629ecf4cae81dfb024b45e2becfb9d9d593f95",
+      "report_sha256": "156036182ee8c0442a1fca0802e8d93f068c47e27f91d8af109aef8784d3b731",
+      "rows": 190,
+      "status": "approved"
+    },
+    {
+      "bytes": 303315,
+      "identity": "attack/ntlflowlyzer/bf_ssh/L2/run03",
+      "included_rows": 57,
+      "label_counts": {
+        "attack": 57,
+        "indeterminate": 133
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a2f6e275491f71ff254d6c8c4ef5be9be4218bbc4db1dd484cd35caa6bde6320",
+      "report_sha256": "f069fa32c1e259c37f5b98ba9977653c588ae6e776aaabc7d951363e32a994d4",
+      "rows": 190,
+      "status": "approved"
+    },
+    {
+      "bytes": 304049,
+      "identity": "attack/ntlflowlyzer/bf_ssh/L3/run01",
+      "included_rows": 57,
+      "label_counts": {
+        "attack": 57,
+        "indeterminate": 118
+      },
+      "materialization_status": "completed",
+      "output_sha256": "73e8754630f68f144ae9e2501cb19aaf26d23e573ca1aee21f7b8c7b8e826b33",
+      "report_sha256": "a68db3f9b3016d975807d3bfed00b558c5be2da567e110e1ce4f368ed1e13957",
+      "rows": 175,
+      "status": "approved"
+    },
+    {
+      "bytes": 303777,
+      "identity": "attack/ntlflowlyzer/bf_ssh/L3/run02",
+      "included_rows": 57,
+      "label_counts": {
+        "attack": 57,
+        "indeterminate": 133
+      },
+      "materialization_status": "completed",
+      "output_sha256": "d1e4a23de27342c7dbb3749a39636ce6ec34abd8644c2ca12c330b374484c372",
+      "report_sha256": "e557619ca04b0f3ccbf24387a6a98ceb9cb4bfa47878f757fc85d8c92227d888",
+      "rows": 190,
+      "status": "approved"
+    },
+    {
+      "bytes": 304349,
+      "identity": "attack/ntlflowlyzer/bf_ssh/L3/run03",
+      "included_rows": 56,
+      "label_counts": {
+        "attack": 56,
+        "indeterminate": 119
+      },
+      "materialization_status": "completed",
+      "output_sha256": "672d459fc0f1f555d332d8be1be6d22a61a1435dab60616fc7a3d77fc551b263",
+      "report_sha256": "5167346108d1b32a51ecfd700c58dfac335f55bc8a998afb7b2794a4f8d26b24",
+      "rows": 175,
+      "status": "approved"
+    },
+    {
+      "bytes": 323617,
+      "identity": "attack/ntlflowlyzer/bf_telnet/L2/run01",
+      "included_rows": 72,
+      "label_counts": {
+        "attack": 72,
+        "indeterminate": 148
+      },
+      "materialization_status": "completed",
+      "output_sha256": "b841bc130812401398df8b127f94f6aa7d379d45f43c27a921af79a9247c8cdf",
+      "report_sha256": "f357c9979b499f693574d6ba23b2532cfa7ff6d963e961a9280b367ad7edb0a5",
+      "rows": 220,
+      "status": "approved"
+    },
+    {
+      "bytes": 326109,
+      "identity": "attack/ntlflowlyzer/bf_telnet/L2/run02",
+      "included_rows": 72,
+      "label_counts": {
+        "attack": 72,
+        "indeterminate": 150
+      },
+      "materialization_status": "completed",
+      "output_sha256": "3def38e170dd096f28c8bb331c71926d7cf90597b34942294b4cc9e246f31804",
+      "report_sha256": "4d9547bbf0166d18be4ecfb6a42a9d482a429c5ed30d49a5121e0ab3953d9b6c",
+      "rows": 222,
+      "status": "approved"
+    },
+    {
+      "bytes": 325837,
+      "identity": "attack/ntlflowlyzer/bf_telnet/L2/run03",
+      "included_rows": 72,
+      "label_counts": {
+        "attack": 72,
+        "indeterminate": 150
+      },
+      "materialization_status": "completed",
+      "output_sha256": "7c95291223332e2b09039ddda554a7a72d240c816da3cff39940f25e3f06b9a1",
+      "report_sha256": "6fc1a373d9da5b92ea71588fbc189d7c24e84d290d753c2d738323b89f306ff7",
+      "rows": 222,
+      "status": "approved"
+    },
+    {
+      "bytes": 321823,
+      "identity": "attack/ntlflowlyzer/bf_telnet/L3/run01",
+      "included_rows": 72,
+      "label_counts": {
+        "attack": 72,
+        "indeterminate": 150
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5ebb22b003302cd8b44757ef25454dac93c2f769b2639e7e48aabf7a5899ccc8",
+      "report_sha256": "a533f2103e043f0a5091eab2f78188e539a129eab8b9a4852583083932afeb5b",
+      "rows": 222,
+      "status": "approved"
+    },
+    {
+      "bytes": 324801,
+      "identity": "attack/ntlflowlyzer/bf_telnet/L3/run02",
+      "included_rows": 72,
+      "label_counts": {
+        "attack": 72,
+        "indeterminate": 150
+      },
+      "materialization_status": "completed",
+      "output_sha256": "e7ba4e570fab6c2f12280281d73424159b3fc073e0ca49d8221303ed399f70ef",
+      "report_sha256": "93a41d491f16c2b423077fb2e72095aacbae5d20778a8654b3774c9b37b7da0a",
+      "rows": 222,
+      "status": "approved"
+    },
+    {
+      "bytes": 323038,
+      "identity": "attack/ntlflowlyzer/bf_telnet/L3/run03",
+      "included_rows": 72,
+      "label_counts": {
+        "attack": 72,
+        "indeterminate": 150
+      },
+      "materialization_status": "completed",
+      "output_sha256": "0c81c74de43d40074a1b106d9579e20d4fa48e1105c6a883beec05d0dbdfa2b5",
+      "report_sha256": "27a738b7ee0e6bf3772be6d0fbe3dde814eb596a0e844d05f381a8428c41382c",
+      "rows": 222,
+      "status": "approved"
+    },
+    {
+      "bytes": 4349302,
+      "identity": "attack/ntlflowlyzer/dos_fin_flood/L2/run01",
+      "included_rows": 65534,
+      "label_counts": {
+        "attack": 65534,
+        "indeterminate": 319
+      },
+      "materialization_status": "completed",
+      "output_sha256": "bf8998c6d59d803759e8af9746adb3990db67e6561b49b2525af66d67f0d7ec2",
+      "report_sha256": "797bb02a1ca9079cb929128f88bd19abc20979ae0aa005b202c58561d87cc42e",
+      "rows": 65853,
+      "status": "approved"
+    },
+    {
+      "bytes": 4422590,
+      "identity": "attack/ntlflowlyzer/dos_fin_flood/L2/run02",
+      "included_rows": 65534,
+      "label_counts": {
+        "attack": 65534,
+        "indeterminate": 319
+      },
+      "materialization_status": "completed",
+      "output_sha256": "8741c09431dd22e4a6177b46e93d88f3f0ef6effa84940811b3418e76675c790",
+      "report_sha256": "53eab803dac64a690025c268ed6aa44331724fa22375fdcb5d76bb12c55c8243",
+      "rows": 65853,
+      "status": "approved"
+    },
+    {
+      "bytes": 3895588,
+      "identity": "attack/ntlflowlyzer/dos_fin_flood/L2/run03",
+      "included_rows": 65534,
+      "label_counts": {
+        "attack": 65534,
+        "indeterminate": 319
+      },
+      "materialization_status": "completed",
+      "output_sha256": "aa380cb663a60dbe57d51f805373151d993028188eb6bfb172a15a962e93300b",
+      "report_sha256": "cccd3239670b05020b393bb49ba7eb326e21d83b38a20a43ab30fbe565d86c64",
+      "rows": 65853,
+      "status": "approved"
+    },
+    {
+      "bytes": 3848514,
+      "identity": "attack/ntlflowlyzer/dos_fin_flood/L3/run01",
+      "included_rows": 65532,
+      "label_counts": {
+        "attack": 65532,
+        "indeterminate": 321
+      },
+      "materialization_status": "completed",
+      "output_sha256": "161ff971c65cb5fce18199ded6182fce91e3525c6a433f89d6c12fac7c19b2eb",
+      "report_sha256": "261411da1bcb8762c1fe2c98bb62075a871fd3b22832a35aa2d445de6ccf1a32",
+      "rows": 65853,
+      "status": "approved"
+    },
+    {
+      "bytes": 3984314,
+      "identity": "attack/ntlflowlyzer/dos_fin_flood/L3/run02",
+      "included_rows": 65534,
+      "label_counts": {
+        "attack": 65534,
+        "indeterminate": 319
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2718d6c3ad14b3f292287e7eb9b4cf4461a134e11fc171770bf6e2ff6aea95a7",
+      "report_sha256": "a32ebafe2d37499a750c6939de07e16632760d9c6dd839bef92b8e42bd812366",
+      "rows": 65853,
+      "status": "approved"
+    },
+    {
+      "bytes": 4003861,
+      "identity": "attack/ntlflowlyzer/dos_fin_flood/L3/run03",
+      "included_rows": 65534,
+      "label_counts": {
+        "attack": 65534,
+        "indeterminate": 321
+      },
+      "materialization_status": "completed",
+      "output_sha256": "0b228aba1cc2970872f553087413425e0f2dcc13f8c18e9f110b7566b1a139ef",
+      "report_sha256": "1319acd957728c945b41374c82be9a40a6902997403634852c8f06cd52dd1f7b",
+      "rows": 65855,
+      "status": "approved"
+    },
+    {
+      "bytes": 381107,
+      "identity": "attack/ntlflowlyzer/dos_http_simple/L2/run01",
+      "included_rows": 266,
+      "label_counts": {
+        "attack": 266,
+        "indeterminate": 422
+      },
+      "materialization_status": "completed",
+      "output_sha256": "be0456db08525395d68e221711101ff35413180b2ddb628059d5c87e8009c99c",
+      "report_sha256": "d50ae7eb36acdd7e014904e71b8a2d36f3aadcc0f9fb1ba91142fcccfe29f7b0",
+      "rows": 688,
+      "status": "approved"
+    },
+    {
+      "bytes": 380637,
+      "identity": "attack/ntlflowlyzer/dos_http_simple/L2/run02",
+      "included_rows": 266,
+      "label_counts": {
+        "attack": 266,
+        "indeterminate": 422
+      },
+      "materialization_status": "completed",
+      "output_sha256": "460df4b8d94391b1551d7305422bbee5bfd748726a18f2c5ce26235b300751dd",
+      "report_sha256": "cb98cfb512e42aa1133946fe2f0b5f5cca7a82b1f15cd14bafb01958061cad46",
+      "rows": 688,
+      "status": "approved"
+    },
+    {
+      "bytes": 380096,
+      "identity": "attack/ntlflowlyzer/dos_http_simple/L2/run03",
+      "included_rows": 262,
+      "label_counts": {
+        "attack": 262,
+        "indeterminate": 418
+      },
+      "materialization_status": "completed",
+      "output_sha256": "66087ef2a61c7055b628b4c3da974f3412e2a4310f4baaf75d65692aa0266454",
+      "report_sha256": "f78c0fec5a89920d97c12184efaa3d372bfb15896b5d453a9a5ab15a93843f38",
+      "rows": 680,
+      "status": "approved"
+    },
+    {
+      "bytes": 381211,
+      "identity": "attack/ntlflowlyzer/dos_http_simple/L3/run01",
+      "included_rows": 264,
+      "label_counts": {
+        "attack": 264,
+        "indeterminate": 420
+      },
+      "materialization_status": "completed",
+      "output_sha256": "dec6cf9a56d9d7a2de8eb1fa0c542f58c91fa7a3d57b6663341cc6d65f451a9d",
+      "report_sha256": "a6c7ccc716219989cf51a46e78bfdd153b0eeaab4fa3972739c82a93104a1d8c",
+      "rows": 684,
+      "status": "approved"
+    },
+    {
+      "bytes": 382032,
+      "identity": "attack/ntlflowlyzer/dos_http_simple/L3/run02",
+      "included_rows": 264,
+      "label_counts": {
+        "attack": 264,
+        "indeterminate": 422
+      },
+      "materialization_status": "completed",
+      "output_sha256": "038188f37dafccc58a009d0189563a112a16c975c4eeb2c5b23aeaa363cc75e6",
+      "report_sha256": "5ddc496486925ec8235bef40d92524fa392cdb39b7c48a0e0beef5f7ed2d4bf0",
+      "rows": 686,
+      "status": "approved"
+    },
+    {
+      "bytes": 385568,
+      "identity": "attack/ntlflowlyzer/dos_http_simple/L3/run03",
+      "included_rows": 264,
+      "label_counts": {
+        "attack": 264,
+        "indeterminate": 405
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2303c504b717ba41324f587c4bd9d9e1f57596626b144269d6036b43f8232871",
+      "report_sha256": "5e01ef7ede7b478b8475d129c90f391eed233ae1dafd149a5085ef9cb3fbe537",
+      "rows": 669,
+      "status": "approved"
+    },
+    {
+      "bytes": 346327,
+      "identity": "attack/ntlflowlyzer/dos_http_slowloris/L2/run01",
+      "included_rows": 160,
+      "label_counts": {
+        "attack": 160,
+        "indeterminate": 157
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f4e90c74a01e6956317a5821dd348b4ddffa3d5ba2377f797d79c8ca47908086",
+      "report_sha256": "63a168cd0f854f9d6cfcf568186e33165e945114c45657174478c518c80f9d72",
+      "rows": 317,
+      "status": "approved"
+    },
+    {
+      "bytes": 348502,
+      "identity": "attack/ntlflowlyzer/dos_http_slowloris/L2/run02",
+      "included_rows": 162,
+      "label_counts": {
+        "attack": 162,
+        "indeterminate": 159
+      },
+      "materialization_status": "completed",
+      "output_sha256": "96fad49e0ae647ee1aff92193175acdf610b4b833cf240e0fcc295356be1de3e",
+      "report_sha256": "4cf233642fa299cbfac8c5f2152eea4e6085dbb301afb43b04c31372422a3c5b",
+      "rows": 321,
+      "status": "approved"
+    },
+    {
+      "bytes": 345895,
+      "identity": "attack/ntlflowlyzer/dos_http_slowloris/L2/run03",
+      "included_rows": 162,
+      "label_counts": {
+        "attack": 162,
+        "indeterminate": 159
+      },
+      "materialization_status": "completed",
+      "output_sha256": "dd3f1f9f5e9b66dc90a6279113db9521bec4e165174ad57e7bb5fdd5fbd9d928",
+      "report_sha256": "eaceac94f4ffb918c4a85536b25f58dacec5002c8116316bf08a01a7c6a3bc07",
+      "rows": 321,
+      "status": "approved"
+    },
+    {
+      "bytes": 342262,
+      "identity": "attack/ntlflowlyzer/dos_http_slowloris/L3/run01",
+      "included_rows": 162,
+      "label_counts": {
+        "attack": 162,
+        "indeterminate": 159
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f9a3bbe02f70f73a706e1860d6d70115f9391057d87f20e9d8d690e88ee443e5",
+      "report_sha256": "c52422216e0fcc79ead709269f66ba471c6844b648bf854e6f8ef3a634f27ef4",
+      "rows": 321,
+      "status": "approved"
+    },
+    {
+      "bytes": 348383,
+      "identity": "attack/ntlflowlyzer/dos_http_slowloris/L3/run02",
+      "included_rows": 162,
+      "label_counts": {
+        "attack": 162,
+        "indeterminate": 159
+      },
+      "materialization_status": "completed",
+      "output_sha256": "cf297c1a4efcc1ab5769339bec9a0ec96064ac3b2452be7162da08516d701e23",
+      "report_sha256": "a3de199eb48c485e5218e6c7b132fc1b729763d319fc148413848d50922517c3",
+      "rows": 321,
+      "status": "approved"
+    },
+    {
+      "bytes": 346577,
+      "identity": "attack/ntlflowlyzer/dos_http_slowloris/L3/run03",
+      "included_rows": 162,
+      "label_counts": {
+        "attack": 162,
+        "indeterminate": 159
+      },
+      "materialization_status": "completed",
+      "output_sha256": "b1ea7eb92a7d4817ea1be12e2b6ec78dba4d19159bfa400c255b8525ddb665c3",
+      "report_sha256": "b43d08537ac0083bdc027ede9de752417d96a7be346dc2e1fa254e34ecded668",
+      "rows": 321,
+      "status": "approved"
+    },
+    {
+      "bytes": 4140102,
+      "identity": "attack/ntlflowlyzer/dos_psh_flood/L2/run01",
+      "included_rows": 65493,
+      "label_counts": {
+        "attack": 65493,
+        "indeterminate": 318
+      },
+      "materialization_status": "completed",
+      "output_sha256": "6a5e71dc311f50ffe38908ecdd03e2973061341994bedd9d2a182acc3fd50ea8",
+      "report_sha256": "0137b7f48c75d0b404fc54ced059ac64b9aa76a1687e0532b8563f06c2851427",
+      "rows": 65811,
+      "status": "approved"
+    },
+    {
+      "bytes": 4044471,
+      "identity": "attack/ntlflowlyzer/dos_psh_flood/L2/run02",
+      "included_rows": 65494,
+      "label_counts": {
+        "attack": 65494,
+        "indeterminate": 318
+      },
+      "materialization_status": "completed",
+      "output_sha256": "342dff1ef4d4d21d8f03bdc2e7044f728ca50ce83e131032d10e167adb2ac3a3",
+      "report_sha256": "e1bccf034b24b902329409954488446125c4d86acc14fbf8da7dba47fb3cbb34",
+      "rows": 65812,
+      "status": "approved"
+    },
+    {
+      "bytes": 4138026,
+      "identity": "attack/ntlflowlyzer/dos_psh_flood/L2/run03",
+      "included_rows": 65494,
+      "label_counts": {
+        "attack": 65494,
+        "indeterminate": 318
+      },
+      "materialization_status": "completed",
+      "output_sha256": "0bf51152abb62b05ac522a3c00eea27d5cfe134cc14635288237b178144ff861",
+      "report_sha256": "c95823c3bab51537bfaad2caf379226f9531cc408c0db56fe9046e14d715e467",
+      "rows": 65812,
+      "status": "approved"
+    },
+    {
+      "bytes": 4503836,
+      "identity": "attack/ntlflowlyzer/dos_psh_flood/L3/run01",
+      "included_rows": 65494,
+      "label_counts": {
+        "attack": 65494,
+        "indeterminate": 314
+      },
+      "materialization_status": "completed",
+      "output_sha256": "e841f96e592de00c3e554fed47552537b1d6bcbd97ad2b3cfb174ea4fff5181d",
+      "report_sha256": "bfbc8c290eae37cc1bcd06075e56be074ca477dece0ab185d11606c54a1e770f",
+      "rows": 65808,
+      "status": "approved"
+    },
+    {
+      "bytes": 3999441,
+      "identity": "attack/ntlflowlyzer/dos_psh_flood/L3/run02",
+      "included_rows": 65493,
+      "label_counts": {
+        "attack": 65493,
+        "indeterminate": 318
+      },
+      "materialization_status": "completed",
+      "output_sha256": "cf123bfcfc912db43bd8f27641ce98d8fcfd9e8ca4f2621cdc63186abb016111",
+      "report_sha256": "2d505eec2c68c28adc8c9895316be018281d1786df18a0a5ce56e4c57c461d88",
+      "rows": 65811,
+      "status": "approved"
+    },
+    {
+      "bytes": 4133984,
+      "identity": "attack/ntlflowlyzer/dos_psh_flood/L3/run03",
+      "included_rows": 65491,
+      "label_counts": {
+        "attack": 65491,
+        "indeterminate": 318
+      },
+      "materialization_status": "completed",
+      "output_sha256": "45dc4d55c79b553311b5a28841cc7206631254a53db043f2793e893bd012b8a5",
+      "report_sha256": "2e1781781603aaee58ee8312d6eced0738b6e6a13ed8ffe4883b55ca30616254",
+      "rows": 65809,
+      "status": "approved"
+    },
+    {
+      "bytes": 75007648,
+      "identity": "attack/ntlflowlyzer/dos_rst_flood/L2/run01",
+      "included_rows": 2440462,
+      "label_counts": {
+        "attack": 2440462,
+        "indeterminate": 13224
+      },
+      "materialization_status": "completed",
+      "output_sha256": "33cf75467b665150afb08092545ec901970f0bf0b503aa4d8883e92d728b1850",
+      "report_sha256": "c4d2784414060419069457ed099714ce7650ccfc94595b74437ffa03f48cdbaa",
+      "rows": 2453686,
+      "status": "approved"
+    },
+    {
+      "bytes": 74165811,
+      "identity": "attack/ntlflowlyzer/dos_rst_flood/L2/run02",
+      "included_rows": 2407728,
+      "label_counts": {
+        "attack": 2407728,
+        "indeterminate": 15193
+      },
+      "materialization_status": "completed",
+      "output_sha256": "1c70015bb923f547618338490f4c91352a257e50a6c98926c8c24cbade2b609d",
+      "report_sha256": "73599eb18c99bf118e0187b87dbef8eb9890f3e4245bd34912e6be358fcfb13e",
+      "rows": 2422921,
+      "status": "approved"
+    },
+    {
+      "bytes": 63424015,
+      "identity": "attack/ntlflowlyzer/dos_rst_flood/L2/run03",
+      "included_rows": 2065563,
+      "label_counts": {
+        "attack": 2065563,
+        "indeterminate": 16983
+      },
+      "materialization_status": "completed",
+      "output_sha256": "008b1669fa6f6b7b174a1dc7aa6256eff317a79c11b67a3451256acdcb3acff0",
+      "report_sha256": "a6fb879a234873cf922227fc51efabcb37bd94858ee6dd99d64e1a0441da065e",
+      "rows": 2082546,
+      "status": "approved"
+    },
+    {
+      "bytes": 74098123,
+      "identity": "attack/ntlflowlyzer/dos_rst_flood/L3/run01",
+      "included_rows": 2410598,
+      "label_counts": {
+        "attack": 2410598,
+        "indeterminate": 19278
+      },
+      "materialization_status": "completed",
+      "output_sha256": "ac6d3245400446512cbcbc607a0e01d3016db4c956c9ed4910fac311eb38a3f3",
+      "report_sha256": "66a6fb00f189043c450448187c01febbd19bbe901785bfc3a8da67a8af2f2023",
+      "rows": 2429876,
+      "status": "approved"
+    },
+    {
+      "bytes": 72989019,
+      "identity": "attack/ntlflowlyzer/dos_rst_flood/L3/run02",
+      "included_rows": 2372155,
+      "label_counts": {
+        "attack": 2372155,
+        "indeterminate": 16080
+      },
+      "materialization_status": "completed",
+      "output_sha256": "750723a4cafdbaff21b5b4ea5cbbb4ff6afb1019b2a3c6d9c2791331d172d9ee",
+      "report_sha256": "51755a19c10025c6900d4ff76b08831525ea23e85c834cb888c5778235ead547",
+      "rows": 2388235,
+      "status": "approved"
+    },
+    {
+      "bytes": 76098803,
+      "identity": "attack/ntlflowlyzer/dos_rst_flood/L3/run03",
+      "included_rows": 2481434,
+      "label_counts": {
+        "attack": 2481434,
+        "indeterminate": 14755
+      },
+      "materialization_status": "completed",
+      "output_sha256": "7b49addf9c56a09ba06c17582e856154b48e1543d6912ac09de2fd1d58b2f316",
+      "report_sha256": "c1905f5e4a3fff52490fb17b1408c79e98d171a4ac7e9682139982fc4f5469ef",
+      "rows": 2496189,
+      "status": "approved"
+    },
+    {
+      "bytes": 474912,
+      "identity": "attack/ntlflowlyzer/dos_syn_flood/L2/run01",
+      "included_rows": 1422,
+      "label_counts": {
+        "attack": 1422,
+        "indeterminate": 412
+      },
+      "materialization_status": "completed",
+      "output_sha256": "9ebd6f7534d6e4bcc8b7d0b012003c3bc4feda04b624308ff7a0c6379648d8eb",
+      "report_sha256": "4683dca78783355c5a53ddfa70e1654c6ef3b4d48c11981e018ea39e761ed77c",
+      "rows": 1834,
+      "status": "approved"
+    },
+    {
+      "bytes": 478510,
+      "identity": "attack/ntlflowlyzer/dos_syn_flood/L2/run02",
+      "included_rows": 1433,
+      "label_counts": {
+        "attack": 1433,
+        "indeterminate": 417
+      },
+      "materialization_status": "completed",
+      "output_sha256": "8a4b32b87a252696bb7da7c6a952e5a9bbf6b045000e37826c071c1ec3ecbc7d",
+      "report_sha256": "ad613198602cc58d1332cddbc99ca9f6e23d6232410a060f2dd385288a168396",
+      "rows": 1850,
+      "status": "approved"
+    },
+    {
+      "bytes": 473770,
+      "identity": "attack/ntlflowlyzer/dos_syn_flood/L2/run03",
+      "included_rows": 1437,
+      "label_counts": {
+        "attack": 1437,
+        "indeterminate": 418
+      },
+      "materialization_status": "completed",
+      "output_sha256": "77e3248cb17811632a17b2193620260b5d26e625008c5744ad5cc804ccf1d980",
+      "report_sha256": "e35427e8153938e71a229737322f7b4e02e773497310fe4daab0fab9f3e36e3d",
+      "rows": 1855,
+      "status": "approved"
+    },
+    {
+      "bytes": 473948,
+      "identity": "attack/ntlflowlyzer/dos_syn_flood/L3/run01",
+      "included_rows": 1442,
+      "label_counts": {
+        "attack": 1442,
+        "indeterminate": 410
+      },
+      "materialization_status": "completed",
+      "output_sha256": "43df97f9debf90b887c669c6006fe6c33b0fa2607ee96102d9650ef6e144af05",
+      "report_sha256": "a945f17487d595faec338034e670a30903082e5a44e94e1552923f522749f1dd",
+      "rows": 1852,
+      "status": "approved"
+    },
+    {
+      "bytes": 468587,
+      "identity": "attack/ntlflowlyzer/dos_syn_flood/L3/run02",
+      "included_rows": 1453,
+      "label_counts": {
+        "attack": 1453,
+        "indeterminate": 412
+      },
+      "materialization_status": "completed",
+      "output_sha256": "6a0d6fb39e986ab717b50664a392576594d8c40dd9a2def88a5213c857914260",
+      "report_sha256": "cb1376f1c921f99fda1f6b09bd760f46325a60d4b51231dd8a284be4a8ea3b13",
+      "rows": 1865,
+      "status": "approved"
+    },
+    {
+      "bytes": 469478,
+      "identity": "attack/ntlflowlyzer/dos_syn_flood/L3/run03",
+      "included_rows": 1421,
+      "label_counts": {
+        "attack": 1421,
+        "indeterminate": 399
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5a49110ec59d5401055660ef73782528c9d1eeb7630b2b3172ecff03490aff2d",
+      "report_sha256": "4e1f3b58afc6f80dc5679e621642b949b1c7c131960ada7896ba4370fd3cff4a",
+      "rows": 1820,
+      "status": "approved"
+    },
+    {
+      "bytes": 479637,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_bruteforce/L2/run01",
+      "included_rows": 287,
+      "label_counts": {
+        "attack": 287,
+        "indeterminate": 1032
+      },
+      "materialization_status": "completed",
+      "output_sha256": "39b890c3a99464e92be7b0407a12af6a60d8f7a85dd6c99cf3717122430d4d77",
+      "report_sha256": "a429c86f35dcbcbae3bf4c2dd93045255c4f046e3f0694f35b7e866f2eacace6",
+      "rows": 1319,
+      "status": "approved"
+    },
+    {
+      "bytes": 472674,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_bruteforce/L2/run02",
+      "included_rows": 288,
+      "label_counts": {
+        "attack": 288,
+        "indeterminate": 1032
+      },
+      "materialization_status": "completed",
+      "output_sha256": "4d3d6216cea6d6389d4493d5feee17dab7a8c6d56bb4e89bb7ccae3959051cb6",
+      "report_sha256": "8e305073773548c366bb42703cd3fa1f349edc596ae0002fcc834c0fa668dbde",
+      "rows": 1320,
+      "status": "approved"
+    },
+    {
+      "bytes": 468654,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_bruteforce/L2/run03",
+      "included_rows": 288,
+      "label_counts": {
+        "attack": 288,
+        "indeterminate": 1032
+      },
+      "materialization_status": "completed",
+      "output_sha256": "e1f69cb736102d461a0dbb1fff1ec88ca1c8f67122b6acc02979402a7b4f83a3",
+      "report_sha256": "1d9dcce91f5c98b3a1b73f2379ad7a24eada2e1dd0e212a183d8cecf306562c6",
+      "rows": 1320,
+      "status": "approved"
+    },
+    {
+      "bytes": 473116,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_bruteforce/L3/run01",
+      "included_rows": 290,
+      "label_counts": {
+        "attack": 290,
+        "indeterminate": 1029
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c34080aa90215b78318e9545365e0ee46b14df5be0b6745c89ae0faeb83358bd",
+      "report_sha256": "211160a323696c92d1e21112c2777232f0a47ebf89464c0cee8c732245bdaf10",
+      "rows": 1319,
+      "status": "approved"
+    },
+    {
+      "bytes": 472674,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_bruteforce/L3/run02",
+      "included_rows": 286,
+      "label_counts": {
+        "attack": 286,
+        "indeterminate": 1024
+      },
+      "materialization_status": "completed",
+      "output_sha256": "882fb5ac9fdc97a84999a134436c67395c36add351ae419fa05237025095dff1",
+      "report_sha256": "238370059a5638f87393bef3bf9b923e6211e5c5c85ab12de70f619a60245ed0",
+      "rows": 1310,
+      "status": "approved"
+    },
+    {
+      "bytes": 469247,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_bruteforce/L3/run03",
+      "included_rows": 291,
+      "label_counts": {
+        "attack": 291,
+        "indeterminate": 1030
+      },
+      "materialization_status": "completed",
+      "output_sha256": "22690fdc7c94061db328db42c9ac2e36eab9dc76a03e4db58686eb8cd4c5a4f1",
+      "report_sha256": "446ccc5798398acd840a75ea8d3650749359b8dc23de7fb0713bc072ef2c8365",
+      "rows": 1321,
+      "status": "approved"
+    },
+    {
+      "bytes": 694654,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_publisher/L2/run01",
+      "included_rows": 1037,
+      "label_counts": {
+        "attack": 1037,
+        "indeterminate": 3272
+      },
+      "materialization_status": "completed",
+      "output_sha256": "d62ff617c142fc4dff1739476dcc6c8cb270ca5f7bb727e75c6d1e93edb3a751",
+      "report_sha256": "5895f724386ba30a1132c0b17e16353f79d2d66109690a739368f012b35ef98c",
+      "rows": 4309,
+      "status": "approved"
+    },
+    {
+      "bytes": 709046,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_publisher/L2/run02",
+      "included_rows": 1038,
+      "label_counts": {
+        "attack": 1038,
+        "indeterminate": 3267
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5a408926134102c9d0da9a91ef35dd0bd7af4650965e8df267ca21780153b294",
+      "report_sha256": "87a6e6037ab07927b7d6ac8fee5ff90df2f1c912a0b9517a45692defdce3aa00",
+      "rows": 4305,
+      "status": "approved"
+    },
+    {
+      "bytes": 710032,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_publisher/L2/run03",
+      "included_rows": 1038,
+      "label_counts": {
+        "attack": 1038,
+        "indeterminate": 3271
+      },
+      "materialization_status": "completed",
+      "output_sha256": "871083f0942d4dec139e257a66716867de645768434d022bcca53ad749deaf4d",
+      "report_sha256": "f940ba7df093bf6eacf018cb7a6e679c12f47835978f6880d29abaf3518decba",
+      "rows": 4309,
+      "status": "approved"
+    },
+    {
+      "bytes": 697399,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_publisher/L3/run01",
+      "included_rows": 1040,
+      "label_counts": {
+        "attack": 1040,
+        "indeterminate": 3270
+      },
+      "materialization_status": "completed",
+      "output_sha256": "04b2f1c53971fd26af6e3cee5c8fefddf367244e3271dee3ee79561641d33b49",
+      "report_sha256": "2d292274f2046dce992de8a4fc02d854b45294bb407f91bab8bec03db2b72797",
+      "rows": 4310,
+      "status": "approved"
+    },
+    {
+      "bytes": 726806,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_publisher/L3/run02",
+      "included_rows": 1034,
+      "label_counts": {
+        "attack": 1034,
+        "indeterminate": 3273
+      },
+      "materialization_status": "completed",
+      "output_sha256": "d87735fe3936167c8c46adc3ef77c10fb246f37d2bb4718263e65142bd2ff90a",
+      "report_sha256": "ffe5761d6e5be2aa7368fb4592d063ca1468c6eb53d77763abd72f862e0e84a1",
+      "rows": 4307,
+      "status": "approved"
+    },
+    {
+      "bytes": 693453,
+      "identity": "attack/ntlflowlyzer/iot_mqtt_publisher/L3/run03",
+      "included_rows": 1034,
+      "label_counts": {
+        "attack": 1034,
+        "indeterminate": 3274
+      },
+      "materialization_status": "completed",
+      "output_sha256": "b2b8a42725f246045cf941059c66143a3a51dab9430c03876daee47bac5e19de",
+      "report_sha256": "e1e27080269bf6a1d2a0f5cbb168b2e7b4d2a40b06dca1b088fdcd036d235c20",
+      "rows": 4308,
+      "status": "approved"
+    },
+    {
+      "bytes": 486054,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_aggressive/L2/run01",
+      "included_rows": 1085,
+      "label_counts": {
+        "attack": 1085,
+        "indeterminate": 1646
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a9dd2d8a38568941075d4f0c44cd1e8e91369680d55f4cfd73cb04a4d168e798",
+      "report_sha256": "8d46f65f4f87c892df2163b9205a296e44cad4453c501b5c754021a47f3295d2",
+      "rows": 2731,
+      "status": "approved"
+    },
+    {
+      "bytes": 478342,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_aggressive/L2/run02",
+      "included_rows": 1082,
+      "label_counts": {
+        "attack": 1082,
+        "indeterminate": 1646
+      },
+      "materialization_status": "completed",
+      "output_sha256": "71b0ac7e4e8656fd754790cf85592cfbffe47244b0767fd18e5f2daa016dfa6f",
+      "report_sha256": "c17dd22e110ae54a98c11d830bcd882b7dfce142f770e23ed56c53a391d6c5b8",
+      "rows": 2728,
+      "status": "approved"
+    },
+    {
+      "bytes": 484682,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_aggressive/L2/run03",
+      "included_rows": 1084,
+      "label_counts": {
+        "attack": 1084,
+        "indeterminate": 1648
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a10f2963e59acec43880d7a9d65ade95b92b0933c5f8dea0f34abffd6da21815",
+      "report_sha256": "4c5518e6172d5be29920c6013a7c29b86d04f965fabf4aca7b835ee4478e9705",
+      "rows": 2732,
+      "status": "approved"
+    },
+    {
+      "bytes": 482241,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_aggressive/L3/run01",
+      "included_rows": 1083,
+      "label_counts": {
+        "attack": 1083,
+        "indeterminate": 1640
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c0a9f70a00b824edd065e3e363749b8bd791de9c537997fa1780059c63183827",
+      "report_sha256": "e055113fc71cb6b821b7079765c21d0ec547503ce15e65a22a890053015a83fe",
+      "rows": 2723,
+      "status": "approved"
+    },
+    {
+      "bytes": 480053,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_aggressive/L3/run02",
+      "included_rows": 1084,
+      "label_counts": {
+        "attack": 1084,
+        "indeterminate": 1648
+      },
+      "materialization_status": "completed",
+      "output_sha256": "fdaeea7b11b3a8f4530350441ead1290b3063c1e5dd08c6c5dc0b94a9c47eb74",
+      "report_sha256": "c098f20cadc003a9821925a7952f91a16e696984a0dd0cb4a37ad13bea8cf571",
+      "rows": 2732,
+      "status": "approved"
+    },
+    {
+      "bytes": 478298,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_aggressive/L3/run03",
+      "included_rows": 1084,
+      "label_counts": {
+        "attack": 1084,
+        "indeterminate": 1647
+      },
+      "materialization_status": "completed",
+      "output_sha256": "28d77fb4884cfad851b8b1800dc29c11b86fedd9eb612520b1bfa5fb12673195",
+      "report_sha256": "7b39329d167d168c943b5ee3465d010f896e2f968dd842c31ddb681a921e3d01",
+      "rows": 2731,
+      "status": "approved"
+    },
+    {
+      "bytes": 475764,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_os/L2/run01",
+      "included_rows": 1018,
+      "label_counts": {
+        "attack": 1018,
+        "indeterminate": 1709
+      },
+      "materialization_status": "completed",
+      "output_sha256": "8f2315d59f18d6b194196b9a45c2d1c79c27d789af770a8ea7a650b898fb6af6",
+      "report_sha256": "5aa0dc8d1eabdc8d6e6c94c6e80c27f9664f4dc80b218b5dd171a7d8c0cf61b7",
+      "rows": 2727,
+      "status": "approved"
+    },
+    {
+      "bytes": 482307,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_os/L2/run02",
+      "included_rows": 1017,
+      "label_counts": {
+        "attack": 1017,
+        "indeterminate": 1704
+      },
+      "materialization_status": "completed",
+      "output_sha256": "07927c72ae00a5b22d14ea89fab58f5f364ebf002bbbbba53b3ffb04a0ac44a0",
+      "report_sha256": "c550c6b6ddccbe4f368f2d27dd38359efac4810cd4ef0756e0ea45a879bd81d5",
+      "rows": 2721,
+      "status": "approved"
+    },
+    {
+      "bytes": 480649,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_os/L2/run03",
+      "included_rows": 1020,
+      "label_counts": {
+        "attack": 1020,
+        "indeterminate": 1707
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c294f9927c52cbe5bc683ea57df59342995e63fa81100bf97a563cfff82b33af",
+      "report_sha256": "954357cf5ef306f2fd4e46c902a19b0958c31efc2aa40352c3521fdb2ca77791",
+      "rows": 2727,
+      "status": "approved"
+    },
+    {
+      "bytes": 480699,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_os/L3/run01",
+      "included_rows": 1018,
+      "label_counts": {
+        "attack": 1018,
+        "indeterminate": 1708
+      },
+      "materialization_status": "completed",
+      "output_sha256": "8fef3c2e2f5f14845a09f3c8444c58ffd42773f6901d359df5acaaea22b65bf0",
+      "report_sha256": "13b7c320e73af9b35ad0be1410b33adf1d92ec569c862aedae5066d62e2ed012",
+      "rows": 2726,
+      "status": "approved"
+    },
+    {
+      "bytes": 481708,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_os/L3/run02",
+      "included_rows": 1017,
+      "label_counts": {
+        "attack": 1017,
+        "indeterminate": 1709
+      },
+      "materialization_status": "completed",
+      "output_sha256": "1b87744b89ce32c7219f4004c5641e3561d79a25ba12c34c6d881d26beacb18b",
+      "report_sha256": "095f85666e025721b9902715babca4bbc01540370c50d3af23e01347a99d4ea3",
+      "rows": 2726,
+      "status": "approved"
+    },
+    {
+      "bytes": 474317,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_os/L3/run03",
+      "included_rows": 1018,
+      "label_counts": {
+        "attack": 1018,
+        "indeterminate": 1707
+      },
+      "materialization_status": "completed",
+      "output_sha256": "9530d3b6bff9ee21661831678d924f5b948f017c6be884651274f98026fc69ae",
+      "report_sha256": "65d44c170b642366305c198445ea82b8fae681b5b3a5c7f9b617489afe4f9422",
+      "rows": 2725,
+      "status": "approved"
+    },
+    {
+      "bytes": 460331,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_tcp/L2/run01",
+      "included_rows": 1004,
+      "label_counts": {
+        "attack": 1004,
+        "indeterminate": 1638
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c45877af6efcfb5bb1f185c88004572be12bdecdb08dd60bcd6d69926c43d982",
+      "report_sha256": "f77934121fd77cc27492116a9cb4f12eb9336f7073db3b60b6f27f8678d613ab",
+      "rows": 2642,
+      "status": "approved"
+    },
+    {
+      "bytes": 462847,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_tcp/L2/run02",
+      "included_rows": 1004,
+      "label_counts": {
+        "attack": 1004,
+        "indeterminate": 1631
+      },
+      "materialization_status": "completed",
+      "output_sha256": "794031bd5235a497990d5bdab09ab5c3a30d227f5d7b57a1c06efaa9ea0148b2",
+      "report_sha256": "aba0a4d6fe27d849072ab9eb43cc2a19ae628e27cc8f803a350414833d3ec0a4",
+      "rows": 2635,
+      "status": "approved"
+    },
+    {
+      "bytes": 452669,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_tcp/L2/run03",
+      "included_rows": 1004,
+      "label_counts": {
+        "attack": 1004,
+        "indeterminate": 1624
+      },
+      "materialization_status": "completed",
+      "output_sha256": "e9a44c3072f15dca13ee1258cb578b1bd27fd681fa2b35be2c8f64ad64ab3081",
+      "report_sha256": "4d413c5dc07f1d42c5ca0ab6c1731dc9d87800d5244fb6960596bd1d2d638f73",
+      "rows": 2628,
+      "status": "approved"
+    },
+    {
+      "bytes": 453114,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_tcp/L3/run01",
+      "included_rows": 1004,
+      "label_counts": {
+        "attack": 1004,
+        "indeterminate": 1634
+      },
+      "materialization_status": "completed",
+      "output_sha256": "8418ae032c71294524739a794fc78469ce25e927d12d23b7e53ef8dfde3351ac",
+      "report_sha256": "df5671bc17636db397d48c5e292be39f995ee0a892adce643999c2eff30abe89",
+      "rows": 2638,
+      "status": "approved"
+    },
+    {
+      "bytes": 451976,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_tcp/L3/run02",
+      "included_rows": 1004,
+      "label_counts": {
+        "attack": 1004,
+        "indeterminate": 1624
+      },
+      "materialization_status": "completed",
+      "output_sha256": "47c294792ff4797956c759636a256127fd2b7f64ece0896d35aef913d5795bc4",
+      "report_sha256": "80e364548fb6a98e9d484845e7d678df0ea7c9da8d874a5200ce4be877ef3cff",
+      "rows": 2628,
+      "status": "approved"
+    },
+    {
+      "bytes": 454483,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_tcp/L3/run03",
+      "included_rows": 1004,
+      "label_counts": {
+        "attack": 1004,
+        "indeterminate": 1625
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c1858d0d027d625bb0c8a9cf2918d728fb63a230c45e4631b2b34fb5b36fc8b3",
+      "report_sha256": "acca0ed25648cef419619e03b844197f776e1c1d66e9c7b5bd5112a92b5f0132",
+      "rows": 2629,
+      "status": "approved"
+    },
+    {
+      "bytes": 559371,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_vuln/L2/run01",
+      "included_rows": 1016,
+      "label_counts": {
+        "attack": 1016,
+        "indeterminate": 1913
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2c2d6c40b626528f14db009c506978451a84f1aa597fd9671488d6a7f97baae2",
+      "report_sha256": "3f489830ca758caf3276f3960feade54aaab487deba3ca8559ad403591e32406",
+      "rows": 2929,
+      "status": "approved"
+    },
+    {
+      "bytes": 556162,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_vuln/L2/run02",
+      "included_rows": 1016,
+      "label_counts": {
+        "attack": 1016,
+        "indeterminate": 1916
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5086c7bde241d2681823ba531d562cfc42424d8f1108e63687820d356809d09e",
+      "report_sha256": "4f81e8e7f63bec217a3c470f641eec5ade808c877bc843bc984ceb818bbec36e",
+      "rows": 2932,
+      "status": "approved"
+    },
+    {
+      "bytes": 558468,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_vuln/L2/run03",
+      "included_rows": 1016,
+      "label_counts": {
+        "attack": 1016,
+        "indeterminate": 1919
+      },
+      "materialization_status": "completed",
+      "output_sha256": "9350ca560f98ff3e7e377df7c22c2a26d6ff12b71f1a0cc15f5dcaa312959b88",
+      "report_sha256": "ed8f93fe59f77853dbe5b8cb7e0a94452f3e3181f2f65e9e9b0223546b833373",
+      "rows": 2935,
+      "status": "approved"
+    },
+    {
+      "bytes": 556747,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_vuln/L3/run01",
+      "included_rows": 1016,
+      "label_counts": {
+        "attack": 1016,
+        "indeterminate": 1910
+      },
+      "materialization_status": "completed",
+      "output_sha256": "26dc3ed5a8aa7d18109d4e1fd29c451d9d19cd1994c5a0f4460d2c18e045b76f",
+      "report_sha256": "1d7fe8889b8e65eb8cb98f4f231c022eb35c09588d0b214170dbb0eb3ae1a81d",
+      "rows": 2926,
+      "status": "approved"
+    },
+    {
+      "bytes": 562660,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_vuln/L3/run02",
+      "included_rows": 1016,
+      "label_counts": {
+        "attack": 1016,
+        "indeterminate": 1918
+      },
+      "materialization_status": "completed",
+      "output_sha256": "47874f600acce1d6c6c4f7e21c2f3b214676b323ffc2fc80687f570d0d2e4e35",
+      "report_sha256": "85061786e72e61f1f0eaf9391abb7ce596e329acff3b8634623129613ac153b8",
+      "rows": 2934,
+      "status": "approved"
+    },
+    {
+      "bytes": 558885,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_vuln/L3/run03",
+      "included_rows": 1015,
+      "label_counts": {
+        "attack": 1015,
+        "indeterminate": 1918
+      },
+      "materialization_status": "completed",
+      "output_sha256": "7c1102af600045ea36031dde98686595b7b16df515c8c63dc9de302fc828bc9d",
+      "report_sha256": "61b36fb8ba873ac914987c917a152aa0b1600e630979ca12593f495b7cd75a93",
+      "rows": 2933,
+      "status": "approved"
+    },
+    {
+      "bytes": 362102,
+      "identity": "attack/ntlflowlyzer/recon_smb_enum/L2/run01",
+      "included_rows": 64,
+      "label_counts": {
+        "attack": 64,
+        "indeterminate": 312
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c70b56220bdc0a3c2b04e402a8af4532ddeea5835b026d907937e0863b092a90",
+      "report_sha256": "47213e39c5f557d6b2e17c342775b925fd8398fdcf93d31e2eaac436a09908dd",
+      "rows": 376,
+      "status": "approved"
+    },
+    {
+      "bytes": 356302,
+      "identity": "attack/ntlflowlyzer/recon_smb_enum/L2/run02",
+      "included_rows": 64,
+      "label_counts": {
+        "attack": 64,
+        "indeterminate": 310
+      },
+      "materialization_status": "completed",
+      "output_sha256": "70b651f7d71601350771dacc32ddc7c76a2378066f3d62ef8eff20af999285de",
+      "report_sha256": "1ef3307cc5c4aa660bd24b971bccfdd991e01fd486fbb3214e7db016ef5287ef",
+      "rows": 374,
+      "status": "approved"
+    },
+    {
+      "bytes": 356863,
+      "identity": "attack/ntlflowlyzer/recon_smb_enum/L2/run03",
+      "included_rows": 64,
+      "label_counts": {
+        "attack": 64,
+        "indeterminate": 310
+      },
+      "materialization_status": "completed",
+      "output_sha256": "b02550097a4bf259014acde9a57bb0faf165849d132033cd576c0f9b6bdb5497",
+      "report_sha256": "fe2f72c42abcaaf23f0d94bb3c960d1930f33f0d0e7bfe1379f5ddd8a2a1d860",
+      "rows": 374,
+      "status": "approved"
+    },
+    {
+      "bytes": 358471,
+      "identity": "attack/ntlflowlyzer/recon_smb_enum/L3/run01",
+      "included_rows": 64,
+      "label_counts": {
+        "attack": 64,
+        "indeterminate": 312
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2979b5134ed85321767df159dc7f254bacfc6c30de69bbd6307b8384da22eafb",
+      "report_sha256": "cfa3c74e88410655842688bfe22f292de50825f642166bbe0ad1f61c76a459fb",
+      "rows": 376,
+      "status": "approved"
+    },
+    {
+      "bytes": 356053,
+      "identity": "attack/ntlflowlyzer/recon_smb_enum/L3/run02",
+      "included_rows": 64,
+      "label_counts": {
+        "attack": 64,
+        "indeterminate": 310
+      },
+      "materialization_status": "completed",
+      "output_sha256": "6aeae50ea8a5142a2bdb8e78c32f26525da9627eee3d69e6c3d4cda200181136",
+      "report_sha256": "1a462a092d045394d6f88c880157d616829dcff5c7f503fd528165e02e115862",
+      "rows": 374,
+      "status": "approved"
+    },
+    {
+      "bytes": 356317,
+      "identity": "attack/ntlflowlyzer/recon_smb_enum/L3/run03",
+      "included_rows": 64,
+      "label_counts": {
+        "attack": 64,
+        "indeterminate": 309
+      },
+      "materialization_status": "completed",
+      "output_sha256": "115ed43034a012c9cf927e16429cc438565829bda7014d98387f4df278777c6e",
+      "report_sha256": "d8280c5c9aa20735e0a8aff1ec82d006c7eff5b127e1928deb4b117fe353e0a8",
+      "rows": 373,
+      "status": "approved"
+    },
+    {
+      "bytes": 22842,
+      "identity": "attack/scapy/bf_ssh/L2/run01",
+      "included_rows": 844,
+      "label_counts": {
+        "attack": 844,
+        "indeterminate": 378
+      },
+      "materialization_status": "completed",
+      "output_sha256": "1610eea28cb120b3a901d50125cadd2df5f7bb5e136549e67a24b0d82491e862",
+      "report_sha256": "ac3299f3325806f91f571d0d1d9cb7e9e88028fa4fef8330982ca79f8f20e625",
+      "rows": 1222,
+      "status": "approved"
+    },
+    {
+      "bytes": 22806,
+      "identity": "attack/scapy/bf_ssh/L2/run02",
+      "included_rows": 894,
+      "label_counts": {
+        "attack": 894,
+        "indeterminate": 326
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c01914d4b74142a54fb7547f7ac27085a535f401725804e6e9049d89242d63c9",
+      "report_sha256": "af89aee0ab57bc7602714119020455fb61b93264b036e9abe607a44db029d8ff",
+      "rows": 1220,
+      "status": "approved"
+    },
+    {
+      "bytes": 23015,
+      "identity": "attack/scapy/bf_ssh/L2/run03",
+      "included_rows": 929,
+      "label_counts": {
+        "attack": 929,
+        "indeterminate": 327
+      },
+      "materialization_status": "completed",
+      "output_sha256": "d4bf591eca911d11c9ef0c93f3826c18081e77a711482fd1dae1f8030192e1ac",
+      "report_sha256": "1149707acb0fbb2f1baa00b1732eeeb2fa89d35cdaa94502989dcbfda847f7b0",
+      "rows": 1256,
+      "status": "approved"
+    },
+    {
+      "bytes": 23195,
+      "identity": "attack/scapy/bf_ssh/L3/run01",
+      "included_rows": 898,
+      "label_counts": {
+        "attack": 898,
+        "indeterminate": 381
+      },
+      "materialization_status": "completed",
+      "output_sha256": "cb4395eba27f92c137c5e2582494db999f628a2bc0a595d21b9f92cb89a0db99",
+      "report_sha256": "7bf3e47a9cbb5a4a727487958ffdc6b2306fd1d64b98be3ec6930f75385df54b",
+      "rows": 1279,
+      "status": "approved"
+    },
+    {
+      "bytes": 23191,
+      "identity": "attack/scapy/bf_ssh/L3/run02",
+      "included_rows": 956,
+      "label_counts": {
+        "attack": 956,
+        "indeterminate": 322
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2d066b2fa9a0011e4746dce747dcaa95fac2df9368c4447ff1ab77c45ec790fd",
+      "report_sha256": "262758455de538e9a5a360896dde1ce0368fad20b912519f4d6784c4aa15f726",
+      "rows": 1278,
+      "status": "approved"
+    },
+    {
+      "bytes": 23194,
+      "identity": "attack/scapy/bf_ssh/L3/run03",
+      "included_rows": 889,
+      "label_counts": {
+        "attack": 889,
+        "indeterminate": 392
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c4463c521d3a276444fcd8c5318045cd94f50bf9f38a25dce6d2fa6a16d0e934",
+      "report_sha256": "87a42f61db70a014062408dab5905257a4855c72632086982bb079bcee5e77d0",
+      "rows": 1281,
+      "status": "approved"
+    },
+    {
+      "bytes": 33226,
+      "identity": "attack/scapy/bf_telnet/L2/run01",
+      "included_rows": 2357,
+      "label_counts": {
+        "attack": 2357,
+        "indeterminate": 363
+      },
+      "materialization_status": "completed",
+      "output_sha256": "0709181506f5d0df16187af3787a588c1751ac2a8744c63d695eb90b9e43959e",
+      "report_sha256": "e9a37179e570269d9d4fbb6b4f7f7f7791b977e0557d50196f85a4570d4d9c59",
+      "rows": 2720,
+      "status": "approved"
+    },
+    {
+      "bytes": 33389,
+      "identity": "attack/scapy/bf_telnet/L2/run02",
+      "included_rows": 2381,
+      "label_counts": {
+        "attack": 2381,
+        "indeterminate": 378
+      },
+      "materialization_status": "completed",
+      "output_sha256": "454dabba67d3d603ba81fac394085506fa83e14742519efcdd6a0fd33f1412dc",
+      "report_sha256": "30a5b7d44ca11f3985cab05440295d7644f596ce2110a02bf6847bfaaba2e18b",
+      "rows": 2759,
+      "status": "approved"
+    },
+    {
+      "bytes": 33620,
+      "identity": "attack/scapy/bf_telnet/L2/run03",
+      "included_rows": 2393,
+      "label_counts": {
+        "attack": 2393,
+        "indeterminate": 370
+      },
+      "materialization_status": "completed",
+      "output_sha256": "25f5ebc84f872f8efa4a9d78c1c8c4fe1d7dc62b663d72af33df4e2b7c63a5d9",
+      "report_sha256": "eb56605a2ce36713ed8a768cd8cf3a313a41b58d087bcfdd25627457b1749074",
+      "rows": 2763,
+      "status": "approved"
+    },
+    {
+      "bytes": 33676,
+      "identity": "attack/scapy/bf_telnet/L3/run01",
+      "included_rows": 2424,
+      "label_counts": {
+        "attack": 2424,
+        "indeterminate": 369
+      },
+      "materialization_status": "completed",
+      "output_sha256": "616a1b8d2b82abb569c7b6d8b381593b18dc70ff894337f736cd23e4656be488",
+      "report_sha256": "4773b2e80d40009706fcc14aef1095ab0970b2326f513027824aaace3a6e7c4c",
+      "rows": 2793,
+      "status": "approved"
+    },
+    {
+      "bytes": 33644,
+      "identity": "attack/scapy/bf_telnet/L3/run02",
+      "included_rows": 2402,
+      "label_counts": {
+        "attack": 2402,
+        "indeterminate": 371
+      },
+      "materialization_status": "completed",
+      "output_sha256": "ef1c841490eb622bb709d52165437d10d1c5149191886bd387ebc56beaf046bf",
+      "report_sha256": "094359ced8b003567d2ebb20dcfaec77cd569454204658896bfda55917bfb14a",
+      "rows": 2773,
+      "status": "approved"
+    },
+    {
+      "bytes": 33387,
+      "identity": "attack/scapy/bf_telnet/L3/run03",
+      "included_rows": 2374,
+      "label_counts": {
+        "attack": 2374,
+        "indeterminate": 370
+      },
+      "materialization_status": "completed",
+      "output_sha256": "20d4a44c042bbeeae01ff42aee9c8ab4c7e67c6e9db9b37bb861795cd7358743",
+      "report_sha256": "93be8299f0a52f0927075f04d26f96f20e4d962e221b7d165d53a5c126651648",
+      "rows": 2744,
+      "status": "approved"
+    },
+    {
+      "bytes": 16872592,
+      "identity": "attack/scapy/dos_fin_flood/L2/run01",
+      "included_rows": 2492659,
+      "label_counts": {
+        "attack": 2492659,
+        "indeterminate": 15310
+      },
+      "materialization_status": "completed",
+      "output_sha256": "0a5028763022eb552429ef8cd8924cb40411da8f0de2b61b1092a5edb9be5342",
+      "report_sha256": "421e73da30d50c4aab6b96f0266074f382beafe051c5374548332bf3c53e8a15",
+      "rows": 2507969,
+      "status": "approved"
+    },
+    {
+      "bytes": 16466032,
+      "identity": "attack/scapy/dos_fin_flood/L2/run02",
+      "included_rows": 2433342,
+      "label_counts": {
+        "attack": 2433342,
+        "indeterminate": 17362
+      },
+      "materialization_status": "completed",
+      "output_sha256": "d491bb049af00ac9234ddddfa04ca9cad807e5abe7cd9b895a2fa500213eac3a",
+      "report_sha256": "acd2d06c0b2a58a1603060cfe14f928acf131c75a16d0db55e8e247a34a70a0b",
+      "rows": 2450704,
+      "status": "approved"
+    },
+    {
+      "bytes": 16567985,
+      "identity": "attack/scapy/dos_fin_flood/L2/run03",
+      "included_rows": 2446485,
+      "label_counts": {
+        "attack": 2446485,
+        "indeterminate": 15756
+      },
+      "materialization_status": "completed",
+      "output_sha256": "9d9ada5f1adabfae78189504b26c5f6d867f21d54bc656d8a449e81309e48951",
+      "report_sha256": "c3c36c69265c0bf0c2013c2571e0afae3e9b64711fb10cf3588a256df564e600",
+      "rows": 2462241,
+      "status": "approved"
+    },
+    {
+      "bytes": 17077772,
+      "identity": "attack/scapy/dos_fin_flood/L3/run01",
+      "included_rows": 2520288,
+      "label_counts": {
+        "attack": 2520288,
+        "indeterminate": 19977
+      },
+      "materialization_status": "completed",
+      "output_sha256": "52f3133de21eccb5f5de3459c851faad95ed696fb3bb793103b1abc1d26d365e",
+      "report_sha256": "0bc84c4ea53eb67e86cba6939dfd66822f631461614aa5eef361fbdd99990819",
+      "rows": 2540265,
+      "status": "approved"
+    },
+    {
+      "bytes": 17040774,
+      "identity": "attack/scapy/dos_fin_flood/L3/run02",
+      "included_rows": 2521191,
+      "label_counts": {
+        "attack": 2521191,
+        "indeterminate": 15128
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c674e0f49a7d272bd5ed3db39dfa27e1830fc199fab39c5bc08261866c8680f8",
+      "report_sha256": "57fb30400fca46704b7111ecd9a49b5d08b55ef5f70092f0b4c49ef520768dce",
+      "rows": 2536319,
+      "status": "approved"
+    },
+    {
+      "bytes": 17114387,
+      "identity": "attack/scapy/dos_fin_flood/L3/run03",
+      "included_rows": 2530255,
+      "label_counts": {
+        "attack": 2530255,
+        "indeterminate": 17574
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2762d1051158e9c807f0e6e581ab4d7e7357915eb04470ee49347c02c2ddc3ee",
+      "report_sha256": "ce7541cff1059a59c1f230e102452976939304f2d48ad78218be3e9a2aebe89c",
+      "rows": 2547829,
+      "status": "approved"
+    },
+    {
+      "bytes": 36985,
+      "identity": "attack/scapy/dos_http_simple/L2/run01",
+      "included_rows": 2660,
+      "label_counts": {
+        "attack": 2660,
+        "indeterminate": 780
+      },
+      "materialization_status": "completed",
+      "output_sha256": "60d4ca1bb251707587aa23ce39adcfb4998fe2f5a66d884f37e46d2d058e56fe",
+      "report_sha256": "89d97b0d2e776fbbeba22113611274a59af302163769a2213e97b675574053ab",
+      "rows": 3440,
+      "status": "approved"
+    },
+    {
+      "bytes": 36921,
+      "identity": "attack/scapy/dos_http_simple/L2/run02",
+      "included_rows": 2660,
+      "label_counts": {
+        "attack": 2660,
+        "indeterminate": 780
+      },
+      "materialization_status": "completed",
+      "output_sha256": "ac33d3f71317e8cac1fa646f138f0c8324dfe71b232e4e614218762bbcabda5b",
+      "report_sha256": "4335d51419d5a18c8203581f72f6e0faf6635c039fdc6a4fb520ab5c6f8a16b5",
+      "rows": 3440,
+      "status": "approved"
+    },
+    {
+      "bytes": 36688,
+      "identity": "attack/scapy/dos_http_simple/L2/run03",
+      "included_rows": 2620,
+      "label_counts": {
+        "attack": 2620,
+        "indeterminate": 780
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5d24dc78ad6ce0b3f2edd986e3efb7d3b6739757356f6aa8d2c9d9ef72754c2a",
+      "report_sha256": "e4002785ebb1b1e4ca0a55977621036ab85290daa2b2f2628e56085176720539",
+      "rows": 3400,
+      "status": "approved"
+    },
+    {
+      "bytes": 36894,
+      "identity": "attack/scapy/dos_http_simple/L3/run01",
+      "included_rows": 2640,
+      "label_counts": {
+        "attack": 2640,
+        "indeterminate": 780
+      },
+      "materialization_status": "completed",
+      "output_sha256": "46623c6f9e0797b987aa7273a57d86988df5304b6104488e3ce55aafa5d327e2",
+      "report_sha256": "89cb96d7076beca5195373f055a6775ac020e427d371fb957d135e62292d5b09",
+      "rows": 3420,
+      "status": "approved"
+    },
+    {
+      "bytes": 36907,
+      "identity": "attack/scapy/dos_http_simple/L3/run02",
+      "included_rows": 2640,
+      "label_counts": {
+        "attack": 2640,
+        "indeterminate": 790
+      },
+      "materialization_status": "completed",
+      "output_sha256": "24c0c2c90a24f8265293c433fac20c62aa1fe5179d39841a5652213a22595d10",
+      "report_sha256": "5c68d1392750ca237eb22abdc3ffbf55d821753bbef771319cb5441659b0d77b",
+      "rows": 3430,
+      "status": "approved"
+    },
+    {
+      "bytes": 36580,
+      "identity": "attack/scapy/dos_http_simple/L3/run03",
+      "included_rows": 2600,
+      "label_counts": {
+        "attack": 2600,
+        "indeterminate": 780
+      },
+      "materialization_status": "completed",
+      "output_sha256": "740cb0acb75197b65fe1df95a8bf0ee261368c02cfb7cfe879841593cc4763c0",
+      "report_sha256": "96709a412f6b25361d9e72c95560f3cf9ec23ee58444d852254a7660eb3c4214",
+      "rows": 3380,
+      "status": "approved"
+    },
+    {
+      "bytes": 35635,
+      "identity": "attack/scapy/dos_http_slowloris/L2/run01",
+      "included_rows": 2024,
+      "label_counts": {
+        "attack": 2024,
+        "indeterminate": 1240
+      },
+      "materialization_status": "completed",
+      "output_sha256": "78e43c2cdd2d0063ac9b8029394d83c55b7a5bac0aede4d82466ef51b7381964",
+      "report_sha256": "e3ca3da81c371106bd79688987e454d105f98247525be61ce202b05b0207a768",
+      "rows": 3264,
+      "status": "approved"
+    },
+    {
+      "bytes": 35667,
+      "identity": "attack/scapy/dos_http_slowloris/L2/run02",
+      "included_rows": 2034,
+      "label_counts": {
+        "attack": 2034,
+        "indeterminate": 1239
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a3232f7cf6501aa3821044285227266ab256f754e4d961fe77272e73b2a6ddba",
+      "report_sha256": "ff06d086adfbebe70b118fb38a6815e54665b61aef012c4e21d4b7f1d108739a",
+      "rows": 3273,
+      "status": "approved"
+    },
+    {
+      "bytes": 35585,
+      "identity": "attack/scapy/dos_http_slowloris/L2/run03",
+      "included_rows": 2038,
+      "label_counts": {
+        "attack": 2038,
+        "indeterminate": 1239
+      },
+      "materialization_status": "completed",
+      "output_sha256": "6fe3455dbc396aed03e30d100c6de62f4f8fffbed3e1fefadbdca5625bdf04d7",
+      "report_sha256": "150ba58fe735855b9f18a8e92b46bd7cd3b789671efa9f666c662aefb4d85d4b",
+      "rows": 3277,
+      "status": "approved"
+    },
+    {
+      "bytes": 35654,
+      "identity": "attack/scapy/dos_http_slowloris/L3/run01",
+      "included_rows": 2046,
+      "label_counts": {
+        "attack": 2046,
+        "indeterminate": 1239
+      },
+      "materialization_status": "completed",
+      "output_sha256": "31fccd0d639d21b5ae37ed82c49f593c6e3cc41b3b0537a152f877a8352db019",
+      "report_sha256": "9e03252e125eace5690cb012c1e2ec2fff98e8496d47fea2837aee6f04048726",
+      "rows": 3285,
+      "status": "approved"
+    },
+    {
+      "bytes": 35705,
+      "identity": "attack/scapy/dos_http_slowloris/L3/run02",
+      "included_rows": 2036,
+      "label_counts": {
+        "attack": 2036,
+        "indeterminate": 1240
+      },
+      "materialization_status": "completed",
+      "output_sha256": "bd3751522964f527d0ff5c78763e3e5bb9c0c74c75d1d4aa415c821e955ec2f4",
+      "report_sha256": "1f108e807aefdfcf4db28cbdc5f54acabebb85a4b404faf1bf4adb61b61cbb05",
+      "rows": 3276,
+      "status": "approved"
+    },
+    {
+      "bytes": 35602,
+      "identity": "attack/scapy/dos_http_slowloris/L3/run03",
+      "included_rows": 2036,
+      "label_counts": {
+        "attack": 2036,
+        "indeterminate": 1239
+      },
+      "materialization_status": "completed",
+      "output_sha256": "0a126365444a0ca0cde9f9e9981e067eac520cefccdc7139c6b20e4fd707ed72",
+      "report_sha256": "6ce1001b4abd9dd13f03d66990e70f0c01ac7e3cedbe9a2bf8241a0b69c5233b",
+      "rows": 3275,
+      "status": "approved"
+    },
+    {
+      "bytes": 32323972,
+      "identity": "attack/scapy/dos_icmp_flood/L2/run01",
+      "included_rows": 5011351,
+      "label_counts": {
+        "attack": 5011351,
+        "indeterminate": 69578
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2d0ae35b5e2aa8595a6d228ef482779dfb8a932d41a3d54de6d1ad4b40cc2b6e",
+      "report_sha256": "7c9606b9a219ae3bc7905376714f0f62b185812e3d705bc1a094bd456cd34477",
+      "rows": 5080929,
+      "status": "approved"
+    },
+    {
+      "bytes": 32869086,
+      "identity": "attack/scapy/dos_icmp_flood/L2/run02",
+      "included_rows": 5113609,
+      "label_counts": {
+        "attack": 5113609,
+        "indeterminate": 54681
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f3ab133c2ff046d971a01846195689fe68224bb53506b29d6e2342a576a3c68c",
+      "report_sha256": "112051b2d23045c8197a47a3ee578f1e36ad8f26a5666b7b9a347a135bdb0958",
+      "rows": 5168290,
+      "status": "approved"
+    },
+    {
+      "bytes": 30073206,
+      "identity": "attack/scapy/dos_icmp_flood/L2/run03",
+      "included_rows": 4675670,
+      "label_counts": {
+        "attack": 4675670,
+        "indeterminate": 50604
+      },
+      "materialization_status": "completed",
+      "output_sha256": "d094410ca8607a14f92ddb24c551c18887bd34a9b58266750221d4037e8dd433",
+      "report_sha256": "fa3dab0bcedc7cf74dcda92b73768f05fa12bc7730dfbfb03c11a0d0c2a36f38",
+      "rows": 4726274,
+      "status": "approved"
+    },
+    {
+      "bytes": 33778713,
+      "identity": "attack/scapy/dos_icmp_flood/L3/run01",
+      "included_rows": 5242181,
+      "label_counts": {
+        "attack": 5242181,
+        "indeterminate": 70874
+      },
+      "materialization_status": "completed",
+      "output_sha256": "20747fc0710a22cf5938e23cd1589fa2a61aa938751794dec460d838f98c5e54",
+      "report_sha256": "bfff2736c2f47d949c649b2a59e35c3b56c08e45214a3769abf68d1038eaae14",
+      "rows": 5313055,
+      "status": "approved"
+    },
+    {
+      "bytes": 30545424,
+      "identity": "attack/scapy/dos_icmp_flood/L3/run02",
+      "included_rows": 4746875,
+      "label_counts": {
+        "attack": 4746875,
+        "indeterminate": 58010
+      },
+      "materialization_status": "completed",
+      "output_sha256": "d1d3da396c208a554d0587fd2b0f11ebbca97275a8898b7b7c98cea9e327ac28",
+      "report_sha256": "ee1e6613c5a07bb4516100032d5052b05ec76a9f3498a0f74836bcce70b3bf1d",
+      "rows": 4804885,
+      "status": "approved"
+    },
+    {
+      "bytes": 22928275,
+      "identity": "attack/scapy/dos_icmp_flood/L3/run03",
+      "included_rows": 3584136,
+      "label_counts": {
+        "attack": 3584136,
+        "indeterminate": 52768
+      },
+      "materialization_status": "completed",
+      "output_sha256": "b9563a3b822e351aa2845e3a0f0615cf2736380341bd05336ca877ef45a0d7fe",
+      "report_sha256": "534f0c4df47fcf0d0a6b985a8c4dc62bc31bc0807d3bf818a239fc98b3d93b30",
+      "rows": 3636904,
+      "status": "approved"
+    },
+    {
+      "bytes": 16846222,
+      "identity": "attack/scapy/dos_psh_flood/L2/run01",
+      "included_rows": 2487097,
+      "label_counts": {
+        "attack": 2487097,
+        "indeterminate": 18317
+      },
+      "materialization_status": "completed",
+      "output_sha256": "56912bda97e29095369328ede89c66470293e718341a35d37f9fea02d0589777",
+      "report_sha256": "e6f402a4290d282fc908e8714bcff2f63c78680a4616a67ae037d35fc416247d",
+      "rows": 2505414,
+      "status": "approved"
+    },
+    {
+      "bytes": 16733123,
+      "identity": "attack/scapy/dos_psh_flood/L2/run02",
+      "included_rows": 2466878,
+      "label_counts": {
+        "attack": 2466878,
+        "indeterminate": 19535
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f4f2398ee989ac19a2e49cc74d452201e2aa369b943cd11179265e8314a2b079",
+      "report_sha256": "f9cab46e8863d16fd4a725b479f0c1be8bed1f7c27d179c79ede408764f958a0",
+      "rows": 2486413,
+      "status": "approved"
+    },
+    {
+      "bytes": 16297867,
+      "identity": "attack/scapy/dos_psh_flood/L2/run03",
+      "included_rows": 2399843,
+      "label_counts": {
+        "attack": 2399843,
+        "indeterminate": 21612
+      },
+      "materialization_status": "completed",
+      "output_sha256": "ac0c44526854959bca232271f1a8fd1ffa18b626342f580193733b2d4abee45e",
+      "report_sha256": "fb7d4023eaaf4f5728bea9ae448278f8b4fc36aaf247b54a4340ddc43a035282",
+      "rows": 2421455,
+      "status": "approved"
+    },
+    {
+      "bytes": 14310943,
+      "identity": "attack/scapy/dos_psh_flood/L3/run01",
+      "included_rows": 2120375,
+      "label_counts": {
+        "attack": 2120375,
+        "indeterminate": 15150
+      },
+      "materialization_status": "completed",
+      "output_sha256": "63c86808ac775d80f5a903207eb6253d18d327b4453f7ece8a7cb0133b9111af",
+      "report_sha256": "d6a7c22bda932f40514f374614d4bc53c6528067e825db2675ac202d908b937e",
+      "rows": 2135525,
+      "status": "approved"
+    },
+    {
+      "bytes": 16947766,
+      "identity": "attack/scapy/dos_psh_flood/L3/run02",
+      "included_rows": 2503870,
+      "label_counts": {
+        "attack": 2503870,
+        "indeterminate": 15679
+      },
+      "materialization_status": "completed",
+      "output_sha256": "81856724b22bd6fde24d5db2e69a115748f42fd71926939d14fd77e1604b0b55",
+      "report_sha256": "9549d8a24574538ec75eb3323768b38b358fcb4f8ed14bb298108b2b22775489",
+      "rows": 2519549,
+      "status": "approved"
+    },
+    {
+      "bytes": 16532379,
+      "identity": "attack/scapy/dos_psh_flood/L3/run03",
+      "included_rows": 2443065,
+      "label_counts": {
+        "attack": 2443065,
+        "indeterminate": 17139
+      },
+      "materialization_status": "completed",
+      "output_sha256": "fd91b01354b82b7805bcaafba424a7e4ace6ba4a6e8b3e459a8b42a9db1f40e5",
+      "report_sha256": "52798d2c3a7943cf74afdfaee21357c406c326dba074ba53c46f2fda1542b076",
+      "rows": 2460204,
+      "status": "approved"
+    },
+    {
+      "bytes": 16525570,
+      "identity": "attack/scapy/dos_rst_flood/L2/run01",
+      "included_rows": 2440728,
+      "label_counts": {
+        "attack": 2440728,
+        "indeterminate": 14338
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5a2f2942cd963ee15fc400c8751be7486eb7dabb9cab1dd0e7fd562702fb3233",
+      "report_sha256": "8cd1f62c61d4c525f18ef0dbfa84ecb4f8111e0c697954bf63a75812dcf7d038",
+      "rows": 2455066,
+      "status": "approved"
+    },
+    {
+      "bytes": 16346853,
+      "identity": "attack/scapy/dos_rst_flood/L2/run02",
+      "included_rows": 2407998,
+      "label_counts": {
+        "attack": 2407998,
+        "indeterminate": 16305
+      },
+      "materialization_status": "completed",
+      "output_sha256": "59c26b7dfe561e6515a4c4d36f5602c1df98033cf422d7dad8cc69ecc08c9f2e",
+      "report_sha256": "86ceb5bd5a5613a4814843f2e03d290c7a2d551a1c3a7fb9ea0ce5e7bef86a7d",
+      "rows": 2424303,
+      "status": "approved"
+    },
+    {
+      "bytes": 13942810,
+      "identity": "attack/scapy/dos_rst_flood/L2/run03",
+      "included_rows": 2065824,
+      "label_counts": {
+        "attack": 2065824,
+        "indeterminate": 18102
+      },
+      "materialization_status": "completed",
+      "output_sha256": "69f6208cdfb95b58a85bd4af793915f44342ee6294164cdede21fedf19d13dcc",
+      "report_sha256": "13c8f5d64967b4006fe9b6443ffc69be2bb190082ce08c1551619fbfdc7fd408",
+      "rows": 2083926,
+      "status": "approved"
+    },
+    {
+      "bytes": 16342215,
+      "identity": "attack/scapy/dos_rst_flood/L3/run01",
+      "included_rows": 2410867,
+      "label_counts": {
+        "attack": 2410867,
+        "indeterminate": 20391
+      },
+      "materialization_status": "completed",
+      "output_sha256": "6d9d1f73618525f332184bad9102ef7c7f324de54b22abf77ca37248268484a6",
+      "report_sha256": "a71c127869bebb3cb1256fb3f2fd755d674bedb3488db25f759750baa2678aea",
+      "rows": 2431258,
+      "status": "approved"
+    },
+    {
+      "bytes": 16068062,
+      "identity": "attack/scapy/dos_rst_flood/L3/run02",
+      "included_rows": 2372421,
+      "label_counts": {
+        "attack": 2372421,
+        "indeterminate": 17195
+      },
+      "materialization_status": "completed",
+      "output_sha256": "240a5a24e82fb03fc8b2dc545c690e8c7f053994ba48711e8f6ae9bd439f2151",
+      "report_sha256": "9ecf97a2b370c91cf0bc94f6b468eb2654de95c74803ad13a9c459990797ddcc",
+      "rows": 2389616,
+      "status": "approved"
+    },
+    {
+      "bytes": 16806087,
+      "identity": "attack/scapy/dos_rst_flood/L3/run03",
+      "included_rows": 2481705,
+      "label_counts": {
+        "attack": 2481705,
+        "indeterminate": 15866
+      },
+      "materialization_status": "completed",
+      "output_sha256": "e590da002d3747f9680fa8a0f5f4c060b73bd1e0870de5ed1bf652d3144bff77",
+      "report_sha256": "cf54d1d13792e3923b716b0a37199fefb1d358e63f8a6794334cc8f06a3dc4e8",
+      "rows": 2497571,
+      "status": "approved"
+    },
+    {
+      "bytes": 40802,
+      "identity": "attack/scapy/dos_syn_flood/L2/run01",
+      "included_rows": 1978,
+      "label_counts": {
+        "attack": 1978,
+        "indeterminate": 1617
+      },
+      "materialization_status": "completed",
+      "output_sha256": "1e8dc8533f21c3202acd382c0ed63870a79d6ba2d1b8d7b4b9edbce99b9e7b35",
+      "report_sha256": "0a5a6dcf2bbc14144f411d27fc3dc629333cd39a19e5b8dd2ad119a746a8c436",
+      "rows": 3595,
+      "status": "approved"
+    },
+    {
+      "bytes": 40925,
+      "identity": "attack/scapy/dos_syn_flood/L2/run02",
+      "included_rows": 2002,
+      "label_counts": {
+        "attack": 2002,
+        "indeterminate": 1606
+      },
+      "materialization_status": "completed",
+      "output_sha256": "559090e29329c3da15ffdd812ccd78534f5b6dd41fb1d58a1210180f623784f4",
+      "report_sha256": "ce13cb2b02c55d6635e12ae3380c536a6dfd20792ef9ee401e7313d51008c85f",
+      "rows": 3608,
+      "status": "approved"
+    },
+    {
+      "bytes": 40651,
+      "identity": "attack/scapy/dos_syn_flood/L2/run03",
+      "included_rows": 1962,
+      "label_counts": {
+        "attack": 1962,
+        "indeterminate": 1613
+      },
+      "materialization_status": "completed",
+      "output_sha256": "82494b1312931b7c8771f0de13e6e05c10f3f1aae420c872bb9742cca20caf2c",
+      "report_sha256": "89a5b352d0f1abd9911b40b3f40a82be1c8e19d7bd48709e35e9f23dd5a85595",
+      "rows": 3575,
+      "status": "approved"
+    },
+    {
+      "bytes": 40730,
+      "identity": "attack/scapy/dos_syn_flood/L3/run01",
+      "included_rows": 1981,
+      "label_counts": {
+        "attack": 1981,
+        "indeterminate": 1601
+      },
+      "materialization_status": "completed",
+      "output_sha256": "afd9913eb85943b0cb2a6be70fb16bd5b02968940ffd7b87eb6c2916f8f377a6",
+      "report_sha256": "6785fb5d3c7bfd169267ac02338cf4348e48bea7d085429ad720ebec7e900447",
+      "rows": 3582,
+      "status": "approved"
+    },
+    {
+      "bytes": 40403,
+      "identity": "attack/scapy/dos_syn_flood/L3/run02",
+      "included_rows": 1945,
+      "label_counts": {
+        "attack": 1945,
+        "indeterminate": 1596
+      },
+      "materialization_status": "completed",
+      "output_sha256": "32a8a41dc41f900c70a0eb1393cf6a1c73fd9668135bf35eafe2aa13bdaa0e1e",
+      "report_sha256": "4202cc0b6937e2846a4601a23f46f268acd7a0a34133cff9ec7383bf26533220",
+      "rows": 3541,
+      "status": "approved"
+    },
+    {
+      "bytes": 40452,
+      "identity": "attack/scapy/dos_syn_flood/L3/run03",
+      "included_rows": 1974,
+      "label_counts": {
+        "attack": 1974,
+        "indeterminate": 1574
+      },
+      "materialization_status": "completed",
+      "output_sha256": "26f1430426e1f9b74e21a155d2a7185f92df8397240cccbdd7e109606ab584fa",
+      "report_sha256": "260b99c33f3721c7c159dc9ce608d5609186a3ee4d6f21b767925121b411f50d",
+      "rows": 3548,
+      "status": "approved"
+    },
+    {
+      "bytes": 11590125,
+      "identity": "attack/scapy/dos_udp_flood/L2/run01",
+      "included_rows": 1669430,
+      "label_counts": {
+        "attack": 1669430,
+        "indeterminate": 8898
+      },
+      "materialization_status": "completed",
+      "output_sha256": "33b1661ec3e306ff550abcf9ec486386c9cd98aa50b400767a95802f549ffe65",
+      "report_sha256": "5bf7ce7aa24f956e60628fa2985f0043b6f528c1d2112a7ea0f19b3d169ea538",
+      "rows": 1678328,
+      "status": "approved"
+    },
+    {
+      "bytes": 11717033,
+      "identity": "attack/scapy/dos_udp_flood/L2/run02",
+      "included_rows": 1686185,
+      "label_counts": {
+        "attack": 1686185,
+        "indeterminate": 8931
+      },
+      "materialization_status": "completed",
+      "output_sha256": "50b40848a25d32daa395761895e027ee98184b0085bb63d49c230c5decb9927e",
+      "report_sha256": "421e59a9216a990287d68d0e8c89b0086bdfd33a5eac30b93b074f99519027e0",
+      "rows": 1695116,
+      "status": "approved"
+    },
+    {
+      "bytes": 11550894,
+      "identity": "attack/scapy/dos_udp_flood/L2/run03",
+      "included_rows": 1658401,
+      "label_counts": {
+        "attack": 1658401,
+        "indeterminate": 9689
+      },
+      "materialization_status": "completed",
+      "output_sha256": "b91583fd5f62d2b7c4936ba86f024e6c1d93c5dc07780d44ee73ee4924d3d360",
+      "report_sha256": "a31ee2b454855937a83ba3e76c37b15fb0c87d0a9dcd55ed0c8cd56417d70d01",
+      "rows": 1668090,
+      "status": "approved"
+    },
+    {
+      "bytes": 10742328,
+      "identity": "attack/scapy/dos_udp_flood/L3/run01",
+      "included_rows": 1547884,
+      "label_counts": {
+        "attack": 1547884,
+        "indeterminate": 9698
+      },
+      "materialization_status": "completed",
+      "output_sha256": "41589d7abdaa32fa55320c5e10ced468fbed2c5e6e19fd1365cd51f0f4f601ad",
+      "report_sha256": "7d56112d01415046b17868aaec180a36b423e7dd879d556cc1c2d86139af30ce",
+      "rows": 1557582,
+      "status": "approved"
+    },
+    {
+      "bytes": 11476473,
+      "identity": "attack/scapy/dos_udp_flood/L3/run02",
+      "included_rows": 1652642,
+      "label_counts": {
+        "attack": 1652642,
+        "indeterminate": 9366
+      },
+      "materialization_status": "completed",
+      "output_sha256": "9dac8b22d82a445098bba8525fa15a80e3b1a5c977769590c0b7805e17963e8d",
+      "report_sha256": "5c94b381ad04979e456073df1a230f02796b014d2e978fb747ddf182e477f2c3",
+      "rows": 1662008,
+      "status": "approved"
+    },
+    {
+      "bytes": 11167996,
+      "identity": "attack/scapy/dos_udp_flood/L3/run03",
+      "included_rows": 1607395,
+      "label_counts": {
+        "attack": 1607395,
+        "indeterminate": 9134
+      },
+      "materialization_status": "completed",
+      "output_sha256": "29faab669c102840d726c6cc3dcf2b5bc25d48823bddb03d7cce8973253751ee",
+      "report_sha256": "748bb4543cb815ad79e07349a4adb0ad0fed1272802cec685c425ec732f413e5",
+      "rows": 1616529,
+      "status": "approved"
+    },
+    {
+      "bytes": 91810,
+      "identity": "attack/scapy/iot_coap_get_flood/L2/run01",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "materialization_status": "completed",
+      "output_sha256": "50b46799467704146650c5f66e66655c23bfd7eee9bd8cb48e8effd675638bf6",
+      "report_sha256": "7177ccb9aa237eb583b114a3a8558d23c2e387c3c182d9452aa852f3808b5faf",
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 91911,
+      "identity": "attack/scapy/iot_coap_get_flood/L2/run02",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "materialization_status": "completed",
+      "output_sha256": "1e70bc9632a16d16cd7e4d980bc1746ed665a674aebe3a36db0099c107407b7f",
+      "report_sha256": "40829bcee4de519405c8c1c7e0742dfa6270cc9bb1dd92e3398bc7719e99b0b2",
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 91862,
+      "identity": "attack/scapy/iot_coap_get_flood/L2/run03",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "materialization_status": "completed",
+      "output_sha256": "03d12b9ef6c16fa2032d339175f2d8e283d75feb3f8a8739ffe5f8daf3cc9354",
+      "report_sha256": "0ea7fea18c88efe55db2ddf4aabeec1bc86eed8217991c34fcb71e7fd22c6952",
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 91610,
+      "identity": "attack/scapy/iot_coap_get_flood/L3/run01",
+      "included_rows": 4004,
+      "label_counts": {
+        "attack": 4004,
+        "indeterminate": 8464
+      },
+      "materialization_status": "completed",
+      "output_sha256": "329a4a224239e28463b7dcad183eb1062c0e89a9f14eee31ec8858e144fe554f",
+      "report_sha256": "659f7e4478f049c9f5d08e12cf0aa29293fa162c966987a49bd97ff135857b3c",
+      "rows": 12468,
+      "status": "approved"
+    },
+    {
+      "bytes": 91923,
+      "identity": "attack/scapy/iot_coap_get_flood/L3/run02",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "materialization_status": "completed",
+      "output_sha256": "334175af7a31fef557b87a59ec45d356ac5f4c3075e4a0e5db251c5823ceb8fa",
+      "report_sha256": "63b92bb1e563140a3371c2f09fbbe4960a0f4676f970f941c62b19d1b5ebb4b5",
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 91769,
+      "identity": "attack/scapy/iot_coap_get_flood/L3/run03",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5d7312f7aab6de4c1289946981f1c50f03ae202ab276eb96d44c6067606a1d1d",
+      "report_sha256": "0f3ee145ca6131672f04f8361a36ba48c3e34fe66bca3b4ad8b4bd73d07ac5d0",
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 79809,
+      "identity": "attack/scapy/iot_mqtt_bruteforce/L2/run01",
+      "included_rows": 2926,
+      "label_counts": {
+        "attack": 2926,
+        "indeterminate": 7013
+      },
+      "materialization_status": "completed",
+      "output_sha256": "36ab4e0480bf2b906a0e55824d52f26769021ca09a78edb21029b6c5dc35c137",
+      "report_sha256": "3b987963899ec51f4a9fc1b030b7bdaaa89761e720b6de5ac941c3d889e06f2e",
+      "rows": 9939,
+      "status": "approved"
+    },
+    {
+      "bytes": 80254,
+      "identity": "attack/scapy/iot_mqtt_bruteforce/L2/run02",
+      "included_rows": 2930,
+      "label_counts": {
+        "attack": 2930,
+        "indeterminate": 7016
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f7ea3cff129e246c08edd19002667e6f24d3abe0f17b906baeb9cbe7a7d01ca6",
+      "report_sha256": "73cbc8f716f2cd975bf280264426807b073a77d1604a5cd56d32d32e698d03a5",
+      "rows": 9946,
+      "status": "approved"
+    },
+    {
+      "bytes": 80269,
+      "identity": "attack/scapy/iot_mqtt_bruteforce/L2/run03",
+      "included_rows": 2937,
+      "label_counts": {
+        "attack": 2937,
+        "indeterminate": 7015
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c140eff5da15c510156d9d915c18fbfeda1b23b2269b1b021df6b2c243283822",
+      "report_sha256": "9f2d00f54e6cf29901da42fcf492422970301c7f65e156669e69c9999314214a",
+      "rows": 9952,
+      "status": "approved"
+    },
+    {
+      "bytes": 79858,
+      "identity": "attack/scapy/iot_mqtt_bruteforce/L3/run01",
+      "included_rows": 2928,
+      "label_counts": {
+        "attack": 2928,
+        "indeterminate": 7023
+      },
+      "materialization_status": "completed",
+      "output_sha256": "9cdaa1c04ce857bb1bfa998d61ba04f49b64e9f03282d60135600dbc4179ebe3",
+      "report_sha256": "7135572ad0f529186f0c178c08bc060a2bbe1355289ef576fda48a7624a6303a",
+      "rows": 9951,
+      "status": "approved"
+    },
+    {
+      "bytes": 79349,
+      "identity": "attack/scapy/iot_mqtt_bruteforce/L3/run02",
+      "included_rows": 2924,
+      "label_counts": {
+        "attack": 2924,
+        "indeterminate": 6987
+      },
+      "materialization_status": "completed",
+      "output_sha256": "566075ad1a77e7b3790213a86ae85218a70b456a2f122c73413cee9129d92269",
+      "report_sha256": "79b478b67fd49dd6c5a0411ca2d1c06f8f6104e95aa662e61ec72e008224f0da",
+      "rows": 9911,
+      "status": "approved"
+    },
+    {
+      "bytes": 80440,
+      "identity": "attack/scapy/iot_mqtt_bruteforce/L3/run03",
+      "included_rows": 2925,
+      "label_counts": {
+        "attack": 2925,
+        "indeterminate": 7022
+      },
+      "materialization_status": "completed",
+      "output_sha256": "47ea5b119e148ee98d2ec2e97b98d164a46e339cc13e447c9873b4ed41237f05",
+      "report_sha256": "04488d79c12c7d0e707bf175298f511071dffa20ca267d3afaef102b082ace47",
+      "rows": 9947,
+      "status": "approved"
+    },
+    {
+      "bytes": 232896,
+      "identity": "attack/scapy/iot_mqtt_publisher/L2/run01",
+      "included_rows": 10447,
+      "label_counts": {
+        "attack": 10447,
+        "indeterminate": 21977
+      },
+      "materialization_status": "completed",
+      "output_sha256": "92aa63107ea86ff43c503e663440bd27312ee9628b27ea2f003396c8fadb11e1",
+      "report_sha256": "49d00ced40da487f55f58513df3303b4456fd2fd2ab3d37ed37e8dbcb7d8fb4c",
+      "rows": 32424,
+      "status": "approved"
+    },
+    {
+      "bytes": 232963,
+      "identity": "attack/scapy/iot_mqtt_publisher/L2/run02",
+      "included_rows": 10444,
+      "label_counts": {
+        "attack": 10444,
+        "indeterminate": 21979
+      },
+      "materialization_status": "completed",
+      "output_sha256": "17a5f55465a298cfa2c520cdd47b037a4e77079e452d9a3e699e96cae30fd042",
+      "report_sha256": "b156d3efb4ff90055996858be5e2dd2c5d160f1b34a8502275a739cf9b69991d",
+      "rows": 32423,
+      "status": "approved"
+    },
+    {
+      "bytes": 233503,
+      "identity": "attack/scapy/iot_mqtt_publisher/L2/run03",
+      "included_rows": 10461,
+      "label_counts": {
+        "attack": 10461,
+        "indeterminate": 21978
+      },
+      "materialization_status": "completed",
+      "output_sha256": "1d95808db6f3f2a141d001ac26ac27807dad4cfdbacfb6931e04dcf6925df2cf",
+      "report_sha256": "d4b5825e41bd67bca1eb7e1bddd7816cc3f9836e7b7b4b05b94d026901fb3782",
+      "rows": 32439,
+      "status": "approved"
+    },
+    {
+      "bytes": 233175,
+      "identity": "attack/scapy/iot_mqtt_publisher/L3/run01",
+      "included_rows": 10452,
+      "label_counts": {
+        "attack": 10452,
+        "indeterminate": 21980
+      },
+      "materialization_status": "completed",
+      "output_sha256": "6dc610e78c5c2af694ca37b4885aeccc528aade15fd22a75146f7281627088a8",
+      "report_sha256": "827496774816b4fe2eff0baed9e57aafa00567f28974ba8c129ba6d9e9c23145",
+      "rows": 32432,
+      "status": "approved"
+    },
+    {
+      "bytes": 233565,
+      "identity": "attack/scapy/iot_mqtt_publisher/L3/run02",
+      "included_rows": 10445,
+      "label_counts": {
+        "attack": 10445,
+        "indeterminate": 21977
+      },
+      "materialization_status": "completed",
+      "output_sha256": "66e1bdb1f6e310c5c517dfb8696fca8cde432a8cda54ad435313b70721a62ee4",
+      "report_sha256": "2fa0c9c6ff764dae7af7642c082476938cb2d725d42c0124c32dc8d3b141e400",
+      "rows": 32422,
+      "status": "approved"
+    },
+    {
+      "bytes": 232871,
+      "identity": "attack/scapy/iot_mqtt_publisher/L3/run03",
+      "included_rows": 10447,
+      "label_counts": {
+        "attack": 10447,
+        "indeterminate": 21976
+      },
+      "materialization_status": "completed",
+      "output_sha256": "76f0c00624fb0a6855126d286504ecc10c57e1c75db50063da0a83395a5188a8",
+      "report_sha256": "e6499aec0b995814be1e308c23137230e5bdd11bc0130dd5acd455beb1eca21e",
+      "rows": 32423,
+      "status": "approved"
+    },
+    {
+      "bytes": 37466481,
+      "identity": "attack/scapy/iot_xrce_dds_udp_dos/L2/run01",
+      "included_rows": 1894936,
+      "label_counts": {
+        "attack": 1894936,
+        "indeterminate": 3804076
+      },
+      "materialization_status": "completed",
+      "output_sha256": "d964dc34348bbf67a63ce500f68583899f04fba88b960c2f5404e71b414bb1b9",
+      "report_sha256": "a1c6087e81dc61a53a408592455a8682d64c48d96d1c8637db28ddc8fc2f1c31",
+      "rows": 5699012,
+      "status": "approved"
+    },
+    {
+      "bytes": 35375095,
+      "identity": "attack/scapy/iot_xrce_dds_udp_dos/L2/run02",
+      "included_rows": 1772814,
+      "label_counts": {
+        "attack": 1772814,
+        "indeterminate": 3600450
+      },
+      "materialization_status": "completed",
+      "output_sha256": "584682d5c46ba9db50776bc1e2ecd29dd26f306ca8ed41d50de2a22d95a4e246",
+      "report_sha256": "41a3282607563d403cd243b94d066abb2604df602c5b838cea938ce418361a12",
+      "rows": 5373264,
+      "status": "approved"
+    },
+    {
+      "bytes": 36001655,
+      "identity": "attack/scapy/iot_xrce_dds_udp_dos/L2/run03",
+      "included_rows": 1810295,
+      "label_counts": {
+        "attack": 1810295,
+        "indeterminate": 3652861
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5258f071f7fe37e96239c476a8546d8a1e517fdbeba868f2181b715d5ec0784a",
+      "report_sha256": "f0cb493bbcf8aabf29a787723e00a8a35787c0f1537fdbc09e480271cbd87dec",
+      "rows": 5463156,
+      "status": "approved"
+    },
+    {
+      "bytes": 35858963,
+      "identity": "attack/scapy/iot_xrce_dds_udp_dos/L3/run01",
+      "included_rows": 1803264,
+      "label_counts": {
+        "attack": 1803264,
+        "indeterminate": 3639732
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2d3107a68b6837336f5d8c0303ddf97d3438e34f1ac7aef9e6beb5626426e6a4",
+      "report_sha256": "4041d2d8bd19d96a447b66c7503f0615c0104eeea44d63f192a7510b71efaabf",
+      "rows": 5442996,
+      "status": "approved"
+    },
+    {
+      "bytes": 37023644,
+      "identity": "attack/scapy/iot_xrce_dds_udp_dos/L3/run02",
+      "included_rows": 1859648,
+      "label_counts": {
+        "attack": 1859648,
+        "indeterminate": 3771007
+      },
+      "materialization_status": "completed",
+      "output_sha256": "11adcceb6193ed6197598a7e2bfd3dc34830a850fd0ae5b7b9491b3e260be94f",
+      "report_sha256": "5b1ef458499ebd5d7df822f5088b1884819b49fa9f3db405fc2fcdcdb45bfae7",
+      "rows": 5630655,
+      "status": "approved"
+    },
+    {
+      "bytes": 32539130,
+      "identity": "attack/scapy/iot_xrce_dds_udp_dos/L3/run03",
+      "included_rows": 1615442,
+      "label_counts": {
+        "attack": 1615442,
+        "indeterminate": 3334839
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f34f5f48e6f88f2e89e63079302c86b991affab44f72440378598a83a5184738",
+      "report_sha256": "038bdf8db6e4de6b8c651ec44b6935ceefa6780c8de13146a25635cf11fc8a61",
+      "rows": 4950281,
+      "status": "approved"
+    },
+    {
+      "bytes": 19370228,
+      "identity": "attack/scapy/iot_zenoh_pico_keepalive_flood/L2/run01",
+      "included_rows": 2975096,
+      "label_counts": {
+        "attack": 2975096,
+        "indeterminate": 40677
+      },
+      "materialization_status": "completed",
+      "output_sha256": "4ed7f5d36a0f97f341450c5524e869e454dbbf75ec291066aadba881f7ddcacb",
+      "report_sha256": "df9b9973c352e030bbda1043a9cbe3583307162c8a4267cc7dbd7fb8ed87ce23",
+      "rows": 3015773,
+      "status": "approved"
+    },
+    {
+      "bytes": 13719565,
+      "identity": "attack/scapy/iot_zenoh_pico_keepalive_flood/L2/run02",
+      "included_rows": 2116695,
+      "label_counts": {
+        "attack": 2116695,
+        "indeterminate": 33409
+      },
+      "materialization_status": "completed",
+      "output_sha256": "28d26895962b20a8e40b71d724c2d4a5f302f00304152738cb6cb1f2b72c57f6",
+      "report_sha256": "022d7f093c95a12329e748cd8fad043765cf56292642b67c604a1431fd493b5a",
+      "rows": 2150104,
+      "status": "approved"
+    },
+    {
+      "bytes": 19179909,
+      "identity": "attack/scapy/iot_zenoh_pico_keepalive_flood/L2/run03",
+      "included_rows": 2955865,
+      "label_counts": {
+        "attack": 2955865,
+        "indeterminate": 30677
+      },
+      "materialization_status": "completed",
+      "output_sha256": "84d6868d125544a1f5d3836460786b03abb016aecb841463778363664f5bfe82",
+      "report_sha256": "1fd56c25e08ebf37d1b2dd8f0e7cad9e42427b9b1b258e099d0a01af13e51510",
+      "rows": 2986542,
+      "status": "approved"
+    },
+    {
+      "bytes": 12806140,
+      "identity": "attack/scapy/iot_zenoh_pico_keepalive_flood/L3/run01",
+      "included_rows": 1971638,
+      "label_counts": {
+        "attack": 1971638,
+        "indeterminate": 28935
+      },
+      "materialization_status": "completed",
+      "output_sha256": "e45dbd711d3ec8a93773e1790161e9fa5d8139d563f56f724589acd54153cdcb",
+      "report_sha256": "a837828f8abd9905ea01e883845cffda05ed25b0ac7e6d05ce4d0261c366a5fe",
+      "rows": 2000573,
+      "status": "approved"
+    },
+    {
+      "bytes": 18984938,
+      "identity": "attack/scapy/iot_zenoh_pico_keepalive_flood/L3/run02",
+      "included_rows": 2927613,
+      "label_counts": {
+        "attack": 2927613,
+        "indeterminate": 26503
+      },
+      "materialization_status": "completed",
+      "output_sha256": "8940eaba3f435243a403a8c143a2ced94bb73058329121c385ba2006a1102643",
+      "report_sha256": "1de2d5bad2a351a3756dbca53aece9765277023fce9040bf05e25138fe337bb2",
+      "rows": 2954116,
+      "status": "approved"
+    },
+    {
+      "bytes": 18309276,
+      "identity": "attack/scapy/iot_zenoh_pico_keepalive_flood/L3/run03",
+      "included_rows": 2807710,
+      "label_counts": {
+        "attack": 2807710,
+        "indeterminate": 50591
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a4925f282144da2fc5ac3bdd72e56cae69fa133910d14a3964c94924374fb590",
+      "report_sha256": "0fae1d8e2a6a5e38aec188699ca1a0a1136dde24cdde9051594d32a688d804c4",
+      "rows": 2858301,
+      "status": "approved"
+    },
+    {
+      "bytes": 83782,
+      "identity": "attack/scapy/iot_zenoh_pico_memory_exhaustion/L2/run01",
+      "included_rows": 7634,
+      "label_counts": {
+        "attack": 7634,
+        "indeterminate": 1870
+      },
+      "materialization_status": "completed",
+      "output_sha256": "706fdb5b5f6dbde1736060f4ec6c32bddf47638f82b0d3fac477d7b70845b648",
+      "report_sha256": "f271fdb01f8eaee8397852e0aef796bd5878bb370e6d5d7291489d0420533671",
+      "rows": 9504,
+      "status": "approved"
+    },
+    {
+      "bytes": 83995,
+      "identity": "attack/scapy/iot_zenoh_pico_memory_exhaustion/L2/run02",
+      "included_rows": 7594,
+      "label_counts": {
+        "attack": 7594,
+        "indeterminate": 1865
+      },
+      "materialization_status": "completed",
+      "output_sha256": "8de6620a75d318738ea76db5b099a79843f22d0d212ad908d976317cd2d1c103",
+      "report_sha256": "30a0692e4960c1d40334aa17a0d9bf79e6e398f468a86ebf8ab89c91e78e4cc9",
+      "rows": 9459,
+      "status": "approved"
+    },
+    {
+      "bytes": 83965,
+      "identity": "attack/scapy/iot_zenoh_pico_memory_exhaustion/L2/run03",
+      "included_rows": 7605,
+      "label_counts": {
+        "attack": 7605,
+        "indeterminate": 1856
+      },
+      "materialization_status": "completed",
+      "output_sha256": "fea5593935c730ce8f7ab04897bc4fcdcc7f6629abd6e4c4f9e6df6e51e4dfb1",
+      "report_sha256": "c0d33f4ee232cddc4d4653fef2a3517ee72fa7c1587758d70f74e7ffbd69803e",
+      "rows": 9461,
+      "status": "approved"
+    },
+    {
+      "bytes": 84105,
+      "identity": "attack/scapy/iot_zenoh_pico_memory_exhaustion/L3/run01",
+      "included_rows": 7646,
+      "label_counts": {
+        "attack": 7646,
+        "indeterminate": 1846
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2ffa57e39dbb00359ea76df5ce796e2b6f2a790b245e61dc3b6ebedbc1aa012b",
+      "report_sha256": "005aedb4206685d3b2519f35005da5943ff7d97312360c7aebe18c5af3280be5",
+      "rows": 9492,
+      "status": "approved"
+    },
+    {
+      "bytes": 85424,
+      "identity": "attack/scapy/iot_zenoh_pico_memory_exhaustion/L3/run02",
+      "included_rows": 7675,
+      "label_counts": {
+        "attack": 7675,
+        "indeterminate": 2015
+      },
+      "materialization_status": "completed",
+      "output_sha256": "ec4fcc4c3246b1e47b7dfeffe75a145a366e17b088f63ae13e901396d9f79819",
+      "report_sha256": "68f75a29d99f319a8eb8e476ecd688ed997d2114cce66019d7f9485affb62a86",
+      "rows": 9690,
+      "status": "approved"
+    },
+    {
+      "bytes": 82656,
+      "identity": "attack/scapy/iot_zenoh_pico_memory_exhaustion/L3/run03",
+      "included_rows": 7666,
+      "label_counts": {
+        "attack": 7666,
+        "indeterminate": 1868
+      },
+      "materialization_status": "completed",
+      "output_sha256": "064776106face1ac996dbf4b72b3aef07f06d69a0882763f5a6db88d73750c66",
+      "report_sha256": "00f3df5364a6b1d0770bca17b05aac23e9f9813fbae0916cf97f309321a1b19d",
+      "rows": 9534,
+      "status": "approved"
+    },
+    {
+      "bytes": 417111,
+      "identity": "attack/scapy/recon_ping_sweep/L2/run01",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 64747
+      },
+      "materialization_status": "completed",
+      "output_sha256": "4f9e0937f19df63096e57199d98382171b8f44ef038d746726b99998bb3930ce",
+      "report_sha256": "aa57f9eb41971860b23980f47ee582d6098c9e65847924afa89340f3860f3362",
+      "rows": 64791,
+      "status": "approved"
+    },
+    {
+      "bytes": 410444,
+      "identity": "attack/scapy/recon_ping_sweep/L2/run02",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 63794
+      },
+      "materialization_status": "completed",
+      "output_sha256": "afc0258527f71029ec27c0108ea698c1bcdefd5cfcb16fe13a52f0a74c29da65",
+      "report_sha256": "2869ea8c0b72bffa732313f6ab9fcc81d880803404883d48a2f48c2f57045a9c",
+      "rows": 63838,
+      "status": "approved"
+    },
+    {
+      "bytes": 434908,
+      "identity": "attack/scapy/recon_ping_sweep/L2/run03",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 67624
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a6158d0a9ed4d0fb167e8ef165f69242e79c0adcd8921071a9563822b8efb30b",
+      "report_sha256": "ce9f0c0b45a8864e76df99d470c265ee3031a9de1399b9c50f864cedf45226e6",
+      "rows": 67668,
+      "status": "approved"
+    },
+    {
+      "bytes": 423842,
+      "identity": "attack/scapy/recon_ping_sweep/L3/run01",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 65821
+      },
+      "materialization_status": "completed",
+      "output_sha256": "7f3d81d58137061071c87a6700490754cf7e7c1bae60d740d6ecb115ff41d192",
+      "report_sha256": "1bf207a3b3fb5fd6fc867a97a324a1466f127c66c3922853116a8db08ae516ce",
+      "rows": 65865,
+      "status": "approved"
+    },
+    {
+      "bytes": 413607,
+      "identity": "attack/scapy/recon_ping_sweep/L3/run02",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 64309
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f8807f392d1b8ddb33a0e8fa1db762c0751442b20ac486419947f084646d1924",
+      "report_sha256": "bece388af84c03619e60a5d6da81105f04d1011d91a8c2f32f15d84a12aed41a",
+      "rows": 64353,
+      "status": "approved"
+    },
+    {
+      "bytes": 428987,
+      "identity": "attack/scapy/recon_ping_sweep/L3/run03",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 66579
+      },
+      "materialization_status": "completed",
+      "output_sha256": "406f985897b3b957bbc242369363027ab981ce6d462ea30bc469b7c97dca322d",
+      "report_sha256": "543487e3b7be60e4f69ddec6cffd75dde8991063fef8e2ef54b01f744b0899cc",
+      "rows": 66623,
+      "status": "approved"
+    },
+    {
+      "bytes": 84713,
+      "identity": "attack/scapy/recon_port_scanner_aggressive/L2/run01",
+      "included_rows": 5604,
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 5007
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f19b569f6904ffc3da20c29c4bbc0518834d8fa08e8e61d9bad9f9c5bf9fa4fc",
+      "report_sha256": "b3117e83e71bda5bf09f5cba691fd433200a55c7c7d1df90e61eb6ecd2f0ebee",
+      "rows": 10611,
+      "status": "approved"
+    },
+    {
+      "bytes": 84445,
+      "identity": "attack/scapy/recon_port_scanner_aggressive/L2/run02",
+      "included_rows": 5564,
+      "label_counts": {
+        "attack": 5564,
+        "indeterminate": 5039
+      },
+      "materialization_status": "completed",
+      "output_sha256": "1ea253c17760e1be5d11b21192bd0897a417732b0012c9e5ad0371d13fc184fd",
+      "report_sha256": "e89d0fe3f449c379ddf12b74a0ad95c92ea513542f51328be7398910b6b1be3e",
+      "rows": 10603,
+      "status": "approved"
+    },
+    {
+      "bytes": 83618,
+      "identity": "attack/scapy/recon_port_scanner_aggressive/L2/run03",
+      "included_rows": 5604,
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 4827
+      },
+      "materialization_status": "completed",
+      "output_sha256": "4253e64fa549ed6249c78bd249c3232d6c4a44ede83a87714f2c073fa8e89c45",
+      "report_sha256": "3984655bdb217a7c0f2010c0f95353daaf7de64d02e266c0f25144641683b76a",
+      "rows": 10431,
+      "status": "approved"
+    },
+    {
+      "bytes": 85338,
+      "identity": "attack/scapy/recon_port_scanner_aggressive/L3/run01",
+      "included_rows": 5564,
+      "label_counts": {
+        "attack": 5564,
+        "indeterminate": 5155
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c3f8078c8da9df12b53e79f8b4e10e38aa171df9256aec87e30148f94b4ba879",
+      "report_sha256": "295cd6d8cdea7d4bcd639dd37d48ec3b17044e4544ceeb7d22ace2ec1848123d",
+      "rows": 10719,
+      "status": "approved"
+    },
+    {
+      "bytes": 83399,
+      "identity": "attack/scapy/recon_port_scanner_aggressive/L3/run02",
+      "included_rows": 5606,
+      "label_counts": {
+        "attack": 5606,
+        "indeterminate": 4834
+      },
+      "materialization_status": "completed",
+      "output_sha256": "382a1d3c20479821776c8edeb0442a231d221b42ba87d77fbfb2a461e2e8c058",
+      "report_sha256": "35e7a5441e22db17bea531d5ac667d9de6d776774606982d699069eaab94a9da",
+      "rows": 10440,
+      "status": "approved"
+    },
+    {
+      "bytes": 84412,
+      "identity": "attack/scapy/recon_port_scanner_aggressive/L3/run03",
+      "included_rows": 5604,
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 4973
+      },
+      "materialization_status": "completed",
+      "output_sha256": "b7e0b25035d828019c0e7123d9d36b2c7afd3f7f800c49f44ca14cbe58e9e1d1",
+      "report_sha256": "e1175f552fec27bb495cda4f33f1badada84cf32c07bc755ab39d881dbb829bd",
+      "rows": 10577,
+      "status": "approved"
+    },
+    {
+      "bytes": 93080,
+      "identity": "attack/scapy/recon_port_scanner_os/L2/run01",
+      "included_rows": 4990,
+      "label_counts": {
+        "attack": 4990,
+        "indeterminate": 6739
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5fb29db27ff5c54a4b13c63bcf7c668183c5966fc4519d6232787cc31fc2f720",
+      "report_sha256": "83ba4987facaf4e26501818606c81b913cb69e4b547d4f4131be00e8de4febbf",
+      "rows": 11729,
+      "status": "approved"
+    },
+    {
+      "bytes": 92289,
+      "identity": "attack/scapy/recon_port_scanner_os/L2/run02",
+      "included_rows": 4998,
+      "label_counts": {
+        "attack": 4998,
+        "indeterminate": 6612
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2a0743bd15066ee7ee6dda8e7a506b2756f17d616b0484a83e4c39a6ea8428a0",
+      "report_sha256": "c8b918726fd3ec352af23840bdad5f1c9479341793fdc88bd03ee0f7305b2438",
+      "rows": 11610,
+      "status": "approved"
+    },
+    {
+      "bytes": 93324,
+      "identity": "attack/scapy/recon_port_scanner_os/L2/run03",
+      "included_rows": 5030,
+      "label_counts": {
+        "attack": 5030,
+        "indeterminate": 6738
+      },
+      "materialization_status": "completed",
+      "output_sha256": "31589f576350e2103085361dde02458782c09d578d83d21a64dba2987da502d2",
+      "report_sha256": "dc9456842492f6be5f5393ed937556153bd59dd7b323e42937758ffde7d53d0b",
+      "rows": 11768,
+      "status": "approved"
+    },
+    {
+      "bytes": 96729,
+      "identity": "attack/scapy/recon_port_scanner_os/L3/run01",
+      "included_rows": 5030,
+      "label_counts": {
+        "attack": 5030,
+        "indeterminate": 7032
+      },
+      "materialization_status": "completed",
+      "output_sha256": "9ab72a9c2d508d4d28183c2334626109da780e79635bd182aa7cec602858789a",
+      "report_sha256": "9157aea2e21cd7a709ac15fd552b58c5ce5939d7dd45d076fdb3b1da013bd6b3",
+      "rows": 12062,
+      "status": "approved"
+    },
+    {
+      "bytes": 92451,
+      "identity": "attack/scapy/recon_port_scanner_os/L3/run02",
+      "included_rows": 5038,
+      "label_counts": {
+        "attack": 5038,
+        "indeterminate": 6612
+      },
+      "materialization_status": "completed",
+      "output_sha256": "530e78631e491c914b9002ca8cee68d0ad4918fee9afe197c4ffee806118ad08",
+      "report_sha256": "b6597dfe93bbb9b60658aab33989455499e1d7d46ed784efae75bb1211a09c72",
+      "rows": 11650,
+      "status": "approved"
+    },
+    {
+      "bytes": 92527,
+      "identity": "attack/scapy/recon_port_scanner_os/L3/run03",
+      "included_rows": 4994,
+      "label_counts": {
+        "attack": 4994,
+        "indeterminate": 6670
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c76251195754f41b2d42f02168e04921c02db60819df233ce18dbd0094f3f642",
+      "report_sha256": "40182bebdc141ff0cb2cb468d4c80963c209091cd06ea5c3954bd415e9c4be0f",
+      "rows": 11664,
+      "status": "approved"
+    },
+    {
+      "bytes": 78948,
+      "identity": "attack/scapy/recon_port_scanner_tcp/L2/run01",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5764
+      },
+      "materialization_status": "completed",
+      "output_sha256": "fa904ce044d72ddc9e81b5de30bd82b425495b39b897cfd950ae89111ab2d9af",
+      "report_sha256": "56f304b3a09704df09f3ce36fa803ac28e322990fbadeb35bf1f89589eb90111",
+      "rows": 9848,
+      "status": "approved"
+    },
+    {
+      "bytes": 77517,
+      "identity": "attack/scapy/recon_port_scanner_tcp/L2/run02",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5549
+      },
+      "materialization_status": "completed",
+      "output_sha256": "aefc9a0c37f46318915e25515c869d1d365dd6499d9de3b53b70af1eccce07a9",
+      "report_sha256": "4ca01ff80eb3928bbcb14af1d2870ab7299958605dc3a818d3299f3b0a59a35c",
+      "rows": 9633,
+      "status": "approved"
+    },
+    {
+      "bytes": 77665,
+      "identity": "attack/scapy/recon_port_scanner_tcp/L2/run03",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5588
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a55a53d74443966a113906be635da2dfac7280259112e032863c73167e3ecff0",
+      "report_sha256": "a242c2d108b1bdd46d0ceb04982099f3c819b200c0a9f703ad797a6986fa20fb",
+      "rows": 9672,
+      "status": "approved"
+    },
+    {
+      "bytes": 78021,
+      "identity": "attack/scapy/recon_port_scanner_tcp/L3/run01",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5638
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a6ff22cda230fb640878439430bcfa83f20b72efa81dac09235eafadff6f0459",
+      "report_sha256": "de0a2d975cb2518161a387a3fa89fad0a0f6f89449141af380d44f826cef8b34",
+      "rows": 9722,
+      "status": "approved"
+    },
+    {
+      "bytes": 77752,
+      "identity": "attack/scapy/recon_port_scanner_tcp/L3/run02",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5620
+      },
+      "materialization_status": "completed",
+      "output_sha256": "0ff455236b4b05f5ad37e35d8c4574945348a38d10658c362ca7e1505502f6c5",
+      "report_sha256": "b490058f054858deb3cc126f5b1a676811326a2f9c55d807651ba1983853b21b",
+      "rows": 9704,
+      "status": "approved"
+    },
+    {
+      "bytes": 77063,
+      "identity": "attack/scapy/recon_port_scanner_tcp/L3/run03",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5505
+      },
+      "materialization_status": "completed",
+      "output_sha256": "50606864e61822ff52191f751a029451066043817462fefd2d92411451ff6545",
+      "report_sha256": "5b4818cb70985f025ca7813158bffc10ac1ebe2a9dad4875e16d6bc6fa210996",
+      "rows": 9589,
+      "status": "approved"
+    },
+    {
+      "bytes": 54676,
+      "identity": "attack/scapy/recon_port_scanner_udp/L2/run01",
+      "included_rows": 1146,
+      "label_counts": {
+        "attack": 1146,
+        "indeterminate": 4764
+      },
+      "materialization_status": "completed",
+      "output_sha256": "40b19d3ac953b75f5248bca00f4a5e62484544f9642a8dfda57ff9048b1ede8c",
+      "report_sha256": "7597c8c239ca8dfe98c3b8806bf8777310e333ed2f1bff468eacdcc1d23c2a62",
+      "rows": 5910,
+      "status": "approved"
+    },
+    {
+      "bytes": 55997,
+      "identity": "attack/scapy/recon_port_scanner_udp/L2/run02",
+      "included_rows": 1134,
+      "label_counts": {
+        "attack": 1134,
+        "indeterminate": 4944
+      },
+      "materialization_status": "completed",
+      "output_sha256": "047d682b104bfe95aa5b12f0af4205ee23cf96f57948834bff20bb348ce845bf",
+      "report_sha256": "a33ebaf2a0e55a85a0c55d28e4e49c70cd26f192febe97c0111ef75dd3c83301",
+      "rows": 6078,
+      "status": "approved"
+    },
+    {
+      "bytes": 54273,
+      "identity": "attack/scapy/recon_port_scanner_udp/L2/run03",
+      "included_rows": 1144,
+      "label_counts": {
+        "attack": 1144,
+        "indeterminate": 4727
+      },
+      "materialization_status": "completed",
+      "output_sha256": "983d97ebe9d085e64f54e89520f7531f1a85f0a776b703bdbc0454f0d6fe46ea",
+      "report_sha256": "5ed499e33330449ec3cd7c51ceec92f9d68f35ddef7284f33977a4d37fa0008a",
+      "rows": 5871,
+      "status": "approved"
+    },
+    {
+      "bytes": 55727,
+      "identity": "attack/scapy/recon_port_scanner_udp/L3/run01",
+      "included_rows": 1134,
+      "label_counts": {
+        "attack": 1134,
+        "indeterminate": 4937
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2de2729cfdd4bf4fb1cf3ad28f34dc7022e039ed92d8197ceb6fef515558717f",
+      "report_sha256": "cba982067dfa5dd7f6fc12efacdff6739f9f25d9f673a0345c2f5757e8b29cae",
+      "rows": 6071,
+      "status": "approved"
+    },
+    {
+      "bytes": 54496,
+      "identity": "attack/scapy/recon_port_scanner_udp/L3/run02",
+      "included_rows": 1138,
+      "label_counts": {
+        "attack": 1138,
+        "indeterminate": 4735
+      },
+      "materialization_status": "completed",
+      "output_sha256": "94bb399235e4221d721b81d419ee6ff2f534bc4aaae3fc1bb96cb677fe645b77",
+      "report_sha256": "c772d13aa65f935817615ce700ff071247c84f87d26a3f2e46c9eadd42ed9761",
+      "rows": 5873,
+      "status": "approved"
+    },
+    {
+      "bytes": 54530,
+      "identity": "attack/scapy/recon_port_scanner_udp/L3/run03",
+      "included_rows": 1134,
+      "label_counts": {
+        "attack": 1134,
+        "indeterminate": 4749
+      },
+      "materialization_status": "completed",
+      "output_sha256": "990d64f278eeae4d229268f022f965754edc81c5c324b5f5fbe9603806d7f23a",
+      "report_sha256": "0acde1eacc4dd1e8ceed8dfec33d851363f7e004d8880855c7a0363c07f01632",
+      "rows": 5883,
+      "status": "approved"
+    },
+    {
+      "bytes": 123272,
+      "identity": "attack/scapy/recon_port_scanner_vuln/L2/run01",
+      "included_rows": 4274,
+      "label_counts": {
+        "attack": 4274,
+        "indeterminate": 11803
+      },
+      "materialization_status": "completed",
+      "output_sha256": "69ae877a10e77c44f072e183acd6cca5b78090dbce9d1667eef8b0ee74f48e22",
+      "report_sha256": "6886c3b60d7715dbbcb24cb5ba7f119390478f566c1cb6bf36248d57aa081cdf",
+      "rows": 16077,
+      "status": "approved"
+    },
+    {
+      "bytes": 122212,
+      "identity": "attack/scapy/recon_port_scanner_vuln/L2/run02",
+      "included_rows": 4278,
+      "label_counts": {
+        "attack": 4278,
+        "indeterminate": 11661
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f4734a04f20676ca47f4a921d7197b33ff1690c225224ead30fa5e4bd3539f3b",
+      "report_sha256": "310e2318db92709e8b3181561f4005908e1665ebd56dae4ac8fd9db1a1afd246",
+      "rows": 15939,
+      "status": "approved"
+    },
+    {
+      "bytes": 123188,
+      "identity": "attack/scapy/recon_port_scanner_vuln/L2/run03",
+      "included_rows": 4278,
+      "label_counts": {
+        "attack": 4278,
+        "indeterminate": 11794
+      },
+      "materialization_status": "completed",
+      "output_sha256": "af6351d6bb5083c497518aa2cc705a3502464a6d8e0b9f2ba4cb0884bb3a6fac",
+      "report_sha256": "ec83e7f996feda8bb876c0a2a41e419ede7db679b246816b7a4fa65e26b18bf8",
+      "rows": 16072,
+      "status": "approved"
+    },
+    {
+      "bytes": 120615,
+      "identity": "attack/scapy/recon_port_scanner_vuln/L3/run01",
+      "included_rows": 4280,
+      "label_counts": {
+        "attack": 4280,
+        "indeterminate": 11481
+      },
+      "materialization_status": "completed",
+      "output_sha256": "9f6b559d3c2d1b0a5bd6c9e2b079a43b6efe65bbd5cbf66b1001bab010a346d3",
+      "report_sha256": "a1bead109c5265699da26c3df9a00608e67d8c99e2def81d1e8c9dba3a467d52",
+      "rows": 15761,
+      "status": "approved"
+    },
+    {
+      "bytes": 123197,
+      "identity": "attack/scapy/recon_port_scanner_vuln/L3/run02",
+      "included_rows": 4284,
+      "label_counts": {
+        "attack": 4284,
+        "indeterminate": 11766
+      },
+      "materialization_status": "completed",
+      "output_sha256": "e1a6525c1f38b4507184eb7f4866f99c3a3cb1a355d801392405e6d6534f1fd5",
+      "report_sha256": "19f814b2c156ca44e6e7e673b72e1d0a99aa79715ef11e83e521a084e8bd6857",
+      "rows": 16050,
+      "status": "approved"
+    },
+    {
+      "bytes": 124256,
+      "identity": "attack/scapy/recon_port_scanner_vuln/L3/run03",
+      "included_rows": 4274,
+      "label_counts": {
+        "attack": 4274,
+        "indeterminate": 11959
+      },
+      "materialization_status": "completed",
+      "output_sha256": "1ee8eeb1ea3acb88c2b35eaac63237e153a20b36242c87d85832a09c3f373f34",
+      "report_sha256": "9c0ffd399306550de9fdcc66fd1e3140435e21342684b64dbb21692715bff413",
+      "rows": 16233,
+      "status": "approved"
+    },
+    {
+      "bytes": 49746,
+      "identity": "attack/scapy/recon_smb_enum/L2/run01",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 2922
+      },
+      "materialization_status": "completed",
+      "output_sha256": "3130f25a5adbb91f67400338893d06cf7739086343f4a2a59b2394da1e88ee45",
+      "report_sha256": "0df5ca260ad724a1929962d616c07578c1e2a1fc5e8155614ca1724bc0635fde",
+      "rows": 4856,
+      "status": "approved"
+    },
+    {
+      "bytes": 56420,
+      "identity": "attack/scapy/recon_smb_enum/L2/run02",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 3967
+      },
+      "materialization_status": "completed",
+      "output_sha256": "d87bc5148485b19aeae114f6b5a776eb4a9403bc5e5dd3887055548b25ce1e3e",
+      "report_sha256": "4191fc79bd113eec7b2e12791eda42a2c7c4d8b931bbd32ae155fb44c7cc6c28",
+      "rows": 5901,
+      "status": "approved"
+    },
+    {
+      "bytes": 56707,
+      "identity": "attack/scapy/recon_smb_enum/L2/run03",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 4017
+      },
+      "materialization_status": "completed",
+      "output_sha256": "df69d8e2ff50b3faffc9de7e5fbd1a2fdfc5afc736075cdd1d661c43efbc68ee",
+      "report_sha256": "d3181944411bdf286bccacebc356c7662de6a8044052933cfd8013dc6aa7f392",
+      "rows": 5951,
+      "status": "approved"
+    },
+    {
+      "bytes": 46683,
+      "identity": "attack/scapy/recon_smb_enum/L3/run01",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 2646
+      },
+      "materialization_status": "completed",
+      "output_sha256": "771e76dd1141f2179dac0dcb8080e6b680e2e702e17d2e1d1b2361984e71efa8",
+      "report_sha256": "23fe3790f6faf3d8d4c037272bfa862d34729624e3e94e68ee0d191cb9a27cae",
+      "rows": 4580,
+      "status": "approved"
+    },
+    {
+      "bytes": 57217,
+      "identity": "attack/scapy/recon_smb_enum/L3/run02",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 4123
+      },
+      "materialization_status": "completed",
+      "output_sha256": "db8b4f93dca2b64e280c1f9a2269181685297c5e851f9e6278f07bfb61c4c9a9",
+      "report_sha256": "2641d0146d95a5953b12b720f5e8934beb4fafdcae3b78511489c1f8ade8f71b",
+      "rows": 6057,
+      "status": "approved"
+    },
+    {
+      "bytes": 55940,
+      "identity": "attack/scapy/recon_smb_enum/L3/run03",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 3922
+      },
+      "materialization_status": "completed",
+      "output_sha256": "446dfe4d8521c1c4f001dd340fc682a4754c57a7e0eed24c9c8b9767aca633d5",
+      "report_sha256": "22d1bcafc99b8cd614640f04102da6fc8dff0895afe9af3d952ac9078fc41ab2",
+      "rows": 5856,
+      "status": "approved"
+    },
+    {
+      "bytes": 53916,
+      "identity": "attack/scapy/recon_snmp_scanner/L2/run01",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5608
+      },
+      "materialization_status": "completed",
+      "output_sha256": "91453470041a12a3a4af9e1c8837a0c83d94e1e1dfd0299cbe294c0c0b0745a7",
+      "report_sha256": "dacc68d74e87986a72952fecee28b0191ee52fe958a6319e195d81657a706e99",
+      "rows": 5848,
+      "status": "approved"
+    },
+    {
+      "bytes": 55559,
+      "identity": "attack/scapy/recon_snmp_scanner/L2/run02",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5882
+      },
+      "materialization_status": "completed",
+      "output_sha256": "00f1a887788caa29fcb5a76bf254b86a465e9116a8f033b77ecb433fd2e6c51b",
+      "report_sha256": "2559ed10b9c58dc7d3031aa5039c446fbd7629a0d360216a157bf21eb9f6a6e9",
+      "rows": 6122,
+      "status": "approved"
+    },
+    {
+      "bytes": 53323,
+      "identity": "attack/scapy/recon_snmp_scanner/L2/run03",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5563
+      },
+      "materialization_status": "completed",
+      "output_sha256": "128a826c83ab260db939a066856281a0e70c493bc348c9e6c94629a94e0b9b90",
+      "report_sha256": "e513fc63dd74c18cf1d18ca6df2e31854210b121066b1c16d427637971e46991",
+      "rows": 5803,
+      "status": "approved"
+    },
+    {
+      "bytes": 54945,
+      "identity": "attack/scapy/recon_snmp_scanner/L3/run01",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5741
+      },
+      "materialization_status": "completed",
+      "output_sha256": "bc7e1d592138ebaab68deef7117c934be5e080ca68a03aa1b7760691c3e602e3",
+      "report_sha256": "883084c5d63076440c396cd4e7ee97ad52cd271691db4a9505a596213956be91",
+      "rows": 5981,
+      "status": "approved"
+    },
+    {
+      "bytes": 57037,
+      "identity": "attack/scapy/recon_snmp_scanner/L3/run02",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5959
+      },
+      "materialization_status": "completed",
+      "output_sha256": "0f44fa1970fd420b3b021c14a1bc6ccfa8a1443dd664dbf569f0e66c3181c99a",
+      "report_sha256": "a50e4376444e561569a150da145a897185ef506ba1123bf4003586deae72acbd",
+      "rows": 6199,
+      "status": "approved"
+    },
+    {
+      "bytes": 53188,
+      "identity": "attack/scapy/recon_snmp_scanner/L3/run03",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5527
+      },
+      "materialization_status": "completed",
+      "output_sha256": "8d8a7e1c0b9f7e2479cc51823223c00e7e1e0de58deb0896026a17f3e6c5499b",
+      "report_sha256": "f4f6c148ffd29d22c0fbac3d29ea517a3776146b600a70232cd78702dd34f832",
+      "rows": 5767,
+      "status": "approved"
+    },
+    {
+      "bytes": 22852,
+      "identity": "attack/tshark/bf_ssh/L2/run01",
+      "included_rows": 844,
+      "label_counts": {
+        "attack": 844,
+        "indeterminate": 378
+      },
+      "materialization_status": "completed",
+      "output_sha256": "356faafb5c6f2d9c8bad12a9f78e2e79aa95428daf4b70fcacdada054cf74516",
+      "report_sha256": "6848960af827cb2beb90d0fc1d11cc0c77d5eef70465d5f80a9598ea416d2b27",
+      "rows": 1222,
+      "status": "approved"
+    },
+    {
+      "bytes": 22816,
+      "identity": "attack/tshark/bf_ssh/L2/run02",
+      "included_rows": 894,
+      "label_counts": {
+        "attack": 894,
+        "indeterminate": 326
+      },
+      "materialization_status": "completed",
+      "output_sha256": "b2204c05c80f248829f3eb30e332c4d330880967b88e2d5ce9274bec626a8fba",
+      "report_sha256": "9d5857b493e7c258b564546cf0a532a5392e546abe1c9cf433edd4e1e8a2e7c4",
+      "rows": 1220,
+      "status": "approved"
+    },
+    {
+      "bytes": 23025,
+      "identity": "attack/tshark/bf_ssh/L2/run03",
+      "included_rows": 929,
+      "label_counts": {
+        "attack": 929,
+        "indeterminate": 327
+      },
+      "materialization_status": "completed",
+      "output_sha256": "11db25dd8c1cd6fc5e7af5223f0cf3f4362ced3215689c6572f4c684c26dc922",
+      "report_sha256": "b43bb4a6873f8078c1ea79a8da0c730d8ae50feeff83c26110f5295df8022fcd",
+      "rows": 1256,
+      "status": "approved"
+    },
+    {
+      "bytes": 23205,
+      "identity": "attack/tshark/bf_ssh/L3/run01",
+      "included_rows": 898,
+      "label_counts": {
+        "attack": 898,
+        "indeterminate": 381
+      },
+      "materialization_status": "completed",
+      "output_sha256": "11178dc9b5f7e212248f4c2ee0d4adc0025b1e6d31e88e461a79f21e3b3aac07",
+      "report_sha256": "83bb4b51e0674eb7aec52b3fe1be91c2a2eff759d35e706a0bded0686e9ec298",
+      "rows": 1279,
+      "status": "approved"
+    },
+    {
+      "bytes": 23201,
+      "identity": "attack/tshark/bf_ssh/L3/run02",
+      "included_rows": 956,
+      "label_counts": {
+        "attack": 956,
+        "indeterminate": 322
+      },
+      "materialization_status": "completed",
+      "output_sha256": "56c1f0fd0e03f576dcdfddaf1c6826c6a73d8917bbd2d718124b67962cedf0c0",
+      "report_sha256": "3fc66e401d14614e8a2a5e39860e10fc7908e58c115757b62504d705a15faca0",
+      "rows": 1278,
+      "status": "approved"
+    },
+    {
+      "bytes": 23204,
+      "identity": "attack/tshark/bf_ssh/L3/run03",
+      "included_rows": 889,
+      "label_counts": {
+        "attack": 889,
+        "indeterminate": 392
+      },
+      "materialization_status": "completed",
+      "output_sha256": "b032741d8c4e2b1e374e535e831c7c365ff1f5210898b6877e0716d1c1291231",
+      "report_sha256": "7e9a40ad8dba7ae1e277028add3681f4ededabac59db32196f8c078bd7e3e5c4",
+      "rows": 1281,
+      "status": "approved"
+    },
+    {
+      "bytes": 33236,
+      "identity": "attack/tshark/bf_telnet/L2/run01",
+      "included_rows": 2357,
+      "label_counts": {
+        "attack": 2357,
+        "indeterminate": 363
+      },
+      "materialization_status": "completed",
+      "output_sha256": "e1ce843667d26bdbed357976951e1cd03dc0936f7533526b03ea7d27e915ba94",
+      "report_sha256": "6bff4d65d9d1c52566824d62a62a5494ca6c9cf495bba49ee94aa3d7ecbb647f",
+      "rows": 2720,
+      "status": "approved"
+    },
+    {
+      "bytes": 33399,
+      "identity": "attack/tshark/bf_telnet/L2/run02",
+      "included_rows": 2381,
+      "label_counts": {
+        "attack": 2381,
+        "indeterminate": 378
+      },
+      "materialization_status": "completed",
+      "output_sha256": "55f2ef17a92cf6affa9638f5eae567ec36b3d59826eb0e8c02834acfd555b7ef",
+      "report_sha256": "7d66abfc639a0c66c1a63368270c0ddcb76ef74d020e9e5305034781d3ed2429",
+      "rows": 2759,
+      "status": "approved"
+    },
+    {
+      "bytes": 33630,
+      "identity": "attack/tshark/bf_telnet/L2/run03",
+      "included_rows": 2393,
+      "label_counts": {
+        "attack": 2393,
+        "indeterminate": 370
+      },
+      "materialization_status": "completed",
+      "output_sha256": "14b33b266f308b3f315fdbff309c5592229a4ba3c6619779bdb263f24028fd3e",
+      "report_sha256": "defad512d4f9b517a493575350d39edcb2b672f22bdce4b597dbfb97f77b8b81",
+      "rows": 2763,
+      "status": "approved"
+    },
+    {
+      "bytes": 33686,
+      "identity": "attack/tshark/bf_telnet/L3/run01",
+      "included_rows": 2424,
+      "label_counts": {
+        "attack": 2424,
+        "indeterminate": 369
+      },
+      "materialization_status": "completed",
+      "output_sha256": "6e5735288344147a7887d89b189f5b5acc9a2fea8c7e80eb839c346a5bace8c4",
+      "report_sha256": "7b1c9c28073c46d1ded1fa23a037f1bd5e9167be6a0bf1b641ae87af2223345e",
+      "rows": 2793,
+      "status": "approved"
+    },
+    {
+      "bytes": 33654,
+      "identity": "attack/tshark/bf_telnet/L3/run02",
+      "included_rows": 2402,
+      "label_counts": {
+        "attack": 2402,
+        "indeterminate": 371
+      },
+      "materialization_status": "completed",
+      "output_sha256": "958a7a98dc9d570015fe69881e1fec042930580af97c7b9f9dae8ba8bcae02c3",
+      "report_sha256": "e17918e89a7566ffe7682b0e76a20ca57a16e31b0fc2a21fe4dba9f49484c249",
+      "rows": 2773,
+      "status": "approved"
+    },
+    {
+      "bytes": 33397,
+      "identity": "attack/tshark/bf_telnet/L3/run03",
+      "included_rows": 2374,
+      "label_counts": {
+        "attack": 2374,
+        "indeterminate": 370
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c96e23ef185a86552d92978cefe40eabfb8cc684ce6fb99b2ed8baed12eb3cd6",
+      "report_sha256": "50d31459164b1d03aad42e47d58ae5a6792341a13b2141fcbece55cf700efe93",
+      "rows": 2744,
+      "status": "approved"
+    },
+    {
+      "bytes": 16873226,
+      "identity": "attack/tshark/dos_fin_flood/L2/run01",
+      "included_rows": 2492659,
+      "label_counts": {
+        "attack": 2492659,
+        "indeterminate": 15310
+      },
+      "materialization_status": "completed",
+      "output_sha256": "3c63f6ea98d47313496af3fa99e94386bb32308cf4040e8fc2d116e75e0747d7",
+      "report_sha256": "4d8b84e25a5514d3b07cba792939b8d65b517b13b2f5b410f26dd7abf3b7b020",
+      "rows": 2507969,
+      "status": "approved"
+    },
+    {
+      "bytes": 16466649,
+      "identity": "attack/tshark/dos_fin_flood/L2/run02",
+      "included_rows": 2433342,
+      "label_counts": {
+        "attack": 2433342,
+        "indeterminate": 17362
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2c77054a2327f3c0b9b8b5379b1160557613745eddbcbdec2250571dd4bddc4d",
+      "report_sha256": "cfbbe47f1eb321a8f938a675400c626a496546bb00d16b885094c4e6e67b1bc4",
+      "rows": 2450704,
+      "status": "approved"
+    },
+    {
+      "bytes": 16568606,
+      "identity": "attack/tshark/dos_fin_flood/L2/run03",
+      "included_rows": 2446485,
+      "label_counts": {
+        "attack": 2446485,
+        "indeterminate": 15756
+      },
+      "materialization_status": "completed",
+      "output_sha256": "33e584d49bf8b57e50758b4c8552bd0398132f8ed45fd960dd5fcaea94fe0de1",
+      "report_sha256": "761432d98c0ac594eb33eba0bc80619f37eaa2d65ae9bc521bc90941fa1291c8",
+      "rows": 2462241,
+      "status": "approved"
+    },
+    {
+      "bytes": 17078414,
+      "identity": "attack/tshark/dos_fin_flood/L3/run01",
+      "included_rows": 2520288,
+      "label_counts": {
+        "attack": 2520288,
+        "indeterminate": 19977
+      },
+      "materialization_status": "completed",
+      "output_sha256": "7d5acdef378dee945bff78d10197ab6f6d66f161dccf1d26b44dd174fdd02583",
+      "report_sha256": "f82943da0868f34ff49740ecf046d2068852133c8591b50d52eae971b1d7e08b",
+      "rows": 2540265,
+      "status": "approved"
+    },
+    {
+      "bytes": 17041412,
+      "identity": "attack/tshark/dos_fin_flood/L3/run02",
+      "included_rows": 2521191,
+      "label_counts": {
+        "attack": 2521191,
+        "indeterminate": 15128
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a975836d048088d6d1a8d6e47dc2c231e207f4671ae756ddadea139338d102da",
+      "report_sha256": "6eb4675794772bb465e93317cbdfb239c11dd668b125029304e9e3f6081e58ac",
+      "rows": 2536319,
+      "status": "approved"
+    },
+    {
+      "bytes": 17115029,
+      "identity": "attack/tshark/dos_fin_flood/L3/run03",
+      "included_rows": 2530255,
+      "label_counts": {
+        "attack": 2530255,
+        "indeterminate": 17574
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a1a7cfa7cf1ebde954c6a55d98f7976030f8e1a3dda3ce300c130b81e1a0430d",
+      "report_sha256": "ffa467181f1465df9994ef6a64604d18d63f8caf48fd402f22190e5d39c5e38a",
+      "rows": 2547829,
+      "status": "approved"
+    },
+    {
+      "bytes": 36996,
+      "identity": "attack/tshark/dos_http_simple/L2/run01",
+      "included_rows": 2660,
+      "label_counts": {
+        "attack": 2660,
+        "indeterminate": 780
+      },
+      "materialization_status": "completed",
+      "output_sha256": "3c33d994fd38c5d8f0d35a028672a0144e8d6848f116754dde0362931612bd0f",
+      "report_sha256": "4c149c4def532227bf399222d956c0a134b0471bca44ceee231dfb58e422981e",
+      "rows": 3440,
+      "status": "approved"
+    },
+    {
+      "bytes": 36932,
+      "identity": "attack/tshark/dos_http_simple/L2/run02",
+      "included_rows": 2660,
+      "label_counts": {
+        "attack": 2660,
+        "indeterminate": 780
+      },
+      "materialization_status": "completed",
+      "output_sha256": "fa76106664a17c8a2856d1cf0a2d6e615042f39a56fd5f211f03e22c9cc27cde",
+      "report_sha256": "deb9d80fe51229d8c76d5c26fb79c5cae5cf352bd56529940733c1b39af7d093",
+      "rows": 3440,
+      "status": "approved"
+    },
+    {
+      "bytes": 36699,
+      "identity": "attack/tshark/dos_http_simple/L2/run03",
+      "included_rows": 2620,
+      "label_counts": {
+        "attack": 2620,
+        "indeterminate": 780
+      },
+      "materialization_status": "completed",
+      "output_sha256": "b09a11a8780fcbef4c7bd731f9de4dbe9e7d145e4f62336fe5c68c8be7594134",
+      "report_sha256": "60d51be49613dabea413d2fbe5f05936bc02b8822d4ad76f8b6092a6d0fd844c",
+      "rows": 3400,
+      "status": "approved"
+    },
+    {
+      "bytes": 36905,
+      "identity": "attack/tshark/dos_http_simple/L3/run01",
+      "included_rows": 2640,
+      "label_counts": {
+        "attack": 2640,
+        "indeterminate": 780
+      },
+      "materialization_status": "completed",
+      "output_sha256": "40282f1da6d60100c2644404fd8933825075a07afdfb060ba12feab49dc124de",
+      "report_sha256": "03c5c0196f8b0de2a61c4aee4e7f999e833644bb5c000cfa78cae891d5cf8c11",
+      "rows": 3420,
+      "status": "approved"
+    },
+    {
+      "bytes": 36918,
+      "identity": "attack/tshark/dos_http_simple/L3/run02",
+      "included_rows": 2640,
+      "label_counts": {
+        "attack": 2640,
+        "indeterminate": 790
+      },
+      "materialization_status": "completed",
+      "output_sha256": "08d0a8a39900e60a1e9172477b0e0490acab82d9f6ceb604245c0d54a608f91c",
+      "report_sha256": "3ebde5a7ff42662df9ecf67ccd506033981e473803e3a8348d14b09a6afdde78",
+      "rows": 3430,
+      "status": "approved"
+    },
+    {
+      "bytes": 36591,
+      "identity": "attack/tshark/dos_http_simple/L3/run03",
+      "included_rows": 2600,
+      "label_counts": {
+        "attack": 2600,
+        "indeterminate": 780
+      },
+      "materialization_status": "completed",
+      "output_sha256": "62455d3dd4904f157428a3a22fac5b24e8500b2c15d3683f4b2f2d6325a6d406",
+      "report_sha256": "e3faf660f4944635777bd21d79fcfebbe8a2ca0f4f69aae44f1562a6edfb60cc",
+      "rows": 3380,
+      "status": "approved"
+    },
+    {
+      "bytes": 35644,
+      "identity": "attack/tshark/dos_http_slowloris/L2/run01",
+      "included_rows": 2024,
+      "label_counts": {
+        "attack": 2024,
+        "indeterminate": 1240
+      },
+      "materialization_status": "completed",
+      "output_sha256": "e9f87f6a24ca7e5bab7df51faae9cd0d1f8727e6028f3e753a9458337ab15ebe",
+      "report_sha256": "e809b42746c6c90e96022d3266983e41777164ed9e711ba319fd2851935882f4",
+      "rows": 3264,
+      "status": "approved"
+    },
+    {
+      "bytes": 35676,
+      "identity": "attack/tshark/dos_http_slowloris/L2/run02",
+      "included_rows": 2034,
+      "label_counts": {
+        "attack": 2034,
+        "indeterminate": 1239
+      },
+      "materialization_status": "completed",
+      "output_sha256": "bcc4445891b2d8922e73d1dad69608891b409aaffed629f199086d7139bde115",
+      "report_sha256": "7dc9de8a90648eb1ae76228991bdddf4a2f97eec7f74b4eff505673bfbb443c3",
+      "rows": 3273,
+      "status": "approved"
+    },
+    {
+      "bytes": 35594,
+      "identity": "attack/tshark/dos_http_slowloris/L2/run03",
+      "included_rows": 2038,
+      "label_counts": {
+        "attack": 2038,
+        "indeterminate": 1239
+      },
+      "materialization_status": "completed",
+      "output_sha256": "69cee57cc150bda66051229ad547b7c7a2ea2358470753cf9ba77ce62adfdb82",
+      "report_sha256": "504b025b0501fbda92caf46c41e2368b53a135f1e4c20226998ab1751b801cad",
+      "rows": 3277,
+      "status": "approved"
+    },
+    {
+      "bytes": 35663,
+      "identity": "attack/tshark/dos_http_slowloris/L3/run01",
+      "included_rows": 2046,
+      "label_counts": {
+        "attack": 2046,
+        "indeterminate": 1239
+      },
+      "materialization_status": "completed",
+      "output_sha256": "6b74f86ab4a0314b0a1e80f84cd6754ba5342672792fb2671e1f8755ec47772b",
+      "report_sha256": "8222ce8e6f9a913182d27232f8d36ba56280b2cf113f2158c86e1c28d6f682a5",
+      "rows": 3285,
+      "status": "approved"
+    },
+    {
+      "bytes": 35714,
+      "identity": "attack/tshark/dos_http_slowloris/L3/run02",
+      "included_rows": 2036,
+      "label_counts": {
+        "attack": 2036,
+        "indeterminate": 1240
+      },
+      "materialization_status": "completed",
+      "output_sha256": "e67b499a494bb077c58442305f7dea226e1500c569317b8d4d15b68f20766a35",
+      "report_sha256": "cd386f460fbd7ffa5abc703582ef9313a53c5e041644fe397b6985fdd3a9e796",
+      "rows": 3276,
+      "status": "approved"
+    },
+    {
+      "bytes": 35611,
+      "identity": "attack/tshark/dos_http_slowloris/L3/run03",
+      "included_rows": 2036,
+      "label_counts": {
+        "attack": 2036,
+        "indeterminate": 1239
+      },
+      "materialization_status": "completed",
+      "output_sha256": "7f7130f41b309dc148e765b095051987f3943e75e69fccb1789d3522aca69fd6",
+      "report_sha256": "16006a70b31ea8935977843a61b2d916769df5f12c7910d5ce14cd8346c12068",
+      "rows": 3275,
+      "status": "approved"
+    },
+    {
+      "bytes": 32325094,
+      "identity": "attack/tshark/dos_icmp_flood/L2/run01",
+      "included_rows": 5011351,
+      "label_counts": {
+        "attack": 5011351,
+        "indeterminate": 69578
+      },
+      "materialization_status": "completed",
+      "output_sha256": "8d92e134b1410ebc7ea172f17ed20f7afdb2db4515e012877ec752b4eb5e6be1",
+      "report_sha256": "0006908ea01ac9c654f70c6724b3de3cebd2bd4995150f31f443b3f7a4ee4633",
+      "rows": 5080929,
+      "status": "approved"
+    },
+    {
+      "bytes": 32870226,
+      "identity": "attack/tshark/dos_icmp_flood/L2/run02",
+      "included_rows": 5113609,
+      "label_counts": {
+        "attack": 5113609,
+        "indeterminate": 54681
+      },
+      "materialization_status": "completed",
+      "output_sha256": "d4e18e7146af81e83743a42fdbad20b15fa7a5ab1ea51a859352b232da71815d",
+      "report_sha256": "12303b44a78948e2de6eea9aa2f6639ca2e5b5a4704cb306c17d6556ffba9d32",
+      "rows": 5168290,
+      "status": "approved"
+    },
+    {
+      "bytes": 30074250,
+      "identity": "attack/tshark/dos_icmp_flood/L2/run03",
+      "included_rows": 4675670,
+      "label_counts": {
+        "attack": 4675670,
+        "indeterminate": 50604
+      },
+      "materialization_status": "completed",
+      "output_sha256": "97ac875320cce0983860b58bc9f724569781406559d35b61096e0ef4b16f73de",
+      "report_sha256": "e4556f517211bd8502c2334cb615fcfbd10bcaf2751dbc84d026867ed8d063ad",
+      "rows": 4726274,
+      "status": "approved"
+    },
+    {
+      "bytes": 33779885,
+      "identity": "attack/tshark/dos_icmp_flood/L3/run01",
+      "included_rows": 5242181,
+      "label_counts": {
+        "attack": 5242181,
+        "indeterminate": 70874
+      },
+      "materialization_status": "completed",
+      "output_sha256": "324bb1a58aef34a214fb7aeca082289ae2355c6f1e1b134df6b3ac21dd7a3206",
+      "report_sha256": "f780a674fd04efeaa0cd3aa9481f430305ef60d49cb357a7ed25b335786d859d",
+      "rows": 5313055,
+      "status": "approved"
+    },
+    {
+      "bytes": 30546486,
+      "identity": "attack/tshark/dos_icmp_flood/L3/run02",
+      "included_rows": 4746875,
+      "label_counts": {
+        "attack": 4746875,
+        "indeterminate": 58010
+      },
+      "materialization_status": "completed",
+      "output_sha256": "0f5fc8fa48d30f2e54911e7a97d3e5edc1c0ec5720372aff8464b3e352162412",
+      "report_sha256": "026507c26389743efd07efdec25fdd8082ff8a125b21b18aa753ecb4bc03d0fa",
+      "rows": 4804885,
+      "status": "approved"
+    },
+    {
+      "bytes": 22929077,
+      "identity": "attack/tshark/dos_icmp_flood/L3/run03",
+      "included_rows": 3584136,
+      "label_counts": {
+        "attack": 3584136,
+        "indeterminate": 52768
+      },
+      "materialization_status": "completed",
+      "output_sha256": "14101c39b58f348e98fb5c9976ff2d270b6524f5ad0dd77cb31ee75abf4e4cb7",
+      "report_sha256": "2b01ac1cf27b3541c8fed636604a302d27cb9d9a5dc85a3bfed84622ae459881",
+      "rows": 3636904,
+      "status": "approved"
+    },
+    {
+      "bytes": 16846856,
+      "identity": "attack/tshark/dos_psh_flood/L2/run01",
+      "included_rows": 2487097,
+      "label_counts": {
+        "attack": 2487097,
+        "indeterminate": 18317
+      },
+      "materialization_status": "completed",
+      "output_sha256": "202447dcf597c4e2457a1125a52997d6f4d60b546bd93c09b9a17b79dbc72c8c",
+      "report_sha256": "bf2bed4d32b4489b3fa8a387eb1ab40567466afec974b5422962e2643c6f88a9",
+      "rows": 2505414,
+      "status": "approved"
+    },
+    {
+      "bytes": 16733748,
+      "identity": "attack/tshark/dos_psh_flood/L2/run02",
+      "included_rows": 2466878,
+      "label_counts": {
+        "attack": 2466878,
+        "indeterminate": 19535
+      },
+      "materialization_status": "completed",
+      "output_sha256": "0509238293fcfb5de565e2fcb3aa75e9826dd89c697a1c273ca6bc46417a1189",
+      "report_sha256": "351c018e67d5002ec2711c8ed53601c4e093fcf9aa2f702d16d37a58eec61433",
+      "rows": 2486413,
+      "status": "approved"
+    },
+    {
+      "bytes": 16298480,
+      "identity": "attack/tshark/dos_psh_flood/L2/run03",
+      "included_rows": 2399843,
+      "label_counts": {
+        "attack": 2399843,
+        "indeterminate": 21612
+      },
+      "materialization_status": "completed",
+      "output_sha256": "9047b3912fa3a4c8b3b3eaa6c5df3b6f03b8e9e4383ace16d1301cfb3343c7e4",
+      "report_sha256": "e64ccbeaff687c8630cf8d8fd17f64652d9ea65f51f5777964d8766e72995f25",
+      "rows": 2421455,
+      "status": "approved"
+    },
+    {
+      "bytes": 14311481,
+      "identity": "attack/tshark/dos_psh_flood/L3/run01",
+      "included_rows": 2120375,
+      "label_counts": {
+        "attack": 2120375,
+        "indeterminate": 15150
+      },
+      "materialization_status": "completed",
+      "output_sha256": "67feea84dbc33460d77c53cf0515d383fca170c5ec96b640b1a72e5ef88ea9bd",
+      "report_sha256": "86ecdd8c453fa7b8096c42a3d94d14f90237c9272aba3c2edd3ed16de84b42ac",
+      "rows": 2135525,
+      "status": "approved"
+    },
+    {
+      "bytes": 16948400,
+      "identity": "attack/tshark/dos_psh_flood/L3/run02",
+      "included_rows": 2503870,
+      "label_counts": {
+        "attack": 2503870,
+        "indeterminate": 15679
+      },
+      "materialization_status": "completed",
+      "output_sha256": "eefeb224e32d2a8ca47b875e5c55d35db2e265d8b8dcc0f024edf940889958e2",
+      "report_sha256": "b037c5409c9f6b5183b8c956a25ce838fee656fb4f6b0fb173ab4b44effd0618",
+      "rows": 2519549,
+      "status": "approved"
+    },
+    {
+      "bytes": 16533000,
+      "identity": "attack/tshark/dos_psh_flood/L3/run03",
+      "included_rows": 2443065,
+      "label_counts": {
+        "attack": 2443065,
+        "indeterminate": 17139
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5537fb9d3a7d14159e99a8efca83f723a443e4870d30b81db31684c779768546",
+      "report_sha256": "16aac4ba507ff1f7cb5e5f4b64941c1d7614926f9296a86dce134564b1026d32",
+      "rows": 2460204,
+      "status": "approved"
+    },
+    {
+      "bytes": 16526188,
+      "identity": "attack/tshark/dos_rst_flood/L2/run01",
+      "included_rows": 2440728,
+      "label_counts": {
+        "attack": 2440728,
+        "indeterminate": 14338
+      },
+      "materialization_status": "completed",
+      "output_sha256": "8ad971dae91198d36a8afff233fea424009af4a69ede1d42ffad59c3a67dcbba",
+      "report_sha256": "58e5b18478905d36056552ff803ecf22d2730741b75ba7ab301f385157578494",
+      "rows": 2455066,
+      "status": "approved"
+    },
+    {
+      "bytes": 16347466,
+      "identity": "attack/tshark/dos_rst_flood/L2/run02",
+      "included_rows": 2407998,
+      "label_counts": {
+        "attack": 2407998,
+        "indeterminate": 16305
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a2f5564231dd76a0653e6bca12001938a97b8442b8df14913d10bc14798792e8",
+      "report_sha256": "e3053a01d3ff90e5b24d4e55644a8e5d869d9bb4b22fdc4d16dbdfe88d724981",
+      "rows": 2424303,
+      "status": "approved"
+    },
+    {
+      "bytes": 13943335,
+      "identity": "attack/tshark/dos_rst_flood/L2/run03",
+      "included_rows": 2065824,
+      "label_counts": {
+        "attack": 2065824,
+        "indeterminate": 18102
+      },
+      "materialization_status": "completed",
+      "output_sha256": "9222757753ddb7953db659102cc23d4df225dcb489f63aa317adcc474504f59e",
+      "report_sha256": "3f5febb655e2fcc107d88115aad968b85308569627fbc4a7cf9ebb515a45fb6e",
+      "rows": 2083926,
+      "status": "approved"
+    },
+    {
+      "bytes": 16342828,
+      "identity": "attack/tshark/dos_rst_flood/L3/run01",
+      "included_rows": 2410867,
+      "label_counts": {
+        "attack": 2410867,
+        "indeterminate": 20391
+      },
+      "materialization_status": "completed",
+      "output_sha256": "51b030f9e11f4debb11b77a9da9668d39a0298b3c5dd2e250b935ae09e523bdb",
+      "report_sha256": "77733fe5b0887d650943d4b4ce4b8c33ca96a93effe40bfd0b0b1e83e61b23c3",
+      "rows": 2431258,
+      "status": "approved"
+    },
+    {
+      "bytes": 16068662,
+      "identity": "attack/tshark/dos_rst_flood/L3/run02",
+      "included_rows": 2372421,
+      "label_counts": {
+        "attack": 2372421,
+        "indeterminate": 17195
+      },
+      "materialization_status": "completed",
+      "output_sha256": "12f1b438a6ae9768f9c33ed94982ba6650cbd075db7deb991ec9879c48d2a740",
+      "report_sha256": "244c24beb23b64fe3f05a89d0a6c7882d9bb04f0920b2efc1f0370692621b575",
+      "rows": 2389616,
+      "status": "approved"
+    },
+    {
+      "bytes": 16806712,
+      "identity": "attack/tshark/dos_rst_flood/L3/run03",
+      "included_rows": 2481705,
+      "label_counts": {
+        "attack": 2481705,
+        "indeterminate": 15866
+      },
+      "materialization_status": "completed",
+      "output_sha256": "758c709e02d79aace0cfc267638d131cbf78461e2261faa1b145dd5602ee4326",
+      "report_sha256": "2d63a182757cea01087c2151d5c510a20271decad58560436da2424fa1d8d718",
+      "rows": 2497571,
+      "status": "approved"
+    },
+    {
+      "bytes": 40811,
+      "identity": "attack/tshark/dos_syn_flood/L2/run01",
+      "included_rows": 1978,
+      "label_counts": {
+        "attack": 1978,
+        "indeterminate": 1617
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a37b5957e9285062bc5d82642461480c8fed071871545dde8350be7fb351c739",
+      "report_sha256": "74567afaaf19ae7ff9146bc037d71e2305ba026ebde962b60c046ca48207af95",
+      "rows": 3595,
+      "status": "approved"
+    },
+    {
+      "bytes": 40934,
+      "identity": "attack/tshark/dos_syn_flood/L2/run02",
+      "included_rows": 2002,
+      "label_counts": {
+        "attack": 2002,
+        "indeterminate": 1606
+      },
+      "materialization_status": "completed",
+      "output_sha256": "ac865e16c306d699792ea4d84f1ce16daa97b4ed7a3d3d1fb911cada4daebfae",
+      "report_sha256": "5111b930a4576550073e20d1bbf4632a114facb98b0b04f767c4583c783393d3",
+      "rows": 3608,
+      "status": "approved"
+    },
+    {
+      "bytes": 40660,
+      "identity": "attack/tshark/dos_syn_flood/L2/run03",
+      "included_rows": 1962,
+      "label_counts": {
+        "attack": 1962,
+        "indeterminate": 1613
+      },
+      "materialization_status": "completed",
+      "output_sha256": "7229895d8f3ba21ddaf7af456001f80a13b6b6ac735ce007041d09610ede5971",
+      "report_sha256": "a34c646e32fcf87e6d39d8d37132c1943c7870ebc7be7ab568f1cfd2365c151a",
+      "rows": 3575,
+      "status": "approved"
+    },
+    {
+      "bytes": 40739,
+      "identity": "attack/tshark/dos_syn_flood/L3/run01",
+      "included_rows": 1981,
+      "label_counts": {
+        "attack": 1981,
+        "indeterminate": 1601
+      },
+      "materialization_status": "completed",
+      "output_sha256": "d0ab18cd1c2125a9ef9dd43be14477a1f1aeb7bced1e7dddbc5b2597932bc420",
+      "report_sha256": "2d187ada54c3470edf7c0e1d2f4115364da5865dab23e6ee400fba1b172a09b9",
+      "rows": 3582,
+      "status": "approved"
+    },
+    {
+      "bytes": 40412,
+      "identity": "attack/tshark/dos_syn_flood/L3/run02",
+      "included_rows": 1945,
+      "label_counts": {
+        "attack": 1945,
+        "indeterminate": 1596
+      },
+      "materialization_status": "completed",
+      "output_sha256": "682fee4e3db3acd122373f4bcdbf4569f310945e93bdb04750ea24fffe426e28",
+      "report_sha256": "8f19d82a8030d7b2d6a09c4fe80ffe8fe8c47f8a52109935543a4b2317d6bf45",
+      "rows": 3541,
+      "status": "approved"
+    },
+    {
+      "bytes": 40461,
+      "identity": "attack/tshark/dos_syn_flood/L3/run03",
+      "included_rows": 1974,
+      "label_counts": {
+        "attack": 1974,
+        "indeterminate": 1574
+      },
+      "materialization_status": "completed",
+      "output_sha256": "ef076966640dbd04b74127bd111c5bbfb6cd9a405a5bdf3d691fac32b9e0b395",
+      "report_sha256": "aece731ce318563fc9504bae4af2b3667acd4a3ef3458b66840f28f6569fb627",
+      "rows": 3548,
+      "status": "approved"
+    },
+    {
+      "bytes": 11590614,
+      "identity": "attack/tshark/dos_udp_flood/L2/run01",
+      "included_rows": 1669430,
+      "label_counts": {
+        "attack": 1669430,
+        "indeterminate": 8898
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f20f209342ae566135168ab4eafb707b7f0082a22a514494f4814c319b6d51e4",
+      "report_sha256": "e3ca7bbfee68fe0fce250e5be84d2b653f06ae8ea076a82def5ba3d84a19044e",
+      "rows": 1678328,
+      "status": "approved"
+    },
+    {
+      "bytes": 11717526,
+      "identity": "attack/tshark/dos_udp_flood/L2/run02",
+      "included_rows": 1686185,
+      "label_counts": {
+        "attack": 1686185,
+        "indeterminate": 8931
+      },
+      "materialization_status": "completed",
+      "output_sha256": "1a1528c63481528161abead98508a272f0d22611d77af58f264c1b9bd4eeb08c",
+      "report_sha256": "30ffa32b1398a920d3a87ef216120034365082ad85f8ac19001bb4f71f38f0a2",
+      "rows": 1695116,
+      "status": "approved"
+    },
+    {
+      "bytes": 11551383,
+      "identity": "attack/tshark/dos_udp_flood/L2/run03",
+      "included_rows": 1658401,
+      "label_counts": {
+        "attack": 1658401,
+        "indeterminate": 9689
+      },
+      "materialization_status": "completed",
+      "output_sha256": "303c025b0062935ca8a521e56482eb8ea03e6359689e150e833a2b89f94ae14e",
+      "report_sha256": "f540dbf7f5a00da532157438edeaf7fe4360be25c6acf54f5dfb08d146d04716",
+      "rows": 1668090,
+      "status": "approved"
+    },
+    {
+      "bytes": 10742784,
+      "identity": "attack/tshark/dos_udp_flood/L3/run01",
+      "included_rows": 1547884,
+      "label_counts": {
+        "attack": 1547884,
+        "indeterminate": 9698
+      },
+      "materialization_status": "completed",
+      "output_sha256": "3cf1bc27a657d1fce57dd48e620d97599bf3187d3f664dff8422cb3ae6dbaa11",
+      "report_sha256": "f4fd61c48c8d6a70c975530b514ecb6e2ec3f7a93afcdde0cd97c7cdf32c713c",
+      "rows": 1557582,
+      "status": "approved"
+    },
+    {
+      "bytes": 11476962,
+      "identity": "attack/tshark/dos_udp_flood/L3/run02",
+      "included_rows": 1652642,
+      "label_counts": {
+        "attack": 1652642,
+        "indeterminate": 9366
+      },
+      "materialization_status": "completed",
+      "output_sha256": "41092b2bb7c0fdcea8837e1da576cddc5090735f7028a8c8d19608621f4e8396",
+      "report_sha256": "62b1aabf395a0f6aa28d8ce0a382722e8a7f4c8305444b4f1764932f3bcc5428",
+      "rows": 1662008,
+      "status": "approved"
+    },
+    {
+      "bytes": 11168473,
+      "identity": "attack/tshark/dos_udp_flood/L3/run03",
+      "included_rows": 1607395,
+      "label_counts": {
+        "attack": 1607395,
+        "indeterminate": 9134
+      },
+      "materialization_status": "completed",
+      "output_sha256": "e8d69d00bcf449d02ee7079edad9f3f0206d1b3b1f78cef59f784f961d705b4f",
+      "report_sha256": "7816c4ca81d8170fae1d06ee8ecf5780736acc78f6c3ecddfed3afda8c63c234",
+      "rows": 1616529,
+      "status": "approved"
+    },
+    {
+      "bytes": 91820,
+      "identity": "attack/tshark/iot_coap_get_flood/L2/run01",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "materialization_status": "completed",
+      "output_sha256": "839d35f692fe450fed20e40eee16eeb851ceea048c24be57a2de13062a3aa858",
+      "report_sha256": "6b9ab318de5fdfb1dccc6bb8dace00e1fa376df347c89e541ef17aba154c647e",
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 91921,
+      "identity": "attack/tshark/iot_coap_get_flood/L2/run02",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "materialization_status": "completed",
+      "output_sha256": "00181ada4b480482cbc844980f89eb2e69e69702a292d46fb73bde8d9fa7be4c",
+      "report_sha256": "dd4788a4b5b0abb5e3befa0024c5b6f51da66ea60866790ea70855ce29486efe",
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 91872,
+      "identity": "attack/tshark/iot_coap_get_flood/L2/run03",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "materialization_status": "completed",
+      "output_sha256": "fe123ac4bec43f677c57f0305638661a08348e838c2b4e9f150483c05595fc05",
+      "report_sha256": "5ab13f31418998f882f0dee9ff060af0a75d02170e66927f7862e646a23e5985",
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 91620,
+      "identity": "attack/tshark/iot_coap_get_flood/L3/run01",
+      "included_rows": 4004,
+      "label_counts": {
+        "attack": 4004,
+        "indeterminate": 8464
+      },
+      "materialization_status": "completed",
+      "output_sha256": "65271dc63fc1d4ef043476881bc301c5d7b00234b41535873ccba83ed729c8ef",
+      "report_sha256": "bb0ede7d906024724ea86561182aa5fe70d86fe1b863cc3e1d4384d70c10735d",
+      "rows": 12468,
+      "status": "approved"
+    },
+    {
+      "bytes": 91933,
+      "identity": "attack/tshark/iot_coap_get_flood/L3/run02",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5f9aa9f1ec7eb3890eb21f95c7a9766b4ff84ca3ee2b9ba4b01efa87c0853062",
+      "report_sha256": "5e4a68a4c8941a423664d367b58a81932aace30cf74cff8a5064af2fbdb329ec",
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 91779,
+      "identity": "attack/tshark/iot_coap_get_flood/L3/run03",
+      "included_rows": 4008,
+      "label_counts": {
+        "attack": 4008,
+        "indeterminate": 8466
+      },
+      "materialization_status": "completed",
+      "output_sha256": "ee44d727d90ce1b7af5363d48f35c9ce56552ebe827187fcace583ae29f90f02",
+      "report_sha256": "6c590367839cac62310e29073e94ab4e376eb8c9db92f87d1cff57c0c54ae051",
+      "rows": 12474,
+      "status": "approved"
+    },
+    {
+      "bytes": 79819,
+      "identity": "attack/tshark/iot_mqtt_bruteforce/L2/run01",
+      "included_rows": 2926,
+      "label_counts": {
+        "attack": 2926,
+        "indeterminate": 7013
+      },
+      "materialization_status": "completed",
+      "output_sha256": "82ad7fde78a2796cc3b575ca4c9ecbe753af36fe14bffcda9b5bdc2e3ac49cb4",
+      "report_sha256": "413edbe78d02651a228485213b22feebd9c95c976c5511440c542cceac73c8d6",
+      "rows": 9939,
+      "status": "approved"
+    },
+    {
+      "bytes": 80264,
+      "identity": "attack/tshark/iot_mqtt_bruteforce/L2/run02",
+      "included_rows": 2930,
+      "label_counts": {
+        "attack": 2930,
+        "indeterminate": 7016
+      },
+      "materialization_status": "completed",
+      "output_sha256": "558cac2bff4d709d33b35c79b320a3f1e56eb0b0d57bdd2a93630df655dec14b",
+      "report_sha256": "f102bd0eaa0cf6f5833f798fc01ef2360e081d59dabf3e621964db83b665f470",
+      "rows": 9946,
+      "status": "approved"
+    },
+    {
+      "bytes": 80279,
+      "identity": "attack/tshark/iot_mqtt_bruteforce/L2/run03",
+      "included_rows": 2937,
+      "label_counts": {
+        "attack": 2937,
+        "indeterminate": 7015
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f35655957080dff878204cd849da8eed6db1def8db0655157e84fd0276f7d740",
+      "report_sha256": "2028c3d544760a9cb0c55b1d069362b6c962ecac12b8abc9ad5b429679d38e96",
+      "rows": 9952,
+      "status": "approved"
+    },
+    {
+      "bytes": 79868,
+      "identity": "attack/tshark/iot_mqtt_bruteforce/L3/run01",
+      "included_rows": 2928,
+      "label_counts": {
+        "attack": 2928,
+        "indeterminate": 7023
+      },
+      "materialization_status": "completed",
+      "output_sha256": "1d0b61a52d92b47f9af7dd1dc944ec9231fd3f185b6681d9437c0a6cf5349022",
+      "report_sha256": "7723b1c86d288e062242c16608c88570497b9a2fcffad7e3b89392c8263a3d0f",
+      "rows": 9951,
+      "status": "approved"
+    },
+    {
+      "bytes": 79359,
+      "identity": "attack/tshark/iot_mqtt_bruteforce/L3/run02",
+      "included_rows": 2924,
+      "label_counts": {
+        "attack": 2924,
+        "indeterminate": 6987
+      },
+      "materialization_status": "completed",
+      "output_sha256": "48d4b53b111b64d9984e658d03b147c4dd6473d5c05d5f9722319c01375ceeac",
+      "report_sha256": "de1c12c098a7061d27513deaedd3d094c7d41f1e9e6a17ea5be50c9a11e00c69",
+      "rows": 9911,
+      "status": "approved"
+    },
+    {
+      "bytes": 80450,
+      "identity": "attack/tshark/iot_mqtt_bruteforce/L3/run03",
+      "included_rows": 2925,
+      "label_counts": {
+        "attack": 2925,
+        "indeterminate": 7022
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f0e36e81226793790a65921e28633d35b943dd8a51e771f625040307865584a7",
+      "report_sha256": "302ab26333cc80487fee230404f84075774bc31d19b761cbbe33304bca29605b",
+      "rows": 9947,
+      "status": "approved"
+    },
+    {
+      "bytes": 232910,
+      "identity": "attack/tshark/iot_mqtt_publisher/L2/run01",
+      "included_rows": 10447,
+      "label_counts": {
+        "attack": 10447,
+        "indeterminate": 21977
+      },
+      "materialization_status": "completed",
+      "output_sha256": "ab4237f48fc84db3204730e2ad8b935316360f1ed68ba606d6c8dbfce41e4ecf",
+      "report_sha256": "73333cf5dee6b4ebe1eb8260566defaeaf67b68a99c2337f587c905761e8908a",
+      "rows": 32424,
+      "status": "approved"
+    },
+    {
+      "bytes": 232977,
+      "identity": "attack/tshark/iot_mqtt_publisher/L2/run02",
+      "included_rows": 10444,
+      "label_counts": {
+        "attack": 10444,
+        "indeterminate": 21979
+      },
+      "materialization_status": "completed",
+      "output_sha256": "b6c4133d265f3976a07adf257b9513c571938bea5f83e4b0fad9e273f64dbf8c",
+      "report_sha256": "741c0d7c9ce0b05fb5869a527a4a8e7dd1b3b19a78cb747554782305c5e34bd1",
+      "rows": 32423,
+      "status": "approved"
+    },
+    {
+      "bytes": 233517,
+      "identity": "attack/tshark/iot_mqtt_publisher/L2/run03",
+      "included_rows": 10461,
+      "label_counts": {
+        "attack": 10461,
+        "indeterminate": 21978
+      },
+      "materialization_status": "completed",
+      "output_sha256": "fc161da7cf9cf52cc63e67748fdb33fd724cbb8dd087dca1f90d9deee4b49c4e",
+      "report_sha256": "c2f6a07d8a25ad5e25f754b09049f6148c470fd7083ca296d14dd67540abf129",
+      "rows": 32439,
+      "status": "approved"
+    },
+    {
+      "bytes": 233189,
+      "identity": "attack/tshark/iot_mqtt_publisher/L3/run01",
+      "included_rows": 10452,
+      "label_counts": {
+        "attack": 10452,
+        "indeterminate": 21980
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2d93fc708d913d9ee45e6f171a1263ba9f23d1bfd18ba123c90758ca526fe1ac",
+      "report_sha256": "0f179e9ec9aa8219a0d11880e92628b3d5562cd36c6c608298b5193aae1d0d54",
+      "rows": 32432,
+      "status": "approved"
+    },
+    {
+      "bytes": 233579,
+      "identity": "attack/tshark/iot_mqtt_publisher/L3/run02",
+      "included_rows": 10445,
+      "label_counts": {
+        "attack": 10445,
+        "indeterminate": 21977
+      },
+      "materialization_status": "completed",
+      "output_sha256": "01db31cbfcaa79300e2496864545294029d9f34d5a9a21e4560719ec0566f206",
+      "report_sha256": "bc100cf86b087246a8812ad3127453223cbfeebc954c1905db1acc4091fd82d6",
+      "rows": 32422,
+      "status": "approved"
+    },
+    {
+      "bytes": 232885,
+      "identity": "attack/tshark/iot_mqtt_publisher/L3/run03",
+      "included_rows": 10447,
+      "label_counts": {
+        "attack": 10447,
+        "indeterminate": 21976
+      },
+      "materialization_status": "completed",
+      "output_sha256": "3d4da0606063c43687c9eeb7cbef9c435a693c0bc4874b278f1d1b7f5df7021e",
+      "report_sha256": "f70a69ae901da4aae347d217ba8f8f7761557868bcc8b269b019c37091676061",
+      "rows": 32423,
+      "status": "approved"
+    },
+    {
+      "bytes": 37467849,
+      "identity": "attack/tshark/iot_xrce_dds_udp_dos/L2/run01",
+      "included_rows": 1894936,
+      "label_counts": {
+        "attack": 1894936,
+        "indeterminate": 3804076
+      },
+      "materialization_status": "completed",
+      "output_sha256": "fb74404f4f657c419abce5d5a99d0c24c417725b2968a8983ed347059fa443d4",
+      "report_sha256": "bb15c5e1fa424aa28ca089b480289ef232d4627d03c01c42ca7eb359bd7ed0b4",
+      "rows": 5699012,
+      "status": "approved"
+    },
+    {
+      "bytes": 35376387,
+      "identity": "attack/tshark/iot_xrce_dds_udp_dos/L2/run02",
+      "included_rows": 1772814,
+      "label_counts": {
+        "attack": 1772814,
+        "indeterminate": 3600450
+      },
+      "materialization_status": "completed",
+      "output_sha256": "775d99f8c143cb7ae52be49f23251eb626baf781ee86ec9bd4a44987939e59fb",
+      "report_sha256": "fc000ec0b57be982307760a4e2ed865a59513cba7e3ac79ac64c45051405401f",
+      "rows": 5373264,
+      "status": "approved"
+    },
+    {
+      "bytes": 36002971,
+      "identity": "attack/tshark/iot_xrce_dds_udp_dos/L2/run03",
+      "included_rows": 1810295,
+      "label_counts": {
+        "attack": 1810295,
+        "indeterminate": 3652861
+      },
+      "materialization_status": "completed",
+      "output_sha256": "db859ecc7695ebc92f5c353bda459a54e47dfd6ce2015fab7049d89bb10e3dee",
+      "report_sha256": "67f924bf5e6052eac87ed31c594417cf84b94e15165cf8c4af18012e891d9dcb",
+      "rows": 5463156,
+      "status": "approved"
+    },
+    {
+      "bytes": 35860275,
+      "identity": "attack/tshark/iot_xrce_dds_udp_dos/L3/run01",
+      "included_rows": 1803264,
+      "label_counts": {
+        "attack": 1803264,
+        "indeterminate": 3639732
+      },
+      "materialization_status": "completed",
+      "output_sha256": "933502754a46ff58e8a26b07f9f1e3ebed5174b1f844eb689f0f4456c014c629",
+      "report_sha256": "0401e251bbda71f6113f3ed065931050c0aaacf8b5562af8508e6d94600b1ba4",
+      "rows": 5442996,
+      "status": "approved"
+    },
+    {
+      "bytes": 37025000,
+      "identity": "attack/tshark/iot_xrce_dds_udp_dos/L3/run02",
+      "included_rows": 1859648,
+      "label_counts": {
+        "attack": 1859648,
+        "indeterminate": 3771007
+      },
+      "materialization_status": "completed",
+      "output_sha256": "8edd8d1e91cd2918400876789587d31476d2e103696a4876410da85515e1a0c4",
+      "report_sha256": "7553989e521b9ea2b0f1f849c20c695695a72791bf23995707ef6fc9d6d29e6d",
+      "rows": 5630655,
+      "status": "approved"
+    },
+    {
+      "bytes": 32540322,
+      "identity": "attack/tshark/iot_xrce_dds_udp_dos/L3/run03",
+      "included_rows": 1615442,
+      "label_counts": {
+        "attack": 1615442,
+        "indeterminate": 3334839
+      },
+      "materialization_status": "completed",
+      "output_sha256": "e52dee8c9362e1a5220fbc25dfbf6d05c50fd1e882e141af16cb1fa333ca537e",
+      "report_sha256": "def8ab60d1c4bf0a95a2b857b897e9777c50fd2ab8a718ba635623ee8f16a393",
+      "rows": 4950281,
+      "status": "approved"
+    },
+    {
+      "bytes": 19370987,
+      "identity": "attack/tshark/iot_zenoh_pico_keepalive_flood/L2/run01",
+      "included_rows": 2975096,
+      "label_counts": {
+        "attack": 2975096,
+        "indeterminate": 40677
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5a12aa1810cb80cc8b17caae77a3f501b50163508b463fb3202ef244e5995a7b",
+      "report_sha256": "941f6cf9b8a5303b66273730631394bd0742b5f3f6acbfcd09d055233bc99d94",
+      "rows": 3015773,
+      "status": "approved"
+    },
+    {
+      "bytes": 13720107,
+      "identity": "attack/tshark/iot_zenoh_pico_keepalive_flood/L2/run02",
+      "included_rows": 2116695,
+      "label_counts": {
+        "attack": 2116695,
+        "indeterminate": 33409
+      },
+      "materialization_status": "completed",
+      "output_sha256": "bf5d2338633ea37f3d2d8d1c40c34c8fbde33d904c84171d92ad9e1871df6268",
+      "report_sha256": "abe144160e9d2f99a68e1412b5b5f625af28d28fff870d17e4ef003432fcad86",
+      "rows": 2150104,
+      "status": "approved"
+    },
+    {
+      "bytes": 19180659,
+      "identity": "attack/tshark/iot_zenoh_pico_keepalive_flood/L2/run03",
+      "included_rows": 2955865,
+      "label_counts": {
+        "attack": 2955865,
+        "indeterminate": 30677
+      },
+      "materialization_status": "completed",
+      "output_sha256": "39d41795fcb65c9b7b52266d17a6b08e2df0cc078a0af124103aa03c091125ec",
+      "report_sha256": "913fe94d34483cf263877ba248394d7a22aaa6652f1aec0d62bb878ca98fc860",
+      "rows": 2986542,
+      "status": "approved"
+    },
+    {
+      "bytes": 12806649,
+      "identity": "attack/tshark/iot_zenoh_pico_keepalive_flood/L3/run01",
+      "included_rows": 1971638,
+      "label_counts": {
+        "attack": 1971638,
+        "indeterminate": 28935
+      },
+      "materialization_status": "completed",
+      "output_sha256": "fb64a35caebb4fa122d5ab7d790723a327b156a75aa79bb94b0f501d7a771e73",
+      "report_sha256": "d4c462277086cb66a338c067087d6527c9bc710a03f086cbd126156e1f22fb17",
+      "rows": 2000573,
+      "status": "approved"
+    },
+    {
+      "bytes": 18985680,
+      "identity": "attack/tshark/iot_zenoh_pico_keepalive_flood/L3/run02",
+      "included_rows": 2927613,
+      "label_counts": {
+        "attack": 2927613,
+        "indeterminate": 26503
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a4f77e7a32c44a02e6b41f532bd79d54819c946830932f6033d36b51ae9a37b0",
+      "report_sha256": "87f3f953698f406a315a502632b705f49108c9f6706902e6b07c2d76eb7f4b55",
+      "rows": 2954116,
+      "status": "approved"
+    },
+    {
+      "bytes": 18309993,
+      "identity": "attack/tshark/iot_zenoh_pico_keepalive_flood/L3/run03",
+      "included_rows": 2807710,
+      "label_counts": {
+        "attack": 2807710,
+        "indeterminate": 50591
+      },
+      "materialization_status": "completed",
+      "output_sha256": "92875928cd94ae6d6f94d46f984a13f931d9c3f447035e8eb16e2d8e69907f56",
+      "report_sha256": "197bbc089814533e432b65987744f7766b6691a9b28cff2e118d189eb308dfab",
+      "rows": 2858301,
+      "status": "approved"
+    },
+    {
+      "bytes": 83793,
+      "identity": "attack/tshark/iot_zenoh_pico_memory_exhaustion/L2/run01",
+      "included_rows": 7634,
+      "label_counts": {
+        "attack": 7634,
+        "indeterminate": 1870
+      },
+      "materialization_status": "completed",
+      "output_sha256": "97fe3b42abcb14a0d2c9ac0efaab0f8e791741db822dabddfd38627b7f16782e",
+      "report_sha256": "26de50aab3233d158b7ac082b2f33237d0780d7bcd909914f21d524f2d3cb7b5",
+      "rows": 9504,
+      "status": "approved"
+    },
+    {
+      "bytes": 84006,
+      "identity": "attack/tshark/iot_zenoh_pico_memory_exhaustion/L2/run02",
+      "included_rows": 7594,
+      "label_counts": {
+        "attack": 7594,
+        "indeterminate": 1865
+      },
+      "materialization_status": "completed",
+      "output_sha256": "c9f9a855e36548d25a54de72aae28040fbe8f9af9c98b0ee4ad2503a538fabc8",
+      "report_sha256": "2e903197973a194c83779d58ef2b31267342043cf61676b2e6f5afb861dce505",
+      "rows": 9459,
+      "status": "approved"
+    },
+    {
+      "bytes": 83976,
+      "identity": "attack/tshark/iot_zenoh_pico_memory_exhaustion/L2/run03",
+      "included_rows": 7605,
+      "label_counts": {
+        "attack": 7605,
+        "indeterminate": 1856
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f0e28a2b0e9be45ad004c6e31aeff98f577b80023e9332186e37c370c6128071",
+      "report_sha256": "f5d2a1c2cac75a3a7f809bd7d27a8c1eb26748bf83d1acbbe74c063cfc856ac1",
+      "rows": 9461,
+      "status": "approved"
+    },
+    {
+      "bytes": 84116,
+      "identity": "attack/tshark/iot_zenoh_pico_memory_exhaustion/L3/run01",
+      "included_rows": 7646,
+      "label_counts": {
+        "attack": 7646,
+        "indeterminate": 1846
+      },
+      "materialization_status": "completed",
+      "output_sha256": "6d92913579f73f425dad3e5ddbfef3bedad60bf8389d6bb74cecb144b26960ed",
+      "report_sha256": "f33a13fc3295155fa6ad952e593d046e4ee8a47a1e09aed6dd755bfaf2bf2225",
+      "rows": 9492,
+      "status": "approved"
+    },
+    {
+      "bytes": 85435,
+      "identity": "attack/tshark/iot_zenoh_pico_memory_exhaustion/L3/run02",
+      "included_rows": 7675,
+      "label_counts": {
+        "attack": 7675,
+        "indeterminate": 2015
+      },
+      "materialization_status": "completed",
+      "output_sha256": "678ea89df1660330d3c84089af42386eaf2114ddcb59bc69709b8e4b8427cb47",
+      "report_sha256": "a61b10ef609d1ef66c6b0ee4fd1aea6adcea387aeb1c8561d9f0c384a2977fa9",
+      "rows": 9690,
+      "status": "approved"
+    },
+    {
+      "bytes": 82667,
+      "identity": "attack/tshark/iot_zenoh_pico_memory_exhaustion/L3/run03",
+      "included_rows": 7666,
+      "label_counts": {
+        "attack": 7666,
+        "indeterminate": 1868
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f12d1a840fb4e8ecc2f28a4d1974defa8415d06bb2efabce71bb63c2690fa7b8",
+      "report_sha256": "cf04707437d4a1a558acd4934e3bb51706d707e6e1f5bd432f87aaba23da9169",
+      "rows": 9534,
+      "status": "approved"
+    },
+    {
+      "bytes": 417133,
+      "identity": "attack/tshark/recon_ping_sweep/L2/run01",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 64747
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a60dd5484289438a1d3878625631eeda7a93fe995d1d2390d54fbcfdcc3a75ce",
+      "report_sha256": "8566c835c1da8c3562ffef98da68aa2f1216bdf923722a45c3245d0f50eabe26",
+      "rows": 64791,
+      "status": "approved"
+    },
+    {
+      "bytes": 410466,
+      "identity": "attack/tshark/recon_ping_sweep/L2/run02",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 63794
+      },
+      "materialization_status": "completed",
+      "output_sha256": "949897676afddfdd528d994d7f139f25994acea777be920964213cd1dc6783b8",
+      "report_sha256": "3a30cd56333ca1019426558a1822e8e3eef30a724aa85bd862a44f243fd02c7d",
+      "rows": 63838,
+      "status": "approved"
+    },
+    {
+      "bytes": 434930,
+      "identity": "attack/tshark/recon_ping_sweep/L2/run03",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 67624
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f9c0412f9a8985c7c751079752463f66f54c1ce2cdc862d75db1dc9ec34da34b",
+      "report_sha256": "af59f17693f5a8662ee537298762df334fc322c9c6f5bacdd464579f5999aac7",
+      "rows": 67668,
+      "status": "approved"
+    },
+    {
+      "bytes": 423864,
+      "identity": "attack/tshark/recon_ping_sweep/L3/run01",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 65821
+      },
+      "materialization_status": "completed",
+      "output_sha256": "dc2b86532e70165d70e31273b72bb5ee4e134f4431e802b132e16187a13d841f",
+      "report_sha256": "b471b5dea6ac48606c815b6d8c5e2adf1c21b4b5bfc7f6d8225f53d05af96ac7",
+      "rows": 65865,
+      "status": "approved"
+    },
+    {
+      "bytes": 413629,
+      "identity": "attack/tshark/recon_ping_sweep/L3/run02",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 64309
+      },
+      "materialization_status": "completed",
+      "output_sha256": "ac9fc69761ef324356a69f2a4968f6b1826443e5b83c779291c6aa53ce048c43",
+      "report_sha256": "397c5077306f229b7f2961578608b14fe7a2e4a58562ea27b1f80a401233f807",
+      "rows": 64353,
+      "status": "approved"
+    },
+    {
+      "bytes": 429009,
+      "identity": "attack/tshark/recon_ping_sweep/L3/run03",
+      "included_rows": 44,
+      "label_counts": {
+        "attack": 44,
+        "indeterminate": 66579
+      },
+      "materialization_status": "completed",
+      "output_sha256": "3d790bbd2a4f85527dc51aa5f93ef46962b034757f923b26212c28dc4ee21589",
+      "report_sha256": "3aeb0c06a3477564b6703a0a5e753f408d9e9480615c1dbb7a5abac051e82b1c",
+      "rows": 66623,
+      "status": "approved"
+    },
+    {
+      "bytes": 84724,
+      "identity": "attack/tshark/recon_port_scanner_aggressive/L2/run01",
+      "included_rows": 5604,
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 5007
+      },
+      "materialization_status": "completed",
+      "output_sha256": "89c5b4ffd6cb0d67ad034cb112a43b3b4245debc24e53e2471c14c0c048eae2b",
+      "report_sha256": "f6608a8f65bebec034ec7908db46f17d59fd67ee3181f17b74ed17ccd778ee9d",
+      "rows": 10611,
+      "status": "approved"
+    },
+    {
+      "bytes": 84456,
+      "identity": "attack/tshark/recon_port_scanner_aggressive/L2/run02",
+      "included_rows": 5564,
+      "label_counts": {
+        "attack": 5564,
+        "indeterminate": 5039
+      },
+      "materialization_status": "completed",
+      "output_sha256": "1c3af0e52f1239901f3b0445d15501e5442f5ffa18a8ba2279d8af4c86ab393f",
+      "report_sha256": "2fc1d36ded84a9559d272a587564a0c9e47337b2f4ac5352d177727fe4d9b4a1",
+      "rows": 10603,
+      "status": "approved"
+    },
+    {
+      "bytes": 83629,
+      "identity": "attack/tshark/recon_port_scanner_aggressive/L2/run03",
+      "included_rows": 5604,
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 4827
+      },
+      "materialization_status": "completed",
+      "output_sha256": "4d475b941cab6190ffc2e9d72ac9ccf1873d92b57bd9316e6f907bdd68110793",
+      "report_sha256": "7aa8b38aa1a4f389cbd416f6a2235d7ce5c3fd7abaf752c8e501143b903633cc",
+      "rows": 10431,
+      "status": "approved"
+    },
+    {
+      "bytes": 85349,
+      "identity": "attack/tshark/recon_port_scanner_aggressive/L3/run01",
+      "included_rows": 5564,
+      "label_counts": {
+        "attack": 5564,
+        "indeterminate": 5155
+      },
+      "materialization_status": "completed",
+      "output_sha256": "33d2a0b91a8706355f4a4aa25eece9a9720737785349a734e170de2a81beb8e9",
+      "report_sha256": "ad35c2c16ed76d2b2476c8a52860fb54372b535f9d6dff2f5128a8419c076d40",
+      "rows": 10719,
+      "status": "approved"
+    },
+    {
+      "bytes": 83410,
+      "identity": "attack/tshark/recon_port_scanner_aggressive/L3/run02",
+      "included_rows": 5606,
+      "label_counts": {
+        "attack": 5606,
+        "indeterminate": 4834
+      },
+      "materialization_status": "completed",
+      "output_sha256": "6cd8602a4c8ddf7ed8c2a0f7dd1349b039a6988fa37607f503eb23d6e6e552e4",
+      "report_sha256": "636c6d5688ec83edb6b42bcbf1e57176b738a7a2e9fcb34bbf1a84324bfcd390",
+      "rows": 10440,
+      "status": "approved"
+    },
+    {
+      "bytes": 84423,
+      "identity": "attack/tshark/recon_port_scanner_aggressive/L3/run03",
+      "included_rows": 5604,
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 4973
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a65805cfabb9ce04505470413ee563de7d19c509dd7d811677e6bd100045f185",
+      "report_sha256": "585fb1b1644079e4e5706e28290d75194e1325df31f8ed91be45b6ffa4c817f6",
+      "rows": 10577,
+      "status": "approved"
+    },
+    {
+      "bytes": 93089,
+      "identity": "attack/tshark/recon_port_scanner_os/L2/run01",
+      "included_rows": 4990,
+      "label_counts": {
+        "attack": 4990,
+        "indeterminate": 6739
+      },
+      "materialization_status": "completed",
+      "output_sha256": "616a73ec2f5a649403bd1deac3b0d060983dd26060c2dd261a8fb8437d89e341",
+      "report_sha256": "de3402b205bf1cb38d3ce4a5d5f708371199f3bc8c08ed2066bbf42be4d61246",
+      "rows": 11729,
+      "status": "approved"
+    },
+    {
+      "bytes": 92298,
+      "identity": "attack/tshark/recon_port_scanner_os/L2/run02",
+      "included_rows": 4998,
+      "label_counts": {
+        "attack": 4998,
+        "indeterminate": 6612
+      },
+      "materialization_status": "completed",
+      "output_sha256": "b21ad05e1797d7e9d7502c6169ec5fda275b5c398a8be46c85384e9518fe7fb4",
+      "report_sha256": "7c3fc97502b86789276881b1ddff1e14c732e589263619c48c84543a58c2b518",
+      "rows": 11610,
+      "status": "approved"
+    },
+    {
+      "bytes": 93333,
+      "identity": "attack/tshark/recon_port_scanner_os/L2/run03",
+      "included_rows": 5030,
+      "label_counts": {
+        "attack": 5030,
+        "indeterminate": 6738
+      },
+      "materialization_status": "completed",
+      "output_sha256": "039820a1723ac0956434c9ebb78befed1a4c8c582a2e56f28beda863919afbab",
+      "report_sha256": "f2607fbdf408eb08dcd7848cf5252f8872272c2c0f97466d35bd7086db8d9e2b",
+      "rows": 11768,
+      "status": "approved"
+    },
+    {
+      "bytes": 96738,
+      "identity": "attack/tshark/recon_port_scanner_os/L3/run01",
+      "included_rows": 5030,
+      "label_counts": {
+        "attack": 5030,
+        "indeterminate": 7032
+      },
+      "materialization_status": "completed",
+      "output_sha256": "8ab3564fab305c17e766cd5c1b4e4164cc02372d44a256cc7336ef1bd83275a1",
+      "report_sha256": "dd8653a000befeb3ee65f12263a0d5b1dd3524af975c9ce1a3621644b32fae36",
+      "rows": 12062,
+      "status": "approved"
+    },
+    {
+      "bytes": 92460,
+      "identity": "attack/tshark/recon_port_scanner_os/L3/run02",
+      "included_rows": 5038,
+      "label_counts": {
+        "attack": 5038,
+        "indeterminate": 6612
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5de9d70998bdf8c261118d1f47b9d5e73f03ccddcb0955f7587bca3d78a9b8ea",
+      "report_sha256": "17bf663e09b7ed5a358adb8424f7a50c8c3f909a853b2afb9282379808dd4ac4",
+      "rows": 11650,
+      "status": "approved"
+    },
+    {
+      "bytes": 92536,
+      "identity": "attack/tshark/recon_port_scanner_os/L3/run03",
+      "included_rows": 4994,
+      "label_counts": {
+        "attack": 4994,
+        "indeterminate": 6670
+      },
+      "materialization_status": "completed",
+      "output_sha256": "21c08dfaac9d32542bfb05f918863095c21fcf0afccdcd4da134d7f3bab6ea46",
+      "report_sha256": "93441ab3de6d1e2be5fc4d02d8d513a0188f88dde8252901bf7f2f19ba77f546",
+      "rows": 11664,
+      "status": "approved"
+    },
+    {
+      "bytes": 78961,
+      "identity": "attack/tshark/recon_port_scanner_tcp/L2/run01",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5764
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5b01eadf1d88575e3e86e45cfd459ec71a036cd92a0f64c57b906c0ecf981e62",
+      "report_sha256": "b3659638d6494dc7ece660185d4e8a2726b2a6b05c5aba44424d2edffa994f19",
+      "rows": 9848,
+      "status": "approved"
+    },
+    {
+      "bytes": 77530,
+      "identity": "attack/tshark/recon_port_scanner_tcp/L2/run02",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5549
+      },
+      "materialization_status": "completed",
+      "output_sha256": "11643c1e51e8e790fb4a1312d27e922b1afccdc68de4b9fb00f9d45918478dac",
+      "report_sha256": "678205bd3df41c85277458d58a968c803e48b9fbb96cb17277f0930268d80592",
+      "rows": 9633,
+      "status": "approved"
+    },
+    {
+      "bytes": 77678,
+      "identity": "attack/tshark/recon_port_scanner_tcp/L2/run03",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5588
+      },
+      "materialization_status": "completed",
+      "output_sha256": "cb58c84bb8f49e8dba9dd005cb7cef56d70e01a741ac2ae1cda861aaaf7f2413",
+      "report_sha256": "f5df79b5ec13881c8c83953c09910d6ebfd08d5dfa5504b44c7f88cfc11719b0",
+      "rows": 9672,
+      "status": "approved"
+    },
+    {
+      "bytes": 78034,
+      "identity": "attack/tshark/recon_port_scanner_tcp/L3/run01",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5638
+      },
+      "materialization_status": "completed",
+      "output_sha256": "2aca3778b4cfe450f519cffc1b084b5e8b70fa504359b1e022db159023f7ac95",
+      "report_sha256": "90a772d19325b7edaddcd10af3e5e701988d6623b44a3e67443e80770ffd36d1",
+      "rows": 9722,
+      "status": "approved"
+    },
+    {
+      "bytes": 77765,
+      "identity": "attack/tshark/recon_port_scanner_tcp/L3/run02",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5620
+      },
+      "materialization_status": "completed",
+      "output_sha256": "430c8c054c6c826e4c064defaa07bd91f36b53943f7447d89f83064bd7a7391b",
+      "report_sha256": "67c0b2dab2dd4320eb34f7fb63b26e96f72287e18ed7b597107e099d82245ab1",
+      "rows": 9704,
+      "status": "approved"
+    },
+    {
+      "bytes": 77076,
+      "identity": "attack/tshark/recon_port_scanner_tcp/L3/run03",
+      "included_rows": 4084,
+      "label_counts": {
+        "attack": 4084,
+        "indeterminate": 5505
+      },
+      "materialization_status": "completed",
+      "output_sha256": "cebb6397734d6c649a48b1fcc18fc4fc08d95239acfee8587ab17c5c7b9b9e39",
+      "report_sha256": "5361f8a9e9b8822be2b951409cbf3b3327af3b29bef5d9e31feffd45c0b82e39",
+      "rows": 9589,
+      "status": "approved"
+    },
+    {
+      "bytes": 54686,
+      "identity": "attack/tshark/recon_port_scanner_udp/L2/run01",
+      "included_rows": 1146,
+      "label_counts": {
+        "attack": 1146,
+        "indeterminate": 4764
+      },
+      "materialization_status": "completed",
+      "output_sha256": "46c0c327bd00187d2d5958ddcb0db820036d414f8abf11624bc4588c49bd343c",
+      "report_sha256": "e1e33761ceccbeb030422569b8053e2d02970fb16b333edc543918c5f2f19f26",
+      "rows": 5910,
+      "status": "approved"
+    },
+    {
+      "bytes": 56007,
+      "identity": "attack/tshark/recon_port_scanner_udp/L2/run02",
+      "included_rows": 1134,
+      "label_counts": {
+        "attack": 1134,
+        "indeterminate": 4944
+      },
+      "materialization_status": "completed",
+      "output_sha256": "afa47c6a48417883519874e66dc5fdf73b5d1b5ae5af67aa0dd89d0980a8dde1",
+      "report_sha256": "6c0975d81a494ecb52a9b6dd87fef0b2df23740ab0df227913d37596df23bb22",
+      "rows": 6078,
+      "status": "approved"
+    },
+    {
+      "bytes": 54283,
+      "identity": "attack/tshark/recon_port_scanner_udp/L2/run03",
+      "included_rows": 1144,
+      "label_counts": {
+        "attack": 1144,
+        "indeterminate": 4727
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a8db45dc1cc041ab55c8732b8ac0277f902f822b959fc3b18f15914c4d58c762",
+      "report_sha256": "db86c1e98ec746ee6a8f2a2d7f7317c5546db908866fe8a802840511f22d2d72",
+      "rows": 5871,
+      "status": "approved"
+    },
+    {
+      "bytes": 55737,
+      "identity": "attack/tshark/recon_port_scanner_udp/L3/run01",
+      "included_rows": 1134,
+      "label_counts": {
+        "attack": 1134,
+        "indeterminate": 4937
+      },
+      "materialization_status": "completed",
+      "output_sha256": "eeaafee4e4db1a0ea256f6c3e1f650a4fe9a4f65c4bd6d19d5e385979428bdee",
+      "report_sha256": "0971c785b5ae5c310f93722bb22ad4ef5e8b866b2d35ce54fb2a813c39e6d307",
+      "rows": 6071,
+      "status": "approved"
+    },
+    {
+      "bytes": 54506,
+      "identity": "attack/tshark/recon_port_scanner_udp/L3/run02",
+      "included_rows": 1138,
+      "label_counts": {
+        "attack": 1138,
+        "indeterminate": 4735
+      },
+      "materialization_status": "completed",
+      "output_sha256": "33e1137c5ff33cefce45c98431a6384b6c0e6fc1f81f0dde675b8868d2a0eecd",
+      "report_sha256": "6af77c55f7d5a4b1bf983aaa5631fde5771edfd02dc2982b906053eaf6dd98a9",
+      "rows": 5873,
+      "status": "approved"
+    },
+    {
+      "bytes": 54540,
+      "identity": "attack/tshark/recon_port_scanner_udp/L3/run03",
+      "included_rows": 1134,
+      "label_counts": {
+        "attack": 1134,
+        "indeterminate": 4749
+      },
+      "materialization_status": "completed",
+      "output_sha256": "1ff45faa3c0615e7825ffa1a7ced00888242912f690ec089a179160b76567dd1",
+      "report_sha256": "b8708f1287d36e1e9a09bdb1573b4758128f182a03bb51c2704f37d3978296b7",
+      "rows": 5883,
+      "status": "approved"
+    },
+    {
+      "bytes": 123281,
+      "identity": "attack/tshark/recon_port_scanner_vuln/L2/run01",
+      "included_rows": 4274,
+      "label_counts": {
+        "attack": 4274,
+        "indeterminate": 11803
+      },
+      "materialization_status": "completed",
+      "output_sha256": "e73e6a378c31bc9e21c8b558731e7cecc1288dc75f0bfc016758eed2d94d4a19",
+      "report_sha256": "e0d97d7c8da28262b00a06f8336850187923932b9f1f9a37a2d2bfedf097aa33",
+      "rows": 16077,
+      "status": "approved"
+    },
+    {
+      "bytes": 122221,
+      "identity": "attack/tshark/recon_port_scanner_vuln/L2/run02",
+      "included_rows": 4278,
+      "label_counts": {
+        "attack": 4278,
+        "indeterminate": 11661
+      },
+      "materialization_status": "completed",
+      "output_sha256": "64c9671254e13264fbc6c0194d38c2a9b4d00adc7a540d6d902da08f2c4e982b",
+      "report_sha256": "b00b17b14d729c27274ce24ebd11da0618daeafae570af7dec87343917235a2f",
+      "rows": 15939,
+      "status": "approved"
+    },
+    {
+      "bytes": 123197,
+      "identity": "attack/tshark/recon_port_scanner_vuln/L2/run03",
+      "included_rows": 4278,
+      "label_counts": {
+        "attack": 4278,
+        "indeterminate": 11794
+      },
+      "materialization_status": "completed",
+      "output_sha256": "f66dbbbeab6f7cabbfcebe94970950a5184de51676dcaa17419f046b24d784b2",
+      "report_sha256": "151f9f34d018dcda86b1d253f0e2495e182b76dc4b67a3d06d74e4bc40297fc4",
+      "rows": 16072,
+      "status": "approved"
+    },
+    {
+      "bytes": 120624,
+      "identity": "attack/tshark/recon_port_scanner_vuln/L3/run01",
+      "included_rows": 4280,
+      "label_counts": {
+        "attack": 4280,
+        "indeterminate": 11481
+      },
+      "materialization_status": "completed",
+      "output_sha256": "7aac7b4c5d39cff5937c9e27eea5f5832d28b926975c24bc780de5ac7b21c9ff",
+      "report_sha256": "1604fe1f2d02427a6752223e5ee2d78ab4410b9ab813eab75199ed2fb8877ab0",
+      "rows": 15761,
+      "status": "approved"
+    },
+    {
+      "bytes": 123206,
+      "identity": "attack/tshark/recon_port_scanner_vuln/L3/run02",
+      "included_rows": 4284,
+      "label_counts": {
+        "attack": 4284,
+        "indeterminate": 11766
+      },
+      "materialization_status": "completed",
+      "output_sha256": "8aa91a264d2009fcf9c53097daa9b27b970b2cc0d94c884e10ab052da8f5a117",
+      "report_sha256": "1721357723080b094312b00b6b69bcd56f6b94edfe418bedd8c97fd9707b30c7",
+      "rows": 16050,
+      "status": "approved"
+    },
+    {
+      "bytes": 124265,
+      "identity": "attack/tshark/recon_port_scanner_vuln/L3/run03",
+      "included_rows": 4274,
+      "label_counts": {
+        "attack": 4274,
+        "indeterminate": 11959
+      },
+      "materialization_status": "completed",
+      "output_sha256": "cbc070c3d652825dd0e9460f84da131d6b019a5b6271582d99a1ca8ae33673c4",
+      "report_sha256": "008f348b98effce59ed441061f2365c3835f9510cc3a35376cc7df9cca7e53ea",
+      "rows": 16233,
+      "status": "approved"
+    },
+    {
+      "bytes": 49756,
+      "identity": "attack/tshark/recon_smb_enum/L2/run01",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 2922
+      },
+      "materialization_status": "completed",
+      "output_sha256": "7ef4e1af3c6088f044eb1421f1e0a3df6a769b3219a56072db09b7a88f34f451",
+      "report_sha256": "b9aeae898c6b1f3a986ece960a095eedce41e7aafff22ab7918381526531bce9",
+      "rows": 4856,
+      "status": "approved"
+    },
+    {
+      "bytes": 56430,
+      "identity": "attack/tshark/recon_smb_enum/L2/run02",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 3967
+      },
+      "materialization_status": "completed",
+      "output_sha256": "0d5521315ee1e66e9d546eb7121715f859043e90f7bfcb5a621f1df08552679c",
+      "report_sha256": "1d24d1e584014f673fdbe27ed992fdd79fc5241be5d31dadc16a6ec9c3ea107f",
+      "rows": 5901,
+      "status": "approved"
+    },
+    {
+      "bytes": 56717,
+      "identity": "attack/tshark/recon_smb_enum/L2/run03",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 4017
+      },
+      "materialization_status": "completed",
+      "output_sha256": "3cc2007b5169aea5b1de7739e7aed27e21ab3167295a78015b0b4821598fd087",
+      "report_sha256": "5aa6527035ed8e50f13da859005c60f494749eaa3100bfd5ed6b520c2a7c82b4",
+      "rows": 5951,
+      "status": "approved"
+    },
+    {
+      "bytes": 46693,
+      "identity": "attack/tshark/recon_smb_enum/L3/run01",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 2646
+      },
+      "materialization_status": "completed",
+      "output_sha256": "87f9fc08cd40f9c3ec5de9061e036b365c6806d09b3480fa782dbadc9fccb4e1",
+      "report_sha256": "7b7b06434e00115e851dc9fef5b27736af4d5904502bf4a2fa50c99d55ea7838",
+      "rows": 4580,
+      "status": "approved"
+    },
+    {
+      "bytes": 57227,
+      "identity": "attack/tshark/recon_smb_enum/L3/run02",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 4123
+      },
+      "materialization_status": "completed",
+      "output_sha256": "bfd7057fe1c6de6edc6525cee34d011dcc5e251db4db362e465aca6aa4223067",
+      "report_sha256": "e7030340611ce325e103df1c427193a3ea9b138d51c162a777fa51e12c1ac1ee",
+      "rows": 6057,
+      "status": "approved"
+    },
+    {
+      "bytes": 55950,
+      "identity": "attack/tshark/recon_smb_enum/L3/run03",
+      "included_rows": 1934,
+      "label_counts": {
+        "attack": 1934,
+        "indeterminate": 3922
+      },
+      "materialization_status": "completed",
+      "output_sha256": "a31392b45bb87f4ec4c7a2307e0369caa4ce4f1cf18ff7aa3d395aad4d0924d4",
+      "report_sha256": "17ca7326dfd5b5d67fc460e4fd5a3bfd7ac8a2d8b15d9431cc26b17a5b2a61ba",
+      "rows": 5856,
+      "status": "approved"
+    },
+    {
+      "bytes": 53917,
+      "identity": "attack/tshark/recon_snmp_scanner/L2/run01",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5608
+      },
+      "materialization_status": "completed",
+      "output_sha256": "eeb62e3bd557405040f3701b3287e0eb224b036c7d4cde588873a416cd64ce77",
+      "report_sha256": "4b39c0a4bd0561d8700de03b48ae5419e463af91b60c770b944f370253c337cd",
+      "rows": 5848,
+      "status": "approved"
+    },
+    {
+      "bytes": 55558,
+      "identity": "attack/tshark/recon_snmp_scanner/L2/run02",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5882
+      },
+      "materialization_status": "completed",
+      "output_sha256": "5773a1a77aede0eb6e9b4dcb1bc600924d333dc530331c3ba357edb572b33ae4",
+      "report_sha256": "341b962267b7f4056d7bcd4601ca97b8a5371851d873f24f6a5dee50417b3bad",
+      "rows": 6122,
+      "status": "approved"
+    },
+    {
+      "bytes": 53327,
+      "identity": "attack/tshark/recon_snmp_scanner/L2/run03",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5563
+      },
+      "materialization_status": "completed",
+      "output_sha256": "ffca3ba27516cf61591f4a4b6f9c2c6b679b411f407d3453d5ca28b0111f45dc",
+      "report_sha256": "454e34d3fa3e5531721989202c1a063612a4107faa0c104f3fae1a0e21489f95",
+      "rows": 5803,
+      "status": "approved"
+    },
+    {
+      "bytes": 54961,
+      "identity": "attack/tshark/recon_snmp_scanner/L3/run01",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5741
+      },
+      "materialization_status": "completed",
+      "output_sha256": "d8ee3940f8e6d80ed91ead7adbbc8f4b215b1d79ab7e430bd824652a8ecb6fce",
+      "report_sha256": "acf8a39f11969478dd8ac97335258228f421cd84be57c9940b1cea94eec245a8",
+      "rows": 5981,
+      "status": "approved"
+    },
+    {
+      "bytes": 57043,
+      "identity": "attack/tshark/recon_snmp_scanner/L3/run02",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5959
+      },
+      "materialization_status": "completed",
+      "output_sha256": "3cbc07aafb9f4e92906f8de18d5b1293d7afb19a4181429c3c06b04faf99ab11",
+      "report_sha256": "4343460d499dbd884e43a9b840b4821f68872a52d11bde142dbd4d240daa3a58",
+      "rows": 6199,
+      "status": "approved"
+    },
+    {
+      "bytes": 53193,
+      "identity": "attack/tshark/recon_snmp_scanner/L3/run03",
+      "included_rows": 240,
+      "label_counts": {
+        "attack": 240,
+        "indeterminate": 5527
+      },
+      "materialization_status": "completed",
+      "output_sha256": "658e1e83b5569d46d5fc5ca6173b0966d60674b060e70f9cbacb73882ae35999",
+      "report_sha256": "aacd3793d9e0ebb20e3c0e51e72456a309cd59963ef0a29f0bba38c1dca3c96d",
+      "rows": 5767,
+      "status": "approved"
+    }
+  ],
+  "reextraction_audit_sha256": "a0fcc5008df70ebdc117e865d22b22d2ee1cd4aa5e7d8a4e27e1faeb86bb6aad",
+  "rows": 279677444,
+  "schema_version": 1,
+  "status": "approved",
+  "summary_sha256": "97e4ca48f431743828da43e89111d3a79e3b53fd14e6d1d50431ca812212dbc3",
+  "test_accessed": false,
+  "validation_accessed": false
+}

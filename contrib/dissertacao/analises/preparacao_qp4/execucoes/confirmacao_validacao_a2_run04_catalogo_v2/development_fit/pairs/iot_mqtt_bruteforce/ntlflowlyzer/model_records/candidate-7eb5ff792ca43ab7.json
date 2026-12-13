@@ -1,0 +1,52 @@
+{
+  "class_rows": {
+    "attack": 2599,
+    "benign": 215
+  },
+  "completed_at_utc": "2026-10-04T23:46:42+00:00",
+  "development_only_fit": true,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "estimators": 300,
+  "feature_order": [
+    "ack_flag_counts",
+    "ack_flag_percentage_in_total",
+    "bwd_ack_flag_percentage_in_total",
+    "bwd_fin_flag_percentage_in_total",
+    "bwd_init_win_bytes"
+  ],
+  "feature_set_sha256": "7eb5ff792ca43ab77b73edfc6ee76686b5fce8aea63c10af3bb6f1c809210de7",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "model_bytes": 29605,
+  "model_id": "candidate-7eb5ff792ca43ab7",
+  "model_parameters": {
+    "bootstrap": true,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "n_estimators": 300,
+    "n_jobs": 4,
+    "random_state": 20260901
+  },
+  "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/ntlflowlyzer/models/candidate-7eb5ff792ca43ab7.joblib",
+  "model_semantic_sha256": "f664b1b84add18fcc0ae8b12bd8d2871b1f82f3c7177c24a860765ef1a08088a",
+  "model_sha256": "06028606fa8333bbd21bb9a886bf8ae675a5345ad0aa0ff78d54a7c20fbce1d8",
+  "origin_aliases": [
+    "mutual_information:top5"
+  ],
+  "pair_identity": "iot_mqtt_bruteforce/ntlflowlyzer",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "sample_weight_sum": 2814.0,
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "training_matrix_sha256": "116bbda38587276d6158d6785a5bf5952b4b3aa09db367f3e56d437165e792f3",
+  "training_rows": 2814,
+  "transformer_sha256": "77d090452f165c3824fcc024170609baaa59172bc6365183a18ded1e9a49456a",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

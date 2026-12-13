@@ -1,0 +1,101 @@
+{
+  "attack_id": "bf_telnet",
+  "candidate_record_paths": [
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/model_records/candidate-9de249b3ffa1885c.json"
+  ],
+  "candidate_record_sha256": {
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/model_records/candidate-9de249b3ffa1885c.json": "222b89fb118a1ca1fe088906e73f4e2762faff01365162740c9bcda004df728c"
+  },
+  "candidate_records": 1,
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "class_rows": {
+    "attack": 21620,
+    "benign": 1260
+  },
+  "completed_at_utc": "2026-10-04T23:32:57+00:00",
+  "development_only_fit": true,
+  "distinct_fitted_models": 1,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "extractor": "scapy",
+  "family_id": "remote_access_brute_force",
+  "file_fingerprints": [
+    {
+      "bytes": 1824,
+      "mtime_ns": 1791156777586642051,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/model_records/candidate-9de249b3ffa1885c.json"
+    },
+    {
+      "bytes": 1908,
+      "mtime_ns": 1791156777584642044,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/model_records/full_reference.json"
+    },
+    {
+      "bytes": 146467,
+      "mtime_ns": 1791156777581642034,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/models/full_reference.joblib"
+    },
+    {
+      "bytes": 13511,
+      "mtime_ns": 1791156776122637236,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/transformer.json"
+    }
+  ],
+  "full_reference_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/model_records/full_reference.json",
+  "full_reference_record_sha256": "2116e90eeb10fc0c44e9b60b0b85501267d77cab204835805a0f73475809e695",
+  "matched_benign_service": "telnet",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "pair_identity": "bf_telnet/scapy",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "rows": 22880,
+  "sample_order": [
+    "attack/scapy/bf_telnet/L1/run01",
+    "attack/scapy/bf_telnet/L1/run02",
+    "attack/scapy/bf_telnet/L1/run03",
+    "attack/scapy/bf_telnet/L2/run01",
+    "attack/scapy/bf_telnet/L2/run02",
+    "attack/scapy/bf_telnet/L2/run03",
+    "attack/scapy/bf_telnet/L3/run01",
+    "attack/scapy/bf_telnet/L3/run02",
+    "attack/scapy/bf_telnet/L3/run03",
+    "benign/scapy/telnet/low/run01",
+    "benign/scapy/telnet/low/run02",
+    "benign/scapy/telnet/low/run03",
+    "benign/scapy/telnet/medium/run01",
+    "benign/scapy/telnet/medium/run02",
+    "benign/scapy/telnet/medium/run03",
+    "benign/scapy/telnet/high/run01",
+    "benign/scapy/telnet/high/run02",
+    "benign/scapy/telnet/high/run03"
+  ],
+  "sample_sha256_by_artifact": {
+    "attack/scapy/bf_telnet/L1/run01": "5a7b62f68cc042da9ba39408ba6859baa919cf2369e8c4b5c64533d56808206f",
+    "attack/scapy/bf_telnet/L1/run02": "44829ab1209eeced0c97767e83d842de0b01a1c496a98bdb84858c669e498ea0",
+    "attack/scapy/bf_telnet/L1/run03": "74a9393da653fabba92f94edde0f92aebd5b1a67b704a2cff05b4d53f696a236",
+    "attack/scapy/bf_telnet/L2/run01": "41138ccb25d10dec6a41b1946bdc4823622f67c127eda204512e7555fcb02a37",
+    "attack/scapy/bf_telnet/L2/run02": "8d4fc3c0c7e6dddb60da53144660412018e5fb272629580b0434002510203ce3",
+    "attack/scapy/bf_telnet/L2/run03": "a4a251d09b326fd1d438b05be224d1a888a9253abf3c3004b2f5594012533a3f",
+    "attack/scapy/bf_telnet/L3/run01": "c2321055dcc8354d598ffba8c3f3f78768d87702e0b1f730ffcd65a24c9712a0",
+    "attack/scapy/bf_telnet/L3/run02": "d576daa521fe3e23e42c9e8de363eb2e3c6f0ee660bb306ea3c7f8ebc67f5017",
+    "attack/scapy/bf_telnet/L3/run03": "f81693c555a9fadc594f5447de5f88bf6d21f4133f64a1e525f58e67bc0e22ed",
+    "benign/scapy/telnet/high/run01": "a4b7afe8677b16ac11ae1328a9e2636055b753db24112c7b33e84f681b01804f",
+    "benign/scapy/telnet/high/run02": "a4b7afe8677b16ac11ae1328a9e2636055b753db24112c7b33e84f681b01804f",
+    "benign/scapy/telnet/high/run03": "a4b7afe8677b16ac11ae1328a9e2636055b753db24112c7b33e84f681b01804f",
+    "benign/scapy/telnet/low/run01": "95c22932b53c058cc5bc0ec64bf00083bc2719dc7cbcfad312b98b7f6d95c386",
+    "benign/scapy/telnet/low/run02": "95c22932b53c058cc5bc0ec64bf00083bc2719dc7cbcfad312b98b7f6d95c386",
+    "benign/scapy/telnet/low/run03": "95c22932b53c058cc5bc0ec64bf00083bc2719dc7cbcfad312b98b7f6d95c386",
+    "benign/scapy/telnet/medium/run01": "68f2ab57e1d683694a955f71a84b422cd626b4fffb6efd5e7369a7858bae5a73",
+    "benign/scapy/telnet/medium/run02": "68f2ab57e1d683694a955f71a84b422cd626b4fffb6efd5e7369a7858bae5a73",
+    "benign/scapy/telnet/medium/run03": "68f2ab57e1d683694a955f71a84b422cd626b4fffb6efd5e7369a7858bae5a73"
+  },
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "transformer_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/transformer.json",
+  "transformer_sha256": "015aee64d91b73f9e417a285f4102f0a6aac0c6e0506325cef0c5818cb0d7029",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

@@ -1,0 +1,375 @@
+{
+  "family_id": "denial_of_service_impact",
+  "inherited_pilot_pairs": {
+    "expected_decisions": {
+      "ntlflowlyzer": "eligible_direct",
+      "scapy": "eligible_direct",
+      "tshark": "eligible_direct"
+    },
+    "source": "pilot_compatibility pairs whose attack_id is dos_syn_flood"
+  },
+  "method": {
+    "classifier_results_used": false,
+    "decision_order": [
+      "generator semantics",
+      "declared and observed development protocols",
+      "current extractor fields",
+      "direct flag specificity or aggregation feasibility",
+      "explicit structural limitations"
+    ],
+    "enrichment_performed": false,
+    "ids_results_used": false,
+    "mechanism": "analises/preparacao_qp4/construir_revisao_denial_of_service_impact_v2.py",
+    "mechanism_sha256": "d3d5d9026203bfcb8bbc55b713f38d2d7bb047da7bbd9c952bcbbaa4ae2dc6f0",
+    "reextraction_performed": false,
+    "review_unit": "all_three_extractors_for_one_attack",
+    "thresholds_selected": false
+  },
+  "review_id": "qp4_restrictive_eligibility_denial_of_service_impact_v2",
+  "reviewed_on": "2026-09-12",
+  "reviews": [
+    {
+      "attack_id": "dos_fin_flood",
+      "development_observation": "The target-directed TCP signature is present in all runs (2,430,489, 2,196,399 and 2,104,153 active-window frames); recovered NTL artifacts contain 66,036, 65,863 and 65,856 flows.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "three complete reextractions with endpoints, TCP/8080, direction and forward fin-flag counts",
+          "candidate_rule": "Select client-to-target TCP/8080 flows whose forward flag counts express the FIN signature.",
+          "decision": "eligible_direct",
+          "enrichment_required": false,
+          "limitations": "Bidirectional flow aggregation can include server replies; the forward-direction flag constraint is required.",
+          "missing_evidence": "generator identity and a campaign-independent rate threshold",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "full"
+        },
+        "scapy": {
+          "aggregation_required": false,
+          "available_evidence": "timestamp, IPv4 direction, TCP/8080 endpoints and symbolic TCP flags",
+          "candidate_rule": "Select target-directed TCP/8080 packets with the FIN signature; freeze any optional rate threshold later.",
+          "decision": "eligible_direct",
+          "enrichment_required": false,
+          "limitations": "Other anomalous or defensive TCP traffic can share the flag; source/destination scope remains mandatory.",
+          "missing_evidence": "generator identity and a campaign-independent rate threshold",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": false,
+          "available_evidence": "timestamp, IPv4 direction, TCP/8080 endpoints and exact TCP flag bits",
+          "candidate_rule": "Select target-directed TCP/8080 frames with the FIN signature; freeze any optional rate threshold later.",
+          "decision": "eligible_direct",
+          "enrichment_required": false,
+          "limitations": "Other anomalous or defensive TCP traffic can share the flag; source/destination scope remains mandatory.",
+          "missing_evidence": "generator identity and a campaign-independent rate threshold",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "hping3 sends a continuous TCP FIN-flag flood to the target service on TCP/8080."
+    },
+    {
+      "attack_id": "dos_http_simple",
+      "development_observation": "All runs show a repeatable HTTP burst: 524, 522 and 528 HTTP-displayed frames, with 682, 678 and 680 recovered NTL flows.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": true,
+          "available_evidence": "three complete reextractions with endpoints, TCP/8080, duration, packet/byte totals, rates, inter-arrival times and flag counts",
+          "candidate_rule": "Aggregate repeated short client connections and request activity from client-to-target flow statistics in a frozen window and apply a development-only threshold.",
+          "decision": "eligible_after_aggregation",
+          "enrichment_required": false,
+          "limitations": "The representation identifies a concentrated HTTP workload, not a particular URL or client tool; benign load tests must be controlled during threshold selection.",
+          "missing_evidence": "HTTP request semantics plus a frozen window and behavior threshold",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "full"
+        },
+        "scapy": {
+          "aggregation_required": true,
+          "available_evidence": "timestamps, target direction, TCP/8080 endpoints, flags, lengths and connection identity",
+          "candidate_rule": "Aggregate repeated short client connections and request activity from TCP connection behavior in a frozen window and apply a development-only threshold.",
+          "decision": "eligible_after_aggregation",
+          "enrichment_required": false,
+          "limitations": "The representation identifies a concentrated HTTP workload, not a particular URL or client tool; benign load tests must be controlled during threshold selection.",
+          "missing_evidence": "HTTP parsing plus a frozen window and behavior threshold",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": true,
+          "available_evidence": "timestamps, target direction, TCP/8080 endpoints, TCP flags and generic HTTP display",
+          "candidate_rule": "Aggregate repeated short client connections and request activity at the target HTTP endpoint in a frozen window and apply a development-only threshold.",
+          "decision": "eligible_after_aggregation",
+          "enrichment_required": false,
+          "limitations": "The representation identifies a concentrated HTTP workload, not a particular URL or client tool; benign load tests must be controlled during threshold selection.",
+          "missing_evidence": "a frozen window and behavior threshold; URI and complete HTTP semantics are absent",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "A concurrent curl workload sends 200 randomized HTTP requests to TCP/8080 with 50 workers."
+    },
+    {
+      "attack_id": "dos_http_slowloris",
+      "development_observation": "All runs contain the TCP behavior (2,066, 2,038 and 2,042 active-window frames) and 325, 321 and 321 recovered NTL flows; only 21, 16 and 16 frames receive generic HTTP display.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": true,
+          "available_evidence": "three complete reextractions with endpoints, TCP/8080, duration, packet/byte totals, rates, inter-arrival times and flag counts",
+          "candidate_rule": "Aggregate concurrent or persistent low-throughput client connections from client-to-target flow statistics in a frozen window and apply a development-only threshold.",
+          "decision": "eligible_after_aggregation",
+          "enrichment_required": false,
+          "limitations": "The current fields characterize slow connection exhaustion but do not prove incomplete HTTP headers; benign long-lived connections require development controls.",
+          "missing_evidence": "HTTP request semantics plus a frozen window and behavior threshold",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "full"
+        },
+        "scapy": {
+          "aggregation_required": true,
+          "available_evidence": "timestamps, target direction, TCP/8080 endpoints, flags, lengths and connection identity",
+          "candidate_rule": "Aggregate concurrent or persistent low-throughput client connections from TCP connection behavior in a frozen window and apply a development-only threshold.",
+          "decision": "eligible_after_aggregation",
+          "enrichment_required": false,
+          "limitations": "The current fields characterize slow connection exhaustion but do not prove incomplete HTTP headers; benign long-lived connections require development controls.",
+          "missing_evidence": "HTTP parsing plus a frozen window and behavior threshold",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": true,
+          "available_evidence": "timestamps, target direction, TCP/8080 endpoints, TCP flags and generic HTTP display",
+          "candidate_rule": "Aggregate concurrent or persistent low-throughput client connections at the target HTTP endpoint in a frozen window and apply a development-only threshold.",
+          "decision": "eligible_after_aggregation",
+          "enrichment_required": false,
+          "limitations": "The current fields characterize slow connection exhaustion but do not prove incomplete HTTP headers; benign long-lived connections require development controls.",
+          "missing_evidence": "a frozen window and behavior threshold; URI and complete HTTP semantics are absent",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "Slowloris opens and maintains many incomplete HTTP connections against TCP/8080."
+    },
+    {
+      "attack_id": "dos_icmp_flood",
+      "development_observation": "The declared ICMP traffic dominates every development run (5,252,478, 4,810,251 and 5,140,631 active-window rows). NTLFlowLyzer has no supported ICMP representation.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "the frozen transport matrix records the attack as ICMP and the protocol absence as structural",
+          "candidate_rule": "Remain unavailable for ICMP; do not infer the attack from unrelated TCP baseline flows.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": false,
+          "limitations": "Structural absence of ICMP from the current flow representation.",
+          "missing_evidence": "NTLFlowLyzer does not emit ICMP records for this campaign",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "none"
+        },
+        "scapy": {
+          "aggregation_required": true,
+          "available_evidence": "timestamps, IPv4 direction, L4 identity and ICMP observations",
+          "candidate_rule": "Aggregate target-directed ICMP packets in a frozen window and apply a development-only rate threshold.",
+          "decision": "eligible_after_aggregation",
+          "enrichment_required": false,
+          "limitations": "The rule identifies a volumetric ICMP burst, not the hping3 generator.",
+          "missing_evidence": "ICMP type/code and a frozen rate threshold",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": true,
+          "available_evidence": "timestamps, IPv4 direction, protocol identity and ICMP observations",
+          "candidate_rule": "Aggregate target-directed ICMP packets in a frozen window and apply a development-only rate threshold.",
+          "decision": "eligible_after_aggregation",
+          "enrichment_required": false,
+          "limitations": "The rule identifies a volumetric ICMP burst, not the hping3 generator.",
+          "missing_evidence": "ICMP type/code and a frozen rate threshold",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "hping3 sends a continuous ICMP flood toward the target host."
+    },
+    {
+      "attack_id": "dos_psh_flood",
+      "development_observation": "The target-directed TCP signature is present in all runs (2,378,869, 2,450,182 and 2,488,049 active-window frames); recovered NTL artifacts contain 65,999, 65,808 and 65,812 flows.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "three complete reextractions with endpoints, TCP/8080, direction and forward psh-flag counts",
+          "candidate_rule": "Select client-to-target TCP/8080 flows whose forward flag counts express the PSH without ACK signature.",
+          "decision": "eligible_direct",
+          "enrichment_required": false,
+          "limitations": "Bidirectional flow aggregation can include server replies; the forward-direction flag constraint is required.",
+          "missing_evidence": "generator identity and a campaign-independent rate threshold",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "full"
+        },
+        "scapy": {
+          "aggregation_required": false,
+          "available_evidence": "timestamp, IPv4 direction, TCP/8080 endpoints and symbolic TCP flags",
+          "candidate_rule": "Select target-directed TCP/8080 packets with the PSH without ACK signature; freeze any optional rate threshold later.",
+          "decision": "eligible_direct",
+          "enrichment_required": false,
+          "limitations": "Other anomalous or defensive TCP traffic can share the flag; source/destination scope remains mandatory.",
+          "missing_evidence": "generator identity and a campaign-independent rate threshold",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": false,
+          "available_evidence": "timestamp, IPv4 direction, TCP/8080 endpoints and exact TCP flag bits",
+          "candidate_rule": "Select target-directed TCP/8080 frames with the PSH without ACK signature; freeze any optional rate threshold later.",
+          "decision": "eligible_direct",
+          "enrichment_required": false,
+          "limitations": "Other anomalous or defensive TCP traffic can share the flag; source/destination scope remains mandatory.",
+          "missing_evidence": "generator identity and a campaign-independent rate threshold",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "hping3 sends a continuous TCP PSH-flag flood to the target service on TCP/8080."
+    },
+    {
+      "attack_id": "dos_rst_flood",
+      "development_observation": "The target-directed TCP signature is present in all runs (2,446,728, 2,231,843 and 2,521,647 active-window frames); recovered NTL artifacts contain 2,446,728, 2,231,843 and 2,521,647 flows.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "three complete reextractions with endpoints, TCP/8080, direction and forward rst-flag counts",
+          "candidate_rule": "Select client-to-target TCP/8080 flows whose forward flag counts express the RST without ACK signature.",
+          "decision": "eligible_direct",
+          "enrichment_required": false,
+          "limitations": "Bidirectional flow aggregation can include server replies; the forward-direction flag constraint is required.",
+          "missing_evidence": "generator identity and a campaign-independent rate threshold",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "full"
+        },
+        "scapy": {
+          "aggregation_required": false,
+          "available_evidence": "timestamp, IPv4 direction, TCP/8080 endpoints and symbolic TCP flags",
+          "candidate_rule": "Select target-directed TCP/8080 packets with the RST without ACK signature; freeze any optional rate threshold later.",
+          "decision": "eligible_direct",
+          "enrichment_required": false,
+          "limitations": "Other anomalous or defensive TCP traffic can share the flag; source/destination scope remains mandatory.",
+          "missing_evidence": "generator identity and a campaign-independent rate threshold",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": false,
+          "available_evidence": "timestamp, IPv4 direction, TCP/8080 endpoints and exact TCP flag bits",
+          "candidate_rule": "Select target-directed TCP/8080 frames with the RST without ACK signature; freeze any optional rate threshold later.",
+          "decision": "eligible_direct",
+          "enrichment_required": false,
+          "limitations": "Other anomalous or defensive TCP traffic can share the flag; source/destination scope remains mandatory.",
+          "missing_evidence": "generator identity and a campaign-independent rate threshold",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "hping3 sends a continuous TCP RST-flag flood to the target service on TCP/8080."
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "development_observation": "The declared UDP traffic dominates every development run (1,592,026, 1,689,532 and 1,673,467 active-window rows). NTLFlowLyzer has no supported UDP representation.",
+      "extractors": {
+        "ntlflowlyzer": {
+          "aggregation_required": false,
+          "available_evidence": "the frozen transport matrix records the attack as UDP and the protocol absence as structural",
+          "candidate_rule": "Remain unavailable for UDP; do not infer the attack from unrelated TCP baseline flows.",
+          "decision": "structurally_unavailable_current_schema",
+          "enrichment_required": false,
+          "limitations": "Structural absence of UDP from the current flow representation.",
+          "missing_evidence": "NTLFlowLyzer does not emit UDP records for this campaign",
+          "reextraction_required": false,
+          "sample_unit": "flow_record",
+          "transport_support": "none"
+        },
+        "scapy": {
+          "aggregation_required": true,
+          "available_evidence": "timestamps, IPv4 direction, L4 identity and UDP/8080 observations",
+          "candidate_rule": "Aggregate target-directed UDP/8080 datagrams in a frozen window and apply a development-only rate threshold.",
+          "decision": "eligible_after_aggregation",
+          "enrichment_required": false,
+          "limitations": "The rule identifies a volumetric UDP burst, not the hping3 generator.",
+          "missing_evidence": "payload semantics and a frozen rate threshold",
+          "reextraction_required": false,
+          "sample_unit": "parsed_packet",
+          "transport_support": "full"
+        },
+        "tshark": {
+          "aggregation_required": true,
+          "available_evidence": "timestamps, IPv4 direction, protocol identity and UDP/8080 observations",
+          "candidate_rule": "Aggregate target-directed UDP/8080 datagrams in a frozen window and apply a development-only rate threshold.",
+          "decision": "eligible_after_aggregation",
+          "enrichment_required": false,
+          "limitations": "The rule identifies a volumetric UDP burst, not the hping3 generator.",
+          "missing_evidence": "payload semantics and a frozen rate threshold",
+          "reextraction_required": false,
+          "sample_unit": "captured_frame",
+          "transport_support": "full"
+        }
+      },
+      "generator_semantics": "hping3 sends a continuous UDP flood toward the target service on UDP/8080."
+    }
+  ],
+  "schema_version": 1,
+  "scope": {
+    "development_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "family_attacks": 8,
+    "family_pairs": 24,
+    "inherited_pilot_attacks": [
+      "dos_syn_flood"
+    ],
+    "inherited_pilot_pairs": 3,
+    "level": "L1",
+    "newly_reviewed_attacks": 7,
+    "newly_reviewed_pairs": 21
+  },
+  "sources": {
+    "inventory": {
+      "path": "analises/preparacao_qp4/inventario_evidencias_elegibilidade_catalogo_v2.json",
+      "sha256": "ecb7f17c870e190cf7f4af5efb53c5cc672d6dea32e4cc330919638b322af946"
+    },
+    "pilot_compatibility": {
+      "path": "analises/preparacao_qp4/resultado_compatibilidade_piloto_catalogo_v2.json",
+      "sha256": "4b9b56b701e27dd894cdfac2b9f3cab0783443e8d01eda645c09b4e76eb971df"
+    },
+    "plan": {
+      "path": "analises/preparacao_qp4/plano_matriz_elegibilidade_restritiva_catalogo_v2.json",
+      "sha256": "86dbb31bb90fe279d283e7aab24b838926a4e99bed2b6d2dd2683f23c46bb7d8"
+    }
+  },
+  "status": "reviewed",
+  "test_protection": {
+    "allowed_observational_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "protected_artifacts_opened": 0,
+    "protected_test_run_accessed": false,
+    "validation_run_accessed": false
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "audited_at_utc": "2026-10-05T00:16:47+00:00",
+  "auditor_sha256": "d71844298ce845b4ae3e19853cab95b666cfacafb2b5b0fca8ca3b1eb265ce8d",
+  "candidate_status_counts": {
+    "completed": 9
+  },
+  "candidates": [
+    {
+      "feature_set_sha256": "4105003134ae7469e51241f6d918f9b99d34fe520bfd5ba1be9ea66813abf1f1",
+      "model_id": "candidate-4105003134ae7469",
+      "model_semantic_sha256": "2e9386ca8d5f171f6119d59cc97bc6f7233ae2cac3574e1cc7fabe1124c46658",
+      "model_sha256": "79eeb3b8f4d936662955bb9f6bd0c91883fd77066da9aca692626e6123e03be9",
+      "status": "approved",
+      "training_matrix_sha256": "d1dc858902dde063b653326854d275e3450b8a5f6e87effaaceac5eb019b027c"
+    },
+    {
+      "feature_set_sha256": "689cf86ba2ffc961f189c6add6f258f8d13afe3480bece398a0e8863e1661475",
+      "model_id": "candidate-689cf86ba2ffc961",
+      "model_semantic_sha256": "4d008ad9e7ee59e950ce6cec75d361e5e2da8f45b98afe643e76ec1b037e4111",
+      "model_sha256": "6dd7fac450808b38b4ac5ac2b084acfbd71353cb70c026c87c4d63f79a4b2986",
+      "status": "approved",
+      "training_matrix_sha256": "5563715b4c094ee03dadf0207948b8b338fcc4f67f838fa4a670de7b76abb995"
+    },
+    {
+      "feature_set_sha256": "6c4a5b27fe7f069ad76ef32dc1693528d52d5e8817243ec2f254e4cb0893f205",
+      "model_id": "candidate-6c4a5b27fe7f069a",
+      "model_semantic_sha256": "00f488aa1c3276e7677182badf487660b96b8d87787ec1ee69d093693be3c5a9",
+      "model_sha256": "586bb1daf4cfe1849493048f7926d12a250333b67a3570010f11cc33f7b99ae7",
+      "status": "approved",
+      "training_matrix_sha256": "61f632544abb285b486a084c334b3f7808119eec7ac54840e59d44165a851da1"
+    },
+    {
+      "feature_set_sha256": "7dde14e7104bfca42943ebd236d27f6499bc0299b9ea9c0f5cd5887a49f60a3f",
+      "model_id": "candidate-7dde14e7104bfca4",
+      "model_semantic_sha256": "a0cf1eb67bbb577a58e518777db25a583fa4cf1d2df091e26387c3ed9f04b8ed",
+      "model_sha256": "47309328ef5d5f8ecaac3a3fb8910a7103aacf7b45d8eb79d0e52c4a82559cf4",
+      "status": "approved",
+      "training_matrix_sha256": "560f1a4089d69db3a65e09b41928d7fea18ba07ae700c5ac9ba7308685b86ac1"
+    },
+    {
+      "feature_set_sha256": "7eb5ff792ca43ab77b73edfc6ee76686b5fce8aea63c10af3bb6f1c809210de7",
+      "model_id": "candidate-7eb5ff792ca43ab7",
+      "model_semantic_sha256": "300deee34a6fcebe7564a356fc3671f7eb851992edeaae012f35037a21a9a8d6",
+      "model_sha256": "031391e76adaba408ca41780b730a75587cb6ef19f310cedc02fbbc35c8d0c3b",
+      "status": "approved",
+      "training_matrix_sha256": "6e92473634b64dba3c6dc88e7e950481419c659fac54d27d819b1bec68adf702"
+    },
+    {
+      "feature_set_sha256": "c127caddcc6459a160aae846e6996c7fc4e5d690e2af8f0ad20d650c5157681e",
+      "model_id": "candidate-c127caddcc6459a1",
+      "model_semantic_sha256": "605952feea2c32f143eea21dcd44daaee7e651f4d1c4273b1b0f658c56fcd4a6",
+      "model_sha256": "22add46b52c881b087120d9f448c086116aeb1f38aae02250ce275cf20bccc82",
+      "status": "approved",
+      "training_matrix_sha256": "c99e1cecfe37daa6ba8aab9961ba0b6bfa80880edffa59a0dc6a84a3de8d560e"
+    },
+    {
+      "feature_set_sha256": "dfd8a877d476feea58567021ad3ad2dd974b4f03a8926b4be4bc38bed5261f50",
+      "model_id": "candidate-dfd8a877d476feea",
+      "model_semantic_sha256": "8e98c6040d2acfd0f6515a78bebe7160ae561f1c1c4beea026d7be4426686f75",
+      "model_sha256": "71f8028fa6630785f305acc387220fc53eb3dda36414cbd94fae2c3082ac9a80",
+      "status": "approved",
+      "training_matrix_sha256": "d817a50fa12e1be24fbf4fdbb7501b7035c6f04063b3dadc6d4bfb2846ba0228"
+    },
+    {
+      "feature_set_sha256": "e73d498e1822ed2d106c92c46b857ff44c9b313765651901f28cdf2bdd444205",
+      "model_id": "candidate-e73d498e1822ed2d",
+      "model_semantic_sha256": "7c047fcdcd88ddf10fca63094065322b72adc1a92c479876cf19b2cc93a2c928",
+      "model_sha256": "93e6ff50a693019467aabf5ca077e1e86847f1cdb0246c8ee9791b202d3a6721",
+      "status": "approved",
+      "training_matrix_sha256": "8ed82ade12cc5cdc65160d76b12ee7612a15806dcd29a043d777a55e436064c6"
+    },
+    {
+      "feature_set_sha256": "eb818cfdb5b5a8a8518c28a5425733687856f491334d9b30b81b994aad209490",
+      "model_id": "candidate-eb818cfdb5b5a8a8",
+      "model_semantic_sha256": "c07266e1534803161f9df81bc4a1ac3911b9ee2f0b44c787ef953bc3d8699f08",
+      "model_sha256": "ffa941780f866011ffcff8401d12e1071726cd1f8ace17e3933a440a8ff6a0e2",
+      "status": "approved",
+      "training_matrix_sha256": "283d4057cfb3b0d3721248632b6d761a3bf3b4f556e4c4109d60d9c3160dbcbd"
+    }
+  ],
+  "development_only_fit": true,
+  "errors": [],
+  "file_fingerprints": [
+    {
+      "bytes": 14225,
+      "mtime_ns": 1791157628355461507,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/checkpoint.json"
+    },
+    {
+      "bytes": 2120,
+      "mtime_ns": 1791157616570422349,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/model_records/candidate-4105003134ae7469.json"
+    },
+    {
+      "bytes": 2303,
+      "mtime_ns": 1791157618175427682,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/model_records/candidate-689cf86ba2ffc961.json"
+    },
+    {
+      "bytes": 2322,
+      "mtime_ns": 1791157619701432753,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/model_records/candidate-6c4a5b27fe7f069a.json"
+    },
+    {
+      "bytes": 2605,
+      "mtime_ns": 1791157621022437142,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/model_records/candidate-7dde14e7104bfca4.json"
+    },
+    {
+      "bytes": 2153,
+      "mtime_ns": 1791157622502442060,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/model_records/candidate-7eb5ff792ca43ab7.json"
+    },
+    {
+      "bytes": 2600,
+      "mtime_ns": 1791157623841446509,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/model_records/candidate-c127caddcc6459a1.json"
+    },
+    {
+      "bytes": 2154,
+      "mtime_ns": 1791157625357451546,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/model_records/candidate-dfd8a877d476feea.json"
+    },
+    {
+      "bytes": 2614,
+      "mtime_ns": 1791157626826456427,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/model_records/candidate-e73d498e1822ed2d.json"
+    },
+    {
+      "bytes": 2268,
+      "mtime_ns": 1791157628346461477,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/model_records/candidate-eb818cfdb5b5a8a8.json"
+    },
+    {
+      "bytes": 10110,
+      "mtime_ns": 1791157615049417295,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/model_records/full_reference.json"
+    },
+    {
+      "bytes": 29998,
+      "mtime_ns": 1791157616564422329,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/models/candidate-4105003134ae7469.joblib"
+    },
+    {
+      "bytes": 36305,
+      "mtime_ns": 1791157618168427659,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/models/candidate-689cf86ba2ffc961.joblib"
+    },
+    {
+      "bytes": 40419,
+      "mtime_ns": 1791157619696432736,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/models/candidate-6c4a5b27fe7f069a.joblib"
+    },
+    {
+      "bytes": 34592,
+      "mtime_ns": 1791157621000437069,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/models/candidate-7dde14e7104bfca4.joblib"
+    },
+    {
+      "bytes": 29071,
+      "mtime_ns": 1791157622497442043,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/models/candidate-7eb5ff792ca43ab7.joblib"
+    },
+    {
+      "bytes": 28737,
+      "mtime_ns": 1791157623835446489,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/models/candidate-c127caddcc6459a1.joblib"
+    },
+    {
+      "bytes": 50870,
+      "mtime_ns": 1791157625331451459,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/models/candidate-dfd8a877d476feea.joblib"
+    },
+    {
+      "bytes": 53513,
+      "mtime_ns": 1791157626821456410,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/models/candidate-e73d498e1822ed2d.joblib"
+    },
+    {
+      "bytes": 30554,
+      "mtime_ns": 1791157628342461464,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/models/candidate-eb818cfdb5b5a8a8.joblib"
+    },
+    {
+      "bytes": 32400,
+      "mtime_ns": 1791157615030417232,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/models/full_reference.joblib"
+    },
+    {
+      "bytes": 364321,
+      "mtime_ns": 1791157613268411377,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/transformer.json"
+    }
+  ],
+  "fit_manifest_sha256": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+  "fitter_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "full_reference": {
+    "feature_set_sha256": "512ab8ace36879d37267f969a1d496540353fcaebc80fd8d315995c4b330df01",
+    "model_id": "full_reference",
+    "model_semantic_sha256": "de6c4b651936dd81b3253e511f85d27623903699c8c144755f16bca0c08bea66",
+    "model_sha256": "d09ba5dda02aa35b1a32c475cac8818a3e60617073a12928ad77b9eda5a1018f",
+    "status": "approved",
+    "training_matrix_sha256": "3ca3b8d979acbfa152e0d07ce55648479047c2e666b2fe2f422e9ed35da3a938"
+  },
+  "pair_checkpoint_sha256": "42104621c939ae86f1ee2cd82d4bfcb02b6b49138a4fa3b77e8204bf2d44625b",
+  "pair_identity": "iot_mqtt_publisher/ntlflowlyzer",
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "approved",
+  "transformer_sha256": "7f0d62d1baaca019d3a9d26a25435abe272ca233c17b7b830753b18888bdfbf2",
+  "validation_values_accessed": false
+}

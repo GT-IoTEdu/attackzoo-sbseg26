@@ -1,0 +1,61 @@
+{
+  "audited_at_utc": "2026-10-05T00:16:29+00:00",
+  "auditor_sha256": "d71844298ce845b4ae3e19853cab95b666cfacafb2b5b0fca8ca3b1eb265ce8d",
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "candidates": [
+    {
+      "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+      "logical_status": "alias_of_full_reference",
+      "model_id": "candidate-9de249b3ffa1885c",
+      "status": "approved"
+    }
+  ],
+  "development_only_fit": true,
+  "errors": [],
+  "file_fingerprints": [
+    {
+      "bytes": 5971,
+      "mtime_ns": 1791157609434398637,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/scapy/checkpoint.json"
+    },
+    {
+      "bytes": 1844,
+      "mtime_ns": 1791157609412398564,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/scapy/model_records/candidate-9de249b3ffa1885c.json"
+    },
+    {
+      "bytes": 1927,
+      "mtime_ns": 1791157609410398557,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/scapy/model_records/full_reference.json"
+    },
+    {
+      "bytes": 89167,
+      "mtime_ns": 1791157609382398464,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/scapy/models/full_reference.joblib"
+    },
+    {
+      "bytes": 14183,
+      "mtime_ns": 1791157607952393712,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/scapy/transformer.json"
+    }
+  ],
+  "fit_manifest_sha256": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+  "fitter_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "full_reference": {
+    "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+    "model_id": "full_reference",
+    "model_semantic_sha256": "cda4bb538403d62288373a312f9e4fa66cc1a8b1ac4b450cea64c3d2c9872c4b",
+    "model_sha256": "f40951cb543b3c801f0a9a366e20bae92281303869c6a054e44abd162195c093",
+    "status": "approved",
+    "training_matrix_sha256": "fc89d99c2bbd3b75ea53c53ec576c1f3e97db39ba7d4f5bcb7208d05525a9851"
+  },
+  "pair_checkpoint_sha256": "57e37e2fe6b920b26773331af4334f8f71725dcac380c7333cd02c44fc11d541",
+  "pair_identity": "iot_mqtt_bruteforce/scapy",
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "approved",
+  "transformer_sha256": "0056a088d77be128512ecfee112b758bee1b08f0709c0ddd24b7c076bb09c15f",
+  "validation_values_accessed": false
+}

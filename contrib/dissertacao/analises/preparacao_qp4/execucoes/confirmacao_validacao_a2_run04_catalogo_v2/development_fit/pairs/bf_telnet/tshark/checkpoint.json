@@ -1,0 +1,101 @@
+{
+  "attack_id": "bf_telnet",
+  "candidate_record_paths": [
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/model_records/candidate-bf89cee1e246ef94.json"
+  ],
+  "candidate_record_sha256": {
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/model_records/candidate-bf89cee1e246ef94.json": "128d0f358c3936d80b54e788cf36da459df09e0ded3634b007d2fefbb07ff8d7"
+  },
+  "candidate_records": 1,
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "class_rows": {
+    "attack": 21620,
+    "benign": 1260
+  },
+  "completed_at_utc": "2026-10-04T23:32:59+00:00",
+  "development_only_fit": true,
+  "distinct_fitted_models": 1,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "extractor": "tshark",
+  "family_id": "remote_access_brute_force",
+  "file_fingerprints": [
+    {
+      "bytes": 1826,
+      "mtime_ns": 1791156779097647021,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/model_records/candidate-bf89cee1e246ef94.json"
+    },
+    {
+      "bytes": 1910,
+      "mtime_ns": 1791156779082646971,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/model_records/full_reference.json"
+    },
+    {
+      "bytes": 146467,
+      "mtime_ns": 1791156779078646958,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/models/full_reference.joblib"
+    },
+    {
+      "bytes": 13657,
+      "mtime_ns": 1791156777642642235,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/transformer.json"
+    }
+  ],
+  "full_reference_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/model_records/full_reference.json",
+  "full_reference_record_sha256": "713365da70afb972039d35fed7c583370db61ee9289b0c22654bae25b8acab82",
+  "matched_benign_service": "telnet",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "pair_identity": "bf_telnet/tshark",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "rows": 22880,
+  "sample_order": [
+    "attack/tshark/bf_telnet/L1/run01",
+    "attack/tshark/bf_telnet/L1/run02",
+    "attack/tshark/bf_telnet/L1/run03",
+    "attack/tshark/bf_telnet/L2/run01",
+    "attack/tshark/bf_telnet/L2/run02",
+    "attack/tshark/bf_telnet/L2/run03",
+    "attack/tshark/bf_telnet/L3/run01",
+    "attack/tshark/bf_telnet/L3/run02",
+    "attack/tshark/bf_telnet/L3/run03",
+    "benign/tshark/telnet/low/run01",
+    "benign/tshark/telnet/low/run02",
+    "benign/tshark/telnet/low/run03",
+    "benign/tshark/telnet/medium/run01",
+    "benign/tshark/telnet/medium/run02",
+    "benign/tshark/telnet/medium/run03",
+    "benign/tshark/telnet/high/run01",
+    "benign/tshark/telnet/high/run02",
+    "benign/tshark/telnet/high/run03"
+  ],
+  "sample_sha256_by_artifact": {
+    "attack/tshark/bf_telnet/L1/run01": "202cc7fea045da150b85562dd8c1c0985323bf33529f01c007e4a3ae742c43ba",
+    "attack/tshark/bf_telnet/L1/run02": "972861410f92e6b0db1741641ede9b858fd2220a06b5a13e9a591f95dead8ead",
+    "attack/tshark/bf_telnet/L1/run03": "89524fd64f506f6b3eb1980d60c97d26ac5b2410e3b4d7593aa08618914195d2",
+    "attack/tshark/bf_telnet/L2/run01": "f5bbe4016667417bd7009620b56df2ae5b8864d8b7b57855c99b5e80fb53708f",
+    "attack/tshark/bf_telnet/L2/run02": "85003073951b4ab0438dd6abd761ca76ffae771e71414a754f91e08a06b5b3fd",
+    "attack/tshark/bf_telnet/L2/run03": "99fe6ed61280ab6f1d45c196ecf70e71daf429e95d65d8fefa5ed19cd65c85f0",
+    "attack/tshark/bf_telnet/L3/run01": "40751888d6af82345603c2bbaf92f7d6381f8e983fac6992ed5959d5b673a166",
+    "attack/tshark/bf_telnet/L3/run02": "8a68f74ff75711f9cd7a85787f5bdb1777a9caee99a963f51009809c9940d05b",
+    "attack/tshark/bf_telnet/L3/run03": "b2ed9680f5073fdfac64c316421023dfa31cc775abef37d49390f3a5353dc32e",
+    "benign/tshark/telnet/high/run01": "94bf8054e3fec67f18ebc2bba9ae457583079a437eed43c261045e3e873cb8f2",
+    "benign/tshark/telnet/high/run02": "94bf8054e3fec67f18ebc2bba9ae457583079a437eed43c261045e3e873cb8f2",
+    "benign/tshark/telnet/high/run03": "94bf8054e3fec67f18ebc2bba9ae457583079a437eed43c261045e3e873cb8f2",
+    "benign/tshark/telnet/low/run01": "b5015cb860ea32fa8fd19e9d1d0e9f17dea77178745f9174d980f4b8a50015af",
+    "benign/tshark/telnet/low/run02": "b5015cb860ea32fa8fd19e9d1d0e9f17dea77178745f9174d980f4b8a50015af",
+    "benign/tshark/telnet/low/run03": "b5015cb860ea32fa8fd19e9d1d0e9f17dea77178745f9174d980f4b8a50015af",
+    "benign/tshark/telnet/medium/run01": "5e85a2caa68fe72f9159632fd8dfd9811f866338b42a4830280a41873c8aaf57",
+    "benign/tshark/telnet/medium/run02": "5e85a2caa68fe72f9159632fd8dfd9811f866338b42a4830280a41873c8aaf57",
+    "benign/tshark/telnet/medium/run03": "5e85a2caa68fe72f9159632fd8dfd9811f866338b42a4830280a41873c8aaf57"
+  },
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "transformer_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/transformer.json",
+  "transformer_sha256": "ab15595b938c68b381527720160fe3e1d3ed1b0c1b1f157d1705f3a926d97ddd",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

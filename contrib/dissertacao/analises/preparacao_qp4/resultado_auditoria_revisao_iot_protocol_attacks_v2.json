@@ -1,0 +1,1455 @@
+{
+  "audit_id": "qp4_restrictive_eligibility_iot_protocol_attacks_v2_audit",
+  "audited_at_utc": "2026-09-12T23:26:11+00:00",
+  "checks": [
+    {
+      "check": "source_inventory_sha256",
+      "ok": true
+    },
+    {
+      "check": "source_pilot_compatibility_sha256",
+      "ok": true
+    },
+    {
+      "check": "source_plan_sha256",
+      "ok": true
+    },
+    {
+      "check": "review_status",
+      "ok": true
+    },
+    {
+      "check": "development_scope",
+      "ok": true
+    },
+    {
+      "check": "family_cardinality",
+      "ok": true
+    },
+    {
+      "check": "new_review_cardinality",
+      "ok": true
+    },
+    {
+      "check": "protected_splits_untouched",
+      "ok": true
+    },
+    {
+      "check": "inventory_family_cardinality",
+      "ok": true
+    },
+    {
+      "check": "review_ids_partition_family",
+      "ok": true
+    },
+    {
+      "check": "review_ids_unique",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_resource_exhaustion/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_response_fuzz/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_token_collision/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_qos_amplification/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_discovery_poison/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_entity_flood/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_fragment_abuse/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_malformed_inject/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_session_hijack/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_time_desync/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_fragments_reassembly/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_proto_fuzzer/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_sequence_exhaustion/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_timestamp_mess/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "inherited_pilot_pairs_approved",
+      "ok": true
+    },
+    {
+      "check": "inherited_decisions_match",
+      "detail": {
+        "observed": {
+          "ntlflowlyzer": "structurally_unavailable_current_schema",
+          "scapy": "structurally_unavailable_current_schema",
+          "tshark": "structurally_unavailable_current_schema"
+        }
+      },
+      "ok": true
+    }
+  ],
+  "mechanism": "analises/preparacao_qp4/auditar_revisao_familia_elegibilidade_v2.py",
+  "mechanism_sha256": "c78da708de851d86b65dd08ed25e321d43a61695f936968399c71926d56d025c",
+  "review": "analises/preparacao_qp4/revisao_elegibilidade_iot_protocol_attacks_v2.json",
+  "review_sha256": "824829a26ebea481283606c9cab3f4c2f5381467534dfa17f23fab7d61bfdca6",
+  "schema_version": 1,
+  "status": "approved",
+  "summary": {
+    "checks_failed": 0,
+    "checks_passed": 353,
+    "checks_total": 353,
+    "decision_counts": {
+      "eligible_after_aggregation": 14,
+      "structurally_unavailable_current_schema": 49
+    },
+    "failures": [],
+    "family_attacks": 21,
+    "family_pairs": 63,
+    "inherited_pairs": 3,
+    "new_pairs_reviewed": 60
+  },
+  "test_protection": {
+    "allowed_observational_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "protected_artifacts_opened": 0,
+    "protected_test_run_accessed": false,
+    "validation_run_accessed": false
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "plan_id": "qp4_permissive_restrictive_paired_comparison_pilot_v1",
+  "status": "frozen_before_comparison",
+  "frozen_on": "2026-09-09",
+  "scope": {
+    "level": "L1",
+    "run_id": "run01",
+    "attack_pairs_total": 21,
+    "paired_attack_artifacts": 6,
+    "restrictive_unavailable_pairs": 8,
+    "missing_permissive_ntl_pairs": 7,
+    "paired_benign_controls": 4,
+    "missing_permissive_ntl_controls": 2
+  },
+  "pairing": {
+    "identity_key": [
+      "extractor",
+      "condition",
+      "attack_id_or_service",
+      "level",
+      "run_id"
+    ],
+    "required_source_sha256_equality": true,
+    "required_source_row_number_equality": true,
+    "required_phase_equality": true,
+    "restrictive_attack_positive_must_be_permissive_subset": true,
+    "benign_labels_must_be_equal": true,
+    "restrictive_predictors_must_be_permissive_subset": true
+  },
+  "interpretation": {
+    "retention_ratio": "restrictive attack-positive rows divided by permissive attack-positive rows",
+    "equal_attack_sets": "Valid when the aggregate rule confirms every permissively eligible row, as may occur for a sustained burst.",
+    "restrictive_unavailable": "Not a zero-detection result; no restrictive artifact exists with the current schema.",
+    "missing_permissive_ntl": "Not comparable in this pilot because the original permissive materializer covered only TShark and Scapy."
+  },
+  "guardrails": {
+    "max_output_gib": 0.1,
+    "min_free_gib": 256.0,
+    "max_load1": 30.0,
+    "min_available_memory_gib": 8.0,
+    "max_used_memory_percent": 85.0,
+    "max_process_rss_gib": 4.0
+  },
+  "protection": {
+    "development_only": true,
+    "validation_accessed": false,
+    "protected_test_accessed": false
+  }
+}

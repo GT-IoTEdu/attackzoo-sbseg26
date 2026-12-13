@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "plan_id": "qp4_restrictive_label_materialization_catalog_v2",
+  "status": "frozen_before_materialization",
+  "frozen_on": "2026-09-13",
+  "objective": "Materialize the 63 frozen restrictive attack/extractor rules over development L1/run01-run03 and the corresponding deduplicated benign controls.",
+  "normative_inputs": [
+    {
+      "path": "analises/preparacao_qp4/regras_parametros_restritivos_catalogo_v2.json",
+      "sha256": "1e5cf3f0a19a8dcab50d93deedcc35eeb3e93029602deed931d0c2b8723188df",
+      "role": "frozen executable rules and aggregation parameters"
+    },
+    {
+      "path": "analises/preparacao_qp4/resultado_auditoria_regras_parametros_catalogo_v2.json",
+      "sha256": "093655eea00028fde8408ce152cb2c2946b3a72ec3226b615b89936c335a09cf",
+      "role": "approved characterization audit"
+    },
+    {
+      "path": "analises/preparacao_qp4/inventario_fontes_regras_parametros_catalogo_v2.json",
+      "sha256": "70c85bfc932fff3ff2a50d7b361b7448638bfc04b74f8b12799058c98db4229a",
+      "role": "development source inventory"
+    },
+    {
+      "path": "analises/preparacao_qp4/resultado_auditoria_inventario_fontes_regras_parametros_catalogo_v2.json",
+      "sha256": "2a3fb59a859fa6290645b90153c4170e96eb9d5296336e3904cef17b73d46de1",
+      "role": "approved source-inventory audit"
+    },
+    {
+      "path": "analises/preparacao_qp4/caracterizar_regras_parametros_catalogo_v2.py",
+      "sha256": "505e3881dfa5bb59df5fdef91b2af0303c52ea73a4f6f64a3cd14a58166ca6d1",
+      "role": "frozen metric and direct-signature implementation reused by the materializer"
+    },
+    {
+      "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_catalog_v2_development/audit.json",
+      "sha256": "ff7a0b021cefefd591ee9d88f6879efac296cddaa7e2843d2b7c88557c2cdeb6",
+      "role": "approved audit of the six partial TCP reextractions"
+    }
+  ],
+  "scope": {
+    "level": "L1",
+    "development_runs": ["run01", "run02", "run03"],
+    "benign_profiles": ["low", "medium", "high"],
+    "extractors": ["tshark", "scapy", "ntlflowlyzer"],
+    "materializable_pairs": 63,
+    "attack_tasks": 189,
+    "deduplicated_benign_tasks": 189,
+    "parquet_tasks": 378,
+    "structurally_unavailable_pairs_excluded": 117
+  },
+  "label_contract": {
+    "scheme": "restrictive",
+    "positive_label": "attack",
+    "benign_label": "benign",
+    "non_evidenced_label": "indeterminate",
+    "analysis_inclusion": "Only attack-evidenced rows and rows in the recorded benign active interval have analysis_included=true.",
+    "attack_provenance": ["attacker_generated", "target_response"],
+    "benign_provenance": "benign_probe_or_client",
+    "ntl_direction_policy": "NTLFlowLyzer records are assigned by the initiating/forward side; responses remain internal flow measurements and never create a second row.",
+    "partial_protocol_policy": "The three partial NTL rules retain tcp_subset_only and do not impute UDP, ICMP, NBNS or another absent transport."
+  },
+  "row_attribution": {
+    "active_interval": "Half-open interval [recorded active start, recorded active end).",
+    "aggregation_windows": "Fixed non-overlapping windows anchored at recorded active start; a window is positive iff any frozen component reaches its frozen threshold.",
+    "aggregate_attacker_rows": "Within a positive window, label only rows satisfying the predeclared protocol, direction, endpoint and rule-group contributor predicate.",
+    "aggregate_packet_responses": "For TShark and Scapy only, rows in the same positive window satisfying the inverse target/service endpoint and eligible protocol are target_response.",
+    "direct_syn_response": "For dos_syn_flood packet extractors only, target-originated SYN+ACK rows from the target service in the active interval are target_response.",
+    "other_direct_responses": "FIN, PSH-without-ACK and RST-without-ACK direct rules do not declare a response signature; no response row is inferred.",
+    "destination_host_diversity": "The target may be a CIDR. In each positive window, attacker attribution is restricted to the source or tied sources attaining the frozen metric's maximum destination diversity; ICMP rows in the inverse direction to those sources are responses.",
+    "short_and_slow_connections": "All eligible target-service TCP rows contributing within a positive window are attributed; packet responses use the inverse endpoint in that window.",
+    "fixed_size_datagrams": "All target-directed eligible datagrams in a window whose modal-size count crosses the frozen threshold are contributors; no post-characterization modal value is frozen as an identifier."
+  },
+  "feature_policy": {
+    "preserve_all_source_rows": true,
+    "excluded_predictor_columns": [
+      "frame.number", "frame.time_epoch", "eth.src", "eth.dst", "ip.src", "ip.dst", "ip.proto", "_ws.col.protocol",
+      "tcp.srcport", "tcp.dstport", "udp.srcport", "udp.dstport", "pkt_index", "time_epoch", "eth_src", "eth_dst",
+      "ip_src", "ip_dst", "ip_proto", "l4", "src_port", "dst_port", "flow_id", "timestamp", "src_ip", "dst_ip", "protocol", "label"
+    ],
+    "required_metadata_columns": [
+      "source_row_number", "source_part", "time_relative_seconds", "phase", "condition", "provenance", "row_label",
+      "label_scheme", "analysis_included", "attack_id", "family_id", "level", "run_id", "campaign_id", "service_id",
+      "benign_profile", "extractor", "eligibility_decision", "rule_group", "rule_identity", "rule_sha256"
+    ],
+    "compression": "zstd",
+    "chunk_rows": 100000
+  },
+  "execution": {
+    "output_directory": "analises/preparacao_qp4/execucoes/materializacao_restritiva_catalogo_v2_development",
+    "atomic_parquet": true,
+    "exclusive_lock": true,
+    "checkpoint_per_task": true,
+    "resume_policy": "Reuse a completed task only when plan, rules, mechanism, source, timing and output hashes plus Parquet row count all match.",
+    "failure_policy": "Preserve valid completed tasks, write a failed or paused summary and resume from the first non-valid task.",
+    "persistent_terminal": "tmux launcher writes a durable combined log and exit-code file inside the ignored output directory."
+  },
+  "guardrails": {
+    "max_output_gib": 100,
+    "min_free_gib": 256,
+    "max_load1": 30,
+    "min_available_memory_gib": 8,
+    "max_used_memory_percent": 85,
+    "max_process_rss_gib": 4
+  },
+  "test_protection": {
+    "allowed_observational_runs": ["run01", "run02", "run03"],
+    "validation_run04_accessed": false,
+    "protected_test_run05_accessed": false,
+    "interface_exposes_run_selector": false
+  },
+  "audit_requirements": [
+    "Exactly 378 unique completed reports and Parquets are required.",
+    "Every attack task must contain at least one attack row and no benign row.",
+    "Every benign task must contain benign active rows and no attack row.",
+    "Forbidden absolute identifiers, ports and protocol columns must not occur in the predictor schema.",
+    "All output hashes, row counts, label domains and analysis_included equivalence must be independently checked.",
+    "No source, report or output path may contain run04 or run05."
+  ]
+}

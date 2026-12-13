@@ -1,0 +1,174 @@
+{
+  "artifacts": {
+    "matrix": {
+      "path": "analises/preparacao_qp4/matriz_elegibilidade_rotulagem_restritiva_catalogo_v2.csv",
+      "sha256": "3fc3e90521cca3d968e1035e055d8795f2e4b66c7994bda8d98821e9414d51e1"
+    },
+    "report": {
+      "path": "analises/preparacao_qp4/MATRIZ_ELEGIBILIDADE_ROTULAGEM_RESTRITIVA_CATALOGO_V2.md",
+      "sha256": "ae15b1a630f9422122440f269f883a027a8f71ef55ee6c6ae11fa912684a13a4"
+    }
+  },
+  "consolidated_on": "2026-09-12",
+  "decision_basis": "seven approved family reviews linked to the frozen plan, evidence inventory and compatible pilot; no thresholds, classifier results, IDS results, run04 or run05 were used",
+  "family_reviews": [
+    {
+      "audit": {
+        "path": "analises/preparacao_qp4/resultado_auditoria_revisao_remote_access_brute_force_v2.json",
+        "sha256": "33fad7496286e7dae659de810ff0b429fa09defe862c7ef6dd237ad4a9be6e64"
+      },
+      "family_attacks": 2,
+      "family_id": "remote_access_brute_force",
+      "family_pairs": 6,
+      "review": {
+        "path": "analises/preparacao_qp4/revisao_elegibilidade_remote_access_brute_force_v2.json",
+        "sha256": "fc3ff808aed9513f040fd197ab7581a96f76f74dc461d10ff35332b7a5c45e96"
+      }
+    },
+    {
+      "audit": {
+        "path": "analises/preparacao_qp4/resultado_auditoria_revisao_denial_of_service_impact_v2.json",
+        "sha256": "8f8dae45581d34fc4e099154a78c88d6dadcaa79cc0b31183faaebdcd713d261"
+      },
+      "family_attacks": 8,
+      "family_id": "denial_of_service_impact",
+      "family_pairs": 24,
+      "review": {
+        "path": "analises/preparacao_qp4/revisao_elegibilidade_denial_of_service_impact_v2.json",
+        "sha256": "ce9802b0ca6b48c2e3a86f3f91fc2bfe0f9dc52f99114bf4c61ad2de442ce342"
+      }
+    },
+    {
+      "audit": {
+        "path": "analises/preparacao_qp4/resultado_auditoria_revisao_exfiltration_tunneling_v2.json",
+        "sha256": "ac67dada3f6c18d424e46f871b16bdca3eb2686bfce101b232ad8dad314fb58c"
+      },
+      "family_attacks": 2,
+      "family_id": "exfiltration_tunneling",
+      "family_pairs": 6,
+      "review": {
+        "path": "analises/preparacao_qp4/revisao_elegibilidade_exfiltration_tunneling_v2.json",
+        "sha256": "bf2ab5b685abde26c3d18b2b76af3ad7f3f8a99ff21cab3fba5ab608cbffd778"
+      }
+    },
+    {
+      "audit": {
+        "path": "analises/preparacao_qp4/resultado_auditoria_revisao_iot_protocol_attacks_v2.json",
+        "sha256": "2472bfb2f567e77a94f3467fd0889004ca9b3f2d89b7f93cce3b406e447e002e"
+      },
+      "family_attacks": 21,
+      "family_id": "iot_protocol_attacks",
+      "family_pairs": 63,
+      "review": {
+        "path": "analises/preparacao_qp4/revisao_elegibilidade_iot_protocol_attacks_v2.json",
+        "sha256": "824829a26ebea481283606c9cab3f4c2f5381467534dfa17f23fab7d61bfdca6"
+      }
+    },
+    {
+      "audit": {
+        "path": "analises/preparacao_qp4/resultado_auditoria_revisao_network_interception_exploitation_v2.json",
+        "sha256": "cddb2829f0569040210eb2c0e7bc253ea8dc00465fdfd10caa27772098b0f619"
+      },
+      "family_attacks": 8,
+      "family_id": "network_interception_exploitation",
+      "family_pairs": 24,
+      "review": {
+        "path": "analises/preparacao_qp4/revisao_elegibilidade_network_interception_exploitation_v2.json",
+        "sha256": "aa398053242b3d9ec11ad7a22329033c3bf0ec319a44b7c5af58f74cdb9cf2a4"
+      }
+    },
+    {
+      "audit": {
+        "path": "analises/preparacao_qp4/resultado_auditoria_revisao_web_application_attacks_v2.json",
+        "sha256": "eeaf76689485fcd0424a074e9015ddaba1285b1ffa429cc7af84f07abca2f265"
+      },
+      "family_attacks": 10,
+      "family_id": "web_application_attacks",
+      "family_pairs": 30,
+      "review": {
+        "path": "analises/preparacao_qp4/revisao_elegibilidade_web_application_attacks_v2.json",
+        "sha256": "7cf56b04f30f5fa569c4c556855719048388fa926a6ac4ed81aad1890c8df9f0"
+      }
+    },
+    {
+      "audit": {
+        "path": "analises/preparacao_qp4/resultado_auditoria_revisao_reconnaissance_discovery_v2.json",
+        "sha256": "45f9e3c6e4cdf40f9f7b7343a72a8770a91e0352db96b08d1a105878389f3673"
+      },
+      "family_attacks": 9,
+      "family_id": "reconnaissance_discovery",
+      "family_pairs": 27,
+      "review": {
+        "path": "analises/preparacao_qp4/revisao_elegibilidade_reconnaissance_discovery_v2.json",
+        "sha256": "96cd187ded2259db1c5c6c870f7a6f3b8f2ad15a8d5cde6af9d71da673625bae"
+      }
+    }
+  ],
+  "inputs": {
+    "inventory": {
+      "path": "analises/preparacao_qp4/inventario_evidencias_elegibilidade_catalogo_v2.json",
+      "sha256": "ecb7f17c870e190cf7f4af5efb53c5cc672d6dea32e4cc330919638b322af946"
+    },
+    "pilot_compatibility": {
+      "path": "analises/preparacao_qp4/resultado_compatibilidade_piloto_catalogo_v2.json",
+      "sha256": "4b9b56b701e27dd894cdfac2b9f3cab0783443e8d01eda645c09b4e76eb971df"
+    },
+    "plan": {
+      "path": "analises/preparacao_qp4/plano_matriz_elegibilidade_restritiva_catalogo_v2.json",
+      "sha256": "86dbb31bb90fe279d283e7aab24b838926a4e99bed2b6d2dd2683f23c46bb7d8"
+    },
+    "taxonomy": {
+      "path": "protocolo/taxonomia_ataques.csv",
+      "sha256": "d6259297e84a6dcbfecd388599625121fa53e61879afd2c035c8539e2b3d96fe"
+    }
+  },
+  "matrix_id": "qp4_restrictive_label_eligibility_catalog_v2",
+  "mechanism": {
+    "path": "analises/preparacao_qp4/consolidar_matriz_elegibilidade_restritiva_catalogo_v2.py",
+    "sha256": "ed5206d2d65ba0857ff2ffa19e1a9213cea8c08daa01825b149e66177fee894d"
+  },
+  "schema_version": 1,
+  "scope": {
+    "attacks": 60,
+    "development_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "expected_pairs": 180,
+    "extractors": [
+      "tshark",
+      "scapy",
+      "ntlflowlyzer"
+    ],
+    "level": "L1"
+  },
+  "status": "consolidated",
+  "summary": {
+    "attacks": 60,
+    "decision_counts": {
+      "eligible_after_aggregation": 48,
+      "eligible_direct": 12,
+      "partial_protocol_after_reextraction_and_aggregation": 3,
+      "structurally_unavailable_current_schema": 117
+    },
+    "inherited_pilot_pairs": 21,
+    "newly_reviewed_pairs": 159,
+    "pairs": 180,
+    "pairs_per_extractor": {
+      "ntlflowlyzer": 60,
+      "scapy": 60,
+      "tshark": 60
+    }
+  },
+  "test_protection": {
+    "allowed_observational_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "protected_artifacts_opened": 0,
+    "protected_test_run_accessed": false,
+    "validation_run_accessed": false
+  }
+}

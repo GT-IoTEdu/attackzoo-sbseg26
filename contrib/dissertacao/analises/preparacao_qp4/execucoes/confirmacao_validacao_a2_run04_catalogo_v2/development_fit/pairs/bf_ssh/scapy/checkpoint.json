@@ -1,0 +1,101 @@
+{
+  "attack_id": "bf_ssh",
+  "candidate_record_paths": [
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/scapy/model_records/candidate-9de249b3ffa1885c.json"
+  ],
+  "candidate_record_sha256": {
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/scapy/model_records/candidate-9de249b3ffa1885c.json": "d1148f509a8623772e1308926e2265444599e9e9b5a2c9e5a377739e4dc069d6"
+  },
+  "candidate_records": 1,
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "class_rows": {
+    "attack": 7994,
+    "benign": 2768
+  },
+  "completed_at_utc": "2026-10-04T23:32:39+00:00",
+  "development_only_fit": true,
+  "distinct_fitted_models": 1,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "extractor": "scapy",
+  "family_id": "remote_access_brute_force",
+  "file_fingerprints": [
+    {
+      "bytes": 1818,
+      "mtime_ns": 1791156759645583039,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/scapy/model_records/candidate-9de249b3ffa1885c.json"
+    },
+    {
+      "bytes": 1890,
+      "mtime_ns": 1791156759642583030,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/scapy/model_records/full_reference.json"
+    },
+    {
+      "bytes": 362059,
+      "mtime_ns": 1791156759611582928,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/scapy/models/full_reference.joblib"
+    },
+    {
+      "bytes": 13131,
+      "mtime_ns": 1791156758393578921,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/scapy/transformer.json"
+    }
+  ],
+  "full_reference_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/scapy/model_records/full_reference.json",
+  "full_reference_record_sha256": "466b9c24ed3bac3b49cc8c8298a7d024e863d7e4ec75cb8d544d93eb80d4df3f",
+  "matched_benign_service": "ssh",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "pair_identity": "bf_ssh/scapy",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "rows": 10762,
+  "sample_order": [
+    "attack/scapy/bf_ssh/L1/run01",
+    "attack/scapy/bf_ssh/L1/run02",
+    "attack/scapy/bf_ssh/L1/run03",
+    "attack/scapy/bf_ssh/L2/run01",
+    "attack/scapy/bf_ssh/L2/run02",
+    "attack/scapy/bf_ssh/L2/run03",
+    "attack/scapy/bf_ssh/L3/run01",
+    "attack/scapy/bf_ssh/L3/run02",
+    "attack/scapy/bf_ssh/L3/run03",
+    "benign/scapy/ssh/low/run01",
+    "benign/scapy/ssh/low/run02",
+    "benign/scapy/ssh/low/run03",
+    "benign/scapy/ssh/medium/run01",
+    "benign/scapy/ssh/medium/run02",
+    "benign/scapy/ssh/medium/run03",
+    "benign/scapy/ssh/high/run01",
+    "benign/scapy/ssh/high/run02",
+    "benign/scapy/ssh/high/run03"
+  ],
+  "sample_sha256_by_artifact": {
+    "attack/scapy/bf_ssh/L1/run01": "64c758221b5754ae39956594d58b90ce44438128bb9df18b88ff7e38592d6970",
+    "attack/scapy/bf_ssh/L1/run02": "4be0a4b1652253f1dc51e974c31bfbfece54bd563424f7149136fd965cb18ee3",
+    "attack/scapy/bf_ssh/L1/run03": "96c317b1dfed73fafb355be79bd9e85e4a963d61f44cf235705a8e4587277943",
+    "attack/scapy/bf_ssh/L2/run01": "c3f1f4544de3453918c598d3353015bf0eedc17d30975fa3913b8312f85572ed",
+    "attack/scapy/bf_ssh/L2/run02": "d352cc91767004907ea3ec30e1dfe16f7d6c523e1be14efd7adae6a889bbd5c8",
+    "attack/scapy/bf_ssh/L2/run03": "fe349bf06819629016bf1565e92945b8054b718c99dfc206cf8c777d10a7d4d3",
+    "attack/scapy/bf_ssh/L3/run01": "91a822f1268b90eab5ca696c54e884d1b2b1a9bcde2da35a68e1fed34e473cdb",
+    "attack/scapy/bf_ssh/L3/run02": "2e4c1c1fbea7138f0094aaa880a091ce55b507d1caf006db2ac8dac1109eed6f",
+    "attack/scapy/bf_ssh/L3/run03": "2a40acc9eecb0365d2a63725488b9ba6141b9757c42b4f0cacd0f55a2e36b465",
+    "benign/scapy/ssh/high/run01": "daf171cbc656621ee19d94c21c15e9472fd80178eb9d9e166cf035f0e4a74e2d",
+    "benign/scapy/ssh/high/run02": "b2a6accbc9bafd25fc21d77c56b0400111cdddee2a31ab905d9ba7578f075306",
+    "benign/scapy/ssh/high/run03": "2647d0d4e393a98d750d1412c06c410912bcb40a451683330e5ffbc9803c17a0",
+    "benign/scapy/ssh/low/run01": "15f4274ffe927985801e1c641c809f54d19674d1daa9afd5c46e61fb512dce35",
+    "benign/scapy/ssh/low/run02": "15f4274ffe927985801e1c641c809f54d19674d1daa9afd5c46e61fb512dce35",
+    "benign/scapy/ssh/low/run03": "15f4274ffe927985801e1c641c809f54d19674d1daa9afd5c46e61fb512dce35",
+    "benign/scapy/ssh/medium/run01": "e5f0a0af83b3990f6cbfd049948e8e7e7fa1e29787af6c0d20a683f1672e1bec",
+    "benign/scapy/ssh/medium/run02": "ae963e858b882b0fb88b371474e488b71190cb890c929af07d6dbbd513041f4d",
+    "benign/scapy/ssh/medium/run03": "af3c7f0202615f925d0bcd0f6101a60764233c7056362d0623a855b3f562fecb"
+  },
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "transformer_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/scapy/transformer.json",
+  "transformer_sha256": "fac64f5ecd7103c7fbfb45b37c9863b796a13f8ccee8a2ba499cd7b6e5008ab9",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

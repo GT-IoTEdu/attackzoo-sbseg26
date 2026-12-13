@@ -1,0 +1,61 @@
+{
+  "audited_at_utc": "2026-10-05T00:02:41+00:00",
+  "auditor_sha256": "d71844298ce845b4ae3e19853cab95b666cfacafb2b5b0fca8ca3b1eb265ce8d",
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "candidates": [
+    {
+      "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+      "logical_status": "alias_of_full_reference",
+      "model_id": "candidate-bf89cee1e246ef94",
+      "status": "approved"
+    }
+  ],
+  "development_only_fit": true,
+  "errors": [],
+  "file_fingerprints": [
+    {
+      "bytes": 5639,
+      "mtime_ns": 1791156760950587332,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/tshark/checkpoint.json"
+    },
+    {
+      "bytes": 1820,
+      "mtime_ns": 1791156760939587296,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/tshark/model_records/candidate-bf89cee1e246ef94.json"
+    },
+    {
+      "bytes": 1892,
+      "mtime_ns": 1791156760937587289,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/tshark/model_records/full_reference.json"
+    },
+    {
+      "bytes": 362059,
+      "mtime_ns": 1791156760934587280,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/tshark/models/full_reference.joblib"
+    },
+    {
+      "bytes": 13277,
+      "mtime_ns": 1791156759724583299,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/tshark/transformer.json"
+    }
+  ],
+  "fit_manifest_sha256": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+  "fitter_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "full_reference": {
+    "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+    "model_id": "full_reference",
+    "model_semantic_sha256": "a6ff88a264911ecd67b0584c19ad9c54f2403a8dbde2d8ddb8a5f856a38617a0",
+    "model_sha256": "67d6755ae3f5a9a3953e01f8a7fb9f04913b5e89f7e61807d533b4d7135340eb",
+    "status": "approved",
+    "training_matrix_sha256": "4010c581beea0185ba07f9323b5ddea8e556302cdf1c08703dd868485ee4be2c"
+  },
+  "pair_checkpoint_sha256": "0d3c4d1c5719ead8dcf367d4c7de52482f58bb4402a4dab0eb63f10319184996",
+  "pair_identity": "bf_ssh/tshark",
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "approved",
+  "transformer_sha256": "8d4ab4ae3da0ae15a8b215a3c384e46c8f6351604f10825f2b410083d4be15c8",
+  "validation_values_accessed": false
+}

@@ -1,0 +1,45 @@
+{
+  "class_rows": {
+    "attack": 23690,
+    "benign": 2100
+  },
+  "completed_at_utc": "2026-10-04T23:37:16+00:00",
+  "development_only_fit": true,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "estimators": 300,
+  "feature_order": [
+    "frame.len"
+  ],
+  "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "model_bytes": 101721,
+  "model_id": "full_reference",
+  "model_parameters": {
+    "bootstrap": true,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "n_estimators": 300,
+    "n_jobs": 4,
+    "random_state": 20260901
+  },
+  "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_simple/tshark/models/full_reference.joblib",
+  "model_semantic_sha256": "fd62a6f41f423434495373d39a5277d72906e6e029463bfe81ad286cf884e077",
+  "model_sha256": "63f3d3e0f02dc4f7a8ac8891d225088168a6d0c54796713028328f831af1a069",
+  "pair_identity": "dos_http_simple/tshark",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "sample_weight_sum": 25790.000000000004,
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "training_matrix_sha256": "abf7af14ed530e81c0bbac2034186ba2814b983521e6f0215bf4cf0aa832ab77",
+  "training_rows": 25790,
+  "transformer_sha256": "4bae0c154940f833842fd7ce06809c0e9fc3045db978f1b48a1ecbd438fff524",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

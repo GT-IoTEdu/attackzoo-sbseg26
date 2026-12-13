@@ -1,0 +1,56 @@
+{
+  "audit_id": "qp4_permissive_restrictive_paired_comparison_audit_v1",
+  "audited_at_utc": "2026-09-10T00:40:27+00:00",
+  "checks": [
+    {
+      "check": "comparison_approved",
+      "ok": true
+    },
+    {
+      "check": "attack_denominators",
+      "ok": true
+    },
+    {
+      "check": "benign_denominators",
+      "ok": true
+    },
+    {
+      "check": "plan_sha256",
+      "ok": true
+    },
+    {
+      "check": "matrix_sha256",
+      "ok": true
+    },
+    {
+      "check": "mechanism_sha256",
+      "ok": true
+    },
+    {
+      "check": "pilot_artifact_hashes",
+      "ok": true
+    },
+    {
+      "check": "development_only",
+      "ok": true
+    },
+    {
+      "check": "attack_comparisons_reproduced",
+      "ok": true
+    },
+    {
+      "check": "benign_comparisons_reproduced",
+      "ok": true
+    }
+  ],
+  "comparison": "analises/preparacao_qp4/comparacao_rotulagens_piloto_v1.json",
+  "comparison_sha256": "1b0ac06934052a1465da17d17d963948ce414b124331b44fc23b5ffe1c76a7b9",
+  "schema_version": 1,
+  "status": "approved",
+  "summary": {
+    "checks": 10,
+    "failed": 0,
+    "failed_checks": [],
+    "passed": 10
+  }
+}

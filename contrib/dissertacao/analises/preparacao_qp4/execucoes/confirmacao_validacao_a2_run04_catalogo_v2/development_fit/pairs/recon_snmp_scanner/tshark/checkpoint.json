@@ -1,0 +1,101 @@
+{
+  "attack_id": "recon_snmp_scanner",
+  "candidate_record_paths": [
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/tshark/model_records/candidate-bf89cee1e246ef94.json"
+  ],
+  "candidate_record_sha256": {
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/tshark/model_records/candidate-bf89cee1e246ef94.json": "688a2b41896679b4d1047f5f893d4066b0ce58a8645669659104b762bed2a820"
+  },
+  "candidate_records": 1,
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "class_rows": {
+    "attack": 2160,
+    "benign": 2100
+  },
+  "completed_at_utc": "2026-10-04T23:49:38+00:00",
+  "development_only_fit": true,
+  "distinct_fitted_models": 1,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "extractor": "tshark",
+  "family_id": "reconnaissance_discovery",
+  "file_fingerprints": [
+    {
+      "bytes": 1844,
+      "mtime_ns": 1791157778934961572,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/tshark/model_records/candidate-bf89cee1e246ef94.json"
+    },
+    {
+      "bytes": 1913,
+      "mtime_ns": 1791157778932961565,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/tshark/model_records/full_reference.json"
+    },
+    {
+      "bytes": 35619,
+      "mtime_ns": 1791157778930961559,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/tshark/models/full_reference.joblib"
+    },
+    {
+      "bytes": 14667,
+      "mtime_ns": 1791157777679957406,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/tshark/transformer.json"
+    }
+  ],
+  "full_reference_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/tshark/model_records/full_reference.json",
+  "full_reference_record_sha256": "ddf30f12e2f22d185232262b49ee7adebf143dcf03193dcc436608d9e0bf1d96",
+  "matched_benign_service": "http",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "pair_identity": "recon_snmp_scanner/tshark",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "rows": 4260,
+  "sample_order": [
+    "attack/tshark/recon_snmp_scanner/L1/run01",
+    "attack/tshark/recon_snmp_scanner/L1/run02",
+    "attack/tshark/recon_snmp_scanner/L1/run03",
+    "attack/tshark/recon_snmp_scanner/L2/run01",
+    "attack/tshark/recon_snmp_scanner/L2/run02",
+    "attack/tshark/recon_snmp_scanner/L2/run03",
+    "attack/tshark/recon_snmp_scanner/L3/run01",
+    "attack/tshark/recon_snmp_scanner/L3/run02",
+    "attack/tshark/recon_snmp_scanner/L3/run03",
+    "benign/tshark/http/low/run01",
+    "benign/tshark/http/low/run02",
+    "benign/tshark/http/low/run03",
+    "benign/tshark/http/medium/run01",
+    "benign/tshark/http/medium/run02",
+    "benign/tshark/http/medium/run03",
+    "benign/tshark/http/high/run01",
+    "benign/tshark/http/high/run02",
+    "benign/tshark/http/high/run03"
+  ],
+  "sample_sha256_by_artifact": {
+    "attack/tshark/recon_snmp_scanner/L1/run01": "e60e10c5b9c214a891fcc876a07feb189dd635ad2a57f4df55b5b8f1391ef391",
+    "attack/tshark/recon_snmp_scanner/L1/run02": "6f965d7a65ccdf4712199f3aa56f6ba05aa8fd058f1232c71239804b41406a12",
+    "attack/tshark/recon_snmp_scanner/L1/run03": "34495b715cb75a73c7d4cab0a62afaf75239dd0648e7adf2328c47a5a4443f95",
+    "attack/tshark/recon_snmp_scanner/L2/run01": "9c89c5e4e4188ca47cadfee2a9a1b5a3a72b8e03c8d2814b5639d1801874a043",
+    "attack/tshark/recon_snmp_scanner/L2/run02": "0f5be017221cf6747d1eb5f6c2b5ed8791dc02879e32cdeb39100a600145ef0b",
+    "attack/tshark/recon_snmp_scanner/L2/run03": "a0b2a7e359cd5cbbe4ae19ba4fef1e7b7666de68213f19fc3a74380b6fa42d91",
+    "attack/tshark/recon_snmp_scanner/L3/run01": "39e8929b06248864b48ad088153d43733f8a53b5ebc0d2acfd6305495cb041b5",
+    "attack/tshark/recon_snmp_scanner/L3/run02": "4753b99e9a098c89e82fed53b0a5768c9cbd66a93df4f7d43cd86b1299d6cf07",
+    "attack/tshark/recon_snmp_scanner/L3/run03": "2e83fd45c8f7281612ff2738c81f39aca74c2b626bef83f144c13604f73b9619",
+    "benign/tshark/http/high/run01": "ae5c5ba6cdeae16f76d2f051641551dee0103a7dc413ef13d05452f3c78cdb7b",
+    "benign/tshark/http/high/run02": "ae5c5ba6cdeae16f76d2f051641551dee0103a7dc413ef13d05452f3c78cdb7b",
+    "benign/tshark/http/high/run03": "ae5c5ba6cdeae16f76d2f051641551dee0103a7dc413ef13d05452f3c78cdb7b",
+    "benign/tshark/http/low/run01": "e7304cf11fac45e8592cbb17690f69a3a6ce58772e32a9ac7bec888480147332",
+    "benign/tshark/http/low/run02": "e7304cf11fac45e8592cbb17690f69a3a6ce58772e32a9ac7bec888480147332",
+    "benign/tshark/http/low/run03": "e7304cf11fac45e8592cbb17690f69a3a6ce58772e32a9ac7bec888480147332",
+    "benign/tshark/http/medium/run01": "0fb92256c6ce5c9985db04ba1fe80652f17b99e43e10c35b079dff666d4f389d",
+    "benign/tshark/http/medium/run02": "0fb92256c6ce5c9985db04ba1fe80652f17b99e43e10c35b079dff666d4f389d",
+    "benign/tshark/http/medium/run03": "0fb92256c6ce5c9985db04ba1fe80652f17b99e43e10c35b079dff666d4f389d"
+  },
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "transformer_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/tshark/transformer.json",
+  "transformer_sha256": "ca2e9e2c8428da358c851bf9c95feee0a04102adf9d5f966641455007add9c28",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

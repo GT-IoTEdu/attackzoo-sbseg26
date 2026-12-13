@@ -1,0 +1,57 @@
+{
+  "class_rows": {
+    "attack": 576,
+    "benign": 210
+  },
+  "completed_at_utc": "2026-10-04T23:49:25+00:00",
+  "development_only_fit": true,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "estimators": 300,
+  "feature_order": [
+    "fwd_payload_bytes_max",
+    "fwd_payload_bytes_std",
+    "fwd_payload_bytes_variance",
+    "fwd_segment_size_max",
+    "fwd_segment_size_std",
+    "fwd_segment_size_variance",
+    "min_fwd_packets_delta_len",
+    "segment_size_max",
+    "std_fwd_packets_delta_len",
+    "variance_fwd_packets_delta_len"
+  ],
+  "feature_set_sha256": "36ad73d7e9afaeb1ec43f789c091169226a0b79c0afdd6789334aeb4ce5fe229",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "model_bytes": 54469,
+  "model_id": "candidate-36ad73d7e9afaeb1",
+  "model_parameters": {
+    "bootstrap": true,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "n_estimators": 300,
+    "n_jobs": 4,
+    "random_state": 20260901
+  },
+  "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_smb_enum/ntlflowlyzer/models/candidate-36ad73d7e9afaeb1.joblib",
+  "model_semantic_sha256": "1c63eb4cd8918f934e89de40e52ecb806692e7ec6a77d794f4ff7d4326b970fb",
+  "model_sha256": "a8831064d14378d306c664838f7a01833378d5e67f030fe9764ad0f81c175523",
+  "origin_aliases": [
+    "mutual_information:top10"
+  ],
+  "pair_identity": "recon_smb_enum/ntlflowlyzer",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "sample_weight_sum": 786.0,
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "training_matrix_sha256": "6e9c21f479153ad845a8555cc4133e2e03b82aff2f1352213e253dfd0187a334",
+  "training_rows": 786,
+  "transformer_sha256": "8b2edc114d6353a549460a5de232ef0e003c24eda4b43df478cbde4ad2264bf3",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

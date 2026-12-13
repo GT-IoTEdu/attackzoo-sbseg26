@@ -1,0 +1,3058 @@
+{
+  "audit_id": "qp4_ntlflowlyzer_l2_l3_catalog_v2_audit",
+  "cases": [
+    {
+      "case_id": "L2-run01-bf_ssh",
+      "csv_bytes": 344100,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 177,
+      "outputs": [
+        {
+          "bytes": 344100,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/bf_ssh/20260913T233954327601Z/csvs/ntlflowlyzer-ssh-bf_ssh-L2-run01.csv",
+          "rows": 177,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "f14550a076f936bec3f71ef7c646a3ce92732e12fe3b5645830f14a44994635b"
+        }
+      ],
+      "report_sha256": "de3b70970e2761e9e5b0b3a9b75ea7c02d97c085b88c1204d569bdcaceb33072",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 164204,
+        "path": "bf_ssh/bf_ssh/L2/run01/ssh-bf_ssh-L2-run01.pcap",
+        "sha256": "8050d913af9323ecb19b39976c1275091949a8b211931069cb2c61102be2a821"
+      },
+      "source_ipv4_tcp_packets": 1222,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-bf_telnet",
+      "csv_bytes": 422285,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 220,
+      "outputs": [
+        {
+          "bytes": 422285,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/bf_telnet/20260913T234004552932Z/csvs/ntlflowlyzer-telnet-bf_telnet-L2-run01.csv",
+          "rows": 220,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "03645ed0c028e6fac8930ad7d2c46da1f297e8523342212f1e356ea05b7058b5"
+        }
+      ],
+      "report_sha256": "40daea1bbb93d7cdda93114ebf31fd2c2df42a064e3df5ee1cff61ce73b41dda",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 254586,
+        "path": "bf_telnet/bf_telnet/L2/run01/telnet-bf_telnet-L2-run01.pcap",
+        "sha256": "67dfab4284fc421c2ea10fe21a4017325b0c4e9e007aad2d533de3d779a5d962"
+      },
+      "source_ipv4_tcp_packets": 2720,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-dos_fin_flood",
+      "csv_bytes": 110275523,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 65853,
+      "outputs": [
+        {
+          "bytes": 110275523,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/dos_fin_flood/20260913T234014731103Z/csvs/ntlflowlyzer-http-dos_fin_flood-L2-run01.csv",
+          "rows": 65853,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "5869b5824eeb1725892cd0a2e4ab8cf0c1c1eefc62ebc573d17a64d0d8248c19"
+        }
+      ],
+      "report_sha256": "dbcde52c65a2904f19a70989b7a0f26f0cf1af4cd1200547d102d772785c84c1",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 190837211,
+        "path": "dos_fin_flood/dos_fin_flood/L2/run01/http-dos_fin_flood-L2-run01.pcap",
+        "sha256": "005c341037f50f1093958a3d8ef4b961bffb1bc440a1dace8e6504845c070e73"
+      },
+      "source_ipv4_tcp_packets": 2507969,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-dos_http_simple",
+      "csv_bytes": 1323294,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 688,
+      "outputs": [
+        {
+          "bytes": 1323294,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/dos_http_simple/20260914T000958896060Z/csvs/ntlflowlyzer-http-dos_http_simple-L2-run01.csv",
+          "rows": 688,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "18e369c7517098f382d0dd1c44578a9251e7104b84ee790b9a2ddc9802ed2d14"
+        }
+      ],
+      "report_sha256": "45f553ebcfd007be620bcb600ccbb8be7dd506e35ef86d2fe24843feddf54a08",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 618257,
+        "path": "dos_http_simple/dos_http_simple/L2/run01/http-dos_http_simple-L2-run01.pcap",
+        "sha256": "ff969e5f9e734bf2b04fc16abf53fdc4ae3742da66503a1d631154469718b31f"
+      },
+      "source_ipv4_tcp_packets": 3440,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-dos_http_slowloris",
+      "csv_bytes": 708785,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 317,
+      "outputs": [
+        {
+          "bytes": 708785,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/dos_http_slowloris/20260914T001019239798Z/csvs/ntlflowlyzer-http-dos_http_slowloris-L2-run01.csv",
+          "rows": 317,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "ba3505c8b6d7c75e666ef821d817363d1a4c333b818783efa3ca187efee4eecb"
+        }
+      ],
+      "report_sha256": "ce7790494fd213f9511ee6914fe8e1470aa5fed89b1a0ac26786424c4f64ba1e",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 502817,
+        "path": "dos_http_slowloris/dos_http_slowloris/L2/run01/http-dos_http_slowloris-L2-run01.pcap",
+        "sha256": "985b9539f5f75d1220c411ad64b1e7953646eaef9b26e6832a5d2251fab602be"
+      },
+      "source_ipv4_tcp_packets": 3264,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-dos_psh_flood",
+      "csv_bytes": 109984785,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 65811,
+      "outputs": [
+        {
+          "bytes": 109984785,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/dos_psh_flood/20260914T001029430213Z/csvs/ntlflowlyzer-http-dos_psh_flood-L2-run01.csv",
+          "rows": 65811,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "d0836155916577668ad1adc70b1080f4d3f3d35a29a9cdba4419ab81ac68f1b8"
+        }
+      ],
+      "report_sha256": "194de68cda05642dc9baab56b58adb0642559ac42c90005027cef0e345ce92e2",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 190643043,
+        "path": "dos_psh_flood/dos_psh_flood/L2/run01/http-dos_psh_flood-L2-run01.pcap",
+        "sha256": "6f9b4f6458fbc1f5587d40395ab65eeb961e9b106a31861b3582c19a420a635c"
+      },
+      "source_ipv4_tcp_packets": 2505414,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-dos_rst_flood",
+      "csv_bytes": 3317618530,
+      "csv_parts": 3,
+      "failures": [],
+      "flows": 2453686,
+      "outputs": [
+        {
+          "bytes": 1222321226,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/dos_rst_flood/20260914T003947848885Z/csvs/ntlflowlyzer-http-dos_rst_flood-L2-run01.csv",
+          "rows": 904000,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "3f9bbd483cbf7e9342b8e36ba94f5c2a0530ef68d5d42dbbfe1aab585fb991be"
+        },
+        {
+          "bytes": 1222253368,
+          "columns": 347,
+          "part_index": 1,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/dos_rst_flood/20260914T003947848885Z/csvs/ntlflowlyzer-http-dos_rst_flood-L2-run01.csv1",
+          "rows": 904000,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "fc5681318fd506afb0138c6ac7231dba3628458bd76175d3c181af40c12021db"
+        },
+        {
+          "bytes": 873043936,
+          "columns": 347,
+          "part_index": 2,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/dos_rst_flood/20260914T003947848885Z/csvs/ntlflowlyzer-http-dos_rst_flood-L2-run01.csv2",
+          "rows": 645686,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "65555cade0d6325f82936a97fadad58d4ab2cf091e6ea55cad3f9b2de4965340"
+        }
+      ],
+      "report_sha256": "e31a5a9c149b58f621e1af82066b0211f12c845a7b1242169d2b60c15a7e7f75",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 186815167,
+        "path": "dos_rst_flood/dos_rst_flood/L2/run01/http-dos_rst_flood-L2-run01.pcap",
+        "sha256": "cb2841db077f122a3f7f197bc63bdf29644387a3f23fb872d16bf6e5200fdc65"
+      },
+      "source_ipv4_tcp_packets": 2455066,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-dos_syn_flood",
+      "csv_bytes": 2749836,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 1834,
+      "outputs": [
+        {
+          "bytes": 2749836,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/dos_syn_flood/20260915T161104634126Z/csvs/ntlflowlyzer-http-dos_syn_flood-L2-run01.csv",
+          "rows": 1834,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "2a3b2b154fd5b99212a019a8a8824a40274d4d05dcc872fd83171e0a64104186"
+        }
+      ],
+      "report_sha256": "595b459723f8f78074e8368178a913cae51bf3f8b4b7d316adc388088be991fc",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 505707,
+        "path": "dos_syn_flood/dos_syn_flood/L2/run01/http-dos_syn_flood-L2-run01.pcap",
+        "sha256": "5393df7f942875135cc03fc466c7ed5e685e5733043fae1b779ea97070ab4f07"
+      },
+      "source_ipv4_tcp_packets": 3595,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-iot_mqtt_bruteforce",
+      "csv_bytes": 2700687,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 1319,
+      "outputs": [
+        {
+          "bytes": 2700687,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/iot_mqtt_bruteforce/20260915T161135626568Z/csvs/ntlflowlyzer-mqtt-iot_mqtt_bruteforce-L2-run01.csv",
+          "rows": 1319,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "20b4917e5b41d024bb8c1ebe9a286cc23caf280b16b064df4e259588c8df8064"
+        }
+      ],
+      "report_sha256": "a460299d46c6e5eeac5124742dc98becd624ef073997d78c81086d783b684317",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 923289,
+        "path": "iot_mqtt_bruteforce/iot_mqtt_bruteforce/L2/run01/mqtt-iot_mqtt_bruteforce-L2-run01.pcap",
+        "sha256": "39c5d2d109dfaa002339d178b24221c4742424717b6cea1f4ca3ea6511becf1c"
+      },
+      "source_ipv4_tcp_packets": 9939,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-iot_mqtt_publisher",
+      "csv_bytes": 8793275,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 4309,
+      "outputs": [
+        {
+          "bytes": 8793275,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/iot_mqtt_publisher/20260915T161216365432Z/csvs/ntlflowlyzer-mqtt-iot_mqtt_publisher-L2-run01.csv",
+          "rows": 4309,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "e824b45878d5b557b1d5cbdec1a91790fb12742d933357b3870436862fd1ca76"
+        }
+      ],
+      "report_sha256": "4b0fe9ad0ee055dfaab382d6ee469692adeb3e2f6149bdaae824072863a933ea",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 2993475,
+        "path": "iot_mqtt_publisher/iot_mqtt_publisher/L2/run01/mqtt-iot_mqtt_publisher-L2-run01.pcap",
+        "sha256": "ed560d09acf70f7d5758b0111d6dfccdc5c9981a74ae8f2888eabaf79df03b4f"
+      },
+      "source_ipv4_tcp_packets": 32424,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-recon_port_scanner_aggressive",
+      "csv_bytes": 4901991,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2731,
+      "outputs": [
+        {
+          "bytes": 4901991,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/recon_port_scanner_aggressive/20260915T161418461351Z/csvs/ntlflowlyzer-http-recon_port_scanner_aggressive-L2-run01.csv",
+          "rows": 2731,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "65df9640d9da57a94fad750da95e210b2cd8df1b22a576fbd9ebda84c609fbec"
+        }
+      ],
+      "report_sha256": "2a6e3c794453bbb08f5c52fd26842151bb877e7bbb6c460a5946f71b98420215",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 1765040,
+        "path": "recon_port_scanner_aggressive/recon_port_scanner_aggressive/L2/run01/http-recon_port_scanner_aggressive-L2-run01.pcap",
+        "sha256": "34183febc2a347993ecf2c205e121095a169dce2d1db27145a23408c088aa482"
+      },
+      "source_ipv4_tcp_packets": 10386,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-recon_port_scanner_os",
+      "csv_bytes": 4891790,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2727,
+      "outputs": [
+        {
+          "bytes": 4891790,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/recon_port_scanner_os/20260915T161519525180Z/csvs/ntlflowlyzer-http-recon_port_scanner_os-L2-run01.csv",
+          "rows": 2727,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "b4f34d9a5de552271803f6dd3414e83d8840522583d1083a813236a46a5df840"
+        }
+      ],
+      "report_sha256": "f4ddd69ad448439fe7344f74a4a1ae6fc8990e076bbc4cbd990abeb447b84419",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 1858899,
+        "path": "recon_port_scanner_os/recon_port_scanner_os/L2/run01/http-recon_port_scanner_os-L2-run01.pcap",
+        "sha256": "f4edd56e7c359b3386329b7c8a5c21d83e64b8c31cf4551591a3cd93dba86a28"
+      },
+      "source_ipv4_tcp_packets": 11500,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-recon_port_scanner_tcp",
+      "csv_bytes": 4705986,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2642,
+      "outputs": [
+        {
+          "bytes": 4705986,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/recon_port_scanner_tcp/20260915T161620652540Z/csvs/ntlflowlyzer-http-recon_port_scanner_tcp-L2-run01.csv",
+          "rows": 2642,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "b398a0962d92a113354aa5ed31a1ad79c6fb11d93ca75ca295fed5ddd477699a"
+        }
+      ],
+      "report_sha256": "ecc479360c249fbeb5b6688fb51ed30b0f5d5e5cf8e182aca5e23aeb18b3205c",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 1640968,
+        "path": "recon_port_scanner_tcp/recon_port_scanner_tcp/L2/run01/http-recon_port_scanner_tcp-L2-run01.pcap",
+        "sha256": "66f11a08fdecb64e136ea239cc306745eee67bb88089832ebfb4f673ad30c4a4"
+      },
+      "source_ipv4_tcp_packets": 9612,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-recon_port_scanner_vuln",
+      "csv_bytes": 5354108,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2929,
+      "outputs": [
+        {
+          "bytes": 5354108,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/recon_port_scanner_vuln/20260915T161721737370Z/csvs/ntlflowlyzer-http-recon_port_scanner_vuln-L2-run01.csv",
+          "rows": 2929,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "d9183a85f98298e739f85015feb1bbf98c809479eb547027fbf89bc494f8d8fc"
+        }
+      ],
+      "report_sha256": "618aaaf871625af5895431cc5e106fba56335a02952d8b23c8144b1cea9c8834",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 5000861,
+        "path": "recon_port_scanner_vuln/recon_port_scanner_vuln/L2/run01/http-recon_port_scanner_vuln-L2-run01.pcap",
+        "sha256": "f4e2814e8df12a688b7e1adffbe513b64186f8d2e0202f0239551087cab672e1"
+      },
+      "source_ipv4_tcp_packets": 15639,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run01-recon_smb_enum",
+      "csv_bytes": 764897,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 376,
+      "outputs": [
+        {
+          "bytes": 764897,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run01/recon_smb_enum/20260915T161833016620Z/csvs/ntlflowlyzer-smb-recon_smb_enum-L2-run01.csv",
+          "rows": 376,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "8d6405f281973354cbf2737782028de0975220691c06735936ed032075721caa"
+        }
+      ],
+      "report_sha256": "f4f2bb6ade1cbed78206cc8e07fab4fed09fe3940c5d8c024cabc6cb7cf7c5f9",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 2520739,
+        "path": "recon_smb_enum/recon_smb_enum/L2/run01/smb-recon_smb_enum-L2-run01.pcap",
+        "sha256": "eea44b729d47422fde848458fe6961c1dcb2d32500d3982ce4143e43c128863f"
+      },
+      "source_ipv4_tcp_packets": 4649,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-bf_ssh",
+      "csv_bytes": 361404,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 190,
+      "outputs": [
+        {
+          "bytes": 361404,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/bf_ssh/20260915T161848380409Z/csvs/ntlflowlyzer-ssh-bf_ssh-L2-run02.csv",
+          "rows": 190,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "f3bd80601fe7cd9a36721aa5311c2e3e753158b92cbc017f7b106700b2632aad"
+        }
+      ],
+      "report_sha256": "16b4e96bb17c2752f633e337b4f9a51cde35d541f4460ae83e9a9b12f2a5c370",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 164268,
+        "path": "bf_ssh/bf_ssh/L2/run02/ssh-bf_ssh-L2-run02.pcap",
+        "sha256": "774bf25986f9dfed9208e11e2ced454357970c10bdd07cf8f5d461639bbe14d5"
+      },
+      "source_ipv4_tcp_packets": 1220,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-bf_telnet",
+      "csv_bytes": 425438,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 222,
+      "outputs": [
+        {
+          "bytes": 425438,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/bf_telnet/20260915T161858584265Z/csvs/ntlflowlyzer-telnet-bf_telnet-L2-run02.csv",
+          "rows": 222,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "de94e1bfd4b1777afbd9b32cda1b800dde720c7e15d7038bd75c852da88f1727"
+        }
+      ],
+      "report_sha256": "6b62808fac7ac349c7dd2ec2e5869b1573fd27c556a367794b77a155c6e89429",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 258043,
+        "path": "bf_telnet/bf_telnet/L2/run02/telnet-bf_telnet-L2-run02.pcap",
+        "sha256": "dcc7962725937218c59826e8c00a412b69daadaae82764b46ff10c3655dd421e"
+      },
+      "source_ipv4_tcp_packets": 2759,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-dos_fin_flood",
+      "csv_bytes": 110087505,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 65853,
+      "outputs": [
+        {
+          "bytes": 110087505,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/dos_fin_flood/20260915T161908852635Z/csvs/ntlflowlyzer-http-dos_fin_flood-L2-run02.csv",
+          "rows": 65853,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "55fed9f8417da2a5b3a34ee4e9aa8ae3d007bf745e3769b4f310a151c4eac16f"
+        }
+      ],
+      "report_sha256": "a9be820194b90613c6083d5783ae0edb744a7771fb27566b805e358193bb38b6",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 186485059,
+        "path": "dos_fin_flood/dos_fin_flood/L2/run02/http-dos_fin_flood-L2-run02.pcap",
+        "sha256": "c41692740aacf0074ca6e9471e1076f10d91989ac63a921c238d944c261bafc7"
+      },
+      "source_ipv4_tcp_packets": 2450704,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-dos_http_simple",
+      "csv_bytes": 1323490,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 688,
+      "outputs": [
+        {
+          "bytes": 1323490,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/dos_http_simple/20260915T164935076558Z/csvs/ntlflowlyzer-http-dos_http_simple-L2-run02.csv",
+          "rows": 688,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "26e807e1233f816670ecedd188b336e3e46bc0f9c1bd473960ff4f6a86d1d9a6"
+        }
+      ],
+      "report_sha256": "6059a35fe5f8a7740cc21e00af5107491e83598438eab7d773fe43acec59ba8c",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 618257,
+        "path": "dos_http_simple/dos_http_simple/L2/run02/http-dos_http_simple-L2-run02.pcap",
+        "sha256": "31976590981b2d467332df0cfd17bf14462ae88884b5648a489664960a24e42a"
+      },
+      "source_ipv4_tcp_packets": 3440,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-dos_http_slowloris",
+      "csv_bytes": 716098,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 321,
+      "outputs": [
+        {
+          "bytes": 716098,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/dos_http_slowloris/20260915T164955452230Z/csvs/ntlflowlyzer-http-dos_http_slowloris-L2-run02.csv",
+          "rows": 321,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "18fdd5060cf02644fadc047e00aeec00c149c6672b810d756b7f6a2bad7b6cd6"
+        }
+      ],
+      "report_sha256": "c47ca79aa6531a5c351f6ce9f230442bf7a32659b3b0d24ccec4a57718fb1d5d",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 506281,
+        "path": "dos_http_slowloris/dos_http_slowloris/L2/run02/http-dos_http_slowloris-L2-run02.pcap",
+        "sha256": "c76187562932ab026932b97727b2b813219b25a0c0c16158b02849eb5e2782e1"
+      },
+      "source_ipv4_tcp_packets": 3273,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-dos_psh_flood",
+      "csv_bytes": 110234235,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 65812,
+      "outputs": [
+        {
+          "bytes": 110234235,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/dos_psh_flood/20260915T165010786886Z/csvs/ntlflowlyzer-http-dos_psh_flood-L2-run02.csv",
+          "rows": 65812,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "bb990f6daca438f049b8cf631f53e7d0b3819f9d84ed88a184f2197e068de52a"
+        }
+      ],
+      "report_sha256": "43ba4bf2198e797e83b2964bd6b6f88edee33af1992a77931c667eec5c3020ef",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 189198979,
+        "path": "dos_psh_flood/dos_psh_flood/L2/run02/http-dos_psh_flood-L2-run02.pcap",
+        "sha256": "13c752b7e0971c1bf3be2b2a1575ffd8d67af0f0937178dd7271a9c1714554a8"
+      },
+      "source_ipv4_tcp_packets": 2486413,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-dos_rst_flood",
+      "csv_bytes": 3276035952,
+      "csv_parts": 3,
+      "failures": [],
+      "flows": 2422921,
+      "outputs": [
+        {
+          "bytes": 1222323951,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/dos_rst_flood/20260915T172159745572Z/csvs/ntlflowlyzer-http-dos_rst_flood-L2-run02.csv",
+          "rows": 904000,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "209e9cef9ad921d9c7362a3e6cef6a7d1a17ba86d13b84e3e167147109efceba"
+        },
+        {
+          "bytes": 1222250376,
+          "columns": 347,
+          "part_index": 1,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/dos_rst_flood/20260915T172159745572Z/csvs/ntlflowlyzer-http-dos_rst_flood-L2-run02.csv1",
+          "rows": 904000,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "9f379fc570a690922f7be6797e370c422d7610a48fbf164509e1bbf6f9ea0c95"
+        },
+        {
+          "bytes": 831461625,
+          "columns": 347,
+          "part_index": 2,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/dos_rst_flood/20260915T172159745572Z/csvs/ntlflowlyzer-http-dos_rst_flood-L2-run02.csv2",
+          "rows": 614921,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "a297908d9238ddd3726beb29f5d194803e63c32de2d122bbce595608386d3ae5"
+        }
+      ],
+      "report_sha256": "40293ba8ede3fd22f3f4546828ff990a31a70f8490d1d04cd9adaa623c457207",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 184477179,
+        "path": "dos_rst_flood/dos_rst_flood/L2/run02/http-dos_rst_flood-L2-run02.pcap",
+        "sha256": "9fcf67767956d59111b6bea3a1e00d1320e3f6c65bb1ffe55ca4797697bc6b6e"
+      },
+      "source_ipv4_tcp_packets": 2424303,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-dos_syn_flood",
+      "csv_bytes": 2773061,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 1850,
+      "outputs": [
+        {
+          "bytes": 2773061,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/dos_syn_flood/20260917T122912003384Z/csvs/ntlflowlyzer-http-dos_syn_flood-L2-run02.csv",
+          "rows": 1850,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "3604c81779f76675fd096aed1f42c6454d69b0d3f04f3d7f8f1ef980a300ece5"
+        }
+      ],
+      "report_sha256": "0b8c6c7f49cd3c49e6b15acabae8fa6314a569b2bbabba9b763cc21c248e481e",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 503862,
+        "path": "dos_syn_flood/dos_syn_flood/L2/run02/http-dos_syn_flood-L2-run02.pcap",
+        "sha256": "898418a60c2d9f762fab46158a40017760d7e80f0efe1a56e17dfc061b68bc7c"
+      },
+      "source_ipv4_tcp_packets": 3608,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-iot_mqtt_bruteforce",
+      "csv_bytes": 2704639,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 1320,
+      "outputs": [
+        {
+          "bytes": 2704639,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/iot_mqtt_bruteforce/20260917T122944065417Z/csvs/ntlflowlyzer-mqtt-iot_mqtt_bruteforce-L2-run02.csv",
+          "rows": 1320,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "97c79bf0a41961373ac1b38f656220b65ab05a4b7d7376dfc6b10a51dfddecaf"
+        }
+      ],
+      "report_sha256": "4b6ab0843551d3394d314d3667f4a76b8363bc4ca37964217a41688734fb2a45",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 923905,
+        "path": "iot_mqtt_bruteforce/iot_mqtt_bruteforce/L2/run02/mqtt-iot_mqtt_bruteforce-L2-run02.pcap",
+        "sha256": "d0abe8a019cbf71560de671b28a7f139ef38944475e99e0581563d8ea76a8d97"
+      },
+      "source_ipv4_tcp_packets": 9946,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-iot_mqtt_publisher",
+      "csv_bytes": 8785228,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 4305,
+      "outputs": [
+        {
+          "bytes": 8785228,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/iot_mqtt_publisher/20260917T123024872204Z/csvs/ntlflowlyzer-mqtt-iot_mqtt_publisher-L2-run02.csv",
+          "rows": 4305,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "516c736e63c7aad3254999b07a5114d96047af995e0877f7f9d33d4779c8ef75"
+        }
+      ],
+      "report_sha256": "924d8bcd57878d49296e147e366c7d7a9bf554e19a4f46a1448e996d2cb9eaf2",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 2993387,
+        "path": "iot_mqtt_publisher/iot_mqtt_publisher/L2/run02/mqtt-iot_mqtt_publisher-L2-run02.pcap",
+        "sha256": "0f0250a9b942d1ea225968a81816716b2af35b84758a5a21ce30af0c8c86a268"
+      },
+      "source_ipv4_tcp_packets": 32423,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-recon_port_scanner_aggressive",
+      "csv_bytes": 4894120,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2728,
+      "outputs": [
+        {
+          "bytes": 4894120,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/recon_port_scanner_aggressive/20260917T123227222831Z/csvs/ntlflowlyzer-http-recon_port_scanner_aggressive-L2-run02.csv",
+          "rows": 2728,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "9728858b7ed2e00e32a6729c9412e4c8a248db641992fb6757f1708057160bb6"
+        }
+      ],
+      "report_sha256": "a1a95ef1cbc2bf2aa1e373b8126766571affcf9430ef9de6b2012b7998ab05ab",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 1977073,
+        "path": "recon_port_scanner_aggressive/recon_port_scanner_aggressive/L2/run02/http-recon_port_scanner_aggressive-L2-run02.pcap",
+        "sha256": "23295bebe8d28f5255f8448f2b4b0b22114b52833a00e4940de9e028820651eb"
+      },
+      "source_ipv4_tcp_packets": 10188,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-recon_port_scanner_os",
+      "csv_bytes": 4879882,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2721,
+      "outputs": [
+        {
+          "bytes": 4879882,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/recon_port_scanner_os/20260917T123328353959Z/csvs/ntlflowlyzer-http-recon_port_scanner_os-L2-run02.csv",
+          "rows": 2721,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "b2521a765625ddff776869a3ed7d75f5ce22d0a6fd0b199b91ca813ffd878ce3"
+        }
+      ],
+      "report_sha256": "4b1dbb7e7c5442a8b0325bdac9fc634b8df00d2c063df760b4c6acdebe73a1d4",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 1851804,
+        "path": "recon_port_scanner_os/recon_port_scanner_os/L2/run02/http-recon_port_scanner_os-L2-run02.pcap",
+        "sha256": "dbf26a740f50d1f7fb215b052c78ce3efceb92f73e028957fdddb82ae26695b9"
+      },
+      "source_ipv4_tcp_packets": 11396,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-recon_port_scanner_tcp",
+      "csv_bytes": 4698743,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2635,
+      "outputs": [
+        {
+          "bytes": 4698743,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/recon_port_scanner_tcp/20260917T123429508426Z/csvs/ntlflowlyzer-http-recon_port_scanner_tcp-L2-run02.csv",
+          "rows": 2635,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "5e66a70f3947f3053a2fab4c51ebe597a258348a4560d755f8d70f02c6702061"
+        }
+      ],
+      "report_sha256": "ab3a4ef617f1f1ada53b139fee412da48ba370e26d59d36c2878dee12eccf6ad",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 1593341,
+        "path": "recon_port_scanner_tcp/recon_port_scanner_tcp/L2/run02/http-recon_port_scanner_tcp-L2-run02.pcap",
+        "sha256": "4f0d7a66ee129bd6326e88f3fb00b9b6fb597bad0465eff32348ca7113d63ed9"
+      },
+      "source_ipv4_tcp_packets": 9436,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-recon_port_scanner_vuln",
+      "csv_bytes": 5365786,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2932,
+      "outputs": [
+        {
+          "bytes": 5365786,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/recon_port_scanner_vuln/20260917T123530696644Z/csvs/ntlflowlyzer-http-recon_port_scanner_vuln-L2-run02.csv",
+          "rows": 2932,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "1e46f154379ff31524c82563538cef44eac0ac5e8ac54ea5f1c4a26a2f5e9f66"
+        }
+      ],
+      "report_sha256": "23ab97e687a4cfab078ffdd02921cf99c23140239d4b6e1414eead880b8c2857",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 4719926,
+        "path": "recon_port_scanner_vuln/recon_port_scanner_vuln/L2/run02/http-recon_port_scanner_vuln-L2-run02.pcap",
+        "sha256": "b00fcf2efd77c51badf1dfeebdad940875644c8e7acd3256b76960bdc24867f6"
+      },
+      "source_ipv4_tcp_packets": 15750,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run02-recon_smb_enum",
+      "csv_bytes": 759209,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 374,
+      "outputs": [
+        {
+          "bytes": 759209,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run02/recon_smb_enum/20260917T123642009408Z/csvs/ntlflowlyzer-smb-recon_smb_enum-L2-run02.csv",
+          "rows": 374,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "73247c9d6d6fe91342b06e5dcaf703075ccc13386ce8c969df41d5156ea58eaf"
+        }
+      ],
+      "report_sha256": "1cbc7909bf635d0b1832e9f29926ea0ccb7b2cc95278c164353c4d489e7d46d3",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 883026,
+        "path": "recon_smb_enum/recon_smb_enum/L2/run02/smb-recon_smb_enum-L2-run02.pcap",
+        "sha256": "4468850c7eadae0c0394a6746ba530ee62da7711cefa33c17d6306961f8877d0"
+      },
+      "source_ipv4_tcp_packets": 5712,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-bf_ssh",
+      "csv_bytes": 360899,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 190,
+      "outputs": [
+        {
+          "bytes": 360899,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/bf_ssh/20260917T123657326677Z/csvs/ntlflowlyzer-ssh-bf_ssh-L2-run03.csv",
+          "rows": 190,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "d09835a6c9d35b78a141d7f46e91461beb401889b923a0e35f7fb1d6b323ea85"
+        }
+      ],
+      "report_sha256": "0d7b61cdd3329cf4a828c6d0db815863da117f66f35fe4f7974e39ff2b0c3181",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 171131,
+        "path": "bf_ssh/bf_ssh/L2/run03/ssh-bf_ssh-L2-run03.pcap",
+        "sha256": "025034addd3236f9f7dc3bfc8365abc6c223b02419f43e60d857b31d4cf4f2eb"
+      },
+      "source_ipv4_tcp_packets": 1256,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-bf_telnet",
+      "csv_bytes": 426038,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 222,
+      "outputs": [
+        {
+          "bytes": 426038,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/bf_telnet/20260917T123707572302Z/csvs/ntlflowlyzer-telnet-bf_telnet-L2-run03.csv",
+          "rows": 222,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "1f2d32b69057d78705d997a88029f488276f3e15a8e3ec844621279784e971af"
+        }
+      ],
+      "report_sha256": "4f8987c1284f784be86f44feb77d3569de5d610a91c54a28817bf270c8ab8f06",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 258407,
+        "path": "bf_telnet/bf_telnet/L2/run03/telnet-bf_telnet-L2-run03.pcap",
+        "sha256": "1c17240a0120c62bf6ce84394a41ee6d619034d7a76bbbc3c1d343022fc15fce"
+      },
+      "source_ipv4_tcp_packets": 2763,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-dos_fin_flood",
+      "csv_bytes": 110274633,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 65853,
+      "outputs": [
+        {
+          "bytes": 110274633,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/dos_fin_flood/20260917T123717791749Z/csvs/ntlflowlyzer-http-dos_fin_flood-L2-run03.csv",
+          "rows": 65853,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "19d9ad7579a61ce274de0f699193be6e743fc2540810f184151c70423c0f9f59"
+        }
+      ],
+      "report_sha256": "218e65a8ec47cb1aba6621a3b0de0dd2c23b44309f463f0279b132f1785d8c0e",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 187361895,
+        "path": "dos_fin_flood/dos_fin_flood/L2/run03/http-dos_fin_flood-L2-run03.pcap",
+        "sha256": "8350a7cac027306c501f877db3e57af2525e0749a806e0748c7e2e691c07c052"
+      },
+      "source_ipv4_tcp_packets": 2462241,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-dos_http_simple",
+      "csv_bytes": 1308190,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 680,
+      "outputs": [
+        {
+          "bytes": 1308190,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/dos_http_simple/20260917T130811117041Z/csvs/ntlflowlyzer-http-dos_http_simple-L2-run03.csv",
+          "rows": 680,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "ef7cb6aea1a5ebe3ccd395a50232c1f56d1da6d50e08e87575e13da6ac0308f3"
+        }
+      ],
+      "report_sha256": "35a8dc2af843d451e996f383890b0a7e211041c2c09c9596ec09df84d3dd7aa5",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 612493,
+        "path": "dos_http_simple/dos_http_simple/L2/run03/http-dos_http_simple-L2-run03.pcap",
+        "sha256": "b24a747f23b3042898d9c69941d897094f15f3ea138f36164bbef121750d202d"
+      },
+      "source_ipv4_tcp_packets": 3400,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-dos_http_slowloris",
+      "csv_bytes": 715861,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 321,
+      "outputs": [
+        {
+          "bytes": 715861,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/dos_http_slowloris/20260917T130831534362Z/csvs/ntlflowlyzer-http-dos_http_slowloris-L2-run03.csv",
+          "rows": 321,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "8c403f712250c9653c5ecd26af85e7a526a496aa276084fb66a781bd6855eb52"
+        }
+      ],
+      "report_sha256": "b124181b7c5ac5f377a25d5b941891cb4c32782f9f843c36da86f7cbecb3984f",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 506631,
+        "path": "dos_http_slowloris/dos_http_slowloris/L2/run03/http-dos_http_slowloris-L2-run03.pcap",
+        "sha256": "de2093cee28dfbdd382563b6e184046db40a649df9732f661d1d1f9318dc3ce8"
+      },
+      "source_ipv4_tcp_packets": 3277,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-dos_psh_flood",
+      "csv_bytes": 110263445,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 65812,
+      "outputs": [
+        {
+          "bytes": 110263445,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/dos_psh_flood/20260917T130846928457Z/csvs/ntlflowlyzer-http-dos_psh_flood-L2-run03.csv",
+          "rows": 65812,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "d4f0fa64ad3215ddd087ab88b96d7f6b86741b7fdf0a1d35e9d9a6ca42c6ee62"
+        }
+      ],
+      "report_sha256": "86c19b5116d29c63631554e0337ff5c7a411839f937a449cae050a5eb27f453f",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 184262171,
+        "path": "dos_psh_flood/dos_psh_flood/L2/run03/http-dos_psh_flood-L2-run03.pcap",
+        "sha256": "6036b8d6fae57a93c63959a6ad8033fd6f6173999bc47220804f1e3f60f19b7d"
+      },
+      "source_ipv4_tcp_packets": 2421455,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-dos_rst_flood",
+      "csv_bytes": 2815844316,
+      "csv_parts": 3,
+      "failures": [],
+      "flows": 2082546,
+      "outputs": [
+        {
+          "bytes": 1222340258,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/dos_rst_flood/20260917T134010408767Z/csvs/ntlflowlyzer-http-dos_rst_flood-L2-run03.csv",
+          "rows": 904000,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "48753e544ae31e92361d5d55df312f421ea0e861f32cfb72fb6ebef10dffaab6"
+        },
+        {
+          "bytes": 1222251212,
+          "columns": 347,
+          "part_index": 1,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/dos_rst_flood/20260917T134010408767Z/csvs/ntlflowlyzer-http-dos_rst_flood-L2-run03.csv1",
+          "rows": 904000,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "6f79fa6d4337090cb03cc9fd4c430c0b7bb7c91105bc0e0b801e873d8008835d"
+        },
+        {
+          "bytes": 371252846,
+          "columns": 347,
+          "part_index": 2,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/dos_rst_flood/20260917T134010408767Z/csvs/ntlflowlyzer-http-dos_rst_flood-L2-run03.csv2",
+          "rows": 274546,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "75c027e1057784e26d31fb3138f1fcf9f2e70640fc0b9903161149a96179a31a"
+        }
+      ],
+      "report_sha256": "898953d3be56ca16465bf8802a8ead164ea786929e41469050b475182babda5f",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 158608527,
+        "path": "dos_rst_flood/dos_rst_flood/L2/run03/http-dos_rst_flood-L2-run03.pcap",
+        "sha256": "359c85cc3eccb3bcfca4fdf51189a3f14af39d78cc7c1d1dd109eef60b4c9450"
+      },
+      "source_ipv4_tcp_packets": 2083926,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-dos_syn_flood",
+      "csv_bytes": 2773551,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 1855,
+      "outputs": [
+        {
+          "bytes": 2773551,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/dos_syn_flood/20260918T204140926009Z/csvs/ntlflowlyzer-http-dos_syn_flood-L2-run03.csv",
+          "rows": 1855,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "5fd567465e4720475892820656f1e89179d3995ca053981daefd568dfa7af985"
+        }
+      ],
+      "report_sha256": "6194d6437a3f9f6b4a7bdc36c0e72a30f12b7b4b55c1b3107187ea4cbb6edc06",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 501921,
+        "path": "dos_syn_flood/dos_syn_flood/L2/run03/http-dos_syn_flood-L2-run03.pcap",
+        "sha256": "d1f570382337357905521977b89fe2269188ee0db680a547c25db9bc3473d786"
+      },
+      "source_ipv4_tcp_packets": 3575,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-iot_mqtt_bruteforce",
+      "csv_bytes": 2707302,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 1320,
+      "outputs": [
+        {
+          "bytes": 2707302,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/iot_mqtt_bruteforce/20260918T204211502081Z/csvs/ntlflowlyzer-mqtt-iot_mqtt_bruteforce-L2-run03.csv",
+          "rows": 1320,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "6238d50dbfd7896da5c0b02ae5aa9a2d68d95c61a68580c2c9eb6c4df3fd5925"
+        }
+      ],
+      "report_sha256": "cedbd7e14865168c110a726ae059d6b47f0769276648314c9a950bc474cdab82",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 924433,
+        "path": "iot_mqtt_bruteforce/iot_mqtt_bruteforce/L2/run03/mqtt-iot_mqtt_bruteforce-L2-run03.pcap",
+        "sha256": "ea766380cceaca6508e09ad607020bbd55057c012e2d2601f4d96223dc13c786"
+      },
+      "source_ipv4_tcp_packets": 9952,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-iot_mqtt_publisher",
+      "csv_bytes": 8799008,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 4309,
+      "outputs": [
+        {
+          "bytes": 8799008,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/iot_mqtt_publisher/20260918T204247192801Z/csvs/ntlflowlyzer-mqtt-iot_mqtt_publisher-L2-run03.csv",
+          "rows": 4309,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "a778a386a1070e6c2021eccc9bf5b3aac3b39b9910ae3a739a6037c1067081bc"
+        }
+      ],
+      "report_sha256": "cb088e109b58a8df25a3b25a53d1752371b206519a4f8393443928b72786f764",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 2994795,
+        "path": "iot_mqtt_publisher/iot_mqtt_publisher/L2/run03/mqtt-iot_mqtt_publisher-L2-run03.pcap",
+        "sha256": "0b4c3051d879a6eed643388fa2684bca78c9c31c4a0955b9fc635dcfde50cc6f"
+      },
+      "source_ipv4_tcp_packets": 32439,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-recon_port_scanner_aggressive",
+      "csv_bytes": 4901982,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2732,
+      "outputs": [
+        {
+          "bytes": 4901982,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/recon_port_scanner_aggressive/20260918T204439109666Z/csvs/ntlflowlyzer-http-recon_port_scanner_aggressive-L2-run03.csv",
+          "rows": 2732,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "2935373e2b937740af15adc7ee3bb9b0fd167c26ec0875a9209606ed06ae3d28"
+        }
+      ],
+      "report_sha256": "c27e8cadfa7cfdfab120e5fe724416c3f10c2246d964ad399a27649fb777d31d",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 1693376,
+        "path": "recon_port_scanner_aggressive/recon_port_scanner_aggressive/L2/run03/http-recon_port_scanner_aggressive-L2-run03.pcap",
+        "sha256": "a9a9b65b0c4944fc1fc85422e0348237e7e36796f667161cf03bf99dc796c985"
+      },
+      "source_ipv4_tcp_packets": 10235,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-recon_port_scanner_os",
+      "csv_bytes": 4894163,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2727,
+      "outputs": [
+        {
+          "bytes": 4894163,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/recon_port_scanner_os/20260918T204540239550Z/csvs/ntlflowlyzer-http-recon_port_scanner_os-L2-run03.csv",
+          "rows": 2727,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "f5c4a6ec1100743a6e3419f19f206164891570c8ca518d48e940e7ecf1ca903b"
+        }
+      ],
+      "report_sha256": "1617ee93db46dab91add0f402d3a4fd7b09952c66799026980c8d7752df3ec2c",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 1869319,
+        "path": "recon_port_scanner_os/recon_port_scanner_os/L2/run03/http-recon_port_scanner_os-L2-run03.pcap",
+        "sha256": "4cfcdef0fbc02abc7ce12c9f205a29c3c1e7ac92cbfead93e3c6217f4e9228d4"
+      },
+      "source_ipv4_tcp_packets": 11574,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-recon_port_scanner_tcp",
+      "csv_bytes": 4682940,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2628,
+      "outputs": [
+        {
+          "bytes": 4682940,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/recon_port_scanner_tcp/20260918T204641380061Z/csvs/ntlflowlyzer-http-recon_port_scanner_tcp-L2-run03.csv",
+          "rows": 2628,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "c3d6a69a173de8dc662a474279c4e2751521792c791253230414fb9df30735eb"
+        }
+      ],
+      "report_sha256": "ebf2aa396405fe61d68a09a8e3d828880d6d71c65c73b25c9ea251bdc70a784f",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 1828365,
+        "path": "recon_port_scanner_tcp/recon_port_scanner_tcp/L2/run03/http-recon_port_scanner_tcp-L2-run03.pcap",
+        "sha256": "3920b80b91c4f444d2a3a2773e77db5607d7448d90e7f0d36f7922b8b5e33cc5"
+      },
+      "source_ipv4_tcp_packets": 9355,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-recon_port_scanner_vuln",
+      "csv_bytes": 5372585,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2935,
+      "outputs": [
+        {
+          "bytes": 5372585,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/recon_port_scanner_vuln/20260918T204737431294Z/csvs/ntlflowlyzer-http-recon_port_scanner_vuln-L2-run03.csv",
+          "rows": 2935,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "e3166ed3108d13497ef5bf0f2a23e933ae6ce43998f43c8f769a15032a928c7a"
+        }
+      ],
+      "report_sha256": "b09bd9ef8c6c1523e1b41cafe062908d78a7612dce6c470a837561c92ebff78c",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 4761672,
+        "path": "recon_port_scanner_vuln/recon_port_scanner_vuln/L2/run03/http-recon_port_scanner_vuln-L2-run03.pcap",
+        "sha256": "121812fc3682c848fffd17335b1e26b920b80c8dad4b0c743850a1605f3051fb"
+      },
+      "source_ipv4_tcp_packets": 15848,
+      "status": "approved"
+    },
+    {
+      "case_id": "L2-run03-recon_smb_enum",
+      "csv_bytes": 759598,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 374,
+      "outputs": [
+        {
+          "bytes": 759598,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L2/run03/recon_smb_enum/20260918T204843620245Z/csvs/ntlflowlyzer-smb-recon_smb_enum-L2-run03.csv",
+          "rows": 374,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "45bcd70f21d4de3e10bfe20f95528ef70b0f7e32c55ff673614774718fe4c0ee"
+        }
+      ],
+      "report_sha256": "fc40a065c7eb9078a355493540a6284e3d8e6a023dd4064f2a5f761f84999b44",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 1148074,
+        "path": "recon_smb_enum/recon_smb_enum/L2/run03/smb-recon_smb_enum-L2-run03.pcap",
+        "sha256": "c93b1e680e85946fdcde5ab78e8783818055dd82c5021e16770a02696c938022"
+      },
+      "source_ipv4_tcp_packets": 5641,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-bf_ssh",
+      "csv_bytes": 345056,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 175,
+      "outputs": [
+        {
+          "bytes": 345056,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/bf_ssh/20260918T204858906146Z/csvs/ntlflowlyzer-ssh-bf_ssh-L3-run01.csv",
+          "rows": 175,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "7acfdda902f32b48d7208719d5f56f4600f936655610a491d343898938425ad0"
+        }
+      ],
+      "report_sha256": "f594b38c3216caf2990c2552b9e432bb438b3373d0042f6333e81c141b832ff3",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 176679,
+        "path": "bf_ssh/bf_ssh/L3/run01/ssh-bf_ssh-L3-run01.pcap",
+        "sha256": "4c09df91fcdacb1fd7acd71319d159997c8439d4000a43d0316b46bf9ecc07e4"
+      },
+      "source_ipv4_tcp_packets": 1279,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-bf_telnet",
+      "csv_bytes": 425158,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 222,
+      "outputs": [
+        {
+          "bytes": 425158,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/bf_telnet/20260918T204909122608Z/csvs/ntlflowlyzer-telnet-bf_telnet-L3-run01.csv",
+          "rows": 222,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "f55fd8d830639ded17acf9c430db01d632b377ed8a5b09b057277bf8a6c15017"
+        }
+      ],
+      "report_sha256": "78dc3f3376023886fbb3d10019ad280ea034a6adef367242009b46634ba8c52c",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 261047,
+        "path": "bf_telnet/bf_telnet/L3/run01/telnet-bf_telnet-L3-run01.pcap",
+        "sha256": "371bf1d09c4ce934e747cb01ad758c1c8ab234b9455b379b0dcd7cd372968415"
+      },
+      "source_ipv4_tcp_packets": 2793,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-dos_fin_flood",
+      "csv_bytes": 110048757,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 65853,
+      "outputs": [
+        {
+          "bytes": 110048757,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/dos_fin_flood/20260920T134243735595Z/csvs/ntlflowlyzer-http-dos_fin_flood-L3-run01.csv",
+          "rows": 65853,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "0a09f644f6709b14a8b343b693e0678936dd373d9015a785421298ec780e1486"
+        }
+      ],
+      "report_sha256": "75ff77649d1ab58a154fdaf2c7575f9d1a28132ca89b7cfe0067f6f4230fc061",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 193291719,
+        "path": "dos_fin_flood/dos_fin_flood/L3/run01/http-dos_fin_flood-L3-run01.pcap",
+        "sha256": "276a6243b8ec8b9ebd11bee0672808a90146f2fc058303c87ea8ab17e78ad428"
+      },
+      "source_ipv4_tcp_packets": 2540265,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-dos_http_simple",
+      "csv_bytes": 1315821,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 684,
+      "outputs": [
+        {
+          "bytes": 1315821,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/dos_http_simple/20260920T141133855949Z/csvs/ntlflowlyzer-http-dos_http_simple-L3-run01.csv",
+          "rows": 684,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "3dd4d4e0be66875f9e38ce8e1700e76145cae796b5394dbaf7dfe2f8dd7355e8"
+        }
+      ],
+      "report_sha256": "05844ffbc2c8cde80e0f025c16c84cdfc28824aa1667cd3d51dc6b29c6fa9f75",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 615375,
+        "path": "dos_http_simple/dos_http_simple/L3/run01/http-dos_http_simple-L3-run01.pcap",
+        "sha256": "45957df4cf6c355bddac00c80ce942c1292b5fd88b958c83b161b2fcab5c6ae1"
+      },
+      "source_ipv4_tcp_packets": 3420,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-dos_http_slowloris",
+      "csv_bytes": 715898,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 321,
+      "outputs": [
+        {
+          "bytes": 715898,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/dos_http_slowloris/20260920T141154242148Z/csvs/ntlflowlyzer-http-dos_http_slowloris-L3-run01.csv",
+          "rows": 321,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "1569704830e9397495e5d6901a7c4270c8697da9328733f8071d0518fa58e5e4"
+        }
+      ],
+      "report_sha256": "858b63a6c87beb4161cb1b034c6667d8b008fd9e9db55e74df04bcb01f16073b",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 507339,
+        "path": "dos_http_slowloris/dos_http_slowloris/L3/run01/http-dos_http_slowloris-L3-run01.pcap",
+        "sha256": "efe815396fdc0ee2332805f0509863a1550f439a49e9f12e68b106464b8f4f60"
+      },
+      "source_ipv4_tcp_packets": 3285,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-dos_psh_flood",
+      "csv_bytes": 110254225,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 65808,
+      "outputs": [
+        {
+          "bytes": 110254225,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/dos_psh_flood/20260920T141204472543Z/csvs/ntlflowlyzer-http-dos_psh_flood-L3-run01.csv",
+          "rows": 65808,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "05e99cf25c664c8c6680e965a210e203ab33b45735ddfc6a48835bb361fc4110"
+        }
+      ],
+      "report_sha256": "a1d28a649b073314040e240c95c05f5f4c128951f7ac98a2724e1c3371bafebe",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 162528578,
+        "path": "dos_psh_flood/dos_psh_flood/L3/run01/http-dos_psh_flood-L3-run01.pcap",
+        "sha256": "8a597176b286bfd14fb9af7619e96912678b98aac6962d617f65fdf51a557fab"
+      },
+      "source_ipv4_tcp_packets": 2135525,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-dos_rst_flood",
+      "csv_bytes": 3285425870,
+      "csv_parts": 3,
+      "failures": [],
+      "flows": 2429876,
+      "outputs": [
+        {
+          "bytes": 1222324264,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/dos_rst_flood/20260921T110153903831Z/csvs/ntlflowlyzer-http-dos_rst_flood-L3-run01.csv",
+          "rows": 904000,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "0faf381002a1fcde814c4a321b9a72965c5d6a77aafe9b425a15292477c95ceb"
+        },
+        {
+          "bytes": 1222252025,
+          "columns": 347,
+          "part_index": 1,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/dos_rst_flood/20260921T110153903831Z/csvs/ntlflowlyzer-http-dos_rst_flood-L3-run01.csv1",
+          "rows": 904000,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "1a49f86db90eac9a00a363fdffda5316f8fc6d57fa86effe7a52632c239319fc"
+        },
+        {
+          "bytes": 840849581,
+          "columns": 347,
+          "part_index": 2,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/dos_rst_flood/20260921T110153903831Z/csvs/ntlflowlyzer-http-dos_rst_flood-L3-run01.csv2",
+          "rows": 621876,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "ec9011b5eca77f910802ff132b59d6a759bdbd04ee21b3c76a223912f078a831"
+        }
+      ],
+      "report_sha256": "7c6835a13a69af78394ae84bb52a323fbf5a1bfd86ddf81b478befee969c1969",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 185005759,
+        "path": "dos_rst_flood/dos_rst_flood/L3/run01/http-dos_rst_flood-L3-run01.pcap",
+        "sha256": "1f640299fd290eca7d902930d414a749d08f8d8ab8bf17ffcca94879f59ae82c"
+      },
+      "source_ipv4_tcp_packets": 2431258,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-dos_syn_flood",
+      "csv_bytes": 2770415,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 1852,
+      "outputs": [
+        {
+          "bytes": 2770415,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/dos_syn_flood/20260922T224955399466Z/csvs/ntlflowlyzer-http-dos_syn_flood-L3-run01.csv",
+          "rows": 1852,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "3019f0bbb433e55cd9eddaa6617e2f8336ac9324cfc0fcfde0bafbb6dbb76be2"
+        }
+      ],
+      "report_sha256": "1decc9e16256c09e64b0ad4f0d97b17d0dc06eff2ea32e428f1de9fdc4206541",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 504599,
+        "path": "dos_syn_flood/dos_syn_flood/L3/run01/http-dos_syn_flood-L3-run01.pcap",
+        "sha256": "613fb73e016b6b595f0e74e77e33ee1128c4d30dbdf55f7078abdd3dbf17828e"
+      },
+      "source_ipv4_tcp_packets": 3582,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-iot_mqtt_bruteforce",
+      "csv_bytes": 2703763,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 1319,
+      "outputs": [
+        {
+          "bytes": 2703763,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/iot_mqtt_bruteforce/20260922T225026531032Z/csvs/ntlflowlyzer-mqtt-iot_mqtt_bruteforce-L3-run01.csv",
+          "rows": 1319,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "b3bae9ed57352e1d18825e97cda8e03fa05a6fa3441981c0d755b9c1fd250dcd"
+        }
+      ],
+      "report_sha256": "d1ca8a4ebf0c88466fee0ef1861129b4fa8b8c1b8386190cdfc57a6a1ff7c033",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 924345,
+        "path": "iot_mqtt_bruteforce/iot_mqtt_bruteforce/L3/run01/mqtt-iot_mqtt_bruteforce-L3-run01.pcap",
+        "sha256": "5e4c30a8b84ced71d2709a5dbc3cbf9517542dd1b95068ce167e64f9366d87a9"
+      },
+      "source_ipv4_tcp_packets": 9951,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-iot_mqtt_publisher",
+      "csv_bytes": 8794967,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 4310,
+      "outputs": [
+        {
+          "bytes": 8794967,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/iot_mqtt_publisher/20260922T225107420909Z/csvs/ntlflowlyzer-mqtt-iot_mqtt_publisher-L3-run01.csv",
+          "rows": 4310,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "0b88690acee96e8309a4bd9fd1bf6dcde548f2f1183843440f3624f667e8ec1e"
+        }
+      ],
+      "report_sha256": "bda1f7c92b764260d385e9388fb334290a0a835344ece017f1d562332feaa2c1",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 2994179,
+        "path": "iot_mqtt_publisher/iot_mqtt_publisher/L3/run01/mqtt-iot_mqtt_publisher-L3-run01.pcap",
+        "sha256": "d3a536802f7f0c0308285beb78ee69e97a6424ca1e4a4ac79af030938e54bbf6"
+      },
+      "source_ipv4_tcp_packets": 32432,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-recon_port_scanner_aggressive",
+      "csv_bytes": 4886835,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2723,
+      "outputs": [
+        {
+          "bytes": 4886835,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/recon_port_scanner_aggressive/20260922T225304602307Z/csvs/ntlflowlyzer-http-recon_port_scanner_aggressive-L3-run01.csv",
+          "rows": 2723,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "7ed7aafc5c9b2de263c1ebe810c07f8f8ba99903ce11ebc83eb28711e60f5c7f"
+        }
+      ],
+      "report_sha256": "dcfd6718f414dcf8da15df6c7c2440ee620793542dae36396c8cc8acb9cf8bd7",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 1990846,
+        "path": "recon_port_scanner_aggressive/recon_port_scanner_aggressive/L3/run01/http-recon_port_scanner_aggressive-L3-run01.pcap",
+        "sha256": "d2cf61f9f9b6e82ae8b2bd4ea280d4df6f724124a964da09d3778817a477a21d"
+      },
+      "source_ipv4_tcp_packets": 10220,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-recon_port_scanner_os",
+      "csv_bytes": 4891161,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2726,
+      "outputs": [
+        {
+          "bytes": 4891161,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/recon_port_scanner_os/20260922T225405824793Z/csvs/ntlflowlyzer-http-recon_port_scanner_os-L3-run01.csv",
+          "rows": 2726,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "7e8ea3157418e1630dc69cf7ca098f0e5b058809a89f4ed646940c7472204ffc"
+        }
+      ],
+      "report_sha256": "718f7e9b8bac073dfcb1a0cd41e5364a78f8edef66b6067e1ada9087476b0e4a",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 3648082,
+        "path": "recon_port_scanner_os/recon_port_scanner_os/L3/run01/http-recon_port_scanner_os-L3-run01.pcap",
+        "sha256": "74f3e6989a87fdb273dc53d211b0ffcd459e30576808ed8c41fbc639b5eabb03"
+      },
+      "source_ipv4_tcp_packets": 11841,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-recon_port_scanner_tcp",
+      "csv_bytes": 4698497,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2638,
+      "outputs": [
+        {
+          "bytes": 4698497,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/recon_port_scanner_tcp/20260922T225507084417Z/csvs/ntlflowlyzer-http-recon_port_scanner_tcp-L3-run01.csv",
+          "rows": 2638,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "68749d2ae6512220ceee4ead93d9ae7e825fb0f5c7ad6bbe9400f6ce103cc1a2"
+        }
+      ],
+      "report_sha256": "36985bb7aabe572b5b6be009c97136e5cb37e3d10dd99ee35b075f1ce96d63b9",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 1595573,
+        "path": "recon_port_scanner_tcp/recon_port_scanner_tcp/L3/run01/http-recon_port_scanner_tcp-L3-run01.pcap",
+        "sha256": "6d1911caaa779f1c54c7cf34bff15f4b0798df2cedadef3ee53d592b328e9a38"
+      },
+      "source_ipv4_tcp_packets": 9512,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-recon_port_scanner_vuln",
+      "csv_bytes": 5355265,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2926,
+      "outputs": [
+        {
+          "bytes": 5355265,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/recon_port_scanner_vuln/20260922T225603217754Z/csvs/ntlflowlyzer-http-recon_port_scanner_vuln-L3-run01.csv",
+          "rows": 2926,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "1dc9a20f2dc1a9c4ec4cd3229a05e0acfdfc53d1e6f74772df91316e35d78c7e"
+        }
+      ],
+      "report_sha256": "6aabbd0fafbc9337836423186f5e97f93eb503869776890ad612cf83630d31f1",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 4688821,
+        "path": "recon_port_scanner_vuln/recon_port_scanner_vuln/L3/run01/http-recon_port_scanner_vuln-L3-run01.pcap",
+        "sha256": "7d167dc31884ee45ac9bf057b43af8cfa15dd94923b6f731a3a821913cbbdfd8"
+      },
+      "source_ipv4_tcp_packets": 15562,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run01-recon_smb_enum",
+      "csv_bytes": 762675,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 376,
+      "outputs": [
+        {
+          "bytes": 762675,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run01/recon_smb_enum/20260922T225709574585Z/csvs/ntlflowlyzer-smb-recon_smb_enum-L3-run01.csv",
+          "rows": 376,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "68d40098c87ceb8ed40770cd3acdc96e5ac85bea31f25895ee62ce4720b26410"
+        }
+      ],
+      "report_sha256": "7a7b995f86dfe674acd101273735253df4b1e4c9d1c79d4d8905b4b62e19bfd2",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 705060,
+        "path": "recon_smb_enum/recon_smb_enum/L3/run01/smb-recon_smb_enum-L3-run01.pcap",
+        "sha256": "63f7d3be614ed24045e1deb0f199e0ff6d0d8c0655f091d9d83a3e0fa4403224"
+      },
+      "source_ipv4_tcp_packets": 4393,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-bf_ssh",
+      "csv_bytes": 362393,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 190,
+      "outputs": [
+        {
+          "bytes": 362393,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/bf_ssh/20260922T225724923010Z/csvs/ntlflowlyzer-ssh-bf_ssh-L3-run02.csv",
+          "rows": 190,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "f9dc58e8600791205c0b8e4ecd93b6409514810d5fdf54a116fc4c8b9d54c5bb"
+        }
+      ],
+      "report_sha256": "05d034de080d4c6c00cb1492b829c77897667971310be2e2f00bdde59c99f571",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 176846,
+        "path": "bf_ssh/bf_ssh/L3/run02/ssh-bf_ssh-L3-run02.pcap",
+        "sha256": "912f793e0d8a4652728c3e0e7910dc6060c9dde524deb2e328102e098c9f1c56"
+      },
+      "source_ipv4_tcp_packets": 1278,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-bf_telnet",
+      "csv_bytes": 425559,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 222,
+      "outputs": [
+        {
+          "bytes": 425559,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/bf_telnet/20260922T225735159118Z/csvs/ntlflowlyzer-telnet-bf_telnet-L3-run02.csv",
+          "rows": 222,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "62e851fe3278536864cf300400f88b99954148b843af77930aaa4ab2cc5241d2"
+        }
+      ],
+      "report_sha256": "6e504172a490f8119855ce1dd87c113681e0308de3e515e639c19ca87ead50c0",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 259287,
+        "path": "bf_telnet/bf_telnet/L3/run02/telnet-bf_telnet-L3-run02.pcap",
+        "sha256": "1d023d18e6583c409fab7b882146bf7866b5ea5392b06a8c612d9e0ae9bff053"
+      },
+      "source_ipv4_tcp_packets": 2773,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-dos_fin_flood",
+      "csv_bytes": 110056626,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 65853,
+      "outputs": [
+        {
+          "bytes": 110056626,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/dos_fin_flood/20260922T225745406410Z/csvs/ntlflowlyzer-http-dos_fin_flood-L3-run02.csv",
+          "rows": 65853,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "d71a65646807f9e7b08671c825b3d573f14b1f9973a11ebfcb0987ac80d3b4f6"
+        }
+      ],
+      "report_sha256": "2bfc5a460f6dd7fd7f5368fb480a5173f83f201efd5b2e0ab8b3978793b27e7c",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 192991811,
+        "path": "dos_fin_flood/dos_fin_flood/L3/run02/http-dos_fin_flood-L3-run02.pcap",
+        "sha256": "328ec8ea5eb96aafdca13a7dd9123f377521fff43b5d7eab4f8936f14218732d"
+      },
+      "source_ipv4_tcp_packets": 2536319,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-dos_http_simple",
+      "csv_bytes": 1319501,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 686,
+      "outputs": [
+        {
+          "bytes": 1319501,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/dos_http_simple/20260922T232804608188Z/csvs/ntlflowlyzer-http-dos_http_simple-L3-run02.csv",
+          "rows": 686,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "e3022b10832a8cbe93ff8bb5d8bbc5bccfd20949aebecba5ec06b1eacd2f89f4"
+        }
+      ],
+      "report_sha256": "a71866cf84a1aeabf8039bc2b47be8115d418863c3bfb6c4c1abeebb61ab6ca8",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 616816,
+        "path": "dos_http_simple/dos_http_simple/L3/run02/http-dos_http_simple-L3-run02.pcap",
+        "sha256": "ef220affc8c14b81b7c075bdce55b39611b182f2441496b89596f9bdd9452a9d"
+      },
+      "source_ipv4_tcp_packets": 3430,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-dos_http_slowloris",
+      "csv_bytes": 716386,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 321,
+      "outputs": [
+        {
+          "bytes": 716386,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/dos_http_slowloris/20260922T232825079988Z/csvs/ntlflowlyzer-http-dos_http_slowloris-L3-run02.csv",
+          "rows": 321,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "d8a242e9a1a7762df75e5c64b6c2c80cac25a95e8ae3cb6ca851b4c8c66873b3"
+        }
+      ],
+      "report_sha256": "915285ed4506542039c837c7b6093c8bcd5ecda23ca5e55f27e2c0ca0a522288",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 506548,
+        "path": "dos_http_slowloris/dos_http_slowloris/L3/run02/http-dos_http_slowloris-L3-run02.pcap",
+        "sha256": "8349e288b0190f55c9c043cb20918023338c1e1e70874bc7ee8e2c13adaf9a70"
+      },
+      "source_ipv4_tcp_packets": 3276,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-dos_psh_flood",
+      "csv_bytes": 109978693,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 65811,
+      "outputs": [
+        {
+          "bytes": 109978693,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/dos_psh_flood/20260922T232835346043Z/csvs/ntlflowlyzer-http-dos_psh_flood-L3-run02.csv",
+          "rows": 65811,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "3cf0560709ac59cf523cbf1a9e8d79970042a705876909b701e3a6563d18caa5"
+        }
+      ],
+      "report_sha256": "b290b20efa06f1da60f4db10b1b4ef34a13150d5c2b40f00ec0c5b840485da31",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 191717303,
+        "path": "dos_psh_flood/dos_psh_flood/L3/run02/http-dos_psh_flood-L3-run02.pcap",
+        "sha256": "d87b4fa330bec1e81b7ff45c6a628e42dc639d8bccb980b8fe01a60e804b6149"
+      },
+      "source_ipv4_tcp_packets": 2519549,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-dos_rst_flood",
+      "csv_bytes": 3229120746,
+      "csv_parts": 3,
+      "failures": [],
+      "flows": 2388235,
+      "outputs": [
+        {
+          "bytes": 1222323911,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/dos_rst_flood/20260922T235813388513Z/csvs/ntlflowlyzer-http-dos_rst_flood-L3-run02.csv",
+          "rows": 904000,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "f121216ca063cb915fc0e0e01d65d3f7d09f6b6a6e1cf3524b7f52153ce304e8"
+        },
+        {
+          "bytes": 1222247082,
+          "columns": 347,
+          "part_index": 1,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/dos_rst_flood/20260922T235813388513Z/csvs/ntlflowlyzer-http-dos_rst_flood-L3-run02.csv1",
+          "rows": 904000,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "3c30de6b2114772a96d8f064c112f7402e107157324d2e96c74e8d5cfaa0886f"
+        },
+        {
+          "bytes": 784549753,
+          "columns": 347,
+          "part_index": 2,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/dos_rst_flood/20260922T235813388513Z/csvs/ntlflowlyzer-http-dos_rst_flood-L3-run02.csv2",
+          "rows": 580235,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "4d464cb26cc3047337110ab2896cf4efdff1977d190da2dc8afd2a7ee0ec31b9"
+        }
+      ],
+      "report_sha256": "852a83e85612ff2e679575bac61f5b0b4b7ef617e809c00ab19c78c8c914543e",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 181840967,
+        "path": "dos_rst_flood/dos_rst_flood/L3/run02/http-dos_rst_flood-L3-run02.pcap",
+        "sha256": "54f54234938e92a36166510d4bdd4b472b5b66cab041ba4d159e5ee0495b9186"
+      },
+      "source_ipv4_tcp_packets": 2389616,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-dos_syn_flood",
+      "csv_bytes": 2782796,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 1865,
+      "outputs": [
+        {
+          "bytes": 2782796,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/dos_syn_flood/20260924T131433034483Z/csvs/ntlflowlyzer-http-dos_syn_flood-L3-run02.csv",
+          "rows": 1865,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "91a4d42daba43ecc9a246f13b0c2b4501b2106683a5c35685a56792a4d3bb687"
+        }
+      ],
+      "report_sha256": "86871adf773193e77d89708119e2ee094230dad33ca1b35b46678156dce74174",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 501263,
+        "path": "dos_syn_flood/dos_syn_flood/L3/run02/http-dos_syn_flood-L3-run02.pcap",
+        "sha256": "f87df0d18c61a8d7abc89f7161e440cdc1152114bb28f26116101e168be1bdf9"
+      },
+      "source_ipv4_tcp_packets": 3541,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-iot_mqtt_bruteforce",
+      "csv_bytes": 2682136,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 1310,
+      "outputs": [
+        {
+          "bytes": 2682136,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/iot_mqtt_bruteforce/20260924T131505236932Z/csvs/ntlflowlyzer-mqtt-iot_mqtt_bruteforce-L3-run02.csv",
+          "rows": 1310,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "50192f2c424809f7dd175e77adbca2a0f5dceb34e50cb9c97af323aa0034bf4c"
+        }
+      ],
+      "report_sha256": "77f11c305bc80ff2642e7c051a6a570a0e99bd3151be3c522f44b3264e763646",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 920684,
+        "path": "iot_mqtt_bruteforce/iot_mqtt_bruteforce/L3/run02/mqtt-iot_mqtt_bruteforce-L3-run02.pcap",
+        "sha256": "1b936029b9a8f115e34d43bfc7ec8f2a0f2765354a9bed476c0ace535cb8c2cb"
+      },
+      "source_ipv4_tcp_packets": 9911,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-iot_mqtt_publisher",
+      "csv_bytes": 8794623,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 4307,
+      "outputs": [
+        {
+          "bytes": 8794623,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/iot_mqtt_publisher/20260924T131546106597Z/csvs/ntlflowlyzer-mqtt-iot_mqtt_publisher-L3-run02.csv",
+          "rows": 4307,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "2c99de169ab8b588dd49ca896fc45d984c650801740ae42f58e1211bf5044112"
+        }
+      ],
+      "report_sha256": "1a15b88febc5ee52f0574f462dbf724c4a963b9477e71aa85bb883fc1994ca35",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 2993299,
+        "path": "iot_mqtt_publisher/iot_mqtt_publisher/L3/run02/mqtt-iot_mqtt_publisher-L3-run02.pcap",
+        "sha256": "819427a05a6ce4fa7677bb18465588b11232005f3db9c55fa2ae0ba6429db331"
+      },
+      "source_ipv4_tcp_packets": 32422,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-recon_port_scanner_aggressive",
+      "csv_bytes": 4905055,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2732,
+      "outputs": [
+        {
+          "bytes": 4905055,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/recon_port_scanner_aggressive/20260924T131748743034Z/csvs/ntlflowlyzer-http-recon_port_scanner_aggressive-L3-run02.csv",
+          "rows": 2732,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "5999acb06fa4dc1c79f4dc36f9eae513bb6ab5615605d1b8f9090e3b7351bdbb"
+        }
+      ],
+      "report_sha256": "3b861cdd9ed4ddbc32b1742e3ac1bef2643dc1712839e886426af296a8d1fd0d",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 1689029,
+        "path": "recon_port_scanner_aggressive/recon_port_scanner_aggressive/L3/run02/http-recon_port_scanner_aggressive-L3-run02.pcap",
+        "sha256": "fa750d5280f6b21873d2ba1cce07dd765688137f7c5cae03f9fe35386c2c56ba"
+      },
+      "source_ipv4_tcp_packets": 10241,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-recon_port_scanner_os",
+      "csv_bytes": 4891650,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2726,
+      "outputs": [
+        {
+          "bytes": 4891650,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/recon_port_scanner_os/20260924T131855117144Z/csvs/ntlflowlyzer-http-recon_port_scanner_os-L3-run02.csv",
+          "rows": 2726,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "15ea154844cd811521985cbb4f3a47c7b3d61f5ae86213fa10c81b90cde93ea0"
+        }
+      ],
+      "report_sha256": "3d15ac5564a7e627d3fb3a5e2834ad2b041d470afa15aed920f0f249bbf47162",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 1873993,
+        "path": "recon_port_scanner_os/recon_port_scanner_os/L3/run02/http-recon_port_scanner_os-L3-run02.pcap",
+        "sha256": "2c33b3c7deb598c9563dc8193633268f63cca6ac4b4c8da2db9c1648f1b2d0f5"
+      },
+      "source_ipv4_tcp_packets": 11455,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-recon_port_scanner_tcp",
+      "csv_bytes": 4678749,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2628,
+      "outputs": [
+        {
+          "bytes": 4678749,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/recon_port_scanner_tcp/20260924T132001489996Z/csvs/ntlflowlyzer-http-recon_port_scanner_tcp-L3-run02.csv",
+          "rows": 2628,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "c381324615fb7ea4df9f872d29f5ef11485aee02a4ffe3d8497858ecfadf819d"
+        }
+      ],
+      "report_sha256": "8b2ee8abf36e995115b48d233ceec803a65073645962d27cdbad8a7cf26bc0c5",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 1831389,
+        "path": "recon_port_scanner_tcp/recon_port_scanner_tcp/L3/run02/http-recon_port_scanner_tcp-L3-run02.pcap",
+        "sha256": "ac1af35021c28c21bd4adc25bea818f74f1466fc8b007400587c13885195601d"
+      },
+      "source_ipv4_tcp_packets": 9305,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-recon_port_scanner_vuln",
+      "csv_bytes": 5371570,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2934,
+      "outputs": [
+        {
+          "bytes": 5371570,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/recon_port_scanner_vuln/20260924T132102775455Z/csvs/ntlflowlyzer-http-recon_port_scanner_vuln-L3-run02.csv",
+          "rows": 2934,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "bcbc929b5c0a1696d9674dacf0aa073ee8558d7e4a547b8ea7b339e9dbce1a64"
+        }
+      ],
+      "report_sha256": "78f590ed010620bae6e6a578e66bd2c997eb02fa966c955b75e9a9c463a18f8c",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 4765625,
+        "path": "recon_port_scanner_vuln/recon_port_scanner_vuln/L3/run02/http-recon_port_scanner_vuln-L3-run02.pcap",
+        "sha256": "f7d960ba4fbe34d0b3a8f873595484f0ffff804a138a53c2c359076092196891"
+      },
+      "source_ipv4_tcp_packets": 15842,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run02-recon_smb_enum",
+      "csv_bytes": 758993,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 374,
+      "outputs": [
+        {
+          "bytes": 758993,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run02/recon_smb_enum/20260924T132214280840Z/csvs/ntlflowlyzer-smb-recon_smb_enum-L3-run02.csv",
+          "rows": 374,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "ac6cb74288d3c838e797f8866d8158b39b8f0457dd896463423f611275096065"
+        }
+      ],
+      "report_sha256": "088dd66102aada2e74aa3716b3f4d0cf0b396e3e1c2dc7cb03cbd75c0685783d",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 1161986,
+        "path": "recon_smb_enum/recon_smb_enum/L3/run02/smb-recon_smb_enum-L3-run02.pcap",
+        "sha256": "8f7da31db93461729c693644218c8125eb54a01fbaa91add58c0d694d58184d3"
+      },
+      "source_ipv4_tcp_packets": 5640,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-bf_ssh",
+      "csv_bytes": 343564,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 175,
+      "outputs": [
+        {
+          "bytes": 343564,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/bf_ssh/20260924T132229643452Z/csvs/ntlflowlyzer-ssh-bf_ssh-L3-run03.csv",
+          "rows": 175,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "755a6a84bb520f2313ffb4fadf5a222b66a1b8712cff0a7ddbb72f554c669603"
+        }
+      ],
+      "report_sha256": "7e0e7284b098cab5636990e16193f83ef9326079d45c32fa18978c7c0240784d",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 176918,
+        "path": "bf_ssh/bf_ssh/L3/run03/ssh-bf_ssh-L3-run03.pcap",
+        "sha256": "698b9708069989d04b9fdf535359ac5d0bb1279fb2e14029d63addadbf745378"
+      },
+      "source_ipv4_tcp_packets": 1281,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-bf_telnet",
+      "csv_bytes": 425679,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 222,
+      "outputs": [
+        {
+          "bytes": 425679,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/bf_telnet/20260924T132239894016Z/csvs/ntlflowlyzer-telnet-bf_telnet-L3-run03.csv",
+          "rows": 222,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "1d785155ebec657a07b24f42622987619546708746962f07f24e23cb1f15cd31"
+        }
+      ],
+      "report_sha256": "04f1317906fd8d434d20147231a93c7ef9151472ad65588ffc75c10997ea6994",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 256735,
+        "path": "bf_telnet/bf_telnet/L3/run03/telnet-bf_telnet-L3-run03.pcap",
+        "sha256": "0e77af0265125562234c9dfee2217494b86930ccd7bbc0e123ac1fd4827cd2ec"
+      },
+      "source_ipv4_tcp_packets": 2744,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-dos_fin_flood",
+      "csv_bytes": 110053231,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 65855,
+      "outputs": [
+        {
+          "bytes": 110053231,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/dos_fin_flood/20260924T132250146324Z/csvs/ntlflowlyzer-http-dos_fin_flood-L3-run03.csv",
+          "rows": 65855,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "e8337b0e34892d72c3a23236669f91d640e19e0ae5b34bd93971a35553484990"
+        }
+      ],
+      "report_sha256": "3a4b14ce4bd9a1154bf90580bdb75937207c7647872f3fd409dec97595c1547e",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 193866595,
+        "path": "dos_fin_flood/dos_fin_flood/L3/run03/http-dos_fin_flood-L3-run03.pcap",
+        "sha256": "48bf078e5fc77ca53c21b0e0c4fc21d050df81cd962cb9e89b715af3177ad1fd"
+      },
+      "source_ipv4_tcp_packets": 2547829,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-dos_http_simple",
+      "csv_bytes": 1290057,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 669,
+      "outputs": [
+        {
+          "bytes": 1290057,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/dos_http_simple/20260924T135751926408Z/csvs/ntlflowlyzer-http-dos_http_simple-L3-run03.csv",
+          "rows": 669,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "1fa8cc37d28ee2757e23fac296fc384c4cf277c8986e9265c3143091a49ea299"
+        }
+      ],
+      "report_sha256": "d94c6099e7578219a165d8fe409eefdd7edcb369138c1b44e4f1e233a19620f0",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 609611,
+        "path": "dos_http_simple/dos_http_simple/L3/run03/http-dos_http_simple-L3-run03.pcap",
+        "sha256": "631265ccaf24aac38ef90377765c48a0ca69546fa5269fc6a40e61e5ab10d93f"
+      },
+      "source_ipv4_tcp_packets": 3380,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-dos_http_slowloris",
+      "csv_bytes": 716269,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 321,
+      "outputs": [
+        {
+          "bytes": 716269,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/dos_http_slowloris/20260924T135817770480Z/csvs/ntlflowlyzer-http-dos_http_slowloris-L3-run03.csv",
+          "rows": 321,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "aa41d5f3dc01dbac4fe25f22404b95f9263e73f7d7aaab37fae7bf56f8db558b"
+        }
+      ],
+      "report_sha256": "ea58d3946f28f8906f32c8b80cbb7aa66ec758348cff876d4548e08dc844c52f",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 506456,
+        "path": "dos_http_slowloris/dos_http_slowloris/L3/run03/http-dos_http_slowloris-L3-run03.pcap",
+        "sha256": "ab864f76118cedc845ef38b0863dd2bc3c9bc025cb48d16a61541eee229dc475"
+      },
+      "source_ipv4_tcp_packets": 3275,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-dos_psh_flood",
+      "csv_bytes": 109973509,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 65809,
+      "outputs": [
+        {
+          "bytes": 109973509,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/dos_psh_flood/20260924T135833299833Z/csvs/ntlflowlyzer-http-dos_psh_flood-L3-run03.csv",
+          "rows": 65809,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "d958af1d49608b9dd18892ee9c64d8790e0f5f4ce814ae9faec1d841b03eab5a"
+        }
+      ],
+      "report_sha256": "d1ec1f0ff5eb50de46e0b6de93c357aeca73843d07db799ac23a8cb5f5075db9",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 187207059,
+        "path": "dos_psh_flood/dos_psh_flood/L3/run03/http-dos_psh_flood-L3-run03.pcap",
+        "sha256": "ddd563bdf7035b738126c583bf891ecb56c9a54b89a33720bb5a4c226dce886d"
+      },
+      "source_ipv4_tcp_packets": 2460204,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-dos_rst_flood",
+      "csv_bytes": 3375078123,
+      "csv_parts": 3,
+      "failures": [],
+      "flows": 2496189,
+      "outputs": [
+        {
+          "bytes": 1222320919,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/dos_rst_flood/20260924T143058839501Z/csvs/ntlflowlyzer-http-dos_rst_flood-L3-run03.csv",
+          "rows": 904000,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "2e66cf61ebf466be62579d6d7ecd5805f0f550166fb1826cd397fa91992849e4"
+        },
+        {
+          "bytes": 1222250651,
+          "columns": 347,
+          "part_index": 1,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/dos_rst_flood/20260924T143058839501Z/csvs/ntlflowlyzer-http-dos_rst_flood-L3-run03.csv1",
+          "rows": 904000,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "542385f0bc8730dfed3c872bb5173985aed89680005de5055d1c324cb0cca4c9"
+        },
+        {
+          "bytes": 930506553,
+          "columns": 347,
+          "part_index": 2,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/dos_rst_flood/20260924T143058839501Z/csvs/ntlflowlyzer-http-dos_rst_flood-L3-run03.csv2",
+          "rows": 688189,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "b725ba7f981c47fc65b15ed8d7bb50cd8742374af762eff212f9a6aa0b4a8bbe"
+        }
+      ],
+      "report_sha256": "8146bafa70cbf442b156f64e1e5a11fa65e5f56cc6b7fd04319005bd690c071e",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 190045547,
+        "path": "dos_rst_flood/dos_rst_flood/L3/run03/http-dos_rst_flood-L3-run03.pcap",
+        "sha256": "324965c14eb25150f7873fd51a423563b2e956c4f999dcdf981a72ec50167c34"
+      },
+      "source_ipv4_tcp_packets": 2497571,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-dos_syn_flood",
+      "csv_bytes": 2725220,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 1820,
+      "outputs": [
+        {
+          "bytes": 2725220,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/dos_syn_flood/20260926T130300389849Z/csvs/ntlflowlyzer-http-dos_syn_flood-L3-run03.csv",
+          "rows": 1820,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "bad9a309e1281403d1c555575ab6a356aab0c49ff5ab1fc7de444bb000e5ccf1"
+        }
+      ],
+      "report_sha256": "95afe91f2f8c87ddb91d2696f9487c7250d56529eef914cce7783bf31f232a4d",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 501967,
+        "path": "dos_syn_flood/dos_syn_flood/L3/run03/http-dos_syn_flood-L3-run03.pcap",
+        "sha256": "f1e5a75e9ed9f075535815338980b2a031aa68ef7dd47057f0501d61ed57540c"
+      },
+      "source_ipv4_tcp_packets": 3548,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-iot_mqtt_bruteforce",
+      "csv_bytes": 2704441,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 1321,
+      "outputs": [
+        {
+          "bytes": 2704441,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/iot_mqtt_bruteforce/20260926T130333316342Z/csvs/ntlflowlyzer-mqtt-iot_mqtt_bruteforce-L3-run03.csv",
+          "rows": 1321,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "b2987d8f11568a2105523d6d8889b85ea54e8ee5e34c64925d0a2b267a41a017"
+        }
+      ],
+      "report_sha256": "7c79e20289ecec9605533aa3ff477ba4249a0fe7f331dc1144b68bcbdd649646",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 923993,
+        "path": "iot_mqtt_bruteforce/iot_mqtt_bruteforce/L3/run03/mqtt-iot_mqtt_bruteforce-L3-run03.pcap",
+        "sha256": "2c9aafebe67c58d9de7f7d0b158af3933ab802c0364e0fb297e250159ee97c72"
+      },
+      "source_ipv4_tcp_packets": 9947,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-iot_mqtt_publisher",
+      "csv_bytes": 8787443,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 4308,
+      "outputs": [
+        {
+          "bytes": 8787443,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/iot_mqtt_publisher/20260926T130414177837Z/csvs/ntlflowlyzer-mqtt-iot_mqtt_publisher-L3-run03.csv",
+          "rows": 4308,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "8b44607524e6a229f21e55a40d00fcd1c66bb0884aaf225da80c628437992599"
+        }
+      ],
+      "report_sha256": "fbe76d96b70fc7b4965ae72b5d1fc354d8e0d9e6251fdf85a2dab9851542d7c2",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 2993387,
+        "path": "iot_mqtt_publisher/iot_mqtt_publisher/L3/run03/mqtt-iot_mqtt_publisher-L3-run03.pcap",
+        "sha256": "a61773ff40724571103007ee5cc01eb2ccfbe1e0feecfa6c937b790cc152aa4e"
+      },
+      "source_ipv4_tcp_packets": 32423,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-recon_port_scanner_aggressive",
+      "csv_bytes": 4902390,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2731,
+      "outputs": [
+        {
+          "bytes": 4902390,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/recon_port_scanner_aggressive/20260926T130606439677Z/csvs/ntlflowlyzer-http-recon_port_scanner_aggressive-L3-run03.csv",
+          "rows": 2731,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "715236efda9eaf46761527987db5651593f161e431aff36a7a97843cd27100b5"
+        }
+      ],
+      "report_sha256": "c24bbfa8295ecc754f16368eecca710adb6f0094b46aa38c220d44e0fc30a888",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 1695654,
+        "path": "recon_port_scanner_aggressive/recon_port_scanner_aggressive/L3/run03/http-recon_port_scanner_aggressive-L3-run03.pcap",
+        "sha256": "cbf1762bbe7d55ca8cedc597ced4c1d62b573497e7b0d3ed78da2d229afae952"
+      },
+      "source_ipv4_tcp_packets": 10368,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-recon_port_scanner_os",
+      "csv_bytes": 4889344,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2725,
+      "outputs": [
+        {
+          "bytes": 4889344,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/recon_port_scanner_os/20260926T130702575737Z/csvs/ntlflowlyzer-http-recon_port_scanner_os-L3-run03.csv",
+          "rows": 2725,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "932b3ce6326d81ca4cf6f461f886be91b96ec832306f9d7215dcd6bbc0c1d7ee"
+        }
+      ],
+      "report_sha256": "13a61b63173cd639e5d78eecd056dcb967c6343075212d67b4b8979f4a6b2174",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 2095991,
+        "path": "recon_port_scanner_os/recon_port_scanner_os/L3/run03/http-recon_port_scanner_os-L3-run03.pcap",
+        "sha256": "33fc4e81857e77e14c6462de2313a807263a44aaace0c44dd8c3884df81c5066"
+      },
+      "source_ipv4_tcp_packets": 11353,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-recon_port_scanner_tcp",
+      "csv_bytes": 4679408,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2629,
+      "outputs": [
+        {
+          "bytes": 4679408,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/recon_port_scanner_tcp/20260926T130758677189Z/csvs/ntlflowlyzer-http-recon_port_scanner_tcp-L3-run03.csv",
+          "rows": 2629,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "3abb8335f5dda5c98fc7b532caea4c17626b81bbd6e93b22941deeb6b06591bf"
+        }
+      ],
+      "report_sha256": "c931d141176b31c64a70419786dfa31fbdba818f99b58681338b032d2ed84fb9",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 1574442,
+        "path": "recon_port_scanner_tcp/recon_port_scanner_tcp/L3/run03/http-recon_port_scanner_tcp-L3-run03.pcap",
+        "sha256": "d7d18b67a92d163f5f97fa354acfb3f6b88cea82a195233878ae038cb5c53be1"
+      },
+      "source_ipv4_tcp_packets": 9378,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-recon_port_scanner_vuln",
+      "csv_bytes": 5368433,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 2933,
+      "outputs": [
+        {
+          "bytes": 5368433,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/recon_port_scanner_vuln/20260926T130854859483Z/csvs/ntlflowlyzer-http-recon_port_scanner_vuln-L3-run03.csv",
+          "rows": 2933,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "7cec15caa8ea1d83c3bd29363a32f36394d4e8693b939607718558841e3ac351"
+        }
+      ],
+      "report_sha256": "16bcbb38e000a27c95c08a715ce566965f808a901b266673b96a91507eb456fb",
+      "required_interpretation": "full_declared_transport_support",
+      "source": {
+        "bytes": 5034600,
+        "path": "recon_port_scanner_vuln/recon_port_scanner_vuln/L3/run03/http-recon_port_scanner_vuln-L3-run03.pcap",
+        "sha256": "63f4fdc282fbdd774818bdaebab20413078a2d112521f3fb398ba48b518b5b1d"
+      },
+      "source_ipv4_tcp_packets": 15732,
+      "status": "approved"
+    },
+    {
+      "case_id": "L3-run03-recon_smb_enum",
+      "csv_bytes": 757543,
+      "csv_parts": 1,
+      "failures": [],
+      "flows": 373,
+      "outputs": [
+        {
+          "bytes": 757543,
+          "columns": 347,
+          "part_index": 0,
+          "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development/artifacts/L3/run03/recon_smb_enum/20260926T131001250158Z/csvs/ntlflowlyzer-smb-recon_smb_enum-L3-run03.csv",
+          "rows": 373,
+          "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+          "sha256": "36492bad12606de2f042f5c2ac8f882f9e27452c4114563e5722b20b2957c5f1"
+        }
+      ],
+      "report_sha256": "d3f1da2d7ec5330fbb5ba20f372ed64fbf64535d93c226701e3fef8347cc48a7",
+      "required_interpretation": "tcp_subset_only",
+      "source": {
+        "bytes": 899384,
+        "path": "recon_smb_enum/recon_smb_enum/L3/run03/smb-recon_smb_enum-L3-run03.pcap",
+        "sha256": "cb1600d9cfc8cd6b53531ce9e3167ae3e462e905e95b8b81d5fc2b55f336364c"
+      },
+      "source_ipv4_tcp_packets": 5617,
+      "status": "approved"
+    }
+  ],
+  "checks": [
+    {
+      "actual": "7057d0ea000a099d703147f8be89346c01b850e9d218bf932702de6bb9552e50",
+      "check": "plan_hash",
+      "passed": true
+    },
+    {
+      "actual": "b0b460a0f29eef8c2d1a4ca936b2b8e404a1b1d3d7dcb618060933078a274149",
+      "check": "inventory_hash",
+      "passed": true
+    },
+    {
+      "actual": "9ab3d7dc87add521072d9b8432f57d30b6e98cdea883dba508d5584ca6068b5d",
+      "check": "inventory_audit_hash",
+      "passed": true
+    },
+    {
+      "check": "exact_90_inventory_cases",
+      "count": 90,
+      "passed": true
+    },
+    {
+      "check": "approved_inventory_gate",
+      "passed": true
+    },
+    {
+      "check": "development_only",
+      "passed": true,
+      "test_accessed": false,
+      "validation_accessed": false
+    },
+    {
+      "check": "case:L2-run01-bf_ssh",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-bf_telnet",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-dos_fin_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-dos_http_simple",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-dos_http_slowloris",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-dos_psh_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-dos_rst_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-dos_syn_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-iot_mqtt_bruteforce",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-iot_mqtt_publisher",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-recon_port_scanner_aggressive",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-recon_port_scanner_os",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-recon_port_scanner_tcp",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-recon_port_scanner_vuln",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run01-recon_smb_enum",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-bf_ssh",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-bf_telnet",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-dos_fin_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-dos_http_simple",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-dos_http_slowloris",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-dos_psh_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-dos_rst_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-dos_syn_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-iot_mqtt_bruteforce",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-iot_mqtt_publisher",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-recon_port_scanner_aggressive",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-recon_port_scanner_os",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-recon_port_scanner_tcp",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-recon_port_scanner_vuln",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run02-recon_smb_enum",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-bf_ssh",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-bf_telnet",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-dos_fin_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-dos_http_simple",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-dos_http_slowloris",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-dos_psh_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-dos_rst_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-dos_syn_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-iot_mqtt_bruteforce",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-iot_mqtt_publisher",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-recon_port_scanner_aggressive",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-recon_port_scanner_os",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-recon_port_scanner_tcp",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-recon_port_scanner_vuln",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L2-run03-recon_smb_enum",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-bf_ssh",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-bf_telnet",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-dos_fin_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-dos_http_simple",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-dos_http_slowloris",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-dos_psh_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-dos_rst_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-dos_syn_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-iot_mqtt_bruteforce",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-iot_mqtt_publisher",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-recon_port_scanner_aggressive",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-recon_port_scanner_os",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-recon_port_scanner_tcp",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-recon_port_scanner_vuln",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run01-recon_smb_enum",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-bf_ssh",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-bf_telnet",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-dos_fin_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-dos_http_simple",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-dos_http_slowloris",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-dos_psh_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-dos_rst_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-dos_syn_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-iot_mqtt_bruteforce",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-iot_mqtt_publisher",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-recon_port_scanner_aggressive",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-recon_port_scanner_os",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-recon_port_scanner_tcp",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-recon_port_scanner_vuln",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run02-recon_smb_enum",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-bf_ssh",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-bf_telnet",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-dos_fin_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-dos_http_simple",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-dos_http_slowloris",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-dos_psh_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-dos_rst_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-dos_syn_flood",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-iot_mqtt_bruteforce",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-iot_mqtt_publisher",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-recon_port_scanner_aggressive",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-recon_port_scanner_os",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-recon_port_scanner_tcp",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-recon_port_scanner_vuln",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "case:L3-run03-recon_smb_enum",
+      "failures": [],
+      "passed": true
+    },
+    {
+      "check": "max_reextraction_output_gib",
+      "csv_bytes": 20846603666,
+      "execution_bytes": 20849399146,
+      "passed": true
+    }
+  ],
+  "checks_passed": 97,
+  "checks_total": 97,
+  "code_hashes": {
+    "controller_sha256": "9969204d474840bdcfcffee03c32aa6c84df93a2bd01c3c2b102374d048aeaaf",
+    "evaluator_sha256": "5ddc7a6a40389da86c02e1ab3c7f98ebfd26f65b6866b0673410a17408121891",
+    "ntlflowlyzer_source_sha256": "61c2d6c4e56b147b0b0c09470a2c031d320ce8c644656cd2fb7e7485f60eae7f"
+  },
+  "counts": {
+    "approved": 90,
+    "csv_bytes": 20846603666,
+    "execution_bytes": 20849399146,
+    "flows": 15185078,
+    "planned": 90,
+    "rejected": 0,
+    "required_interpretations": {
+      "full_declared_transport_support": 72,
+      "tcp_subset_only": 18
+    }
+  },
+  "generated_at_utc": "2026-09-27T12:27:51+00:00",
+  "inventory_audit_sha256": "9ab3d7dc87add521072d9b8432f57d30b6e98cdea883dba508d5584ca6068b5d",
+  "inventory_sha256": "b0b460a0f29eef8c2d1a4ca936b2b8e404a1b1d3d7dcb618060933078a274149",
+  "plan_sha256": "7057d0ea000a099d703147f8be89346c01b850e9d218bf932702de6bb9552e50",
+  "schema_version": "1.0",
+  "status": "approved",
+  "test_accessed": false,
+  "validation_accessed": false
+}

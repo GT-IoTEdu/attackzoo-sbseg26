@@ -1,0 +1,101 @@
+{
+  "attack_id": "iot_coap_get_flood",
+  "candidate_record_paths": [
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/scapy/model_records/candidate-9de249b3ffa1885c.json"
+  ],
+  "candidate_record_sha256": {
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/scapy/model_records/candidate-9de249b3ffa1885c.json": "e4f99bb33f7c7159a725d2a834421369bfefb15d1419db971605bb89c695b38c"
+  },
+  "candidate_records": 1,
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "class_rows": {
+    "attack": 36068,
+    "benign": 420
+  },
+  "completed_at_utc": "2026-10-04T23:46:30+00:00",
+  "development_only_fit": true,
+  "distinct_fitted_models": 1,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "extractor": "scapy",
+  "family_id": "iot_protocol_attacks",
+  "file_fingerprints": [
+    {
+      "bytes": 1842,
+      "mtime_ns": 1791157590395335366,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/scapy/model_records/candidate-9de249b3ffa1885c.json"
+    },
+    {
+      "bytes": 1923,
+      "mtime_ns": 1791157590392335356,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/scapy/model_records/full_reference.json"
+    },
+    {
+      "bytes": 58211,
+      "mtime_ns": 1791157590389335346,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/scapy/models/full_reference.joblib"
+    },
+    {
+      "bytes": 14548,
+      "mtime_ns": 1791157588945330547,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/scapy/transformer.json"
+    }
+  ],
+  "full_reference_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/scapy/model_records/full_reference.json",
+  "full_reference_record_sha256": "4cc6e738af658235344aff6abc8767f7b40091a5818194a030d9548820512a8f",
+  "matched_benign_service": "coap",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "pair_identity": "iot_coap_get_flood/scapy",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "rows": 36488,
+  "sample_order": [
+    "attack/scapy/iot_coap_get_flood/L1/run01",
+    "attack/scapy/iot_coap_get_flood/L1/run02",
+    "attack/scapy/iot_coap_get_flood/L1/run03",
+    "attack/scapy/iot_coap_get_flood/L2/run01",
+    "attack/scapy/iot_coap_get_flood/L2/run02",
+    "attack/scapy/iot_coap_get_flood/L2/run03",
+    "attack/scapy/iot_coap_get_flood/L3/run01",
+    "attack/scapy/iot_coap_get_flood/L3/run02",
+    "attack/scapy/iot_coap_get_flood/L3/run03",
+    "benign/scapy/coap/low/run01",
+    "benign/scapy/coap/low/run02",
+    "benign/scapy/coap/low/run03",
+    "benign/scapy/coap/medium/run01",
+    "benign/scapy/coap/medium/run02",
+    "benign/scapy/coap/medium/run03",
+    "benign/scapy/coap/high/run01",
+    "benign/scapy/coap/high/run02",
+    "benign/scapy/coap/high/run03"
+  ],
+  "sample_sha256_by_artifact": {
+    "attack/scapy/iot_coap_get_flood/L1/run01": "890ab4a68d48dcb0922ff3f6c4c3e725e7fffd2d420b62ac92c3a1ccacf65fb5",
+    "attack/scapy/iot_coap_get_flood/L1/run02": "3e22615ff3c3298b13752d40e8c0474c14ad9ba85e1ff793438d274d09b9beb8",
+    "attack/scapy/iot_coap_get_flood/L1/run03": "37c36ee303b0e9984a70bf8b8e5d7bdbd4167f9cfe270a4f55ab0e9297266cfc",
+    "attack/scapy/iot_coap_get_flood/L2/run01": "a4c46e11fbf75b3b26ce162367254a0de3c88d425a0755d14fa2667a21150333",
+    "attack/scapy/iot_coap_get_flood/L2/run02": "15775582ff4e508e9e931e7ce9faecb5f23215b522a0b2e44390bf6d17439ca0",
+    "attack/scapy/iot_coap_get_flood/L2/run03": "67d34b2373978c93562175ce9a08ed9ece304dfc8225cd27fe3977b990172e28",
+    "attack/scapy/iot_coap_get_flood/L3/run01": "f2999c9f0a071fd854bcceabf57042bef9bf42efef1ff23a9cb4aa9c34cd789b",
+    "attack/scapy/iot_coap_get_flood/L3/run02": "79b7c259465c4bdb3600442a7fd1c57a18964b09e5d8e36e84e694c79a375653",
+    "attack/scapy/iot_coap_get_flood/L3/run03": "e25be61500586965f53e5816d022cd326ef6033f915622833cb4a89befeafde6",
+    "benign/scapy/coap/high/run01": "07440535ffbfcc73c3cc98c52caf3ad3b68d21acafefa88fb6245d6205deae30",
+    "benign/scapy/coap/high/run02": "07440535ffbfcc73c3cc98c52caf3ad3b68d21acafefa88fb6245d6205deae30",
+    "benign/scapy/coap/high/run03": "07440535ffbfcc73c3cc98c52caf3ad3b68d21acafefa88fb6245d6205deae30",
+    "benign/scapy/coap/low/run01": "3e01dfff9503f4944e9ea8e81a17eeb21122645f732fb4f2dffd5ac72ce511a4",
+    "benign/scapy/coap/low/run02": "3e01dfff9503f4944e9ea8e81a17eeb21122645f732fb4f2dffd5ac72ce511a4",
+    "benign/scapy/coap/low/run03": "3e01dfff9503f4944e9ea8e81a17eeb21122645f732fb4f2dffd5ac72ce511a4",
+    "benign/scapy/coap/medium/run01": "114a038883e14d44e39867d80414963b7c311804d5c072d613156917b35451a4",
+    "benign/scapy/coap/medium/run02": "114a038883e14d44e39867d80414963b7c311804d5c072d613156917b35451a4",
+    "benign/scapy/coap/medium/run03": "114a038883e14d44e39867d80414963b7c311804d5c072d613156917b35451a4"
+  },
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "transformer_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/scapy/transformer.json",
+  "transformer_sha256": "8ddb53c40660f6d64146ece053d70b105d46261dada7f2bf3ce740fa38882484",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

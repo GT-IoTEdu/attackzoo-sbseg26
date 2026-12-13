@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "plan_id": "qp4_restrictive_rules_and_parameters_catalog_v2",
+  "status": "frozen_before_characterization",
+  "frozen_on": "2026-09-12",
+  "objective": "Freeze executable direct rules and development-only aggregation parameters for every materializable pair in the audited catalog v2 eligibility matrix.",
+  "scope": {
+    "level": "L1",
+    "development_runs": ["run01", "run02", "run03"],
+    "benign_profiles": ["low", "medium", "high"],
+    "catalog_attacks": 60,
+    "materializable_attacks": 24,
+    "materializable_pairs": 63,
+    "direct_pairs": 12,
+    "aggregation_dependent_pairs": 51,
+    "full_aggregation_pairs": 48,
+    "partial_reextraction_and_aggregation_pairs": 3,
+    "structurally_unavailable_pairs_excluded": 117,
+    "extractors": ["tshark", "scapy", "ntlflowlyzer"]
+  },
+  "normative_inputs": [
+    {
+      "path": "analises/preparacao_qp4/matriz_elegibilidade_rotulagem_restritiva_catalogo_v2.csv",
+      "sha256": "3fc3e90521cca3d968e1035e055d8795f2e4b66c7994bda8d98821e9414d51e1",
+      "role": "audited 180-pair eligibility and candidate-rule matrix"
+    },
+    {
+      "path": "analises/preparacao_qp4/manifesto_matriz_elegibilidade_restritiva_catalogo_v2.json",
+      "sha256": "831c21927e49f98ea4f9d2d40ececc9b4f0c3cda5d7d740db9b7b3df8b69c987",
+      "role": "matrix input and provenance manifest"
+    },
+    {
+      "path": "analises/preparacao_qp4/resultado_auditoria_matriz_elegibilidade_restritiva_catalogo_v2.json",
+      "sha256": "25cae3ca159ec859530210c51c88015183300ce6ccb062062ce9700721ed9d6a",
+      "role": "approved global completeness and provenance gate"
+    },
+    {
+      "path": "protocolo/configuracao_analitica_v1.json",
+      "sha256": "f5cf164c78f2d839e3026d223e5ee2da2717e5b54f89400fc97a1e65293d79e9",
+      "role": "frozen split and extractor contract"
+    },
+    {
+      "path": "protocolo/taxonomia_ataques.csv",
+      "sha256": "d6259297e84a6dcbfecd388599625121fa53e61879afd2c035c8539e2b3d96fe",
+      "role": "canonical attack, family and service mapping"
+    },
+    {
+      "path": "analises/preparacao_qp4/plano_limiares_agregados_v1.json",
+      "sha256": "25f20d6ebe02e139a01e0493d075d448e8faca797f0a7b87e8454b4f923cf935",
+      "role": "frozen pilot aggregation policy"
+    },
+    {
+      "path": "analises/preparacao_qp4/limiares_agregados_restritivos_v1.json",
+      "sha256": "776eaf956293ad9dbcb931ab71735efc2becf84c6c5649a3cda6a9e405ed60f9",
+      "role": "six previously frozen pilot pair thresholds"
+    },
+    {
+      "path": "analises/preparacao_qp4/resultado_auditoria_limiares_agregados_v1.json",
+      "sha256": "fa9caa02f273975f04c3a9b3049855e6b32c316da370ecd55e254d86ea3285a1",
+      "role": "approved audit of inherited thresholds"
+    }
+  ],
+  "decision_partition": {
+    "direct_rule_attacks": ["dos_fin_flood", "dos_psh_flood", "dos_rst_flood", "dos_syn_flood"],
+    "direct_rule_pairs": 12,
+    "inherited_direct_pairs": [
+      "dos_syn_flood/tshark",
+      "dos_syn_flood/scapy",
+      "dos_syn_flood/ntlflowlyzer"
+    ],
+    "inherited_aggregation_pairs": [
+      "recon_port_scanner_aggressive/tshark",
+      "recon_port_scanner_aggressive/scapy",
+      "recon_port_scanner_aggressive/ntlflowlyzer",
+      "bf_ssh/tshark",
+      "bf_ssh/scapy",
+      "bf_ssh/ntlflowlyzer"
+    ],
+    "new_direct_pairs_to_formalize": 9,
+    "new_aggregation_pairs_to_characterize": 45,
+    "policy": "Previously frozen pilot rules and thresholds are imported byte-for-byte in meaning and are not reselected from catalog data."
+  },
+  "matched_benign_controls": {
+    "campaign": "../attackzoo-sbseg26/experiments/benign_campaign_v1",
+    "level_equivalent_active_seconds": 20,
+    "runs": ["run01", "run02", "run03"],
+    "profiles": ["low", "medium", "high"],
+    "service_mapping": {
+      "bf_ssh": "ssh",
+      "bf_telnet": "telnet",
+      "dos_fin_flood": "http",
+      "dos_http_simple": "http",
+      "dos_http_slowloris": "http",
+      "dos_icmp_flood": "http",
+      "dos_psh_flood": "http",
+      "dos_rst_flood": "http",
+      "dos_syn_flood": "http",
+      "dos_udp_flood": "http",
+      "iot_coap_get_flood": "coap",
+      "iot_mqtt_bruteforce": "mqtt",
+      "iot_mqtt_publisher": "mqtt",
+      "iot_xrce_dds_udp_dos": "xrce-dds",
+      "iot_zenoh_pico_keepalive_flood": "zenoh",
+      "iot_zenoh_pico_memory_exhaustion": "zenoh",
+      "recon_ping_sweep": "http",
+      "recon_port_scanner_aggressive": "http",
+      "recon_port_scanner_os": "http",
+      "recon_port_scanner_tcp": "http",
+      "recon_port_scanner_udp": "http",
+      "recon_port_scanner_vuln": "http",
+      "recon_smb_enum": "smb",
+      "recon_snmp_scanner": "http"
+    },
+    "proxy_control_limitation": "HTTP controls are endpoint-matched transport baselines for ICMP, generic UDP, SNMP and network-reconnaissance rules; they are not substitutes for missing benign application semantics. This limitation must be retained in every affected result."
+  },
+  "direct_rules": {
+    "common_scope": "Active-phase IPv4/TCP rows or flows directed to the recorded target service; packet responses may be associated only by the inverse endpoint and the explicitly frozen response flag signature.",
+    "rules": {
+      "dos_syn_flood": {
+        "tshark": "tcp.dstport equals target port AND tcp.flags equals 0x0002",
+        "scapy": "dport equals target port AND flags equals S",
+        "ntlflowlyzer": "client-initiated target flow AND forward SYN count > 0 AND forward ACK count = 0"
+      },
+      "dos_fin_flood": {
+        "tshark": "tcp.dstport equals target port AND FIN set AND all non-FIN TCP flags unset",
+        "scapy": "dport equals target port AND flags equals F",
+        "ntlflowlyzer": "client-initiated target flow AND forward FIN count > 0 AND all other forward TCP flag counts = 0"
+      },
+      "dos_psh_flood": {
+        "tshark": "tcp.dstport equals target port AND PSH set AND ACK unset",
+        "scapy": "dport equals target port AND PSH set AND ACK unset",
+        "ntlflowlyzer": "client-initiated target flow AND forward PSH count > 0 AND forward ACK count = 0"
+      },
+      "dos_rst_flood": {
+        "tshark": "tcp.dstport equals target port AND RST set AND ACK unset",
+        "scapy": "dport equals target port AND RST set AND ACK unset",
+        "ntlflowlyzer": "client-initiated target flow AND forward RST count > 0 AND forward ACK count = 0"
+      }
+    },
+    "development_gate": "A direct rule is frozen only if it matches at least one attack row or flow in each run01-run03 and zero rows or flows across all matched benign run01-run03 low, medium and high controls.",
+    "failure_policy": "If the exact predeclared rule fails the development gate, mark the pair not_characterizable_under_frozen_plan. Do not add a rate threshold or refine flags after seeing results."
+  },
+  "aggregation": {
+    "window_type": "fixed_non_overlapping",
+    "anchor": "recorded active-phase start",
+    "candidate_window_seconds": [1, 2, 5, 10, 20],
+    "threshold_rule": "For each integer-valued monotone component, threshold equals one plus the maximum value observed across every matched benign development window.",
+    "selection_rule": "Evaluate candidate windows in ascending order and freeze the first window with zero positive benign development windows and at least one positive window in every adversarial development run.",
+    "failure_policy": "If no predeclared window and predicate satisfy the selection rule, mark the pair not_characterizable_under_frozen_plan; do not add metrics, change controls or tune manually.",
+    "cross_extractor_policy": "TShark and Scapy use the same logical metric definition. NTLFlowLyzer uses the flow-equivalent definition and is never mixed with packet rows.",
+    "groups": {
+      "connection_attempt_burst": {
+        "attacks": ["bf_ssh", "bf_telnet", "iot_mqtt_bruteforce"],
+        "extractors": ["tshark", "scapy", "ntlflowlyzer"],
+        "pairs": 9,
+        "metric": "distinct client-initiated TCP connection starts per window",
+        "predicate": "connection_starts >= threshold"
+      },
+      "short_connection_activity": {
+        "attacks": ["dos_http_simple", "iot_mqtt_publisher"],
+        "extractors": ["tshark", "scapy", "ntlflowlyzer"],
+        "pairs": 6,
+        "metric": "distinct short client-initiated TCP connections or flows per window",
+        "predicate": "short_connection_starts >= threshold"
+      },
+      "slow_connection_pressure": {
+        "attacks": ["dos_http_slowloris"],
+        "extractors": ["tshark", "scapy", "ntlflowlyzer"],
+        "pairs": 3,
+        "metric": "peak concurrently open client-initiated connections or flows per window",
+        "predicate": "peak_open_connections >= threshold"
+      },
+      "volumetric_packet_rate": {
+        "attacks": ["dos_icmp_flood", "dos_udp_flood", "iot_coap_get_flood", "iot_xrce_dds_udp_dos"],
+        "extractors": ["tshark", "scapy"],
+        "pairs": 8,
+        "metric": "target-directed frames or packets of the eligible protocol per window",
+        "predicate": "target_rows >= threshold"
+      },
+      "fixed_size_datagram_flood": {
+        "attacks": ["iot_zenoh_pico_keepalive_flood"],
+        "extractors": ["tshark", "scapy"],
+        "pairs": 2,
+        "metric": "largest count sharing one target-directed UDP packet length per window",
+        "predicate": "modal_length_rows >= threshold"
+      },
+      "large_datagram_pressure": {
+        "attacks": ["iot_zenoh_pico_memory_exhaustion"],
+        "extractors": ["tshark", "scapy"],
+        "pairs": 2,
+        "metric": "target-directed UDP packets with IP length at least 1200 bytes per window",
+        "predicate": "large_datagram_rows >= threshold"
+      },
+      "destination_host_diversity": {
+        "attacks": ["recon_ping_sweep"],
+        "extractors": ["tshark", "scapy"],
+        "pairs": 2,
+        "metric": "distinct ICMP destination IPv4 addresses per source and window",
+        "predicate": "distinct_destination_hosts >= threshold"
+      },
+      "destination_port_diversity": {
+        "attack_extractors": {
+          "recon_port_scanner_aggressive": ["tshark", "scapy", "ntlflowlyzer"],
+          "recon_port_scanner_os": ["tshark", "scapy", "ntlflowlyzer"],
+          "recon_port_scanner_tcp": ["tshark", "scapy", "ntlflowlyzer"],
+          "recon_port_scanner_udp": ["tshark", "scapy"],
+          "recon_port_scanner_vuln": ["tshark", "scapy", "ntlflowlyzer"]
+        },
+        "pairs": 14,
+        "metrics": ["distinct destination ports per source and window", "IPv4 protocol diversity where represented"],
+        "predicate": "distinct_destination_ports >= port_threshold OR represented_protocol_diversity >= protocol_threshold",
+        "partial_policy": "NTLFlowLyzer predicates apply only to the explicit TCP subset and omit protocol diversity."
+      },
+      "service_enumeration_burst": {
+        "attacks": ["recon_smb_enum"],
+        "extractors": ["tshark", "scapy", "ntlflowlyzer"],
+        "pairs": 3,
+        "metrics": ["distinct SMB/RPC/NetBIOS service endpoints", "client connection or flow starts"],
+        "predicate": "distinct_service_endpoints >= endpoint_threshold OR connection_starts >= connection_threshold",
+        "partial_policy": "NTLFlowLyzer covers only TCP service endpoints and must report UDP omission."
+      },
+      "request_burst": {
+        "attacks": ["recon_snmp_scanner"],
+        "extractors": ["tshark", "scapy"],
+        "pairs": 2,
+        "metric": "target-directed UDP/161 requests or datagrams per window",
+        "predicate": "request_rows >= threshold"
+      }
+    }
+  },
+  "partial_ntlflowlyzer": {
+    "coverage": {
+      "recon_port_scanner_aggressive": "existing frozen TCP-only run01-run03 artifacts are reused",
+      "recon_port_scanner_os": "TCP-only run01-run03 artifacts must be generated before characterization",
+      "recon_smb_enum": "TCP-only run01-run03 artifacts must be generated before characterization"
+    },
+    "new_reextraction_cases": 6,
+    "output_directory": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_catalog_v2_development",
+    "required_interpretation": "tcp_subset_only",
+    "resume_policy": "A checkpointed case manifest must permit restart without rewriting completed matching-hash cases.",
+    "failure_policy": "A failed or empty required TCP subset blocks only that attack-extractor pair and cannot be replaced by another extractor."
+  },
+  "timestamp_interpretation": {
+    "packet_epoch_fields": "UTC Unix epoch",
+    "ntlflowlyzer_naive_timestamp_timezone": "America/Sao_Paulo"
+  },
+  "guardrails": {
+    "max_output_gib": 2.0,
+    "min_free_gib": 256.0,
+    "max_load1": 30.0,
+    "min_available_memory_gib": 8.0,
+    "max_used_memory_percent": 85.0,
+    "max_process_rss_gib": 4.0,
+    "checkpoint_after_each_case": true
+  },
+  "forbidden_adaptations": [
+    "using validation or protected-test observations",
+    "using classifier, IDS, feature-ranking or downstream performance results",
+    "changing the eligibility state inside this stage",
+    "adding a metric or predicate after inspecting attack-control separation",
+    "choosing a percentile or manually lowering a threshold",
+    "borrowing evidence, fields or rows from another extractor",
+    "treating an omitted protocol as negative evidence"
+  ],
+  "planned_outputs": {
+    "source_inventory": "analises/preparacao_qp4/inventario_fontes_regras_parametros_catalogo_v2.json",
+    "mechanism": "analises/preparacao_qp4/caracterizar_regras_parametros_catalogo_v2.py",
+    "result": "analises/preparacao_qp4/regras_parametros_restritivos_catalogo_v2.json",
+    "report": "analises/preparacao_qp4/RESULTADO_REGRAS_PARAMETROS_RESTRITIVOS_CATALOGO_V2.md",
+    "audit_mechanism": "analises/preparacao_qp4/auditar_regras_parametros_catalogo_v2.py",
+    "audit_result": "analises/preparacao_qp4/resultado_auditoria_regras_parametros_catalogo_v2.json"
+  },
+  "workflow_gates": [
+    "All normative hashes and the approved 180-pair matrix audit must match.",
+    "The source inventory must expose only attack and matched-benign L1/run01-run03 artifacts.",
+    "The 12 direct and 51 aggregation-dependent pairs must form exactly the 63-pair materializable partition.",
+    "The six inherited aggregation thresholds and three inherited direct rules must preserve pilot meaning.",
+    "Every new rule must pass its frozen development gate or be explicitly marked not_characterizable_under_frozen_plan.",
+    "The independent audit must reproduce cardinalities, thresholds, source hashes, compatibility and split protection."
+  ],
+  "protection": {
+    "development_only": true,
+    "allowed_source_runs": ["run01", "run02", "run03"],
+    "validation_run": "run04",
+    "protected_test_run": "run05",
+    "validation_accessed": false,
+    "protected_test_accessed": false,
+    "protected_artifacts_opened": 0
+  },
+  "next_stage": "Build and audit the development source inventory before characterizing or reextracting any rule parameter."
+}

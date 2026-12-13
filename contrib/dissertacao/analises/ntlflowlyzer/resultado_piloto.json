@@ -1,0 +1,270 @@
+{
+  "campaign_dir": "../attackzoo-sbseg26/experiments/all_5runs_4levels",
+  "campaign_id": "all_5runs_4levels",
+  "campaign_linktype_scan": {
+    "errors": [],
+    "linktype_counts": {
+      "276": 1200
+    },
+    "pcap_count": 1200,
+    "readable_header_count": 1200,
+    "timestamp_precision_counts": {
+      "microsecond": 1200
+    }
+  },
+  "generated_at_utc": "2026-08-21T15:59:08+00:00",
+  "interpretation_counts": {
+    "expected_no_flows_without_tcp": 1,
+    "tcp_flows_recovered_after_sll2_conversion": 3,
+    "tcp_subset_recovered_non_tcp_ignored": 2
+  },
+  "level": "L1",
+  "method": {
+    "source_artifacts_modified": false,
+    "source_linktype": "DLT_LINUX_SLL2 (276)",
+    "synthetic_mac_addresses_used_for_parsing_only": true,
+    "temporary_linktype": "DLT_EN10MB (1)"
+  },
+  "ntlflowlyzer_command": [
+    "../attackzoo-sbseg26/.venv/bin/python",
+    "-m",
+    "NTLFlowLyzer"
+  ],
+  "ntlflowlyzer_python": "../attackzoo-sbseg26/.venv/bin/python",
+  "results": [
+    {
+      "attack_id": "bf_ssh",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 1194,
+          "packets": 1194,
+          "tcp": 1194
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_flows_recovered_after_sll2_conversion",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 360924,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 190,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "d3d560f913ef830c0a7d89bb0501cb1a5b95a5430aefe1252763435ca898f402",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 1194,
+          "reported_flows": 190,
+          "reported_input_packets": 1194,
+          "reported_ipv4_packets": 1194,
+          "reported_tcp_packets": 1194,
+          "reported_udp_packets": 0
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 158192,
+      "source_pcap": "bf_ssh/bf_ssh/L1/run01/ssh-bf_ssh-L1-run01.pcap",
+      "source_sha256": "76d8efa5bd7b6d529613936f4a3b8409c714aede4a14e6d20b88deb2f6c5b8db"
+    },
+    {
+      "attack_id": "dos_udp_flood",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 1597192,
+          "packets": 1597192,
+          "tcp": 1580,
+          "udp": 1595612
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_subset_recovered_non_tcp_ignored",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 613913,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 316,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "3f2e319018bddd91f95e31ed2fdb8ecca4b28a051bb2ab1627bfc35ab96c6560",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 1597192,
+          "reported_flows": 316,
+          "reported_input_packets": 1597192,
+          "reported_ipv4_packets": 1597192,
+          "reported_tcp_packets": 1580,
+          "reported_udp_packets": 1595612
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 102469399,
+      "source_pcap": "dos_udp_flood/dos_udp_flood/L1/run01/http-dos_udp_flood-L1-run01.pcap",
+      "source_sha256": "99c209164df4ae6961a00ef279a474d41b9c2266c503bb5b96ad0ec0768da462"
+    },
+    {
+      "attack_id": "iot_coap_get_flood",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 12474,
+          "packets": 12474,
+          "udp": 12474
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "expected_no_flows_without_tcp",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 0,
+        "csv_columns": 0,
+        "csv_exists": true,
+        "csv_rows": 0,
+        "csv_schema_sha256": null,
+        "csv_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 12474,
+          "reported_flows": 0,
+          "reported_input_packets": 12474,
+          "reported_ipv4_packets": 12474,
+          "reported_tcp_packets": 0,
+          "reported_udp_packets": 12474
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 1042446,
+      "source_pcap": "iot_coap_get_flood/iot_coap_get_flood/L1/run01/coap-iot_coap_get_flood-L1-run01.pcap",
+      "source_sha256": "126cdb810515c67a8b7d20e01a8390d71b5c89f734aa1e43daa9e7431cac20fb"
+    },
+    {
+      "attack_id": "iot_mqtt_publisher",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 32416,
+          "packets": 32416,
+          "tcp": 32416
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_flows_recovered_after_sll2_conversion",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 8798153,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 4312,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "61962e010b49a7ca9e91ce1aedb4df9447d310cd23f6743051835c57bf54f942",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 32416,
+          "reported_flows": 4312,
+          "reported_input_packets": 32416,
+          "reported_ipv4_packets": 32416,
+          "reported_tcp_packets": 32416,
+          "reported_udp_packets": 0
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 2992771,
+      "source_pcap": "iot_mqtt_publisher/iot_mqtt_publisher/L1/run01/mqtt-iot_mqtt_publisher-L1-run01.pcap",
+      "source_sha256": "f895b49b29b45cad81556258e4ac8c11cf3ca2b8120a323532565f98c89b93b8"
+    },
+    {
+      "attack_id": "recon_ping_sweep",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "icmp": 69,
+          "ipv4": 24806,
+          "ipv6": 48,
+          "other_ethertype": 34490,
+          "packets": 59344,
+          "tcp": 5211,
+          "udp": 19565
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_subset_recovered_non_tcp_ignored",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 1310029,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 622,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "a9897989e55f673852b776e267474656342eab180fb6469c13e215592068ae8f",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 59344,
+          "reported_flows": 622,
+          "reported_input_packets": 59344,
+          "reported_ipv4_packets": 24806,
+          "reported_tcp_packets": 5192,
+          "reported_udp_packets": 19565
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 14108661,
+      "source_pcap": "recon_ping_sweep/recon_ping_sweep/L1/run01/http-recon_ping_sweep-L1-run01.pcap",
+      "source_sha256": "9eef026691c115e9209be0a21a23a263bca5d969c5f72593e968cea48e55f52f"
+    },
+    {
+      "attack_id": "web_https_heartbleed",
+      "conversion": {
+        "destination_linktype": 1,
+        "packet_counts": {
+          "ipv4": 4030,
+          "packets": 4030,
+          "tcp": 4030
+        },
+        "source_linktype": 276,
+        "timestamp_precision": "microsecond"
+      },
+      "interpretation": "tcp_flows_recovered_after_sll2_conversion",
+      "level": "L1",
+      "ntlflowlyzer": {
+        "csv_bytes": 727447,
+        "csv_columns": 347,
+        "csv_exists": true,
+        "csv_rows": 279,
+        "csv_schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+        "csv_sha256": "eaf3c96e3ee81e0a8826787dd8c9951015bf78af1bd624d8659f507d5da6a7aa",
+        "returncode": 0,
+        "stderr": "",
+        "stdout_summary": {
+          "reported_analyzed_packets": 4030,
+          "reported_flows": 279,
+          "reported_input_packets": 4030,
+          "reported_ipv4_packets": 4030,
+          "reported_tcp_packets": 4030,
+          "reported_udp_packets": 0
+        }
+      },
+      "run_id": "run01",
+      "source_bytes": 10247732,
+      "source_pcap": "web_https_heartbleed/web_https_heartbleed/L1/run01/https-web_https_heartbleed-L1-run01.pcap",
+      "source_sha256": "23c8ecb6cc98541fe664a6baf86e78df65717376ad11b5f2822145893babcf35"
+    }
+  ],
+  "run_id": "run01",
+  "schema_version": "1.0",
+  "threads": 6,
+  "versions": {
+    "NTLFlowLyzer": "0.1.0",
+    "dpkt": "1.9.8"
+  }
+}

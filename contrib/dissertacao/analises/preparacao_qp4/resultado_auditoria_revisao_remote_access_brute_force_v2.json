@@ -1,0 +1,162 @@
+{
+  "audit_id": "qp4_restrictive_eligibility_remote_access_brute_force_v2_audit",
+  "audited_at_utc": "2026-09-12T23:06:42+00:00",
+  "checks": [
+    {
+      "check": "source_plan_sha256",
+      "ok": true
+    },
+    {
+      "check": "source_inventory_sha256",
+      "ok": true
+    },
+    {
+      "check": "source_pilot_compatibility_sha256",
+      "ok": true
+    },
+    {
+      "check": "review_status",
+      "ok": true
+    },
+    {
+      "check": "development_scope",
+      "ok": true
+    },
+    {
+      "check": "family_cardinality",
+      "ok": true
+    },
+    {
+      "check": "new_review_cardinality",
+      "ok": true
+    },
+    {
+      "check": "protected_splits_untouched",
+      "ok": true
+    },
+    {
+      "check": "inventory_family_cardinality",
+      "ok": true
+    },
+    {
+      "check": "review_ids_partition_family",
+      "ok": true
+    },
+    {
+      "check": "review_ids_unique",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "inherited_pilot_pairs_approved",
+      "ok": true
+    },
+    {
+      "check": "inherited_decisions_match",
+      "detail": {
+        "observed": {
+          "ntlflowlyzer": "eligible_after_aggregation",
+          "scapy": "eligible_after_aggregation",
+          "tshark": "eligible_after_aggregation"
+        }
+      },
+      "ok": true
+    }
+  ],
+  "mechanism": "analises/preparacao_qp4/auditar_revisao_familia_elegibilidade_v2.py",
+  "mechanism_sha256": "c78da708de851d86b65dd08ed25e321d43a61695f936968399c71926d56d025c",
+  "review": "analises/preparacao_qp4/revisao_elegibilidade_remote_access_brute_force_v2.json",
+  "review_sha256": "fc3ff808aed9513f040fd197ab7581a96f76f74dc461d10ff35332b7a5c45e96",
+  "schema_version": 1,
+  "status": "approved",
+  "summary": {
+    "checks_failed": 0,
+    "checks_passed": 30,
+    "checks_total": 30,
+    "decision_counts": {
+      "eligible_after_aggregation": 6
+    },
+    "failures": [],
+    "family_attacks": 2,
+    "family_pairs": 6,
+    "inherited_pairs": 3,
+    "new_pairs_reviewed": 3
+  },
+  "test_protection": {
+    "allowed_observational_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "protected_artifacts_opened": 0,
+    "protected_test_run_accessed": false,
+    "validation_run_accessed": false
+  }
+}

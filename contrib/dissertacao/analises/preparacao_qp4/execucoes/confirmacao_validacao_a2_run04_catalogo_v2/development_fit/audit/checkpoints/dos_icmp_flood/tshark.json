@@ -1,0 +1,61 @@
+{
+  "audited_at_utc": "2026-10-05T00:08:08+00:00",
+  "auditor_sha256": "d71844298ce845b4ae3e19853cab95b666cfacafb2b5b0fca8ca3b1eb265ce8d",
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "candidates": [
+    {
+      "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+      "logical_status": "alias_of_full_reference",
+      "model_id": "candidate-bf89cee1e246ef94",
+      "status": "approved"
+    }
+  ],
+  "development_only_fit": true,
+  "errors": [],
+  "file_fingerprints": [
+    {
+      "bytes": 5883,
+      "mtime_ns": 1791157092729678611,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_icmp_flood/tshark/checkpoint.json"
+    },
+    {
+      "bytes": 1836,
+      "mtime_ns": 1791157092712678554,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_icmp_flood/tshark/model_records/candidate-bf89cee1e246ef94.json"
+    },
+    {
+      "bytes": 1911,
+      "mtime_ns": 1791157092709678544,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_icmp_flood/tshark/model_records/full_reference.json"
+    },
+    {
+      "bytes": 54407,
+      "mtime_ns": 1791157092686678467,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_icmp_flood/tshark/models/full_reference.joblib"
+    },
+    {
+      "bytes": 14278,
+      "mtime_ns": 1791157073795615462,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_icmp_flood/tshark/transformer.json"
+    }
+  ],
+  "fit_manifest_sha256": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+  "fitter_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "full_reference": {
+    "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+    "model_id": "full_reference",
+    "model_semantic_sha256": "0e7e5481adce8b43ee18c86bb90a97fa8a97f427527e0799eddf549498cd9744",
+    "model_sha256": "3f03d0fe78b6a8ca6923beaff8205b7d3d676269e2fdc8827f8ba29d006d83f5",
+    "status": "approved",
+    "training_matrix_sha256": "e6842bd19e5c60baedde638af61ba13a9acb7a1ea5ac33234e60315741a11b8f"
+  },
+  "pair_checkpoint_sha256": "87e3fd56b2f005009b5d093915cfd0688fe102e6289beba913b803a04a1abc4c",
+  "pair_identity": "dos_icmp_flood/tshark",
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "approved",
+  "transformer_sha256": "3708ed4f5ef4ce2bab98f70416bd3b9eba8506242b015038ae22ac79f79dfa07",
+  "validation_values_accessed": false
+}

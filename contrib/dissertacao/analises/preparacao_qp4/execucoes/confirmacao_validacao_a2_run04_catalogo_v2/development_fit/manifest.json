@@ -1,0 +1,757 @@
+{
+  "development_only_fit": true,
+  "environment_packages": {
+    "cloudpickle": "3.1.2",
+    "joblib": "1.6.0",
+    "numpy": "2.5.0",
+    "pandas": "3.0.4",
+    "pyarrow": "24.0.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.0",
+    "threadpoolctl": "3.7.0"
+  },
+  "generated_at_utc": "2026-10-04T23:49:39+00:00",
+  "manifest_id": "qp4_a2_development_fit_before_run04_catalog_v2",
+  "mechanism": {
+    "path": "analises/preparacao_qp4/ajustar_pipelines_desenvolvimento_confirmacao_a2_run04_catalogo_v2.py",
+    "sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d"
+  },
+  "normative_hashes": {
+    "analytic_inventory": "d26aff1569114242ffda350c9fd75b9e9e3be068d83545b55fd491f242465e0c",
+    "environment": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+    "plan": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+    "plan_audit": "6682b4c00c0bcd630a2956e048e71a1332d55fa471fef561e24265c845d6bfe7",
+    "preprocessing_audit": "dbed02b363bf78bfb8861706834e9cfbd5a302b67814569b7a3033a84fe56b3e",
+    "preprocessing_manifest": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+    "selection_audit": "069fb5cacff6356575bc1d64d415ad0aa22e03db26b4e23205120bc532f4e154",
+    "selection_manifest": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+    "validation_audit": "df32209d59110ee54d654e4ae81b88a6f4303e9c6b57939fbbadb7b6da9f504a",
+    "validation_manifest": "7b5854d993bde9d5e22d8e242e841dfb57378ff2fc838743d9eeed17b6138b41"
+  },
+  "pairs": [
+    {
+      "candidate_records": 9,
+      "candidate_status_counts": {
+        "completed": 9
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "4fd8b9b01e3c82c990ce5b861f06e0eb04cd1f1ab2107f72541534d9fc278705",
+      "distinct_fitted_models": 10,
+      "full_reference": "completed",
+      "pair_identity": "bf_ssh/ntlflowlyzer",
+      "rows": 635
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/scapy/checkpoint.json",
+      "checkpoint_sha256": "70fd426db5500911696cef0e6ac0e9bf90eea6f5be87b65e6c528cdd088f5523",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "bf_ssh/scapy",
+      "rows": 10762
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/tshark/checkpoint.json",
+      "checkpoint_sha256": "0d3c4d1c5719ead8dcf367d4c7de52482f58bb4402a4dab0eb63f10319184996",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "bf_ssh/tshark",
+      "rows": 10762
+    },
+    {
+      "candidate_records": 9,
+      "candidate_status_counts": {
+        "completed": 9
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "c15b70598a186c5aada9d6b31d7d933be84c266c794518d7a8c0664bf1e6732b",
+      "distinct_fitted_models": 10,
+      "full_reference": "completed",
+      "pair_identity": "bf_telnet/ntlflowlyzer",
+      "rows": 774
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/checkpoint.json",
+      "checkpoint_sha256": "995a91cb0f2098e20ade6a0a65f852506d27146c783ecb667113f161f3ccfbbd",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "bf_telnet/scapy",
+      "rows": 22880
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/checkpoint.json",
+      "checkpoint_sha256": "aacb3dd77786c5edd89fb136990bc712bb37f1ca2d34cacc8b1cde6786cabb1f",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "bf_telnet/tshark",
+      "rows": 22880
+    },
+    {
+      "candidate_records": 9,
+      "candidate_status_counts": {
+        "completed": 9
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_fin_flood/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "c5b3a096354e88785d4eec941caa18ade8bd880b6eb9ca36c2dc04640b6da43c",
+      "distinct_fitted_models": 10,
+      "full_reference": "completed",
+      "pair_identity": "dos_fin_flood/ntlflowlyzer",
+      "rows": 590033
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_fin_flood/scapy/checkpoint.json",
+      "checkpoint_sha256": "5c47bc581b362f1eb656001f0e5071f9ac60d80f95c6fa840490f4ebd894b417",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_fin_flood/scapy",
+      "rows": 902100
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_fin_flood/tshark/checkpoint.json",
+      "checkpoint_sha256": "d1397f948a99487e3e3d31638d25b70cecaab68dbf4cd672d5e15960aaee5aff",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_fin_flood/tshark",
+      "rows": 902100
+    },
+    {
+      "candidate_records": 9,
+      "candidate_status_counts": {
+        "completed": 9
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_simple/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "01aec8ceabe55b2a0695d0f1dc7aa5f53751ec4978f2efd39f246cb1a0fd96d5",
+      "distinct_fitted_models": 10,
+      "full_reference": "completed",
+      "pair_identity": "dos_http_simple/ntlflowlyzer",
+      "rows": 2583
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_simple/scapy/checkpoint.json",
+      "checkpoint_sha256": "88fd85c27e7b5ccb5faf0264fd8ccdfe6754bbbaf77bfb340a1aaa074c042f79",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_http_simple/scapy",
+      "rows": 25790
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_simple/tshark/checkpoint.json",
+      "checkpoint_sha256": "db4a12cd6a57b52c0819bdd891d3c33a5b12d60f22b72f1bf2a1c864686cfc44",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_http_simple/tshark",
+      "rows": 25790
+    },
+    {
+      "candidate_records": 8,
+      "candidate_status_counts": {
+        "completed": 8
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_slowloris/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "39a43bf8335aab99fb67a7f1040188f69c72bb0fc20aa61f2fab802047e97a41",
+      "distinct_fitted_models": 9,
+      "full_reference": "completed",
+      "pair_identity": "dos_http_slowloris/ntlflowlyzer",
+      "rows": 1664
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_slowloris/scapy/checkpoint.json",
+      "checkpoint_sha256": "6464430f0c28fd4232c9d85250568578ab37e9cfcf3229c3be408fc403e967f5",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_http_slowloris/scapy",
+      "rows": 20420
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_slowloris/tshark/checkpoint.json",
+      "checkpoint_sha256": "e5f4004187b21bd4909841922955daa9686ace23ca30a195e1974b6fa9ed74db",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_http_slowloris/tshark",
+      "rows": 20420
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_icmp_flood/scapy/checkpoint.json",
+      "checkpoint_sha256": "7461a059228c45bf7f77dc006e09db5129e0df5d96878f33c6ea07ee90363e21",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_icmp_flood/scapy",
+      "rows": 902100
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_icmp_flood/tshark/checkpoint.json",
+      "checkpoint_sha256": "87e3fd56b2f005009b5d093915cfd0688fe102e6289beba913b803a04a1abc4c",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_icmp_flood/tshark",
+      "rows": 902100
+    },
+    {
+      "candidate_records": 9,
+      "candidate_status_counts": {
+        "completed": 9
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_psh_flood/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "dd15cfd88fdeab5c1f21ce97e3fbc29ec8e2dc116a0634ed27b3ce050296ce87",
+      "distinct_fitted_models": 10,
+      "full_reference": "completed",
+      "pair_identity": "dos_psh_flood/ntlflowlyzer",
+      "rows": 589834
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_psh_flood/scapy/checkpoint.json",
+      "checkpoint_sha256": "88ad30df7c5ff701259f5ad13e98390e7d81b44b543d0ec2dd31794d524e3591",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_psh_flood/scapy",
+      "rows": 902100
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_psh_flood/tshark/checkpoint.json",
+      "checkpoint_sha256": "5d0ee854ac1a802385059aaf42519930529d73bc6166d209140da39718fa73aa",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_psh_flood/tshark",
+      "rows": 902100
+    },
+    {
+      "candidate_records": 5,
+      "candidate_status_counts": {
+        "completed": 5
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "5812805a2b1d6388084641d61d19d6d23d79a3865d24aad4dc22ab4a3fa7eba8",
+      "distinct_fitted_models": 6,
+      "full_reference": "completed",
+      "pair_identity": "dos_rst_flood/ntlflowlyzer",
+      "rows": 900210
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/scapy/checkpoint.json",
+      "checkpoint_sha256": "4f63fce584a716e06eb966d94c9ddf2e2622782aea056c2e84b963bd91e2c48e",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_rst_flood/scapy",
+      "rows": 902100
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/tshark/checkpoint.json",
+      "checkpoint_sha256": "f5cfb4916e29e9fafea09deb4c7433520f2b618c796188095be3ca8487162571",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_rst_flood/tshark",
+      "rows": 902100
+    },
+    {
+      "candidate_records": 9,
+      "candidate_status_counts": {
+        "completed": 9
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_syn_flood/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "398d82f64187f5a6fce8dae9facf0ed91a4565c6e23e52a707e9c5f2e6fe43f5",
+      "distinct_fitted_models": 10,
+      "full_reference": "completed",
+      "pair_identity": "dos_syn_flood/ntlflowlyzer",
+      "rows": 12927
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_syn_flood/scapy/checkpoint.json",
+      "checkpoint_sha256": "ee29cff83d1d1da6569c1751a7268b959465a86a28dddf9bc9af6c6e1329cb70",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_syn_flood/scapy",
+      "rows": 19546
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_syn_flood/tshark/checkpoint.json",
+      "checkpoint_sha256": "3c9e2a384d2fe01a6281ccc57f5ae312e04d8e45c9a2594b4bc7cb8dacfe5e6f",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_syn_flood/tshark",
+      "rows": 19546
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_udp_flood/scapy/checkpoint.json",
+      "checkpoint_sha256": "143b20bef6fedb4d4b9a1da7daf44b9e1b21e2eaf07570929d01ea351324b898",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_udp_flood/scapy",
+      "rows": 902100
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_udp_flood/tshark/checkpoint.json",
+      "checkpoint_sha256": "498733dee5543c84dc2c98c9ec3686feb44a084c36b812e33e24c25705ea84ad",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "dos_udp_flood/tshark",
+      "rows": 902100
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/scapy/checkpoint.json",
+      "checkpoint_sha256": "a8eb636600e890ea85b9d2077305c06d99760914cbb2157b6a18be939d9efc5f",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "iot_coap_get_flood/scapy",
+      "rows": 36488
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/tshark/checkpoint.json",
+      "checkpoint_sha256": "a17fcb35893b5fe5665942406ef42067904f34933a86838e4d7e5f030c55ed6b",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "iot_coap_get_flood/tshark",
+      "rows": 36488
+    },
+    {
+      "candidate_records": 9,
+      "candidate_status_counts": {
+        "completed": 9
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "4dcae10e8e77b9139c28f3927c196a7e22e44b3d60ccd4e841282f90d0a3b66a",
+      "distinct_fitted_models": 10,
+      "full_reference": "completed",
+      "pair_identity": "iot_mqtt_bruteforce/ntlflowlyzer",
+      "rows": 2814
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/scapy/checkpoint.json",
+      "checkpoint_sha256": "57e37e2fe6b920b26773331af4334f8f71725dcac380c7333cd02c44fc11d541",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "iot_mqtt_bruteforce/scapy",
+      "rows": 28575
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/tshark/checkpoint.json",
+      "checkpoint_sha256": "7a334a9bcf2da6e96a268c7a1b9910d21462e4c3db13adbaeeb75c74ffa3c92d",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "iot_mqtt_bruteforce/tshark",
+      "rows": 28575
+    },
+    {
+      "candidate_records": 9,
+      "candidate_status_counts": {
+        "completed": 9
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "42104621c939ae86f1ee2cd82d4bfcb02b6b49138a4fa3b77e8204bf2d44625b",
+      "distinct_fitted_models": 10,
+      "full_reference": "completed",
+      "pair_identity": "iot_mqtt_publisher/ntlflowlyzer",
+      "rows": 9545
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/scapy/checkpoint.json",
+      "checkpoint_sha256": "88eaf64c2d252a2ac233fd2ab199466f4240126cc0502e66b6d90cdd0ee06df2",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "iot_mqtt_publisher/scapy",
+      "rows": 96235
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/tshark/checkpoint.json",
+      "checkpoint_sha256": "c99d680c57a4de04658c984db53caf1d407cb9d779941c0ede4e5914df9c0486",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "iot_mqtt_publisher/tshark",
+      "rows": 96235
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/checkpoint.json",
+      "checkpoint_sha256": "ab796f42e33ea11332cbc0f3e733215f034ef2445c3edf004a1f73ff8f7dbc94",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "iot_xrce_dds_udp_dos/scapy",
+      "rows": 900126
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/tshark/checkpoint.json",
+      "checkpoint_sha256": "4091e5789fb1c54ac668e1286a1ddcc313a6174ff3a11bd8d94434ec46831d2a",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "iot_xrce_dds_udp_dos/tshark",
+      "rows": 900126
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_ping_sweep/scapy/checkpoint.json",
+      "checkpoint_sha256": "1deb8f519638cb47791c800dc3b166d6b53e9b45c665b4833c024e9417079b92",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_ping_sweep/scapy",
+      "rows": 2496
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_ping_sweep/tshark/checkpoint.json",
+      "checkpoint_sha256": "3f7a2f3eae939a3913d16d0bbad0c329cae5b97898f658555879a5653edb070b",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_ping_sweep/tshark",
+      "rows": 2496
+    },
+    {
+      "candidate_records": 9,
+      "candidate_status_counts": {
+        "completed": 9
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "6ccd1feba2fa071983f50639872a943747f2890cb7f34b0ca9354a9b9d59b40d",
+      "distinct_fitted_models": 10,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_aggressive/ntlflowlyzer",
+      "rows": 9964
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/scapy/checkpoint.json",
+      "checkpoint_sha256": "4cb96599eaa5bdf8d47b3d8a206c36add033b8733dc944c6eb6f27337ec6481a",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_aggressive/scapy",
+      "rows": 52458
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/tshark/checkpoint.json",
+      "checkpoint_sha256": "41b3be8e3960821cfb47be5f477728c644551582c67a421a3d3704d28b13698f",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_aggressive/tshark",
+      "rows": 52458
+    },
+    {
+      "candidate_records": 9,
+      "candidate_status_counts": {
+        "completed": 9
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_os/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "d28b30d9b01f9936595696dc1c6a58d5d732aab44f8ac8ba1f76bd57b6aed39b",
+      "distinct_fitted_models": 10,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_os/ntlflowlyzer",
+      "rows": 9370
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_os/scapy/checkpoint.json",
+      "checkpoint_sha256": "752a7dfcccacf4801d1e322eb63d04eedf2b62c66a91aa0d99402d987770ad7a",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_os/scapy",
+      "rows": 47258
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_os/tshark/checkpoint.json",
+      "checkpoint_sha256": "1b55e9bb01f6ad1a58f651bd6473d2f4684b6ada3dba921b005a386d46108a46",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_os/tshark",
+      "rows": 47258
+    },
+    {
+      "candidate_records": 9,
+      "candidate_status_counts": {
+        "completed": 9
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "d32bcd26791a31bbeca1bfc7557de17e545b2266657d38550230a133a0b72ac8",
+      "distinct_fitted_models": 10,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_tcp/ntlflowlyzer",
+      "rows": 9247
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/scapy/checkpoint.json",
+      "checkpoint_sha256": "f95e251cb62ffef1bbbd1cfc8628aba77fa8a259729970b3e128c533732a7e6f",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_tcp/scapy",
+      "rows": 38856
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/checkpoint.json",
+      "checkpoint_sha256": "36e59c3cdc983e0f685da1a109f756b8c3567cdbca2f2bb607cea9dc8664651b",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_tcp/tshark",
+      "rows": 38856
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_udp/scapy/checkpoint.json",
+      "checkpoint_sha256": "6d351d8f1a89156394a4b8d93ae17ef980d5bbda767243e1643205d3fff4fe23",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_udp/scapy",
+      "rows": 13454
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_udp/tshark/checkpoint.json",
+      "checkpoint_sha256": "09587687b0de30c35c5679e3b698c9baa1b24c88bc81fbe64dd3d4208e1c4221",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_udp/tshark",
+      "rows": 13454
+    },
+    {
+      "candidate_records": 9,
+      "candidate_status_counts": {
+        "completed": 9
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "d7b9ffc0c6e038808d7d3ba15762322713fd75d0ac165ab453c0044f2493f126",
+      "distinct_fitted_models": 10,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_vuln/ntlflowlyzer",
+      "rows": 9365
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/scapy/checkpoint.json",
+      "checkpoint_sha256": "cb20ce9256c5d26d078e641e9edcb5f369c6c7d84b69133fca906bd821bc8005",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_vuln/scapy",
+      "rows": 40830
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/tshark/checkpoint.json",
+      "checkpoint_sha256": "0f0282e5f009e40483ed1824efa2804feae28878596e8c49800a5cea46052f4e",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_port_scanner_vuln/tshark",
+      "rows": 40830
+    },
+    {
+      "candidate_records": 9,
+      "candidate_status_counts": {
+        "completed": 9
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_smb_enum/ntlflowlyzer/checkpoint.json",
+      "checkpoint_sha256": "6e2127fa811a8de3121b89da6ff17a553b39bf3bb2f5075e2f3d4770176aab59",
+      "distinct_fitted_models": 10,
+      "full_reference": "completed",
+      "pair_identity": "recon_smb_enum/ntlflowlyzer",
+      "rows": 786
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_smb_enum/scapy/checkpoint.json",
+      "checkpoint_sha256": "68f8aee947532dfeec52f3c0ac8c3232965ea8f3a1fc31f2eb5c9e14da4c23fe",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_smb_enum/scapy",
+      "rows": 22884
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_smb_enum/tshark/checkpoint.json",
+      "checkpoint_sha256": "2c4f9c8843d8b51311baca4beff96f4e3976549c9f44d2dd909d424c39e05bc6",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_smb_enum/tshark",
+      "rows": 22884
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/scapy/checkpoint.json",
+      "checkpoint_sha256": "4309c5ebc2b49a8af32678b040be9f89ad0606c4aec553d7ffe30a31e9901fc7",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_snmp_scanner/scapy",
+      "rows": 4260
+    },
+    {
+      "candidate_records": 1,
+      "candidate_status_counts": {
+        "alias_of_full_reference": 1
+      },
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/tshark/checkpoint.json",
+      "checkpoint_sha256": "2abdbbb565c7abd364f137bd017a574c084421f77fb5a7dab58aabd3a30d800d",
+      "distinct_fitted_models": 1,
+      "full_reference": "completed",
+      "pair_identity": "recon_snmp_scanner/tshark",
+      "rows": 4260
+    }
+  ],
+  "schema_version": 1,
+  "status": "completed",
+  "summary": {
+    "candidate_records": 174,
+    "candidate_status_counts": {
+      "alias_of_full_reference": 44,
+      "completed": 130
+    },
+    "completed_pairs": 59,
+    "distinct_fitted_models": 189,
+    "full_reference_records": 59,
+    "pooled_rows_across_pairs": 13937387
+  },
+  "test_accessed": false,
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

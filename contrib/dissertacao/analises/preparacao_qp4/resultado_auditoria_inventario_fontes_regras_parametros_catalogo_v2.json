@@ -1,0 +1,2281 @@
+{
+  "audit_id": "qp4_restrictive_rules_parameters_sources_catalog_v2_audit",
+  "audited_at_utc": "2026-09-12T23:58:23+00:00",
+  "checks": [
+    {
+      "check": "inventory_identity",
+      "ok": true
+    },
+    {
+      "check": "inventory_status",
+      "ok": true
+    },
+    {
+      "check": "development_scope",
+      "ok": true
+    },
+    {
+      "check": "protected_splits_untouched",
+      "ok": true
+    },
+    {
+      "check": "source_attack_evidence_inventory_sha256",
+      "ok": true
+    },
+    {
+      "check": "source_matrix_sha256",
+      "ok": true
+    },
+    {
+      "check": "source_plan_sha256",
+      "ok": true
+    },
+    {
+      "check": "mechanism_sha256",
+      "ok": true
+    },
+    {
+      "check": "sixty_three_unique_pairs",
+      "ok": true
+    },
+    {
+      "check": "matrix_pair_coverage",
+      "ok": true
+    },
+    {
+      "check": "plan_group_coverage",
+      "ok": true
+    },
+    {
+      "check": "bf_ssh/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "bf_ssh/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "bf_ssh/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "bf_ssh/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "bf_ssh/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "bf_ssh/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "bf_ssh/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "bf_ssh/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "bf_ssh/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "bf_ssh/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "bf_ssh/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "bf_ssh/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "bf_telnet/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_fin_flood/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_http_simple/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_http_slowloris/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_icmp_flood/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_psh_flood/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_rst_flood/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_syn_flood/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_syn_flood/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_syn_flood/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_syn_flood/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_syn_flood/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_syn_flood/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_syn_flood/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_syn_flood/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_syn_flood/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_syn_flood/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_syn_flood/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_syn_flood/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "dos_udp_flood/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_coap_get_flood/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_bruteforce/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_mqtt_publisher/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_xrce_dds_udp_dos/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_keepalive_flood/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "iot_zenoh_pico_memory_exhaustion/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_ping_sweep/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_ping_sweep/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_ping_sweep/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_ping_sweep/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_ping_sweep/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_ping_sweep/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_ping_sweep/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_ping_sweep/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_aggressive/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_aggressive/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_aggressive/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_aggressive/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_aggressive/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_aggressive/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_aggressive/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_aggressive/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_aggressive/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_aggressive/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_aggressive/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_aggressive/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_os/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_os/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_os/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_os/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_os/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_os/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_os/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_os/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_os/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_os/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_os/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_os/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_tcp/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_tcp/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_tcp/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_tcp/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_tcp/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_tcp/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_tcp/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_tcp/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_tcp/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_tcp/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_tcp/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_tcp/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_udp/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_udp/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_udp/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_udp/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_udp/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_udp/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_udp/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_udp/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_vuln/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_vuln/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_vuln/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_vuln/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_vuln/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_vuln/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_vuln/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_vuln/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_vuln/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_vuln/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_vuln/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_port_scanner_vuln/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_smb_enum/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_smb_enum/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_smb_enum/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_smb_enum/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_smb_enum/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_smb_enum/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_smb_enum/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_smb_enum/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_smb_enum/ntlflowlyzer_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_smb_enum/ntlflowlyzer_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_smb_enum/ntlflowlyzer_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_smb_enum/ntlflowlyzer_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_snmp_scanner/tshark_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_snmp_scanner/tshark_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_snmp_scanner/tshark_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_snmp_scanner/tshark_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "recon_snmp_scanner/scapy_matrix_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_snmp_scanner/scapy_plan_binding",
+      "ok": true
+    },
+    {
+      "check": "recon_snmp_scanner/scapy_three_attack_runs",
+      "ok": true
+    },
+    {
+      "check": "recon_snmp_scanner/scapy_attack_provenance",
+      "ok": true
+    },
+    {
+      "check": "seventy_two_unique_benign_cases",
+      "ok": true
+    },
+    {
+      "check": "coap/low/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "coap/low/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/low/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/low/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/low/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "coap/low/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/low/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/low/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/low/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "coap/low/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/low/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/low/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/medium/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "coap/medium/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/medium/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/medium/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/medium/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "coap/medium/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/medium/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/medium/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/medium/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "coap/medium/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/medium/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/medium/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/high/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "coap/high/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/high/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/high/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/high/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "coap/high/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/high/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/high/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/high/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "coap/high/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/high/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "coap/high/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/low/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "http/low/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/low/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/low/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/low/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "http/low/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/low/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/low/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/low/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "http/low/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/low/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/low/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/medium/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "http/medium/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/medium/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/medium/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/medium/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "http/medium/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/medium/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/medium/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/medium/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "http/medium/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/medium/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/medium/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/high/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "http/high/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/high/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/high/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/high/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "http/high/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/high/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/high/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/high/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "http/high/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/high/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "http/high/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/low/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "mqtt/low/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/low/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/low/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/low/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "mqtt/low/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/low/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/low/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/low/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "mqtt/low/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/low/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/low/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/medium/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "mqtt/medium/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/medium/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/medium/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/medium/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "mqtt/medium/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/medium/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/medium/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/medium/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "mqtt/medium/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/medium/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/medium/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/high/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "mqtt/high/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/high/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/high/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/high/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "mqtt/high/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/high/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/high/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/high/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "mqtt/high/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/high/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "mqtt/high/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/low/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "smb/low/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/low/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/low/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/low/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "smb/low/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/low/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/low/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/low/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "smb/low/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/low/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/low/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/medium/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "smb/medium/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/medium/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/medium/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/medium/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "smb/medium/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/medium/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/medium/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/medium/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "smb/medium/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/medium/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/medium/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/high/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "smb/high/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/high/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/high/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/high/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "smb/high/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/high/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/high/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/high/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "smb/high/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/high/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "smb/high/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/low/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "ssh/low/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/low/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/low/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/low/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "ssh/low/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/low/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/low/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/low/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "ssh/low/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/low/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/low/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/medium/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "ssh/medium/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/medium/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/medium/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/medium/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "ssh/medium/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/medium/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/medium/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/medium/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "ssh/medium/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/medium/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/medium/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/high/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "ssh/high/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/high/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/high/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/high/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "ssh/high/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/high/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/high/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/high/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "ssh/high/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/high/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "ssh/high/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/low/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "telnet/low/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/low/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/low/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/low/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "telnet/low/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/low/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/low/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/low/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "telnet/low/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/low/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/low/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/medium/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "telnet/medium/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/medium/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/medium/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/medium/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "telnet/medium/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/medium/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/medium/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/medium/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "telnet/medium/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/medium/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/medium/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/high/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "telnet/high/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/high/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/high/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/high/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "telnet/high/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/high/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/high/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/high/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "telnet/high/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/high/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "telnet/high/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/low/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/low/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/low/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/low/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/low/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/low/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/low/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/low/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/low/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/low/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/low/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/low/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/medium/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/medium/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/medium/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/medium/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/medium/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/medium/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/medium/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/medium/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/medium/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/medium/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/medium/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/medium/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/high/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/high/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/high/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/high/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/high/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/high/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/high/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/high/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/high/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/high/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/high/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "xrce-dds/high/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/low/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "zenoh/low/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/low/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/low/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/low/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "zenoh/low/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/low/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/low/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/low/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "zenoh/low/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/low/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/low/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/medium/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "zenoh/medium/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/medium/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/medium/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/medium/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "zenoh/medium/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/medium/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/medium/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/medium/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "zenoh/medium/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/medium/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/medium/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/high/run01_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "zenoh/high/run01_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/high/run01_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/high/run01_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/high/run02_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "zenoh/high/run02_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/high/run02_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/high/run02_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/high/run03_feature_coverage",
+      "ok": true
+    },
+    {
+      "check": "zenoh/high/run03_report_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/high/run03_pcap_integrity",
+      "ok": true
+    },
+    {
+      "check": "zenoh/high/run03_feature_integrity",
+      "ok": true
+    },
+    {
+      "check": "protected_paths_absent",
+      "ok": true
+    },
+    {
+      "check": "summary_reproduced",
+      "detail": {
+        "expected": {
+          "attack_feature_status_counts": {
+            "partial_reextraction_required": 6,
+            "ready": 183
+          },
+          "attack_pair_run_cases": 189,
+          "benign_cases": 72,
+          "benign_feature_artifacts": 189,
+          "benign_services": 8,
+          "materializable_pairs": 63,
+          "partial_reextraction_missing_cases": 6,
+          "partial_reextraction_ready_cases": 3
+        },
+        "observed": {
+          "attack_feature_status_counts": {
+            "partial_reextraction_required": 6,
+            "ready": 183
+          },
+          "attack_pair_run_cases": 189,
+          "benign_cases": 72,
+          "benign_feature_artifacts": 189,
+          "benign_services": 8,
+          "materializable_pairs": 63,
+          "partial_reextraction_missing_cases": 6,
+          "partial_reextraction_ready_cases": 3
+        }
+      },
+      "ok": true
+    },
+    {
+      "check": "six_partial_reextractions_identified",
+      "ok": true
+    }
+  ],
+  "inventory": "analises/preparacao_qp4/inventario_fontes_regras_parametros_catalogo_v2.json",
+  "inventory_sha256": "70c85bfc932fff3ff2a50d7b361b7448638bfc04b74f8b12799058c98db4229a",
+  "mechanism": "analises/preparacao_qp4/auditar_inventario_fontes_regras_parametros_catalogo_v2.py",
+  "mechanism_sha256": "886c109025230d439a4a0dd1ab997427616a69d508c1f00ee7effa459f163dc8",
+  "schema_version": 1,
+  "status": "approved",
+  "summary": {
+    "attack_pair_run_cases": 189,
+    "benign_cases": 72,
+    "benign_feature_artifacts": 189,
+    "checks_failed": 0,
+    "checks_passed": 555,
+    "checks_total": 555,
+    "failures": [],
+    "materializable_pairs": 63,
+    "partial_reextractions_missing": 6
+  },
+  "test_protection": {
+    "allowed_observational_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "protected_artifacts_opened": 0,
+    "protected_test_run_accessed": false,
+    "validation_run_accessed": false
+  }
+}

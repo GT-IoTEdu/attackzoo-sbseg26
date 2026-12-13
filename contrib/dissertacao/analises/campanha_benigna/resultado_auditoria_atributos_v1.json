@@ -1,0 +1,74 @@
+{
+  "audited_at_utc": "2026-09-07T12:57:18.166118+00:00",
+  "bytes_by_extractor": {
+    "ntlflowlyzer": 5230177,
+    "scapy": 2202712,
+    "tshark": 3107337
+  },
+  "campaign_id": "benign_campaign_v1",
+  "errors": [],
+  "expected_empty_ntlflowlyzer_by_service": {
+    "coap": 15,
+    "xrce-dds": 15
+  },
+  "expected_tasks": 405,
+  "features_dir": "/home/leonardo/Dissertacao/attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1",
+  "observed_reports": 405,
+  "rows_by_extractor": {
+    "ntlflowlyzer": 2072,
+    "scapy": 31404,
+    "tshark": 31404
+  },
+  "schema_version": 1,
+  "schemas_by_extractor": {
+    "ntlflowlyzer": [
+      {
+        "columns": 0,
+        "files": 30,
+        "schema_sha256": null
+      },
+      {
+        "columns": 347,
+        "files": 105,
+        "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c"
+      }
+    ],
+    "scapy": [
+      {
+        "columns": 12,
+        "files": 135,
+        "schema_sha256": "ec174c655148d1726175cf5ab3062e8f46d0e042de21f13d4cf7acf12fc379bd"
+      }
+    ],
+    "tshark": [
+      {
+        "columns": 14,
+        "files": 135,
+        "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b"
+      }
+    ]
+  },
+  "status": "completed",
+  "status_counts": {
+    "completed": 375,
+    "expected_empty": 30
+  },
+  "status_counts_by_extractor": {
+    "ntlflowlyzer": {
+      "completed": 105,
+      "expected_empty": 30
+    },
+    "scapy": {
+      "completed": 135
+    },
+    "tshark": {
+      "completed": 135
+    }
+  },
+  "unique_output_files": 405,
+  "unique_sources_by_extractor": {
+    "ntlflowlyzer": 135,
+    "scapy": 135,
+    "tshark": 135
+  }
+}

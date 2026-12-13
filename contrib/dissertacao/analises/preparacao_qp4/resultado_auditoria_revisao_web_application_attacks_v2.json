@@ -1,0 +1,706 @@
+{
+  "audit_id": "qp4_restrictive_eligibility_web_application_attacks_v2_audit",
+  "audited_at_utc": "2026-09-12T22:50:25+00:00",
+  "checks": [
+    {
+      "check": "source_inventory_sha256",
+      "ok": true
+    },
+    {
+      "check": "source_pilot_compatibility_sha256",
+      "ok": true
+    },
+    {
+      "check": "source_plan_sha256",
+      "ok": true
+    },
+    {
+      "check": "review_status",
+      "ok": true
+    },
+    {
+      "check": "development_scope",
+      "ok": true
+    },
+    {
+      "check": "family_cardinality",
+      "ok": true
+    },
+    {
+      "check": "new_review_cardinality",
+      "ok": true
+    },
+    {
+      "check": "protected_splits_untouched",
+      "ok": true
+    },
+    {
+      "check": "inventory_family_cardinality",
+      "ok": true
+    },
+    {
+      "check": "review_ids_partition_family",
+      "ok": true
+    },
+    {
+      "check": "review_ids_unique",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "php_lfi_enumeration/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_dir_enumeration/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_https_heartbleed/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_path_traversal/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_idor_url_parameter/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_post_bruteforce/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_simple_scanner/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_wide_scanner/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "web_xss_scanner/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "inherited_pilot_pairs_approved",
+      "ok": true
+    },
+    {
+      "check": "inherited_decisions_match",
+      "detail": {
+        "observed": {
+          "ntlflowlyzer": "structurally_unavailable_current_schema",
+          "scapy": "structurally_unavailable_current_schema",
+          "tshark": "structurally_unavailable_current_schema"
+        }
+      },
+      "ok": true
+    }
+  ],
+  "mechanism": "analises/preparacao_qp4/auditar_revisao_familia_elegibilidade_v2.py",
+  "mechanism_sha256": "c78da708de851d86b65dd08ed25e321d43a61695f936968399c71926d56d025c",
+  "review": "analises/preparacao_qp4/revisao_elegibilidade_web_application_attacks_v2.json",
+  "review_sha256": "7cf56b04f30f5fa569c4c556855719048388fa926a6ac4ed81aad1890c8df9f0",
+  "schema_version": 1,
+  "status": "approved",
+  "summary": {
+    "checks_failed": 0,
+    "checks_passed": 166,
+    "checks_total": 166,
+    "decision_counts": {
+      "structurally_unavailable_current_schema": 30
+    },
+    "failures": [],
+    "family_attacks": 10,
+    "family_pairs": 30,
+    "inherited_pairs": 3,
+    "new_pairs_reviewed": 27
+  },
+  "test_protection": {
+    "allowed_observational_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "protected_artifacts_opened": 0,
+    "protected_test_run_accessed": false,
+    "validation_run_accessed": false
+  }
+}

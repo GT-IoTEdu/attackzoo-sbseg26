@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "plan_id": "qp4_a2_development_feature_selection_catalog_v2",
+  "status": "frozen_before_a2_implementation",
+  "frozen_on": "2026-09-27",
+  "objective": "Produce development-only, leakage-controlled feature rankings and stability summaries for each materializable restrictive attack-extractor pair before accessing validation or test data.",
+  "normative_inputs": [
+    {
+      "path": "protocolo/configuracao_analitica_v1.json",
+      "sha256": "f5cf164c78f2d839e3026d223e5ee2da2717e5b54f89400fc97a1e65293d79e9",
+      "role": "frozen analytical protocol"
+    },
+    {
+      "path": "protocolo/PROTOCOLO_ANALITICO_V1.md",
+      "sha256": "47837ba59fa9bd855b95c722b2d7dbcef11100315f02cfb8a9c40bc36d2448a6",
+      "role": "human-readable frozen method"
+    },
+    {
+      "path": "protocolo/taxonomia_ataques.csv",
+      "sha256": "d6259297e84a6dcbfecd388599625121fa53e61879afd2c035c8539e2b3d96fe",
+      "role": "frozen attack taxonomy"
+    },
+    {
+      "path": "analises/preparacao_qp4/plano_consolidacao_preprocessamento_analitico_catalogo_v2.json",
+      "sha256": "1998a9ec10b94772a9809abb641e37ddbf039859cd260348a53003c02ad1bd91",
+      "role": "frozen analytical consolidation and preprocessing contract"
+    },
+    {
+      "path": "analises/preparacao_qp4/resultado_auditoria_plano_consolidacao_preprocessamento_analitico_catalogo_v2.json",
+      "sha256": "699a588d9233fd8e127c671139477ba4d7115426302c92e62b1bc87f23890cf7",
+      "role": "approved audit of the preprocessing plan"
+    },
+    {
+      "path": "analises/preparacao_qp4/inventario_analitico_restritivo_catalogo_v2.json",
+      "sha256": "d26aff1569114242ffda350c9fd75b9e9e3be068d83545b55fd491f242465e0c",
+      "role": "audited physical and logical analytical inventory"
+    },
+    {
+      "path": "analises/preparacao_qp4/resultado_auditoria_inventario_analitico_restritivo_catalogo_v2.json",
+      "sha256": "26930bbd5a4d90db1f964c6b66af6735bffddbf1a5c20159e88f05bc618f9ae2",
+      "role": "approved audit of the analytical inventory"
+    },
+    {
+      "path": "analises/preparacao_qp4/manifesto_preprocessamento_analitico_restritivo_catalogo_v2.json",
+      "sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+      "role": "completed development preprocessing manifest"
+    },
+    {
+      "path": "analises/preparacao_qp4/resultado_auditoria_preprocessamento_analitico_restritivo_catalogo_v2.json",
+      "sha256": "dbed02b363bf78bfb8861706834e9cfbd5a302b67814569b7a3033a84fe56b3e",
+      "role": "approved independent preprocessing audit"
+    }
+  ],
+  "scope": {
+    "development_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "attack_levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "extractors": [
+      "ntlflowlyzer",
+      "scapy",
+      "tshark"
+    ],
+    "extractors_remain_independent": true,
+    "materializable_attack_extractor_pairs": 63,
+    "ready_attack_extractor_pairs": 59,
+    "not_analyzable_attack_extractor_pairs": 4,
+    "logical_cells": 567,
+    "ready_cells": 531,
+    "not_analyzable_cells": 36,
+    "selection_methods": 3,
+    "planned_cell_method_rankings": 1593,
+    "planned_not_analyzable_cell_method_records": 108,
+    "planned_total_cell_method_records": 1701,
+    "requested_subset_sizes": [
+      5,
+      10,
+      20
+    ],
+    "planned_cell_method_subset_records": 4779,
+    "planned_not_analyzable_cell_method_subset_records": 324,
+    "planned_total_cell_method_subset_records": 5103,
+    "planned_pair_method_stability_artifacts": 177,
+    "planned_not_analyzable_pair_method_records": 12,
+    "planned_total_pair_method_records": 189,
+    "planned_pair_method_stability_records": 531,
+    "planned_not_analyzable_pair_method_subset_records": 36,
+    "planned_total_pair_method_subset_records": 567,
+    "covered_families": [
+      "denial_of_service_impact",
+      "iot_protocol_attacks",
+      "reconnaissance_discovery",
+      "remote_access_brute_force"
+    ],
+    "not_analyzable_pairs": [
+      "iot_zenoh_pico_keepalive_flood/scapy",
+      "iot_zenoh_pico_keepalive_flood/tshark",
+      "iot_zenoh_pico_memory_exhaustion/scapy",
+      "iot_zenoh_pico_memory_exhaustion/tshark"
+    ],
+    "not_analyzable_policy": "Propagate not_analyzable_after_preprocessing for all three methods and all requested subset sizes; never restore, substitute or borrow a predictor.",
+    "family_synthesis": "Run only after all individual pair rankings and their audit; stratify summaries by matched service and never pool rows or feature namespaces across extractors.",
+    "validation_and_final_test": "Outside this plan and inaccessible to its interface."
+  },
+  "environment_contract": {
+    "python": "3.12.3",
+    "platform": "Linux x86_64 with a compatible manylinux_2_27 or manylinux_2_28 wheel ABI",
+    "existing_packages": {
+      "numpy": "2.5.0",
+      "pandas": "3.0.4",
+      "pyarrow": "24.0.0",
+      "scipy": "1.18.0"
+    },
+    "additional_requirements_path": "analises/preparacao_qp4/requirements_selecao_atributos_a2_catalogo_v2.txt",
+    "additional_requirements_sha256": "fdc1f74fd3b5832a88f4a933b2aee12799e481e96dc27e57e0f75b8d64246d1c",
+    "additional_packages": {
+      "cloudpickle": "3.1.2",
+      "joblib": "1.6.0",
+      "scikit-learn": "1.9.1",
+      "threadpoolctl": "3.7.0"
+    },
+    "installation": "Install only the four hashed wheels into the existing operational virtual environment with pip --no-deps --require-hashes after this plan is audited.",
+    "external_mrmr_package": false,
+    "version_capture": "Every result manifest must record Python, NumPy, SciPy, PyArrow and scikit-learn versions plus sklearn.show_versions output.",
+    "threading": {
+      "outer_cell_parallelism": 1,
+      "sklearn_n_jobs": 4,
+      "joblib_parallel_backend": "threading",
+      "OMP_NUM_THREADS": 1,
+      "OPENBLAS_NUM_THREADS": 1,
+      "MKL_NUM_THREADS": 1
+    }
+  },
+  "data_application_contract": {
+    "ranking_unit": "One attack-extractor-level-run cell with exactly one attack sample and three same-run matched benign samples.",
+    "source_of_truth": "Use only sample and transformer paths and hashes declared by the completed preprocessing manifest.",
+    "row_labels": {
+      "attack": 1,
+      "benign": 0
+    },
+    "transform_order": [
+      "Read each physical sample separately and preserve its case identity outside X.",
+      "Select only transformer output_features in their persisted order.",
+      "Convert positive and negative infinity to missing.",
+      "Apply the persisted cell median to retained numeric predictors.",
+      "Create only the persisted missing indicators from the pre-imputation missing mask.",
+      "Verify that X is finite, its order equals output_features and row counts equal rows_by_artifact.",
+      "Construct attack/benign y and the persisted normalized_mean_one_row_weight vector by physical artifact."
+    ],
+    "no_refit_of_preprocessing": true,
+    "no_scaling": true,
+    "no_random_row_split": true,
+    "sample_keys_and_case_membership_must_be_persisted": true
+  },
+  "equal_case_filter_view": {
+    "applies_to": [
+      "mutual_information",
+      "mrmr"
+    ],
+    "reason": "The frozen nearest-neighbor mutual-information implementation has no sample_weight interface; an equal-row case view enforces equal physical-case contribution without replacement.",
+    "rows_per_case": "Minimum selected row count among the four physical samples in the cell.",
+    "selection": "Within each already sampled physical artifact, select the rows with the smallest existing deterministic SHA-256 sampling keys until rows_per_case is reached.",
+    "replacement": false,
+    "rows_in_filter_view": "Exactly four times rows_per_case.",
+    "ordering": "After selection, retain physical-case order attack, benign-low, benign-medium, benign-high and source_part/source_row_number order inside each case.",
+    "weights_in_filter_view": "All rows receive unit weight because all four cases contribute exactly the same row count.",
+    "random_forest_uses_filter_view": false,
+    "audit": "Persist rows_per_case and the SHA-256 of the selected key set for every physical case."
+  },
+  "ranking_contract": {
+    "global_seed": 20260901,
+    "methods": [
+      "mutual_information",
+      "mrmr",
+      "random_forest_permutation_importance"
+    ],
+    "common_rules": {
+      "rank_direction": "descending score",
+      "final_tie_break": "ascending exact feature name",
+      "full_ranking_required": true,
+      "requested_subset_sizes": [
+        5,
+        10,
+        20
+      ],
+      "effective_k": "min(requested_k, output_feature_columns)",
+      "padding_or_feature_duplication": false,
+      "negative_scores": "Preserve rather than clip; ranking remains descending.",
+      "failure_policy": "Record the cell-method failure and stop the complete run; do not replace a method or change parameters."
+    },
+    "mutual_information": {
+      "implementation": "sklearn.feature_selection.mutual_info_classif",
+      "input_view": "equal_case_filter_view",
+      "n_neighbors": 3,
+      "discrete_features": "True only for output_features whose kind is missing_indicator; all retained source predictors are numeric-continuous for this estimator.",
+      "random_state": 20260901,
+      "n_jobs": 4,
+      "score": "Estimated mutual information in natural units as returned by scikit-learn.",
+      "tie_break": "ascending exact feature name"
+    },
+    "mrmr": {
+      "implementation": "Repository-local deterministic minimum-redundancy maximum-relevance difference criterion; no third-party mRMR package.",
+      "input_view": "equal_case_filter_view",
+      "relevance": "The frozen mutual_information score divided by the empirical natural-log entropy of y and clipped to [0,1].",
+      "redundancy": "Arithmetic normalized mutual information between deterministic discretizations of a candidate and each already selected feature.",
+      "continuous_discretization": {
+        "maximum_bins": 16,
+        "low_cardinality": "Use exact sorted categories when unique values are at most 16.",
+        "otherwise": "Use 15 empirical quantile boundaries at j/16 with NumPy method=inverted_cdf, deduplicate boundaries, and assign bins with searchsorted(side=right)."
+      },
+      "criterion": "relevance minus the arithmetic mean redundancy against features already selected; the first feature maximizes relevance.",
+      "tie_break": "Higher relevance, then ascending exact feature name.",
+      "persist": "Persist relevance, selected-step criterion, mean redundancy and selected order for every feature."
+    },
+    "random_forest_permutation_importance": {
+      "input_view": "All transformed sampled rows in the cell.",
+      "implementation": "sklearn.ensemble.RandomForestClassifier plus sklearn.inspection.permutation_importance",
+      "fit_parameters": {
+        "n_estimators": 300,
+        "criterion": "gini",
+        "max_depth": null,
+        "min_samples_split": 2,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "bootstrap": true,
+        "class_weight": "balanced_subsample",
+        "random_state": 20260901,
+        "n_jobs": 4
+      },
+      "sample_weight": "Use normalized_mean_one_row_weight from the transformer; class_weight=balanced_subsample multiplies those case weights inside each tree.",
+      "permutation_parameters": {
+        "scoring": "balanced_accuracy",
+        "n_repeats": 10,
+        "random_state": 20260901,
+        "n_jobs": 4,
+        "max_samples": 1.0,
+        "sample_weight": "same normalized case weights"
+      },
+      "evaluation_rows": "The same development rows used for fit, because a cell has one positive physical case and case-preserving holdout would remove a class.",
+      "interpretation_limit": "Training-set permutation importance is used only to rank predictors; its baseline or permuted scores are not estimates of generalization and cannot select hyperparameters.",
+      "score": "Mean decrease in weighted balanced accuracy across ten permutations.",
+      "persist": "Persist all ten decreases, mean, standard deviation, model parameters, fit diagnostics and feature order; do not persist pickle models."
+    }
+  },
+  "stability_contract": {
+    "unit": "attack-extractor-method-requested_k",
+    "input_cells": "All nine development cells formed by three runs and three levels for the attack-extractor pair.",
+    "cell_set": "The first effective_k features of the cell-method full ranking.",
+    "stable_feature_rule": "A feature must occur in cell top-k sets covering at least two distinct development runs and at least two distinct attack levels.",
+    "minimum_distinct_runs": 2,
+    "minimum_distinct_levels": 2,
+    "consensus_order": [
+      "descending number of selected cells",
+      "descending number of distinct runs",
+      "descending number of distinct levels",
+      "descending mean reciprocal rank over selecting cells",
+      "ascending exact feature name"
+    ],
+    "consensus_subset": "Take at most requested_k stable features in consensus_order; do not pad with unstable features and record underfilled subsets.",
+    "pairwise_comparisons": {
+      "all_unordered_cell_pairs": 36,
+      "strata": [
+        "all_pairs",
+        "same_run_across_levels",
+        "same_level_across_runs"
+      ],
+      "jaccard": "intersection_size / union_size",
+      "generalized_kuncheva": "Let A and B be cell top-k sets and N the size of the union of both cells' eligible feature universes. Report (|A intersection B| - |A||B|/N) / (min(|A|,|B|) - |A||B|/N) when the denominator is positive; otherwise report null with reason degenerate_universe.",
+      "aggregation": "Report count, arithmetic mean, population standard deviation, minimum and maximum over defined pairwise values."
+    },
+    "method_agreement": "Report descriptive Jaccard overlaps among the three method consensus subsets for the same pair and requested_k; never use agreement to alter a ranking.",
+    "no_stable_features_policy": "Record no_stable_features and keep an empty subset; never lower the run or level threshold."
+  },
+  "output_contract": {
+    "execution_root": "analises/preparacao_qp4/execucoes/selecao_atributos_a2_catalogo_v2",
+    "cell_method_checkpoint_identity": "{attack_id}/{extractor}/{level}/{run_id}/{method}",
+    "pair_method_checkpoint_identity": "{attack_id}/{extractor}/{method}",
+    "versioned_manifest": "analises/preparacao_qp4/manifesto_selecao_atributos_a2_catalogo_v2.json",
+    "versioned_audit": "analises/preparacao_qp4/resultado_auditoria_selecao_atributos_a2_catalogo_v2.json",
+    "cell_method_artifact_contents": [
+      "normative and mechanism hashes",
+      "sample, transformer and environment hashes",
+      "cell membership and row counts",
+      "filter-view key hashes when applicable",
+      "full feature ranking and raw method diagnostics",
+      "top-5, top-10 and top-20 with effective_k"
+    ],
+    "manifest_completion": "Write the versioned manifest atomically only after all 1701 cell-method records (1593 rankings plus 108 explicit not-analyzable records) and all 189 pair-method records (177 stability artifacts plus 12 explicit not-analyzable records) are complete.",
+    "canonical_json": "UTF-8, sorted keys, no NaN or Infinity and terminal newline."
+  },
+  "guardrails": {
+    "atomic_writes": true,
+    "exclusive_lock": true,
+    "checkpoint_per_cell_method": true,
+    "checkpoint_per_pair_method": true,
+    "completed_checkpoint_reuse_requires_all_input_and_mechanism_hashes": true,
+    "min_free_gib": 256,
+    "max_load1": 30,
+    "min_available_memory_gib": 8,
+    "max_used_memory_percent": 85,
+    "max_process_rss_gib": 4,
+    "long_runs_require_persistent_terminal": true,
+    "guardrail_exit_code": 75
+  },
+  "execution_order": [
+    "Audit this frozen A2 plan and all normative hashes.",
+    "Install and verify only the frozen hashed additional dependencies; persist an environment manifest before analytical code runs.",
+    "Implement the resumable selector and an independent auditor without opening validation or test artifacts.",
+    "Run dry-run and bounded smoke tests covering a one-feature packet cell and a multi-feature NTLFlowLyzer cell.",
+    "Execute and checkpoint the 1593 development cell-method rankings in a persistent terminal.",
+    "Compute the 177 pair-method stability artifacts and the 531 requested-k stability records.",
+    "Independently audit rankings, subsets, stability, hashes, denominators and split protection.",
+    "Only after approval create a separate validation plan for run04; run05 remains unopened."
+  ],
+  "deferred_work": [
+    "validation confirmation on run04",
+    "reduced-subset performance acceptance against the full feature space",
+    "one documented validation correction round",
+    "final subset and pipeline freeze",
+    "one-shot run05 evaluation",
+    "SHAP for final models",
+    "required permissive/restrictive and port/protocol ablations"
+  ],
+  "test_protection": {
+    "allowed_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "validation_run04_accessed": false,
+    "protected_test_run05_accessed": false,
+    "interface_exposes_run_selector": false,
+    "may_resolve_unlisted_runs": false,
+    "model_performance_guides_development_ranking": false
+  }
+}

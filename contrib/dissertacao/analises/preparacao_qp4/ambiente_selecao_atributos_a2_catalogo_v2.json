@@ -1,0 +1,66 @@
+{
+  "expected_packages": {
+    "cloudpickle": "3.1.2",
+    "joblib": "1.6.0",
+    "numpy": "2.5.0",
+    "pandas": "3.0.4",
+    "pyarrow": "24.0.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.0",
+    "threadpoolctl": "3.7.0"
+  },
+  "generated_at_utc": "2026-09-27T18:28:47+00:00",
+  "installation_contract": {
+    "dependency_resolution": false,
+    "hash_verification": true,
+    "requirements_path": "analises/preparacao_qp4/requirements_selecao_atributos_a2_catalogo_v2.txt",
+    "requirements_sha256": "fdc1f74fd3b5832a88f4a933b2aee12799e481e96dc27e57e0f75b8d64246d1c"
+  },
+  "manifest_id": "qp4_a2_feature_selection_environment_catalog_v2",
+  "mechanism": {
+    "path": "analises/preparacao_qp4/preparar_ambiente_selecao_atributos_a2_catalogo_v2.py",
+    "sha256": "11669bfeb6a682e9b04be7c84f4d93e45c8de9d2df3e2469a0e228136a436126"
+  },
+  "normative_inputs": {
+    "analises/preparacao_qp4/plano_selecao_atributos_a2_catalogo_v2.json": "0ff4ee58cc913504c037cef950424a89cd7edce33b1cd3d5764da0525f27cdc7",
+    "analises/preparacao_qp4/requirements_selecao_atributos_a2_catalogo_v2.txt": "fdc1f74fd3b5832a88f4a933b2aee12799e481e96dc27e57e0f75b8d64246d1c",
+    "analises/preparacao_qp4/resultado_auditoria_plano_selecao_atributos_a2_catalogo_v2.json": "7ac4194e8ddacc26d12da1274e5d3173be69ed01cd59189c3ec2cc5a8366df5f"
+  },
+  "packages": {
+    "cloudpickle": "3.1.2",
+    "joblib": "1.6.0",
+    "numpy": "2.5.0",
+    "pandas": "3.0.4",
+    "pyarrow": "24.0.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.0",
+    "threadpoolctl": "3.7.0"
+  },
+  "platform": {
+    "machine": "x86_64",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "system": "Linux"
+  },
+  "python": {
+    "executable": "/usr/bin/python3.12",
+    "implementation": "CPython",
+    "version": "3.12.3"
+  },
+  "schema_version": 1,
+  "sklearn_show_versions": "\nSystem:\n    python: 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]\nexecutable: /home/leonardo/Dissertacao/Overleaf/../attackzoo-sbseg26/.venv/bin/python\n   machine: Linux-6.8.0-138-generic-x86_64-with-glibc2.39\n\nPython dependencies:\n      sklearn: 1.9.1\n          pip: 26.2.1\n   setuptools: 82.0.1\n        numpy: 2.5.0\n        scipy: 1.18.0\n       Cython: None\n       pandas: 3.0.4\n   matplotlib: 3.11.0\n       joblib: 1.6.0\nthreadpoolctl: 3.7.0\n     narwhals: 2.22.1\n\nBuilt with OpenMP: True\n\nthreadpoolctl info:\n       user_api: blas\n   internal_api: openblas\n    num_threads: 64\n         prefix: libscipy_openblas\n       filepath: /home/leonardo/Dissertacao/attackzoo-sbseg26/.venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-5f890258.so\n        version: 0.3.31.dev\nthreading_layer: pthreads\n   architecture: Haswell\n\n       user_api: blas\n   internal_api: openblas\n    num_threads: 64\n         prefix: libscipy_openblas\n       filepath: /home/leonardo/Dissertacao/attackzoo-sbseg26/.venv/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-017048f4.so\n        version: 0.3.33.112.0\nthreading_layer: pthreads\n   architecture: Haswell\n\n       user_api: openmp\n   internal_api: openmp\n    num_threads: 64\n         prefix: libgomp\n       filepath: /home/leonardo/Dissertacao/attackzoo-sbseg26/.venv/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0\n        version: None\n",
+  "split_protection": {
+    "development_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "protected_test_run05_accessed": false,
+    "validation_run04_accessed": false
+  },
+  "status": "ready",
+  "thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

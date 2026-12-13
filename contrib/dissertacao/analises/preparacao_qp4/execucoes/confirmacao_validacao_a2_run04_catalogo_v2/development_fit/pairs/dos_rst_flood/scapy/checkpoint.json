@@ -1,0 +1,101 @@
+{
+  "attack_id": "dos_rst_flood",
+  "candidate_record_paths": [
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/scapy/model_records/candidate-9de249b3ffa1885c.json"
+  ],
+  "candidate_record_sha256": {
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/scapy/model_records/candidate-9de249b3ffa1885c.json": "3307a74f5acbd2f213d5351a83f8adbab90d6df1e5f382a459632394bd21ac79"
+  },
+  "candidate_records": 1,
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "class_rows": {
+    "attack": 900000,
+    "benign": 2100
+  },
+  "completed_at_utc": "2026-10-04T23:45:08+00:00",
+  "development_only_fit": true,
+  "distinct_fitted_models": 1,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "extractor": "scapy",
+  "family_id": "denial_of_service_impact",
+  "file_fingerprints": [
+    {
+      "bytes": 1832,
+      "mtime_ns": 1791157508507063146,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/scapy/model_records/candidate-9de249b3ffa1885c.json"
+    },
+    {
+      "bytes": 1907,
+      "mtime_ns": 1791157508495063106,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/scapy/model_records/full_reference.json"
+    },
+    {
+      "bytes": 59292,
+      "mtime_ns": 1791157508474063036,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/scapy/models/full_reference.joblib"
+    },
+    {
+      "bytes": 13481,
+      "mtime_ns": 1791157487335992743,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/scapy/transformer.json"
+    }
+  ],
+  "full_reference_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/scapy/model_records/full_reference.json",
+  "full_reference_record_sha256": "8bb2d01fb34f60465b9ec86a288b89f8c849137b56deb6e528ea5992cc33d75f",
+  "matched_benign_service": "http",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "pair_identity": "dos_rst_flood/scapy",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "rows": 902100,
+  "sample_order": [
+    "attack/scapy/dos_rst_flood/L1/run01",
+    "attack/scapy/dos_rst_flood/L1/run02",
+    "attack/scapy/dos_rst_flood/L1/run03",
+    "attack/scapy/dos_rst_flood/L2/run01",
+    "attack/scapy/dos_rst_flood/L2/run02",
+    "attack/scapy/dos_rst_flood/L2/run03",
+    "attack/scapy/dos_rst_flood/L3/run01",
+    "attack/scapy/dos_rst_flood/L3/run02",
+    "attack/scapy/dos_rst_flood/L3/run03",
+    "benign/scapy/http/low/run01",
+    "benign/scapy/http/low/run02",
+    "benign/scapy/http/low/run03",
+    "benign/scapy/http/medium/run01",
+    "benign/scapy/http/medium/run02",
+    "benign/scapy/http/medium/run03",
+    "benign/scapy/http/high/run01",
+    "benign/scapy/http/high/run02",
+    "benign/scapy/http/high/run03"
+  ],
+  "sample_sha256_by_artifact": {
+    "attack/scapy/dos_rst_flood/L1/run01": "6e59d655bb2ac86565d76c8e2be341b5c634b2f96aa60874df595593216a55b5",
+    "attack/scapy/dos_rst_flood/L1/run02": "457ae71c0cb70e0d8d920c1886c2c24a7bccfc4c1f74d3d54021f3efc69178e7",
+    "attack/scapy/dos_rst_flood/L1/run03": "50f41bdbafa725c5cb8811429115b4d49c3b68048094062d35e7b62b7f6ae8f0",
+    "attack/scapy/dos_rst_flood/L2/run01": "30aeaa3f42dd4fc73a81ffba6486d5c0e40f7953a1a21ad84e4b59dae9b1491d",
+    "attack/scapy/dos_rst_flood/L2/run02": "fa698c792e5981fadb9bd18c5fa4b3195091a01fa264f0920cf273d81aea3368",
+    "attack/scapy/dos_rst_flood/L2/run03": "12a666942741c592162585039a5de234f2460dea0efdf58af03eb5bc2faa16c0",
+    "attack/scapy/dos_rst_flood/L3/run01": "05ee4d5589277dadceaf0769824029f30055c00ca427499b98578e8044c30d4a",
+    "attack/scapy/dos_rst_flood/L3/run02": "09a070563478ecd468ca93cd8a83c96af0ae9a6f1231dfade848d8fd38964ba5",
+    "attack/scapy/dos_rst_flood/L3/run03": "8bafdf1779bcb474aa898975ee5e0645706d48d03cf47f1d6b19f9245e424fc0",
+    "benign/scapy/http/high/run01": "201f472495190876a9858ec5da1b6cf0add722114d01d239e926a69daef6645f",
+    "benign/scapy/http/high/run02": "201f472495190876a9858ec5da1b6cf0add722114d01d239e926a69daef6645f",
+    "benign/scapy/http/high/run03": "201f472495190876a9858ec5da1b6cf0add722114d01d239e926a69daef6645f",
+    "benign/scapy/http/low/run01": "323817f5cd97a0ffd73401748a1288b8b18a8baf740cc2888320b720fd6378cb",
+    "benign/scapy/http/low/run02": "323817f5cd97a0ffd73401748a1288b8b18a8baf740cc2888320b720fd6378cb",
+    "benign/scapy/http/low/run03": "323817f5cd97a0ffd73401748a1288b8b18a8baf740cc2888320b720fd6378cb",
+    "benign/scapy/http/medium/run01": "ed334eb4177095e22f0a5494c0ebf4e9668f80bdc81420ae93bb1c367a078f16",
+    "benign/scapy/http/medium/run02": "ed334eb4177095e22f0a5494c0ebf4e9668f80bdc81420ae93bb1c367a078f16",
+    "benign/scapy/http/medium/run03": "ed334eb4177095e22f0a5494c0ebf4e9668f80bdc81420ae93bb1c367a078f16"
+  },
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "transformer_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/scapy/transformer.json",
+  "transformer_sha256": "258c13698ef8484882ddcdbfad640c2eeef1a35f8865862c37ccd053144f4931",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

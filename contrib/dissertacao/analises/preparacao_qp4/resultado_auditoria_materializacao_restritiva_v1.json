@@ -1,0 +1,320 @@
+{
+  "audit_id": "qp4_restrictive_label_materialization_audit_v1",
+  "audited_at_utc": "2026-09-10T00:41:25+00:00",
+  "audited_reports": 27,
+  "bytes": 2055999,
+  "errors": [],
+  "expected_reports": 27,
+  "included_rows": 19693,
+  "manifest_sha256": "2df2969d3cb397d205f828d3c3b4dde7596c1a82fc33b36e61f4101dc1ee8218",
+  "materialization_status": "completed",
+  "materialized_tasks": 15,
+  "pipeline_id": "qp4_restrictive_label_materialization_pilot_v1",
+  "reports": [
+    {
+      "bytes": 82000,
+      "identity": "attack/tshark/recon_port_scanner_aggressive/L1/run01",
+      "included_rows": 5604,
+      "kind": "materialized",
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 4924
+      },
+      "provenance_counts": {
+        "attacker_generated": 2826,
+        "indeterminate": 4924,
+        "target_response": 2778
+      },
+      "rows": 10528,
+      "status": "valid"
+    },
+    {
+      "identity": "attack/tshark/net_arp_spoof/L1/run01",
+      "kind": "structurally_unavailable",
+      "status": "valid"
+    },
+    {
+      "identity": "attack/tshark/web_sql_injection/L1/run01",
+      "kind": "structurally_unavailable",
+      "status": "valid"
+    },
+    {
+      "bytes": 20065,
+      "identity": "attack/tshark/bf_ssh/L1/run01",
+      "included_rows": 872,
+      "kind": "materialized",
+      "label_counts": {
+        "attack": 872,
+        "indeterminate": 322
+      },
+      "provenance_counts": {
+        "attacker_generated": 427,
+        "indeterminate": 322,
+        "target_response": 445
+      },
+      "rows": 1194,
+      "status": "valid"
+    },
+    {
+      "identity": "attack/tshark/exf_dns_tunneling/L1/run01",
+      "kind": "structurally_unavailable",
+      "status": "valid"
+    },
+    {
+      "bytes": 35290,
+      "identity": "attack/tshark/dos_syn_flood/L1/run01",
+      "included_rows": 1661,
+      "kind": "materialized",
+      "label_counts": {
+        "attack": 1661,
+        "indeterminate": 1535
+      },
+      "provenance_counts": {
+        "attacker_generated": 1317,
+        "indeterminate": 1535,
+        "target_response": 344
+      },
+      "rows": 3196,
+      "status": "valid"
+    },
+    {
+      "identity": "attack/tshark/iot_mqtt_lwt_abuse/L1/run01",
+      "kind": "structurally_unavailable",
+      "status": "valid"
+    },
+    {
+      "bytes": 81945,
+      "identity": "attack/scapy/recon_port_scanner_aggressive/L1/run01",
+      "included_rows": 5604,
+      "kind": "materialized",
+      "label_counts": {
+        "attack": 5604,
+        "indeterminate": 4924
+      },
+      "provenance_counts": {
+        "attacker_generated": 2826,
+        "indeterminate": 4924,
+        "target_response": 2778
+      },
+      "rows": 10528,
+      "status": "valid"
+    },
+    {
+      "identity": "attack/scapy/net_arp_spoof/L1/run01",
+      "kind": "structurally_unavailable",
+      "status": "valid"
+    },
+    {
+      "identity": "attack/scapy/web_sql_injection/L1/run01",
+      "kind": "structurally_unavailable",
+      "status": "valid"
+    },
+    {
+      "bytes": 19990,
+      "identity": "attack/scapy/bf_ssh/L1/run01",
+      "included_rows": 872,
+      "kind": "materialized",
+      "label_counts": {
+        "attack": 872,
+        "indeterminate": 322
+      },
+      "provenance_counts": {
+        "attacker_generated": 427,
+        "indeterminate": 322,
+        "target_response": 445
+      },
+      "rows": 1194,
+      "status": "valid"
+    },
+    {
+      "identity": "attack/scapy/exf_dns_tunneling/L1/run01",
+      "kind": "structurally_unavailable",
+      "status": "valid"
+    },
+    {
+      "bytes": 35217,
+      "identity": "attack/scapy/dos_syn_flood/L1/run01",
+      "included_rows": 1661,
+      "kind": "materialized",
+      "label_counts": {
+        "attack": 1661,
+        "indeterminate": 1535
+      },
+      "provenance_counts": {
+        "attacker_generated": 1317,
+        "indeterminate": 1535,
+        "target_response": 344
+      },
+      "rows": 3196,
+      "status": "valid"
+    },
+    {
+      "identity": "attack/scapy/iot_mqtt_lwt_abuse/L1/run01",
+      "kind": "structurally_unavailable",
+      "status": "valid"
+    },
+    {
+      "bytes": 475820,
+      "identity": "attack/ntlflowlyzer/recon_port_scanner_aggressive/L1/run01",
+      "included_rows": 1084,
+      "kind": "materialized",
+      "label_counts": {
+        "attack": 1084,
+        "indeterminate": 1641
+      },
+      "provenance_counts": {
+        "attacker_generated": 1084,
+        "indeterminate": 1641
+      },
+      "rows": 2725,
+      "status": "valid"
+    },
+    {
+      "identity": "attack/ntlflowlyzer/net_arp_spoof/L1/run01",
+      "kind": "structurally_unavailable",
+      "status": "valid"
+    },
+    {
+      "identity": "attack/ntlflowlyzer/web_sql_injection/L1/run01",
+      "kind": "structurally_unavailable",
+      "status": "valid"
+    },
+    {
+      "bytes": 302184,
+      "identity": "attack/ntlflowlyzer/bf_ssh/L1/run01",
+      "included_rows": 57,
+      "kind": "materialized",
+      "label_counts": {
+        "attack": 57,
+        "indeterminate": 133
+      },
+      "provenance_counts": {
+        "attacker_generated": 57,
+        "indeterminate": 133
+      },
+      "rows": 190,
+      "status": "valid"
+    },
+    {
+      "identity": "attack/ntlflowlyzer/exf_dns_tunneling/L1/run01",
+      "kind": "structurally_unavailable",
+      "status": "valid"
+    },
+    {
+      "bytes": 440132,
+      "identity": "attack/ntlflowlyzer/dos_syn_flood/L1/run01",
+      "included_rows": 1237,
+      "kind": "materialized",
+      "label_counts": {
+        "attack": 1237,
+        "indeterminate": 318
+      },
+      "provenance_counts": {
+        "attacker_generated": 1237,
+        "indeterminate": 318
+      },
+      "rows": 1555,
+      "status": "valid"
+    },
+    {
+      "identity": "attack/ntlflowlyzer/iot_mqtt_lwt_abuse/L1/run01",
+      "kind": "structurally_unavailable",
+      "status": "valid"
+    },
+    {
+      "bytes": 254590,
+      "identity": "benign/ntlflowlyzer/http/medium/run01",
+      "included_rows": 20,
+      "kind": "materialized",
+      "label_counts": {
+        "benign": 20
+      },
+      "provenance_counts": {
+        "benign_probe_or_client": 20
+      },
+      "rows": 20,
+      "status": "valid"
+    },
+    {
+      "bytes": 256624,
+      "identity": "benign/ntlflowlyzer/ssh/medium/run01",
+      "included_rows": 13,
+      "kind": "materialized",
+      "label_counts": {
+        "benign": 13,
+        "indeterminate": 2
+      },
+      "provenance_counts": {
+        "benign_probe_or_client": 13,
+        "indeterminate": 2
+      },
+      "rows": 15,
+      "status": "valid"
+    },
+    {
+      "bytes": 12327,
+      "identity": "benign/scapy/http/medium/run01",
+      "included_rows": 200,
+      "kind": "materialized",
+      "label_counts": {
+        "benign": 200
+      },
+      "provenance_counts": {
+        "benign_probe_or_client": 200
+      },
+      "rows": 200,
+      "status": "valid"
+    },
+    {
+      "bytes": 13672,
+      "identity": "benign/scapy/ssh/medium/run01",
+      "included_rows": 304,
+      "kind": "materialized",
+      "label_counts": {
+        "benign": 304,
+        "indeterminate": 72
+      },
+      "provenance_counts": {
+        "benign_probe_or_client": 304,
+        "indeterminate": 72
+      },
+      "rows": 376,
+      "status": "valid"
+    },
+    {
+      "bytes": 12402,
+      "identity": "benign/tshark/http/medium/run01",
+      "included_rows": 200,
+      "kind": "materialized",
+      "label_counts": {
+        "benign": 200
+      },
+      "provenance_counts": {
+        "benign_probe_or_client": 200
+      },
+      "rows": 200,
+      "status": "valid"
+    },
+    {
+      "bytes": 13741,
+      "identity": "benign/tshark/ssh/medium/run01",
+      "included_rows": 304,
+      "kind": "materialized",
+      "label_counts": {
+        "benign": 304,
+        "indeterminate": 72
+      },
+      "provenance_counts": {
+        "benign_probe_or_client": 304,
+        "indeterminate": 72
+      },
+      "rows": 376,
+      "status": "valid"
+    }
+  ],
+  "rows": 35493,
+  "schema_version": 1,
+  "status": "approved",
+  "summary_sha256": "71ebf89731758efe7fe56cdaeed76904913e7e421c68e87f9e552cbf76879beb",
+  "unavailable_attack_pairs": 12
+}

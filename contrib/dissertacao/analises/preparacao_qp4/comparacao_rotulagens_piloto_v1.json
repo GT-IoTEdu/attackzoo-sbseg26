@@ -1,0 +1,447 @@
+{
+  "artifacts": {
+    "permissive": {
+      "manifest": "analises/preparacao_qp4/execucoes/piloto_run01_v1/manifest.json",
+      "manifest_sha256": "009c33597110d81b9b79d1aaef5a3a9b638e2320ac999867e1ce4042f8a07972",
+      "summary": "analises/preparacao_qp4/execucoes/piloto_run01_v1/summary.json",
+      "summary_sha256": "f984bd3a5f48beb294bb925f92f95f6c155cb9fa696027802217e0d6a3809891"
+    },
+    "restrictive": {
+      "manifest": "analises/preparacao_qp4/execucoes/piloto_restritivo_run01_v1/manifest.json",
+      "manifest_sha256": "2df2969d3cb397d205f828d3c3b4dde7596c1a82fc33b36e61f4101dc1ee8218",
+      "summary": "analises/preparacao_qp4/execucoes/piloto_restritivo_run01_v1/summary.json",
+      "summary_sha256": "71ebf89731758efe7fe56cdaeed76904913e7e421c68e87f9e552cbf76879beb"
+    }
+  },
+  "attack_comparisons": [
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "condition": "attack_present",
+      "eligibility_decision": "eligible_after_aggregation",
+      "extractor": "tshark",
+      "identity": "attack/tshark/recon_port_scanner_aggressive/L1/run01",
+      "permissive_parquet_sha256": "0a33fdefad96f9530ee8dd04e549761d1e5de695349283c7b9d3d173e089f935",
+      "permissive_positive_rows": 7593,
+      "positive_sets_equal": false,
+      "predictors": {
+        "permissive": 8,
+        "removed": [
+          "_ws.col.protocol",
+          "ip.proto",
+          "tcp.dstport",
+          "tcp.srcport",
+          "udp.dstport",
+          "udp.srcport"
+        ],
+        "restrictive": 2
+      },
+      "removed_positive_rows": 1989,
+      "restrictive_parquet_sha256": "6b8f18f275e29d5adbf6d3ebd1dc2992f38be27925327ddfc4a1ebc49a510677",
+      "restrictive_positive_rows": 5604,
+      "retention_ratio": 0.7380482,
+      "rows": 10528,
+      "status": "coherent"
+    },
+    {
+      "attack_id": "net_arp_spoof",
+      "eligibility_decision": "structurally_unavailable_current_schema",
+      "extractor": "tshark",
+      "permissive_positive_rows": 282,
+      "restrictive_status": "structurally_unavailable",
+      "status": "not_comparable_restrictive_unavailable"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "eligibility_decision": "structurally_unavailable_current_schema",
+      "extractor": "tshark",
+      "permissive_positive_rows": 871,
+      "restrictive_status": "structurally_unavailable",
+      "status": "not_comparable_restrictive_unavailable"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "condition": "attack_present",
+      "eligibility_decision": "eligible_after_aggregation",
+      "extractor": "tshark",
+      "identity": "attack/tshark/bf_ssh/L1/run01",
+      "permissive_parquet_sha256": "4b6076460c39f45c1e45e35fe8979d42664e30df287eafd98a3c73a3a9cc2450",
+      "permissive_positive_rows": 872,
+      "positive_sets_equal": true,
+      "predictors": {
+        "permissive": 8,
+        "removed": [
+          "_ws.col.protocol",
+          "ip.proto",
+          "tcp.dstport",
+          "tcp.srcport",
+          "udp.dstport",
+          "udp.srcport"
+        ],
+        "restrictive": 2
+      },
+      "removed_positive_rows": 0,
+      "restrictive_parquet_sha256": "ffc94e86016f08b10cc744ca7520a58cba531ed64bc016e21c70cf4a9c132e32",
+      "restrictive_positive_rows": 872,
+      "retention_ratio": 1.0,
+      "rows": 1194,
+      "status": "coherent"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "eligibility_decision": "structurally_unavailable_current_schema",
+      "extractor": "tshark",
+      "permissive_positive_rows": 284,
+      "restrictive_status": "structurally_unavailable",
+      "status": "not_comparable_restrictive_unavailable"
+    },
+    {
+      "attack_id": "dos_syn_flood",
+      "condition": "attack_present",
+      "eligibility_decision": "eligible_direct",
+      "extractor": "tshark",
+      "identity": "attack/tshark/dos_syn_flood/L1/run01",
+      "permissive_parquet_sha256": "1061b394d8a5ef0b8b6e973e1cb7717f1021de5059c97a32bce9b9b4309c8401",
+      "permissive_positive_rows": 2308,
+      "positive_sets_equal": false,
+      "predictors": {
+        "permissive": 8,
+        "removed": [
+          "_ws.col.protocol",
+          "ip.proto",
+          "tcp.dstport",
+          "tcp.srcport",
+          "udp.dstport",
+          "udp.srcport"
+        ],
+        "restrictive": 2
+      },
+      "removed_positive_rows": 647,
+      "restrictive_parquet_sha256": "6169cfb370ef3feb0469dcf0d1664a955dd9e8511df14dcae58e1125eb9a6de1",
+      "restrictive_positive_rows": 1661,
+      "retention_ratio": 0.71967071,
+      "rows": 3196,
+      "status": "coherent"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "eligibility_decision": "structurally_unavailable_current_schema",
+      "extractor": "tshark",
+      "permissive_positive_rows": 2230,
+      "restrictive_status": "structurally_unavailable",
+      "status": "not_comparable_restrictive_unavailable"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "condition": "attack_present",
+      "eligibility_decision": "eligible_after_aggregation",
+      "extractor": "scapy",
+      "identity": "attack/scapy/recon_port_scanner_aggressive/L1/run01",
+      "permissive_parquet_sha256": "0b637f5d752a4f6557c298e98b99d91219ae6c522f84d48241b551e158b13b3d",
+      "permissive_positive_rows": 7576,
+      "positive_sets_equal": false,
+      "predictors": {
+        "permissive": 6,
+        "removed": [
+          "dst_port",
+          "ip_proto",
+          "l4",
+          "src_port"
+        ],
+        "restrictive": 2
+      },
+      "removed_positive_rows": 1972,
+      "restrictive_parquet_sha256": "9ff5b04401ac632633b6d3b654475313aba2a2f3b9eba3dd35f63739276390ec",
+      "restrictive_positive_rows": 5604,
+      "retention_ratio": 0.73970433,
+      "rows": 10528,
+      "status": "coherent"
+    },
+    {
+      "attack_id": "net_arp_spoof",
+      "eligibility_decision": "structurally_unavailable_current_schema",
+      "extractor": "scapy",
+      "permissive_positive_rows": 0,
+      "restrictive_status": "structurally_unavailable",
+      "status": "not_comparable_restrictive_unavailable"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "eligibility_decision": "structurally_unavailable_current_schema",
+      "extractor": "scapy",
+      "permissive_positive_rows": 871,
+      "restrictive_status": "structurally_unavailable",
+      "status": "not_comparable_restrictive_unavailable"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "condition": "attack_present",
+      "eligibility_decision": "eligible_after_aggregation",
+      "extractor": "scapy",
+      "identity": "attack/scapy/bf_ssh/L1/run01",
+      "permissive_parquet_sha256": "326a00d4e410c553a5f5ef604ab7817249fba8d921773bed305b98cc9d2d05a6",
+      "permissive_positive_rows": 872,
+      "positive_sets_equal": true,
+      "predictors": {
+        "permissive": 6,
+        "removed": [
+          "dst_port",
+          "ip_proto",
+          "l4",
+          "src_port"
+        ],
+        "restrictive": 2
+      },
+      "removed_positive_rows": 0,
+      "restrictive_parquet_sha256": "e383ff5b3b4552bda8e5cffd1a3fa8b787bab74f453264b46744b222cc556fb4",
+      "restrictive_positive_rows": 872,
+      "retention_ratio": 1.0,
+      "rows": 1194,
+      "status": "coherent"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "eligibility_decision": "structurally_unavailable_current_schema",
+      "extractor": "scapy",
+      "permissive_positive_rows": 284,
+      "restrictive_status": "structurally_unavailable",
+      "status": "not_comparable_restrictive_unavailable"
+    },
+    {
+      "attack_id": "dos_syn_flood",
+      "condition": "attack_present",
+      "eligibility_decision": "eligible_direct",
+      "extractor": "scapy",
+      "identity": "attack/scapy/dos_syn_flood/L1/run01",
+      "permissive_parquet_sha256": "fbc2393d1fa86506367d8a8c734baae16307d511746fd5448209f5324381c1fe",
+      "permissive_positive_rows": 2308,
+      "positive_sets_equal": false,
+      "predictors": {
+        "permissive": 6,
+        "removed": [
+          "dst_port",
+          "ip_proto",
+          "l4",
+          "src_port"
+        ],
+        "restrictive": 2
+      },
+      "removed_positive_rows": 647,
+      "restrictive_parquet_sha256": "f03fa9bee60ae00463bf74f2ff53c999f64296594d1992510e0e536628eb08a1",
+      "restrictive_positive_rows": 1661,
+      "retention_ratio": 0.71967071,
+      "rows": 3196,
+      "status": "coherent"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "eligibility_decision": "structurally_unavailable_current_schema",
+      "extractor": "scapy",
+      "permissive_positive_rows": 2230,
+      "restrictive_status": "structurally_unavailable",
+      "status": "not_comparable_restrictive_unavailable"
+    },
+    {
+      "attack_id": "recon_port_scanner_aggressive",
+      "eligibility_decision": "partial_protocol_after_reextraction_and_aggregation",
+      "extractor": "ntlflowlyzer",
+      "restrictive_status": "completed",
+      "status": "not_comparable_missing_permissive_track"
+    },
+    {
+      "attack_id": "net_arp_spoof",
+      "eligibility_decision": "structurally_unavailable_current_schema",
+      "extractor": "ntlflowlyzer",
+      "restrictive_status": "structurally_unavailable",
+      "status": "not_comparable_missing_permissive_track"
+    },
+    {
+      "attack_id": "web_sql_injection",
+      "eligibility_decision": "structurally_unavailable_current_schema",
+      "extractor": "ntlflowlyzer",
+      "restrictive_status": "structurally_unavailable",
+      "status": "not_comparable_missing_permissive_track"
+    },
+    {
+      "attack_id": "bf_ssh",
+      "eligibility_decision": "eligible_after_aggregation",
+      "extractor": "ntlflowlyzer",
+      "restrictive_status": "completed",
+      "status": "not_comparable_missing_permissive_track"
+    },
+    {
+      "attack_id": "exf_dns_tunneling",
+      "eligibility_decision": "structurally_unavailable_current_schema",
+      "extractor": "ntlflowlyzer",
+      "restrictive_status": "structurally_unavailable",
+      "status": "not_comparable_missing_permissive_track"
+    },
+    {
+      "attack_id": "dos_syn_flood",
+      "eligibility_decision": "eligible_direct",
+      "extractor": "ntlflowlyzer",
+      "restrictive_status": "completed",
+      "status": "not_comparable_missing_permissive_track"
+    },
+    {
+      "attack_id": "iot_mqtt_lwt_abuse",
+      "eligibility_decision": "structurally_unavailable_current_schema",
+      "extractor": "ntlflowlyzer",
+      "restrictive_status": "structurally_unavailable",
+      "status": "not_comparable_missing_permissive_track"
+    }
+  ],
+  "attack_status_counts": {
+    "coherent": 6,
+    "not_comparable_missing_permissive_track": 7,
+    "not_comparable_restrictive_unavailable": 8
+  },
+  "benign_comparisons": [
+    {
+      "benign_sets_equal": true,
+      "condition": "benign_control",
+      "extractor": "tshark",
+      "identity": "benign/tshark/http/medium/run01",
+      "permissive_benign_rows": 200,
+      "permissive_parquet_sha256": "b86a75a3367f7546bd1efb623855820ee160bb7905fb02447a68899a26e016f6",
+      "predictors": {
+        "permissive": 8,
+        "removed": [
+          "_ws.col.protocol",
+          "ip.proto",
+          "tcp.dstport",
+          "tcp.srcport",
+          "udp.dstport",
+          "udp.srcport"
+        ],
+        "restrictive": 2
+      },
+      "restrictive_benign_rows": 200,
+      "restrictive_parquet_sha256": "4ba938a8fe426f89ac9aded5b601e753fef3880d55d0fcc3ec5161ebf7d2dedd",
+      "rows": 200,
+      "service_id": "http",
+      "status": "coherent"
+    },
+    {
+      "benign_sets_equal": true,
+      "condition": "benign_control",
+      "extractor": "tshark",
+      "identity": "benign/tshark/ssh/medium/run01",
+      "permissive_benign_rows": 304,
+      "permissive_parquet_sha256": "b30a15a3853e6231b6928f99afc7b87ef4ccd739acf48531361a007059fdcfee",
+      "predictors": {
+        "permissive": 8,
+        "removed": [
+          "_ws.col.protocol",
+          "ip.proto",
+          "tcp.dstport",
+          "tcp.srcport",
+          "udp.dstport",
+          "udp.srcport"
+        ],
+        "restrictive": 2
+      },
+      "restrictive_benign_rows": 304,
+      "restrictive_parquet_sha256": "eb28654111264d88aaeeffe3c5d17f4a757569c62d4037aacdf96f9dd5a0e776",
+      "rows": 376,
+      "service_id": "ssh",
+      "status": "coherent"
+    },
+    {
+      "benign_sets_equal": true,
+      "condition": "benign_control",
+      "extractor": "scapy",
+      "identity": "benign/scapy/http/medium/run01",
+      "permissive_benign_rows": 200,
+      "permissive_parquet_sha256": "b6f54fbba17e43fb34593abee8010b20a1e381c7b2eb22af447f832ba32d4a79",
+      "predictors": {
+        "permissive": 6,
+        "removed": [
+          "dst_port",
+          "ip_proto",
+          "l4",
+          "src_port"
+        ],
+        "restrictive": 2
+      },
+      "restrictive_benign_rows": 200,
+      "restrictive_parquet_sha256": "5e500f1b7a3f1701ecf040f16c3074543c07ca8777ff8ff5fbb98a761576d988",
+      "rows": 200,
+      "service_id": "http",
+      "status": "coherent"
+    },
+    {
+      "benign_sets_equal": true,
+      "condition": "benign_control",
+      "extractor": "scapy",
+      "identity": "benign/scapy/ssh/medium/run01",
+      "permissive_benign_rows": 304,
+      "permissive_parquet_sha256": "f36860bd46626a7d43c1f0366c1578c3114bd90a5e59b54198efd7e9ab647b8f",
+      "predictors": {
+        "permissive": 6,
+        "removed": [
+          "dst_port",
+          "ip_proto",
+          "l4",
+          "src_port"
+        ],
+        "restrictive": 2
+      },
+      "restrictive_benign_rows": 304,
+      "restrictive_parquet_sha256": "34315f9e07dd71ba1537e6554c80ffdd1fe6464ccb0cc4975906427db3cbdaa2",
+      "rows": 376,
+      "service_id": "ssh",
+      "status": "coherent"
+    },
+    {
+      "extractor": "ntlflowlyzer",
+      "restrictive_status": "completed",
+      "service_id": "http",
+      "status": "not_comparable_missing_permissive_track"
+    },
+    {
+      "extractor": "ntlflowlyzer",
+      "restrictive_status": "completed",
+      "service_id": "ssh",
+      "status": "not_comparable_missing_permissive_track"
+    }
+  ],
+  "benign_status_counts": {
+    "coherent": 4,
+    "not_comparable_missing_permissive_track": 2
+  },
+  "comparison_id": "qp4_permissive_restrictive_paired_comparison_pilot_v1",
+  "errors": [],
+  "generated_at_utc": "2026-09-10T00:40:27+00:00",
+  "guard_snapshot": {
+    "available_memory_gib": 52.0260124206543,
+    "free_gib": 3298.9202270507812,
+    "load1": 0.3837890625,
+    "load15": 0.21923828125,
+    "load5": 0.28173828125,
+    "max_load1": 30.0,
+    "max_output_gib": 0.1,
+    "max_process_rss_gib": 4.0,
+    "max_used_memory_percent": 85.0,
+    "min_available_memory_gib": 8.0,
+    "min_free_gib": 256.0,
+    "ok": true,
+    "output_bytes": 6339193,
+    "output_gib": 0.005903833545744419,
+    "process_rss_gib": 0.10116958618164062,
+    "reason": "",
+    "timestamp_utc": "2026-09-10T00:40:26+00:00",
+    "used_memory_percent": 17.123932177327944
+  },
+  "matrix": "analises/preparacao_qp4/matriz_elegibilidade_rotulagem_restritiva_v1.csv",
+  "matrix_sha256": "d06be18345205b51defc07b5687fe4553246ebe0a3766479e913e5b65035ad83",
+  "mechanism_sha256": "aa829062c0c4198ecc8f6e10c9e978e6e992d2dba338e6ce8f1b36e52f5f0ae5",
+  "plan": "analises/preparacao_qp4/plano_comparacao_rotulagens_piloto_v1.json",
+  "plan_sha256": "a96c02fcd468ce0e2b7d2a56278c66ec1e04878a12c65617d89117cd728cd0cb",
+  "schema_version": 1,
+  "status": "approved",
+  "test_protection": {
+    "development_only": true,
+    "protected_test_accessed": false,
+    "validation_accessed": false
+  }
+}

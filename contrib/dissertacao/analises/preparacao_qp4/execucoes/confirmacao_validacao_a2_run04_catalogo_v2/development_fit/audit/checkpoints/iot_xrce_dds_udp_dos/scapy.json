@@ -1,0 +1,61 @@
+{
+  "audited_at_utc": "2026-10-05T00:17:12+00:00",
+  "auditor_sha256": "d71844298ce845b4ae3e19853cab95b666cfacafb2b5b0fca8ca3b1eb265ce8d",
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "candidates": [
+    {
+      "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+      "logical_status": "alias_of_full_reference",
+      "model_id": "candidate-9de249b3ffa1885c",
+      "status": "approved"
+    }
+  ],
+  "development_only_fit": true,
+  "errors": [],
+  "file_fingerprints": [
+    {
+      "bytes": 6076,
+      "mtime_ns": 1791157653601545382,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/checkpoint.json"
+    },
+    {
+      "bytes": 1846,
+      "mtime_ns": 1791157653578545305,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/model_records/candidate-9de249b3ffa1885c.json"
+    },
+    {
+      "bytes": 1920,
+      "mtime_ns": 1791157653572545285,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/model_records/full_reference.json"
+    },
+    {
+      "bytes": 78517,
+      "mtime_ns": 1791157653537545169,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/models/full_reference.joblib"
+    },
+    {
+      "bytes": 14718,
+      "mtime_ns": 1791157632745476093,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/transformer.json"
+    }
+  ],
+  "fit_manifest_sha256": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+  "fitter_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "full_reference": {
+    "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+    "model_id": "full_reference",
+    "model_semantic_sha256": "d044f3cfbdabba497c5d5230ad9c059de73b64023d9004468c1a3904fabbd0ce",
+    "model_sha256": "37fb99c4d7d026192a4edfc300c8b2fad7ab56a220ce482a67d8e893f784a146",
+    "status": "approved",
+    "training_matrix_sha256": "68b39f33fbe6d285a771e93f9df31ffc834bdafce83a7cec617b9109b8c521dd"
+  },
+  "pair_checkpoint_sha256": "ab796f42e33ea11332cbc0f3e733215f034ef2445c3edf004a1f73ff8f7dbc94",
+  "pair_identity": "iot_xrce_dds_udp_dos/scapy",
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "approved",
+  "transformer_sha256": "2159b5da861c9a00a90b8780e6487ae5e98d899ffea87462d1754f78023141f0",
+  "validation_values_accessed": false
+}

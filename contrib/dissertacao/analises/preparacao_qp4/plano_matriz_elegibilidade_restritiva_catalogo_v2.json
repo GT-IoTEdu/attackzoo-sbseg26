@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "plan_id": "qp4_restrictive_label_eligibility_catalog_v2",
+  "status": "frozen_before_evidence_inventory",
+  "frozen_on": "2026-09-12",
+  "objective": "Classify the restrictive-label eligibility of the complete catalog as 60 attacks x 3 independent extractor tracks without using validation or protected-test evidence.",
+  "scope": {
+    "campaign_id": "all_5runs_4levels",
+    "catalog_attacks": 60,
+    "extractors": [
+      "tshark",
+      "scapy",
+      "ntlflowlyzer"
+    ],
+    "expected_attack_extractor_pairs": 180,
+    "observational_level": "L1",
+    "development_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "validation_run": "run04",
+    "protected_test_run": "run05",
+    "decision_unit": "attack_extractor_pair",
+    "level_interpretation": "Eligibility describes whether the extractor representation can support a restrictive semantic rule. L1/run01-run03 are the only observational evidence used to decide it; later materialization may apply the frozen decision to other levels without reopening eligibility.",
+    "out_of_scope": [
+      "aggregation threshold selection",
+      "extractor enrichment or re-extraction",
+      "Parquet materialization",
+      "classifier fitting or evaluation",
+      "feature selection or ranking",
+      "validation on run04",
+      "final testing on run05"
+    ]
+  },
+  "attackzoo": {
+    "root": "../attackzoo-sbseg26",
+    "revision": "793f5d888901762831fe6e06696b96786e5211ab",
+    "catalog_path": "docker/attackers",
+    "campaign_path": "experiments/all_5runs_4levels"
+  },
+  "normative_inputs": [
+    {
+      "path": "protocolo/taxonomia_ataques.csv",
+      "sha256": "d6259297e84a6dcbfecd388599625121fa53e61879afd2c035c8539e2b3d96fe",
+      "role": "canonical 60-attack taxonomy and family/service mapping"
+    },
+    {
+      "path": "protocolo/configuracao_analitica_v1.json",
+      "sha256": "f5cf164c78f2d839e3026d223e5ee2da2717e5b54f89400fc97a1e65293d79e9",
+      "role": "frozen split, extractor and labeling protocol"
+    },
+    {
+      "path": "analises/dicionarios_atributos/esquemas_atributos.json",
+      "sha256": "a97a8b2d374852de18ed5d043479a931ea1753e2d40b082ff95cfa0aff3a8c54",
+      "role": "observed extractor schemas"
+    },
+    {
+      "path": "analises/ntlflowlyzer/matriz_elegibilidade.json",
+      "sha256": "835db632206929fcdc19902ddf69eb2abab1cb8967f57e7c89df5cbccbee39f2",
+      "role": "frozen NTLFlowLyzer transport-level eligibility evidence"
+    },
+    {
+      "path": "analises/ntlflowlyzer/regras_protocolos.json",
+      "sha256": "e9cf46dee652a99fe0ad6028bd66b5a8353ee1a1f1049e64d0fcad7ae3b00f17",
+      "role": "attack protocol decisions derived from generator implementations"
+    },
+    {
+      "path": "analises/preparacao_qp4/matriz_elegibilidade_rotulagem_restritiva_v1.csv",
+      "sha256": "d06be18345205b51defc07b5687fe4553246ebe0a3766479e913e5b65035ad83",
+      "role": "21-pair pilot compatibility baseline"
+    },
+    {
+      "path": "analises/preparacao_qp4/manifesto_matriz_rotulagem_restritiva_v1.json",
+      "sha256": "7988dea91ce51d8d488090b0ca083081217091de1ddf3683021e9692cf993c1c",
+      "role": "pilot decision provenance"
+    },
+    {
+      "path": "analises/preparacao_qp4/resultado_auditoria_piloto_v1.json",
+      "sha256": "73e43ed529382074244aba830d73eea4ec98c1030e0a0091ca762896748525a1",
+      "role": "pilot extraction and schema quality evidence"
+    }
+  ],
+  "decision_basis": {
+    "allowed": [
+      "attack.yaml declarations",
+      "attack generator and entrypoint implementations at the frozen AttackZoo revision",
+      "meta.json parameters and timing from L1/run01-run03",
+      "extractor fields and protocol observations from L1/run01-run03",
+      "frozen extractor schema and quality evidence",
+      "frozen NTLFlowLyzer transport-level eligibility"
+    ],
+    "forbidden": [
+      "classification metrics",
+      "feature rankings",
+      "model predictions",
+      "validation results from run04",
+      "protected-test results from run05",
+      "IDS detection results",
+      "manual promotion based only on port, time window or attack identity"
+    ],
+    "principle": "The generator semantics establish what constitutes attack evidence; development observations verify that the required representation exists but do not replace semantic evidence."
+  },
+  "decision_model": {
+    "states": {
+      "eligible_direct": "The current extractor unit contains direction and a deterministic attack signature without cross-row aggregation.",
+      "eligible_after_aggregation": "The current fields are sufficient only after grouping packets, frames or flows; thresholds must be frozen later using development data only.",
+      "partial_protocol_direct": "A declared subset of the attack is represented and directly identifiable; omitted protocol components must remain explicit and must not be imputed.",
+      "partial_protocol_after_reextraction_and_aggregation": "A declared subset can be represented only after explicit partial re-extraction and aggregation; omitted components remain outside the track.",
+      "structurally_unavailable_current_schema": "Essential protocol or semantic evidence is absent from the current extractor representation."
+    },
+    "transport_support_values": [
+      "full",
+      "partial",
+      "none"
+    ],
+    "required_matrix_fields": [
+      "attack_id",
+      "family_id",
+      "extractor",
+      "sample_unit",
+      "transport_support",
+      "development_runs_checked",
+      "available_evidence",
+      "missing_evidence",
+      "decision",
+      "aggregation_required",
+      "reextraction_required",
+      "enrichment_required",
+      "candidate_rule",
+      "limitations",
+      "evidence_files"
+    ],
+    "consistency_rules": [
+      "eligible_direct requires aggregation_required=false and transport_support=full",
+      "eligible_after_aggregation requires aggregation_required=true and transport_support=full",
+      "partial_protocol_direct requires aggregation_required=false and transport_support=partial",
+      "partial_protocol_after_reextraction_and_aggregation requires aggregation_required=true, reextraction_required=true and transport_support=partial",
+      "structurally_unavailable_current_schema must not define an executable restrictive rule",
+      "enrichment_required describes a future path and never makes the current pair materializable"
+    ]
+  },
+  "pilot_compatibility": {
+    "baseline_pairs": 21,
+    "required": true,
+    "policy": "All pilot pairs must preserve their v1 decisions and evidence meaning. Any change requires an explicit versioned deviation record and blocks automatic freezing.",
+    "legacy_state_mapping": {
+      "eligible_direct": "eligible_direct",
+      "eligible_after_aggregation": "eligible_after_aggregation",
+      "partial_protocol_after_reextraction_and_aggregation": "partial_protocol_after_reextraction_and_aggregation",
+      "structurally_unavailable_current_schema": "structurally_unavailable_current_schema"
+    }
+  },
+  "protection": {
+    "development_only": true,
+    "allowed_source_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "validation_accessed": false,
+    "protected_test_accessed": false,
+    "controller_requirements": [
+      "Expose no CLI option that accepts run04 or run05.",
+      "Reject any resolved observational source whose run component is not run01, run02 or run03.",
+      "Record every observational source path and SHA-256 in the evidence inventory.",
+      "Fail closed if the analytical protocol, taxonomy, schemas, NTL evidence or AttackZoo revision differs from this plan.",
+      "Report run04 and run05 as protection metadata only; never open their meta.json, PCAP or extractor artifacts."
+    ]
+  },
+  "planned_outputs": {
+    "evidence_inventory": "analises/preparacao_qp4/inventario_evidencias_elegibilidade_catalogo_v2.json",
+    "matrix_csv": "analises/preparacao_qp4/matriz_elegibilidade_rotulagem_restritiva_catalogo_v2.csv",
+    "matrix_report": "analises/preparacao_qp4/MATRIZ_ELEGIBILIDADE_ROTULAGEM_RESTRITIVA_CATALOGO_V2.md",
+    "matrix_manifest": "analises/preparacao_qp4/manifesto_matriz_elegibilidade_restritiva_catalogo_v2.json",
+    "audit_result": "analises/preparacao_qp4/resultado_auditoria_matriz_elegibilidade_restritiva_catalogo_v2.json"
+  },
+  "workflow_gates": [
+    {
+      "gate": "preflight",
+      "requirement": "The analytical protocol validates, the taxonomy has exactly 60 unique attacks, both repositories are clean and the AttackZoo revision and all normative hashes match."
+    },
+    {
+      "gate": "inventory",
+      "requirement": "All 60 attacks have development evidence records for run01-run03, with every source hashed and no protected run accessed."
+    },
+    {
+      "gate": "pilot_compatibility",
+      "requirement": "The 21 pilot pairs reproduce their frozen v1 decision semantics without an undocumented deviation."
+    },
+    {
+      "gate": "family_review",
+      "requirement": "Every family review has three extractor decisions per attack and no unresolved mandatory field."
+    },
+    {
+      "gate": "matrix_freeze",
+      "requirement": "The matrix contains exactly 180 unique attack-extractor pairs, 60 per extractor and three per taxonomy attack."
+    },
+    {
+      "gate": "independent_audit",
+      "requirement": "All structural, semantic consistency, provenance, compatibility and split-protection checks pass."
+    }
+  ],
+  "freeze_policy": {
+    "preserve_v1_artifacts": true,
+    "v2_plan_changes_require_new_hash_and_documented_reason": true,
+    "protocol_reference_update": "Only after the completed v2 matrix passes its independent audit.",
+    "next_stage": "Freeze any new aggregation thresholds and enrichment decisions before materializing restrictive labels for development."
+  }
+}

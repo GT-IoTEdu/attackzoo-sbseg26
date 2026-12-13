@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "plan_id": "qp4_restrictive_analytical_consolidation_preprocessing_catalog_v2",
+  "status": "frozen_before_analytical_inventory",
+  "frozen_on": "2026-09-27",
+  "objective": "Freeze the development-only logical consolidation, leakage controls, deterministic sampling and preprocessing contract for the 63 materializable restrictive attack-extractor pairs before descriptive characterization or A2 feature selection.",
+  "normative_inputs": [
+    {
+      "path": "protocolo/configuracao_analitica_v1.json",
+      "sha256": "f5cf164c78f2d839e3026d223e5ee2da2717e5b54f89400fc97a1e65293d79e9",
+      "role": "frozen QP4 split, preprocessing, selection and stability contract"
+    },
+    {
+      "path": "protocolo/taxonomia_ataques.csv",
+      "sha256": "d6259297e84a6dcbfecd388599625121fa53e61879afd2c035c8539e2b3d96fe",
+      "role": "frozen attack and family taxonomy"
+    },
+    {
+      "path": "analises/preparacao_qp4/regras_parametros_restritivos_catalogo_v2.json",
+      "sha256": "1e5cf3f0a19a8dcab50d93deedcc35eeb3e93029602deed931d0c2b8723188df",
+      "role": "63 frozen label rules and rule-derived leakage dependencies"
+    },
+    {
+      "path": "analises/preparacao_qp4/inventario_fontes_regras_parametros_catalogo_v2.json",
+      "sha256": "70c85bfc932fff3ff2a50d7b361b7448638bfc04b74f8b12799058c98db4229a",
+      "role": "63 pair identities and matched benign services"
+    },
+    {
+      "path": "analises/preparacao_qp4/plano_materializacao_restritiva_catalogo_v2.json",
+      "sha256": "7c50db65cebc36754d28772d4d2d2bbe79e0ac09d709bc034ab7ce7786939db4",
+      "role": "L1 row-attribution and predictor-removal contract"
+    },
+    {
+      "path": "analises/preparacao_qp4/resultado_auditoria_materializacao_restritiva_catalogo_v2.json",
+      "sha256": "0e2316510724834431e488447ac8606bcb6010ea63fc96344b6adc7b83d61211",
+      "role": "approved L1 development materialization gate"
+    },
+    {
+      "path": "analises/preparacao_qp4/plano_extensao_niveis_desenvolvimento_catalogo_v2.json",
+      "sha256": "7057d0ea000a099d703147f8be89346c01b850e9d218bf932702de6bb9552e50",
+      "role": "frozen L2/L3 extension contract"
+    },
+    {
+      "path": "analises/preparacao_qp4/resultado_auditoria_materializacao_restritiva_niveis_catalogo_v2.json",
+      "sha256": "4372de96a14cf5664b301efd874efd4856c80fbe4fe326114276f97349d11a1e",
+      "role": "approved L2/L3 development materialization gate"
+    }
+  ],
+  "scope": {
+    "label_scheme": "restrictive",
+    "development_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "attack_levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "extractors": [
+      "ntlflowlyzer",
+      "scapy",
+      "tshark"
+    ],
+    "sample_units_remain_separate": true,
+    "materializable_attacks": 24,
+    "materializable_pairs": 63,
+    "pairs_by_extractor": {
+      "ntlflowlyzer": 15,
+      "scapy": 24,
+      "tshark": 24
+    },
+    "covered_families": {
+      "denial_of_service_impact": {
+        "attacks": 8,
+        "pairs": 22
+      },
+      "iot_protocol_attacks": {
+        "attacks": 6,
+        "pairs": 14
+      },
+      "reconnaissance_discovery": {
+        "attacks": 8,
+        "pairs": 21
+      },
+      "remote_access_brute_force": {
+        "attacks": 2,
+        "pairs": 6
+      }
+    },
+    "structurally_unavailable_pairs_excluded": 117,
+    "physical_attack_parquets": 567,
+    "physical_benign_parquets": 189,
+    "physical_input_parquets": 756,
+    "logical_individual_analysis_cells": 567,
+    "audited_input_rows": 421540364,
+    "audited_included_rows": 350484860,
+    "audited_input_bytes": 3420810109
+  },
+  "data_contract": {
+    "attack_roots": {
+      "L1": "analises/preparacao_qp4/execucoes/materializacao_restritiva_catalogo_v2_development",
+      "L2_L3": "analises/preparacao_qp4/execucoes/materializacao_restritiva_catalogo_v2_development_levels"
+    },
+    "benign_root": "analises/preparacao_qp4/execucoes/materializacao_restritiva_catalogo_v2_development",
+    "physical_artifact_policy": "Reference approved Parquets in place; do not concatenate or duplicate physical data during inventory.",
+    "attack_identity": "attack/{extractor}/{attack_id}/{level}/{run_id}",
+    "benign_identity": "benign/{extractor}/{matched_benign_service}/{profile}/{run_id}",
+    "comparison_identity": "{attack_id}/{extractor}/{level}/{run_id}",
+    "comparison_membership": {
+      "positive": "Exactly one attack artifact with the comparison attack, extractor, level and run.",
+      "negative": "Exactly three benign artifacts, low/medium/high, with the pair's frozen matched service, extractor and the same run.",
+      "cross_run_pooling": false,
+      "cross_extractor_pooling": false,
+      "benign_reuse": "The same approved benign artifact may be referenced by multiple attacks and levels, but is never copied and receives comparison-local weights."
+    },
+    "supervised_rows": "Use only rows where analysis_included=true; attack artifacts contribute row_label=attack and benign artifacts contribute row_label=benign.",
+    "quality_rows": "Retain counts and quality diagnostics for all rows, including row_label=indeterminate, without admitting them to supervised fitting.",
+    "integrity": "Every inventory entry must match the approved report identity, row count, byte size, output SHA-256 and schema SHA-256."
+  },
+  "predictor_contract": {
+    "primary_view": "restrictive_rule_orthogonal",
+    "purpose": "Prevent direct or deterministic reconstruction of the rule that produced row_label while preserving non-identifying traffic measurements.",
+    "global_non_predictor_columns": [
+      "source_row_number",
+      "source_part",
+      "time_relative_seconds",
+      "phase",
+      "condition",
+      "provenance",
+      "row_label",
+      "label_scheme",
+      "analysis_included",
+      "attack_id",
+      "family_id",
+      "level",
+      "run_id",
+      "campaign_id",
+      "service_id",
+      "benign_profile",
+      "extractor",
+      "eligibility_decision",
+      "rule_group",
+      "rule_identity",
+      "rule_sha256"
+    ],
+    "already_removed_by_materialization": [
+      "absolute timestamps",
+      "absolute IP and MAC addresses",
+      "source and destination ports",
+      "protocol identifiers",
+      "flow identifiers",
+      "file paths and hashes"
+    ],
+    "label_dependency_exclusions": [
+      {
+        "extractor": "ntlflowlyzer",
+        "rule_group": "connection_attempt_burst",
+        "patterns": [
+          "*syn_flag*"
+        ],
+        "rationale": "SYN presence defines connection starts."
+      },
+      {
+        "extractor": "ntlflowlyzer",
+        "rule_group": "destination_port_diversity",
+        "patterns": [
+          "*syn_flag*"
+        ],
+        "rationale": "NTL port diversity counts only forward SYN-starting flows."
+      },
+      {
+        "extractor": "ntlflowlyzer",
+        "rule_group": "direct_tcp_flag_signature",
+        "patterns": [
+          "*flag*"
+        ],
+        "rationale": "TCP flag counts and percentages deterministically expose direct FIN/PSH/RST/SYN label predicates."
+      },
+      {
+        "extractor": "ntlflowlyzer",
+        "rule_group": "service_enumeration_burst",
+        "patterns": [
+          "*syn_flag*"
+        ],
+        "rationale": "The connection-start component uses forward SYN presence."
+      },
+      {
+        "extractor": "ntlflowlyzer",
+        "rule_group": "short_connection_activity",
+        "patterns": [
+          "duration",
+          "*syn_flag*"
+        ],
+        "rationale": "Flow duration and SYN presence define short connection starts."
+      },
+      {
+        "extractor": "ntlflowlyzer",
+        "rule_group": "slow_connection_pressure",
+        "patterns": [
+          "duration",
+          "*syn_flag*"
+        ],
+        "rationale": "Flow duration and SYN presence define overlapping open connections."
+      },
+      {
+        "extractor": "scapy",
+        "rule_group": "connection_attempt_burst",
+        "patterns": [
+          "tcp_flags"
+        ],
+        "rationale": "TCP SYN flags define connection starts."
+      },
+      {
+        "extractor": "scapy",
+        "rule_group": "destination_host_diversity",
+        "patterns": [],
+        "rationale": "All label-defining addresses and protocol fields were already removed."
+      },
+      {
+        "extractor": "scapy",
+        "rule_group": "destination_port_diversity",
+        "patterns": [],
+        "rationale": "All label-defining addresses, ports and protocol fields were already removed."
+      },
+      {
+        "extractor": "scapy",
+        "rule_group": "direct_tcp_flag_signature",
+        "patterns": [
+          "tcp_flags"
+        ],
+        "rationale": "TCP flags deterministically expose the direct label predicate."
+      },
+      {
+        "extractor": "scapy",
+        "rule_group": "fixed_size_datagram_flood",
+        "patterns": [
+          "frame_len"
+        ],
+        "rationale": "Frame length defines the modal-size window statistic."
+      },
+      {
+        "extractor": "scapy",
+        "rule_group": "large_datagram_pressure",
+        "patterns": [
+          "frame_len"
+        ],
+        "rationale": "Frame length and the 1220-byte threshold directly define contributors."
+      },
+      {
+        "extractor": "scapy",
+        "rule_group": "request_burst",
+        "patterns": [],
+        "rationale": "All label-defining direction, UDP and service-port fields were already removed."
+      },
+      {
+        "extractor": "scapy",
+        "rule_group": "service_enumeration_burst",
+        "patterns": [
+          "tcp_flags"
+        ],
+        "rationale": "The connection-start component uses TCP SYN flags."
+      },
+      {
+        "extractor": "scapy",
+        "rule_group": "short_connection_activity",
+        "patterns": [
+          "tcp_flags"
+        ],
+        "rationale": "TCP flags define connection start and close events."
+      },
+      {
+        "extractor": "scapy",
+        "rule_group": "slow_connection_pressure",
+        "patterns": [
+          "tcp_flags"
+        ],
+        "rationale": "TCP flags define connection start and close events."
+      },
+      {
+        "extractor": "scapy",
+        "rule_group": "volumetric_packet_rate",
+        "patterns": [],
+        "rationale": "All label-defining direction, protocol and service-port fields were already removed."
+      },
+      {
+        "extractor": "tshark",
+        "rule_group": "connection_attempt_burst",
+        "patterns": [
+          "tcp.flags"
+        ],
+        "rationale": "TCP SYN flags define connection starts."
+      },
+      {
+        "extractor": "tshark",
+        "rule_group": "destination_host_diversity",
+        "patterns": [],
+        "rationale": "All label-defining addresses and protocol fields were already removed."
+      },
+      {
+        "extractor": "tshark",
+        "rule_group": "destination_port_diversity",
+        "patterns": [],
+        "rationale": "All label-defining addresses, ports and protocol fields were already removed."
+      },
+      {
+        "extractor": "tshark",
+        "rule_group": "direct_tcp_flag_signature",
+        "patterns": [
+          "tcp.flags"
+        ],
+        "rationale": "TCP flags deterministically expose the direct label predicate."
+      },
+      {
+        "extractor": "tshark",
+        "rule_group": "fixed_size_datagram_flood",
+        "patterns": [
+          "frame.len"
+        ],
+        "rationale": "Frame length defines the modal-size window statistic."
+      },
+      {
+        "extractor": "tshark",
+        "rule_group": "large_datagram_pressure",
+        "patterns": [
+          "frame.len"
+        ],
+        "rationale": "Frame length and the 1220-byte threshold directly define contributors."
+      },
+      {
+        "extractor": "tshark",
+        "rule_group": "request_burst",
+        "patterns": [],
+        "rationale": "All label-defining direction, UDP and service-port fields were already removed."
+      },
+      {
+        "extractor": "tshark",
+        "rule_group": "service_enumeration_burst",
+        "patterns": [
+          "tcp.flags"
+        ],
+        "rationale": "The connection-start component uses TCP SYN flags."
+      },
+      {
+        "extractor": "tshark",
+        "rule_group": "short_connection_activity",
+        "patterns": [
+          "tcp.flags"
+        ],
+        "rationale": "TCP flags define connection start and close events."
+      },
+      {
+        "extractor": "tshark",
+        "rule_group": "slow_connection_pressure",
+        "patterns": [
+          "tcp.flags"
+        ],
+        "rationale": "TCP flags define connection start and close events."
+      },
+      {
+        "extractor": "tshark",
+        "rule_group": "volumetric_packet_rate",
+        "patterns": [],
+        "rationale": "All label-defining direction, protocol and service-port fields were already removed."
+      }
+    ],
+    "pattern_semantics": "Case-sensitive fnmatch over the exact Parquet column name.",
+    "empty_primary_view_policy": "Record not_analyzable_after_leakage_control; never restore an excluded predictor.",
+    "small_feature_space_policy": "For a requested top-k larger than the retained predictor count, report effective_k=min(k,p) and never duplicate features.",
+    "diagnostic_view": "A non-primary restrictive_nonidentifier view may retain rule-dependent predictors only to quantify label circularity; it cannot support the principal ranking or stability claim."
+  },
+  "preprocessing_contract": {
+    "fit_scope": "Each attack-extractor-level-run analysis cell is transformed independently using only its attack artifact and the three same-run matched benign profiles.",
+    "operation_order": [
+      "Select analysis_included rows and preserve case identity outside the predictor matrix.",
+      "Remove global non-predictors and pair-specific label dependencies.",
+      "Convert positive and negative infinity to missing.",
+      "Drop predictors with missing fraction greater than or equal to 0.99 in the cell.",
+      "For numeric predictors, fit the median in the cell and add a missing indicator only when at least one fit row is missing.",
+      "For categorical predictors, fit the mode in the cell and reserve explicit category unknown; no categorical predictor is currently expected in the restrictive materialization.",
+      "After imputation, drop zero-variance predictors and predictors whose dominant value fraction is greater than or equal to 0.995.",
+      "Apply deterministic sampling and comparison-local case weights without splitting rows of a case."
+    ],
+    "missing_fraction_drop_greater_or_equal": 0.99,
+    "dominant_fraction_drop_greater_or_equal": 0.995,
+    "drop_zero_variance": true,
+    "numeric_imputation": "cell_median_plus_missing_indicator",
+    "categorical_imputation": "cell_mode_with_explicit_unknown",
+    "scaling": "none",
+    "sampling": {
+      "global_seed": 20260901,
+      "maximum_rows_per_physical_case_phase_condition": 100000,
+      "replacement": false,
+      "algorithm": "Select the rows with the smallest unsigned SHA-256 keys of global_seed, physical artifact identity, source_part and source_row_number.",
+      "ordering": "Sort selected rows by source_part and source_row_number after selection.",
+      "reuse": "A physical artifact has one deterministic sample reused wherever it is referenced."
+    },
+    "case_weighting": {
+      "policy": "Every physical case present in a comparison has equal total base weight after sampling.",
+      "row_base_weight": "1 / selected_rows_in_physical_case",
+      "normalization": "Rescale base weights to mean one inside the comparison without changing relative weights.",
+      "model_class_weight": "balanced_subsample only for the frozen random forest; report its interaction with sample weights."
+    },
+    "fit_artifacts": "Persist per-cell selected row keys, exclusions with reasons, medians/modes, indicators, retained feature order and canonical SHA-256.",
+    "no_silent_fallback": true
+  },
+  "characterization_contract": {
+    "inventory_phase": "Record artifact identity, path, report and output hashes, bytes, rows, included rows, label counts, schema and matched-service linkage without scanning feature values.",
+    "preprocessing_phase": "Report missing, non-finite, uniqueness, dominant-value, exclusion and sampling counts per physical case and per analysis cell.",
+    "denominators": "Always report 180 catalog pairs, 63 materializable pairs, 117 structurally unavailable pairs, 24 represented attacks and four represented families.",
+    "no_performance_guided_changes": true
+  },
+  "a2_handoff": {
+    "ranking_unit": "attack-extractor-level-run analysis cell",
+    "development_stability": "Aggregate cell rankings by attack-extractor and require top-k presence in at least two of three development runs and at least two of three levels.",
+    "selection_methods": [
+      "mutual_information",
+      "mrmr",
+      "random_forest_permutation_importance"
+    ],
+    "requested_subset_sizes": [
+      5,
+      10,
+      20
+    ],
+    "family_synthesis": "Only after individual pair results; stratify by service and disclose that only four of seven families have materializable restrictive pairs.",
+    "not_executed_by_this_plan": [
+      "feature ranking",
+      "model fitting",
+      "hyperparameter selection",
+      "validation",
+      "final test"
+    ]
+  },
+  "known_limitations": [
+    "This restrictive track covers 63 of 180 attack-extractor pairs and cannot be presented as complete catalog coverage.",
+    "NTLFlowLyzer coverage is tcp_subset_only for recon_port_scanner_aggressive, recon_port_scanner_os and recon_smb_enum.",
+    "Scapy and TShark restrictive predictor spaces currently contain only frame length and TCP flags before pair-specific leakage exclusions.",
+    "The protocol-required permissive-versus-restrictive ablation is outside this input set and must be frozen separately before validation.",
+    "Benign controls do not have attack levels; the same-run low, medium and high profiles are reused by reference across L1-L3 comparisons."
+  ],
+  "execution_order": [
+    "Audit this frozen plan and its normative hashes.",
+    "Build and independently audit the metadata-only analytical inventory for 756 physical Parquets and 567 logical cells.",
+    "Implement and smoke-test deterministic sampling and preprocessing on bounded development cases.",
+    "Run resumable development preprocessing and audit all fit artifacts.",
+    "Only then implement and execute A2 feature selection."
+  ],
+  "guardrails": {
+    "atomic_writes": true,
+    "exclusive_lock": true,
+    "checkpoint_per_physical_artifact_or_analysis_cell": true,
+    "min_free_gib": 256,
+    "max_load1": 30,
+    "min_available_memory_gib": 8,
+    "max_used_memory_percent": 85,
+    "max_process_rss_gib": 4,
+    "long_runs_require_persistent_terminal": true
+  },
+  "test_protection": {
+    "allowed_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "validation_run04_accessed": false,
+    "protected_test_run05_accessed": false,
+    "interface_exposes_run_selector": false,
+    "inventory_may_resolve_unlisted_runs": false
+  }
+}

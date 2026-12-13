@@ -1,0 +1,2400 @@
+{
+  "correction": {
+    "affected_pairs_rerun": 59,
+    "cause": "nondeterministic_random_forest_probability_reduction_with_parallel_inference",
+    "fitted_model_hyperparameters_changed": false,
+    "invalidated_first_pass_applicator_sha256": "44523b7b7fcc7134877bf3e1938a7d90ec8da7bef81a945c4ebac59d4c920e58",
+    "invalidated_first_pass_manifest_sha256": "42141c6eff683fe1fabb9242261c113777c7edc500c7d2fedcc410cfef632d38",
+    "round": 1,
+    "rules_thresholds_features_or_cases_changed": false
+  },
+  "correction_round": 1,
+  "descriptive_synthesis": {
+    "by_extractor": [
+      {
+        "choice_counts": {
+          "reduced_candidate": 15
+        },
+        "evaluable_pairs": 15,
+        "extractor": "ntlflowlyzer",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.9989275451326602,
+          "macro_f1": 0.9992776561092757,
+          "mcc": 0.9985699078489574,
+          "pr_auc": 0.9991414850353427
+        },
+        "pairs": 15
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 22
+        },
+        "evaluable_pairs": 22,
+        "extractor": "scapy",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.8598016682636955,
+          "macro_f1": 0.8567201723527532,
+          "mcc": 0.7420015215042302,
+          "pr_auc": 0.8043036023271971
+        },
+        "pairs": 22
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 22
+        },
+        "evaluable_pairs": 22,
+        "extractor": "tshark",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.8598016682636955,
+          "macro_f1": 0.8567201723527532,
+          "mcc": 0.7420015215042302,
+          "pr_auc": 0.8043036023271971
+        },
+        "pairs": 22
+      }
+    ],
+    "by_family": [
+      {
+        "choice_counts": {
+          "reduced_candidate": 22
+        },
+        "evaluable_pairs": 22,
+        "family_id": "denial_of_service_impact",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.93155831818759,
+          "macro_f1": 0.9361593344811218,
+          "mcc": 0.8821043604805463,
+          "pr_auc": 0.9102605226576757
+        },
+        "pairs": 22
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 10
+        },
+        "evaluable_pairs": 10,
+        "family_id": "iot_protocol_attacks",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.8240278718558199,
+          "macro_f1": 0.8215213738917531,
+          "mcc": 0.6450436628123772,
+          "pr_auc": 0.7452407396809212
+        },
+        "pairs": 10
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 21
+        },
+        "evaluable_pairs": 21,
+        "family_id": "reconnaissance_discovery",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.9145172296417996,
+          "macro_f1": 0.9120687543262972,
+          "mcc": 0.8464168956788317,
+          "pr_auc": 0.8779207815005782
+        },
+        "pairs": 21
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 6
+        },
+        "evaluable_pairs": 6,
+        "family_id": "remote_access_brute_force",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.8126271732382554,
+          "macro_f1": 0.7867815811343051,
+          "mcc": 0.6658546993282054,
+          "pr_auc": 0.7436675785227663
+        },
+        "pairs": 6
+      }
+    ],
+    "by_family_service_extractor": [
+      {
+        "choice_counts": {
+          "reduced_candidate": 6
+        },
+        "evaluable_pairs": 6,
+        "extractor": "ntlflowlyzer",
+        "family_id": "denial_of_service_impact",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "matched_benign_service": "http",
+        "pairs": 6
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 8
+        },
+        "evaluable_pairs": 8,
+        "extractor": "scapy",
+        "family_id": "denial_of_service_impact",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.9058926875079363,
+          "macro_f1": 0.9122190849115424,
+          "mcc": 0.8378934956607511,
+          "pr_auc": 0.8766082186543039
+        },
+        "matched_benign_service": "http",
+        "pairs": 8
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 8
+        },
+        "evaluable_pairs": 8,
+        "extractor": "tshark",
+        "family_id": "denial_of_service_impact",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.9058926875079363,
+          "macro_f1": 0.9122190849115424,
+          "mcc": 0.8378934956607511,
+          "pr_auc": 0.8766082186543039
+        },
+        "matched_benign_service": "http",
+        "pairs": 8
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 1
+        },
+        "evaluable_pairs": 1,
+        "extractor": "scapy",
+        "family_id": "iot_protocol_attacks",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "matched_benign_service": "coap",
+        "pairs": 1
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 1
+        },
+        "evaluable_pairs": 1,
+        "extractor": "tshark",
+        "family_id": "iot_protocol_attacks",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "matched_benign_service": "coap",
+        "pairs": 1
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 2
+        },
+        "evaluable_pairs": 2,
+        "extractor": "ntlflowlyzer",
+        "family_id": "iot_protocol_attacks",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "matched_benign_service": "mqtt",
+        "pairs": 2
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 2
+        },
+        "evaluable_pairs": 2,
+        "extractor": "scapy",
+        "family_id": "iot_protocol_attacks",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.5600727394229603,
+          "macro_f1": 0.5538054745933452,
+          "mcc": 0.11261323674215695,
+          "pr_auc": 0.36310643887741867
+        },
+        "matched_benign_service": "mqtt",
+        "pairs": 2
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 2
+        },
+        "evaluable_pairs": 2,
+        "extractor": "tshark",
+        "family_id": "iot_protocol_attacks",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.5600727394229603,
+          "macro_f1": 0.5538054745933452,
+          "mcc": 0.11261323674215695,
+          "pr_auc": 0.36310643887741867
+        },
+        "matched_benign_service": "mqtt",
+        "pairs": 2
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 1
+        },
+        "evaluable_pairs": 1,
+        "extractor": "scapy",
+        "family_id": "iot_protocol_attacks",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.9999938804331792,
+          "macro_f1": 0.9999959202720743,
+          "mcc": 0.9999918405775722,
+          "pr_auc": 0.9999908206497689
+        },
+        "matched_benign_service": "xrce-dds",
+        "pairs": 1
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 1
+        },
+        "evaluable_pairs": 1,
+        "extractor": "tshark",
+        "family_id": "iot_protocol_attacks",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.9999938804331792,
+          "macro_f1": 0.9999959202720743,
+          "mcc": 0.9999918405775722,
+          "pr_auc": 0.9999908206497689
+        },
+        "matched_benign_service": "xrce-dds",
+        "pairs": 1
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 4
+        },
+        "evaluable_pairs": 4,
+        "extractor": "ntlflowlyzer",
+        "family_id": "reconnaissance_discovery",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.9998845442474757,
+          "macro_f1": 0.9999230057876928,
+          "mcc": 0.9998460589820375,
+          "pr_auc": 0.9999238339763323
+        },
+        "matched_benign_service": "http",
+        "pairs": 4
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 7
+        },
+        "evaluable_pairs": 7,
+        "extractor": "scapy",
+        "family_id": "reconnaissance_discovery",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.9073863053423882,
+          "macro_f1": 0.9123418938675079,
+          "mcc": 0.8494725954631305,
+          "pr_auc": 0.8721666948160818
+        },
+        "matched_benign_service": "http",
+        "pairs": 7
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 7
+        },
+        "evaluable_pairs": 7,
+        "extractor": "tshark",
+        "family_id": "reconnaissance_discovery",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.9073863053423882,
+          "macro_f1": 0.9123418938675079,
+          "mcc": 0.8494725954631305,
+          "pr_auc": 0.8721666948160818
+        },
+        "matched_benign_service": "http",
+        "pairs": 7
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 1
+        },
+        "evaluable_pairs": 1,
+        "extractor": "ntlflowlyzer",
+        "family_id": "reconnaissance_discovery",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.984375,
+          "macro_f1": 0.9894728184883625,
+          "mcc": 0.9791643818062105,
+          "pr_auc": 0.9874269396248115
+        },
+        "matched_benign_service": "smb",
+        "pairs": 1
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 1
+        },
+        "evaluable_pairs": 1,
+        "extractor": "scapy",
+        "family_id": "reconnaissance_discovery",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.7587701853472278,
+          "macro_f1": 0.6957462425339975,
+          "mcc": 0.45179492751863903,
+          "pr_auc": 0.6194402042784274
+        },
+        "matched_benign_service": "smb",
+        "pairs": 1
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 1
+        },
+        "evaluable_pairs": 1,
+        "extractor": "tshark",
+        "family_id": "reconnaissance_discovery",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.7587701853472278,
+          "macro_f1": 0.6957462425339975,
+          "mcc": 0.45179492751863903,
+          "pr_auc": 0.6194402042784274
+        },
+        "matched_benign_service": "smb",
+        "pairs": 1
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 1
+        },
+        "evaluable_pairs": 1,
+        "extractor": "ntlflowlyzer",
+        "family_id": "remote_access_brute_force",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "matched_benign_service": "ssh",
+        "pairs": 1
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 1
+        },
+        "evaluable_pairs": 1,
+        "extractor": "scapy",
+        "family_id": "remote_access_brute_force",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.7243426529276805,
+          "macro_f1": 0.6046609968998643,
+          "mcc": 0.398737199032595,
+          "pr_auc": 0.6164292274499403
+        },
+        "matched_benign_service": "ssh",
+        "pairs": 1
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 1
+        },
+        "evaluable_pairs": 1,
+        "extractor": "tshark",
+        "family_id": "remote_access_brute_force",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.7243426529276805,
+          "macro_f1": 0.6046609968998643,
+          "mcc": 0.398737199032595,
+          "pr_auc": 0.6164292274499403
+        },
+        "matched_benign_service": "ssh",
+        "pairs": 1
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 1
+        },
+        "evaluable_pairs": 1,
+        "extractor": "ntlflowlyzer",
+        "family_id": "remote_access_brute_force",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "matched_benign_service": "telnet",
+        "pairs": 1
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 1
+        },
+        "evaluable_pairs": 1,
+        "extractor": "scapy",
+        "family_id": "remote_access_brute_force",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.713538866787086,
+          "macro_f1": 0.7556837465030509,
+          "mcc": 0.5988268989520212,
+          "pr_auc": 0.6145735081183583
+        },
+        "matched_benign_service": "telnet",
+        "pairs": 1
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 1
+        },
+        "evaluable_pairs": 1,
+        "extractor": "tshark",
+        "family_id": "remote_access_brute_force",
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.713538866787086,
+          "macro_f1": 0.7556837465030509,
+          "mcc": 0.5988268989520212,
+          "pr_auc": 0.6145735081183583
+        },
+        "matched_benign_service": "telnet",
+        "pairs": 1
+      }
+    ],
+    "by_matched_service": [
+      {
+        "choice_counts": {
+          "reduced_candidate": 2
+        },
+        "evaluable_pairs": 2,
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "matched_benign_service": "coap",
+        "pairs": 2
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 40
+        },
+        "evaluable_pairs": 40,
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.9299307362977579,
+          "macro_f1": 0.9341995973970141,
+          "mcc": 0.8824574125745999,
+          "pr_auc": 0.9058940140449835
+        },
+        "matched_benign_service": "http",
+        "pairs": 40
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 6
+        },
+        "evaluable_pairs": 6,
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.7067151596153068,
+          "macro_f1": 0.7025369830622301,
+          "mcc": 0.4084088244947713,
+          "pr_auc": 0.5754042925849457
+        },
+        "matched_benign_service": "mqtt",
+        "pairs": 6
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 3
+        },
+        "evaluable_pairs": 3,
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.8339717902314853,
+          "macro_f1": 0.7936551011854526,
+          "mcc": 0.6275847456144962,
+          "pr_auc": 0.7421024493938888
+        },
+        "matched_benign_service": "smb",
+        "pairs": 3
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 3
+        },
+        "evaluable_pairs": 3,
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.8162284352851202,
+          "macro_f1": 0.7364406645999096,
+          "mcc": 0.5991581326883967,
+          "pr_auc": 0.7442861516332936
+        },
+        "matched_benign_service": "ssh",
+        "pairs": 3
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 3
+        },
+        "evaluable_pairs": 3,
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.8090259111913906,
+          "macro_f1": 0.8371224976687005,
+          "mcc": 0.7325512659680141,
+          "pr_auc": 0.7430490054122388
+        },
+        "matched_benign_service": "telnet",
+        "pairs": 3
+      },
+      {
+        "choice_counts": {
+          "reduced_candidate": 2
+        },
+        "evaluable_pairs": 2,
+        "macro_mean_final_metrics": {
+          "balanced_accuracy": 0.9999938804331792,
+          "macro_f1": 0.9999959202720743,
+          "mcc": 0.9999918405775722,
+          "pr_auc": 0.9999908206497689
+        },
+        "matched_benign_service": "xrce-dds",
+        "pairs": 2
+      }
+    ],
+    "cross_extractor_pooling": false,
+    "cross_pair_model_fitting": false,
+    "mitre_synthesis": "exploratory_only"
+  },
+  "environment_packages": {
+    "cloudpickle": "3.1.2",
+    "joblib": "1.6.0",
+    "numpy": "2.5.0",
+    "pandas": "3.0.4",
+    "pyarrow": "24.0.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.0",
+    "threadpoolctl": "3.7.0"
+  },
+  "final_pipelines_fitted_on_development_only": true,
+  "generated_at_utc": "2026-10-05T01:37:55+00:00",
+  "manifest_id": "qp4_a2_run04_confirmation_catalog_v2",
+  "mechanism": {
+    "path": "analises/preparacao_qp4/aplicar_pipelines_confirmacao_validacao_a2_run04_catalogo_v2.py",
+    "sha256": "017d9d37c9ed0dd19390b2cfe095a8eaad4f360700181b3e6a8f477a38c2f955"
+  },
+  "normative_hashes": {
+    "environment": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+    "fit_audit": "c2f579c8238198aff1bfe1bbf863fc9b99baf4c9c01dddb511077c7393391215",
+    "fit_manifest": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+    "plan": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+    "plan_audit": "6682b4c00c0bcd630a2956e048e71a1332d55fa471fef561e24265c845d6bfe7",
+    "validation_audit": "df32209d59110ee54d654e4ae81b88a6f4303e9c6b57939fbbadb7b6da9f504a",
+    "validation_manifest": "7b5854d993bde9d5e22d8e242e841dfb57378ff2fc838743d9eeed17b6138b41"
+  },
+  "pairs": [
+    {
+      "accepted_candidates": 9,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/bf_ssh/ntlflowlyzer.json",
+      "checkpoint_sha256": "d23c52a8a2a58b174e969d44734d4177f6c2de982f6b6ffa2871dac1aff153e8",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-82325141f3af1ce3",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "ack_flag_counts",
+          "ack_flag_percentage_in_total",
+          "avg_fwd_bulk_rate",
+          "avg_fwd_bytes_per_bulk",
+          "avg_fwd_packets_per_bulk"
+        ],
+        "feature_set_sha256": "82325141f3af1ce35adf315e5ba6563d1932e7f66e17585d2a104662d3dbd265",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/ntlflowlyzer/models/candidate-82325141f3af1ce3.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/ntlflowlyzer/model_records/candidate-82325141f3af1ce3.json",
+        "model_record_sha256": "b9bf0f6bcb5381dc42de015cff36a38ceef0508b42d53cd5294c0acc24e06b86",
+        "model_semantic_sha256": "0630ecd77589cf67abe064241aa85d34ee0e062419d0f9d288f4d3da45159c13",
+        "model_sha256": "b7ece4f639c42d55d4221e49ab0ee8917b7c9589ea515ea4d24934bdec098ca3",
+        "physical_model_id": "candidate-82325141f3af1ce3",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "bf_ssh/ntlflowlyzer",
+      "semantic_result_sha256": "290cc489fd8d4d009687b1d6f4c3f46f0c5e6b4131dcdb0a275846b38690bb38",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/bf_ssh/scapy.json",
+      "checkpoint_sha256": "cc5fe60729581fd7803365fa3cd769609aec5af1119c7b84bf69260d500f9056",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.7243426529276805,
+          "macro_f1": 0.6046609968998643,
+          "mcc": 0.398737199032595,
+          "pr_auc": 0.6164292274499403
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "d1148f509a8623772e1308926e2265444599e9e9b5a2c9e5a377739e4dc069d6",
+        "model_semantic_sha256": "a6ff88a264911ecd67b0584c19ad9c54f2403a8dbde2d8ddb8a5f856a38617a0",
+        "model_sha256": "67d6755ae3f5a9a3953e01f8a7fb9f04913b5e89f7e61807d533b4d7135340eb",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "bf_ssh/scapy",
+      "semantic_result_sha256": "fe56d1c643f14d6f7e577576cf46ce1f3f87488807efeaa228b3a97506238e23",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/bf_ssh/tshark.json",
+      "checkpoint_sha256": "ae56d2ccbcec47fd302d0caf2ec36a9d7ca39f9e5fa020980b023ea0caae9394",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.7243426529276805,
+          "macro_f1": 0.6046609968998643,
+          "mcc": 0.398737199032595,
+          "pr_auc": 0.6164292274499403
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_ssh/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "0b2dadd63b98f3bc43acfe083c92bada97a1056b5f0a1eced357d79a9d9fa01b",
+        "model_semantic_sha256": "a6ff88a264911ecd67b0584c19ad9c54f2403a8dbde2d8ddb8a5f856a38617a0",
+        "model_sha256": "67d6755ae3f5a9a3953e01f8a7fb9f04913b5e89f7e61807d533b4d7135340eb",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "bf_ssh/tshark",
+      "semantic_result_sha256": "dc23afb33c055e79ee1036760813caf1e6e84b33fad1f08739a185657fbed26a",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 9,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/bf_telnet/ntlflowlyzer.json",
+      "checkpoint_sha256": "27723839a37af8eecbbff9932840f750c92dfb94ad01d20f82a5950be3a08073",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-82325141f3af1ce3",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "ack_flag_counts",
+          "ack_flag_percentage_in_total",
+          "avg_fwd_bulk_rate",
+          "avg_fwd_bytes_per_bulk",
+          "avg_fwd_packets_per_bulk"
+        ],
+        "feature_set_sha256": "82325141f3af1ce35adf315e5ba6563d1932e7f66e17585d2a104662d3dbd265",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/models/candidate-82325141f3af1ce3.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/model_records/candidate-82325141f3af1ce3.json",
+        "model_record_sha256": "1a92dad5084a5d86ee3cd24af224a1a691bfb2bc2f1351ff25fe3b206c589f22",
+        "model_semantic_sha256": "390ad8853875fdf7f7b113aa6bb91c0e366611885abe84f82c6f9727c6e549c9",
+        "model_sha256": "5ed6b4fa6d5c6b5513bd1ada5ecfb124ac4d037470bcff9d82a8ae28d92e1e54",
+        "physical_model_id": "candidate-82325141f3af1ce3",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "bf_telnet/ntlflowlyzer",
+      "semantic_result_sha256": "7bdf728ed45adf1f0628c7cbcbea6b3a09e284ca9f10989e7748c865cbb3410b",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/bf_telnet/scapy.json",
+      "checkpoint_sha256": "bf911cde699b142b810fa86e23f0b351d65f582b586402b6e123373cc3a4301f",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.713538866787086,
+          "macro_f1": 0.7556837465030509,
+          "mcc": 0.5988268989520212,
+          "pr_auc": 0.6145735081183583
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "222b89fb118a1ca1fe088906e73f4e2762faff01365162740c9bcda004df728c",
+        "model_semantic_sha256": "a211aa99a7aa48a44a673e40921bc00da60c3a0466199b585daf17fa134e54b7",
+        "model_sha256": "2c2b37ec3fd32cfefe22c72a7c800bf3e017fc7c2e3609701ede9bbe41fc3b58",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "bf_telnet/scapy",
+      "semantic_result_sha256": "d6dacfd53a0fce8459c7e384a501eecf36e4e3d21b61ece39e0ef4c1c97a9016",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/bf_telnet/tshark.json",
+      "checkpoint_sha256": "ff40de3f47ead8a64626900cbcc9c0a75e547ec192ca334f818d0dddbaef3154",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.713538866787086,
+          "macro_f1": 0.7556837465030509,
+          "mcc": 0.5988268989520212,
+          "pr_auc": 0.6145735081183583
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "128d0f358c3936d80b54e788cf36da459df09e0ded3634b007d2fefbb07ff8d7",
+        "model_semantic_sha256": "a211aa99a7aa48a44a673e40921bc00da60c3a0466199b585daf17fa134e54b7",
+        "model_sha256": "2c2b37ec3fd32cfefe22c72a7c800bf3e017fc7c2e3609701ede9bbe41fc3b58",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "bf_telnet/tshark",
+      "semantic_result_sha256": "d0dd566208a871a6ff2e46d5a23cc1fa6a763c20c20f666ebff1ce6d1a96632b",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 9,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_fin_flood/ntlflowlyzer.json",
+      "checkpoint_sha256": "4722aa1995944852697881dc39ae189f6ef502bccdeef2fc77eac81d633dd7c5",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-3c694794ccad0470",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "cov_fwd_packets_delta_time",
+          "cov_packets_delta_time",
+          "duration",
+          "fwd_packets_IAT_max",
+          "fwd_packets_IAT_mean"
+        ],
+        "feature_set_sha256": "3c694794ccad0470825ca2fa7ba08d7c1fdfa7c6823d23edd7de188148cb2111",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_fin_flood/ntlflowlyzer/models/candidate-3c694794ccad0470.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_fin_flood/ntlflowlyzer/model_records/candidate-3c694794ccad0470.json",
+        "model_record_sha256": "b9e171b60a4f58b7f35b094f29e272fa89ff81b29975118475f08b92d8809925",
+        "model_semantic_sha256": "b936b2fb65397bad62ca7c0814e884dcd36976fce204643774818a149cfc1fd9",
+        "model_sha256": "7656ff10c79c70e16ce0e350b73bc8a94adffb250b58f7b1229380ae1b568501",
+        "physical_model_id": "candidate-3c694794ccad0470",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_fin_flood/ntlflowlyzer",
+      "semantic_result_sha256": "035ba8dc8ac68234cea943774027741da263a12b7460b44d4a5b73eaefd068df",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_fin_flood/scapy.json",
+      "checkpoint_sha256": "e57a0df6bbee5e9b74532e7795891ac92437a41f00e56262e8873f4e3be5f462",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_fin_flood/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_fin_flood/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "df46855295fe333d140d29f3180faea29ba0b36a0642acd9d8cf4c373ee42213",
+        "model_semantic_sha256": "c273584b38c453709ce65b0440c0d4edac6cce2f5ce108720d665f70f4e2ee0b",
+        "model_sha256": "2da6e346cc8badc93336cf9358227d6020e8522aedcea5832104d401bcafc1c0",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_fin_flood/scapy",
+      "semantic_result_sha256": "acd1f0e79d70180292d4486bf9270008094900ba689cecefecb8d5bebf593405",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_fin_flood/tshark.json",
+      "checkpoint_sha256": "337e9e29b2610fc5bbca741824d461a6aec5c55619089b62534617f686b6e512",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_fin_flood/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_fin_flood/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "0b9b62793f593ff467721664f118bd47abf2cfe4f525fd7e3442a7d21c902bc2",
+        "model_semantic_sha256": "c273584b38c453709ce65b0440c0d4edac6cce2f5ce108720d665f70f4e2ee0b",
+        "model_sha256": "2da6e346cc8badc93336cf9358227d6020e8522aedcea5832104d401bcafc1c0",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_fin_flood/tshark",
+      "semantic_result_sha256": "292be41e56683b395d4aabf30bcacc12feff6dd6fb2ddc87ca7d50cbb99a0181",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 9,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_http_simple/ntlflowlyzer.json",
+      "checkpoint_sha256": "1f636bb6b57ce4c49a5ad7828a01e30f3cd776e7528c12aa4a4be76a5c7904aa",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-dfd8a877d476feea",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "ack_flag_counts",
+          "ack_flag_percentage_in_total",
+          "bwd_ack_flag_counts",
+          "bwd_ack_flag_percentage_in_total",
+          "bwd_bytes_rate"
+        ],
+        "feature_set_sha256": "dfd8a877d476feea58567021ad3ad2dd974b4f03a8926b4be4bc38bed5261f50",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_simple/ntlflowlyzer/models/candidate-dfd8a877d476feea.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_simple/ntlflowlyzer/model_records/candidate-dfd8a877d476feea.json",
+        "model_record_sha256": "836e4333097b999b3fc8987818d2bcfbfc9136c7de35cf4b1341c3633ae35ab9",
+        "model_semantic_sha256": "fc0f0760b098b00a5d7bf3658b2f0a6bf42433725bdef57ec0b946cd4a4087a0",
+        "model_sha256": "6ebce07b52763bde5037a8b5d4f803377b3512704bdb680a9e52c03a16f42669",
+        "physical_model_id": "candidate-dfd8a877d476feea",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_http_simple/ntlflowlyzer",
+      "semantic_result_sha256": "5be31bccb97119145a09a057bc1a903656e7df3856b38ca89f65cd1348ec0ea1",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_http_simple/scapy.json",
+      "checkpoint_sha256": "53d73a8dc3cd5e2ef397526fad0b0afeeccfd2310c3f87206bb538cdbdae79ad",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.6,
+          "macro_f1": 0.6,
+          "mcc": 0.19999999999999987,
+          "pr_auc": 0.45647058823529413
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_simple/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_simple/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "75e588a964fcb9dbe79bdbfe920ae284bb0a632f420ee0f94a1221f9ae51dce5",
+        "model_semantic_sha256": "fd62a6f41f423434495373d39a5277d72906e6e029463bfe81ad286cf884e077",
+        "model_sha256": "63f3d3e0f02dc4f7a8ac8891d225088168a6d0c54796713028328f831af1a069",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_http_simple/scapy",
+      "semantic_result_sha256": "c76ea08bd32790e3ecfaca19a238fc81d95de3433c24445711ec54593d5bd678",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_http_simple/tshark.json",
+      "checkpoint_sha256": "7066f0ea2e65fb7f743ec4768a1eb2ca7453b890ebbf208a82e84edc5048a64e",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.6,
+          "macro_f1": 0.6,
+          "mcc": 0.19999999999999987,
+          "pr_auc": 0.45647058823529413
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_simple/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_simple/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "98233041f429fe17c7b43bd0c6cb521c7c5b5f2d8b96367188ae1c4e9f8a6d78",
+        "model_semantic_sha256": "fd62a6f41f423434495373d39a5277d72906e6e029463bfe81ad286cf884e077",
+        "model_sha256": "63f3d3e0f02dc4f7a8ac8891d225088168a6d0c54796713028328f831af1a069",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_http_simple/tshark",
+      "semantic_result_sha256": "5c26ccfd1dcb6bb6726528dc316685fef266962caadc5d2861be564fbdd56392",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 8,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_http_slowloris/ntlflowlyzer.json",
+      "checkpoint_sha256": "51b092459b71fa7b92f8fd04e77b56ef0ee022f7ea42da55ef8ec3a7fb736629",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-82325141f3af1ce3",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "ack_flag_counts",
+          "ack_flag_percentage_in_total",
+          "avg_fwd_bulk_rate",
+          "avg_fwd_bytes_per_bulk",
+          "avg_fwd_packets_per_bulk"
+        ],
+        "feature_set_sha256": "82325141f3af1ce35adf315e5ba6563d1932e7f66e17585d2a104662d3dbd265",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_slowloris/ntlflowlyzer/models/candidate-82325141f3af1ce3.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_slowloris/ntlflowlyzer/model_records/candidate-82325141f3af1ce3.json",
+        "model_record_sha256": "22bd3070650acc04a2d3638185f395e8fd686899092a4ac174e603f985419c75",
+        "model_semantic_sha256": "c26e67e074047ff40d8ce2da59f93e003f5c281aa50ea1d6d6220fa63c70c9d1",
+        "model_sha256": "3c8fdae864fb9f229482760088286d185b7dc1052b6110a8e267f66c07c06781",
+        "physical_model_id": "candidate-82325141f3af1ce3",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_http_slowloris/ntlflowlyzer",
+      "semantic_result_sha256": "a431b8fef296c841307bdcbe8f1fb9ca22491176017c2e8849dc5cba47addb4e",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_http_slowloris/scapy.json",
+      "checkpoint_sha256": "7c2d54f65306712b56b9a9f51b4b846469709a0f90f4a2cada3386a680ccba4d",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.6872152647208045,
+          "macro_f1": 0.7252169614484935,
+          "mcc": 0.5566188936956435,
+          "pr_auc": 0.5864504844921234
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_slowloris/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_slowloris/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "d977910d9d9b7050dc3df3521f0978e7cfb62ed5097cd4e39387945f457c89c3",
+        "model_semantic_sha256": "cf0676380407c4acbe6bc2d44e78fa95b2338b9516c95b83123a62aefdc5a10c",
+        "model_sha256": "968815ac4c7b124597878453e9d077e2c979a9a29e58ec34607121892360b24a",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_http_slowloris/scapy",
+      "semantic_result_sha256": "6c3153d3618c81443738f6107c1e298ec28dc8185099b2f00ba7b9e974939a8b",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_http_slowloris/tshark.json",
+      "checkpoint_sha256": "fdf449307ca9141de2441fe9b1992d1905f2a788c20ec71bd13d78c6dd5596c1",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.6872152647208045,
+          "macro_f1": 0.7252169614484935,
+          "mcc": 0.5566188936956435,
+          "pr_auc": 0.5864504844921234
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_slowloris/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_http_slowloris/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "63efa5a27ab225b96db82268490cd7236a47d0c5e4502e6ad72ae605e0a91c03",
+        "model_semantic_sha256": "cf0676380407c4acbe6bc2d44e78fa95b2338b9516c95b83123a62aefdc5a10c",
+        "model_sha256": "968815ac4c7b124597878453e9d077e2c979a9a29e58ec34607121892360b24a",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_http_slowloris/tshark",
+      "semantic_result_sha256": "be3dddc688e9af6864a0778106b43a538e2b3fc441342b2f5f5d7b0084a5b0c0",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_icmp_flood/scapy.json",
+      "checkpoint_sha256": "dfe4bac7caea8453a4c1f5b25bd1e20f1e28475a64f86964aca501448f4a0617",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_icmp_flood/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_icmp_flood/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "0365f20eeaf7ae81fb146e9ba16e64f3d4597f3daa99dd21072bc97023bd31bd",
+        "model_semantic_sha256": "0e7e5481adce8b43ee18c86bb90a97fa8a97f427527e0799eddf549498cd9744",
+        "model_sha256": "3f03d0fe78b6a8ca6923beaff8205b7d3d676269e2fdc8827f8ba29d006d83f5",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_icmp_flood/scapy",
+      "semantic_result_sha256": "1176bfcd1a09236efae1595d1435bcafa0bb4986fe48db539e3a1e82afc43861",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_icmp_flood/tshark.json",
+      "checkpoint_sha256": "ec951717a085181505245e40752419dcf6ad0f41438be10cde43abb650861581",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_icmp_flood/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_icmp_flood/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "e0a836e7f60b6d23abb161cd0ce1f710806f866aaeb162467a38e348816c64c4",
+        "model_semantic_sha256": "0e7e5481adce8b43ee18c86bb90a97fa8a97f427527e0799eddf549498cd9744",
+        "model_sha256": "3f03d0fe78b6a8ca6923beaff8205b7d3d676269e2fdc8827f8ba29d006d83f5",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_icmp_flood/tshark",
+      "semantic_result_sha256": "8c832613adcffadd38ad17eee60356ab78eb711fbc2819624d768737085fd58e",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 9,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_psh_flood/ntlflowlyzer.json",
+      "checkpoint_sha256": "b4d536411d5569ffeb4d94f21ae36caf445076fb7764ddb930476b6ffd5d684b",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-3c694794ccad0470",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "cov_fwd_packets_delta_time",
+          "cov_packets_delta_time",
+          "duration",
+          "fwd_packets_IAT_max",
+          "fwd_packets_IAT_mean"
+        ],
+        "feature_set_sha256": "3c694794ccad0470825ca2fa7ba08d7c1fdfa7c6823d23edd7de188148cb2111",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_psh_flood/ntlflowlyzer/models/candidate-3c694794ccad0470.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_psh_flood/ntlflowlyzer/model_records/candidate-3c694794ccad0470.json",
+        "model_record_sha256": "aec839d438f171f89c776171434c9d88a82643607c04a2d86793a9a2960bc9e5",
+        "model_semantic_sha256": "e3c12405166136451014823b216896d37e941e68fbdfa3e2946bbf83abe12315",
+        "model_sha256": "73d0c4c9be633ffb2b2f17308d69d2e34eb9a3952814b4dba92efde00a936789",
+        "physical_model_id": "candidate-3c694794ccad0470",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_psh_flood/ntlflowlyzer",
+      "semantic_result_sha256": "3ba3dcc59b9df0274e2535639960f1ee3a98e8f82b31a63027461ceddaba5c5e",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_psh_flood/scapy.json",
+      "checkpoint_sha256": "2c50ef9e7476816e69c403d7dcb6522566b582f95f7559f985086ecb4e1f19db",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_psh_flood/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_psh_flood/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "92acd01425c83743b2e7407ed351c7b1dbf0c6a8cd66db0b8bef237f55047c11",
+        "model_semantic_sha256": "c273584b38c453709ce65b0440c0d4edac6cce2f5ce108720d665f70f4e2ee0b",
+        "model_sha256": "2da6e346cc8badc93336cf9358227d6020e8522aedcea5832104d401bcafc1c0",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_psh_flood/scapy",
+      "semantic_result_sha256": "2968ec16522ab575006a2ffb85035e50a89d462bc08c288e993125739696c8df",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_psh_flood/tshark.json",
+      "checkpoint_sha256": "0a19b2536e5fd584aafbafaa8ba691d5c5cbed8ebc3e332c60104f97e10f2809",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_psh_flood/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_psh_flood/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "9c5dbdd84961633a5cc07ec67305ab3d3aac327972d5d5ca2ef2a1a23cb1ebbb",
+        "model_semantic_sha256": "c273584b38c453709ce65b0440c0d4edac6cce2f5ce108720d665f70f4e2ee0b",
+        "model_sha256": "2da6e346cc8badc93336cf9358227d6020e8522aedcea5832104d401bcafc1c0",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_psh_flood/tshark",
+      "semantic_result_sha256": "3bb2e67bbe2140fce6992448a62aa984e0662634f73f59d0b391c1741cbfae2f",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 5,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_rst_flood/ntlflowlyzer.json",
+      "checkpoint_sha256": "c811413a2f31184b7965b8957df5f187539ca206040514af0c9362fa4972e6bf",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-3e5a9a3ecdb2e082",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "fwd_packets_IAT_max",
+          "fwd_packets_IAT_mean",
+          "fwd_packets_IAT_median",
+          "fwd_packets_IAT_min",
+          "fwd_packets_IAT_mode"
+        ],
+        "feature_set_sha256": "3e5a9a3ecdb2e082eca5f5dd94f05fa443f81dfedbbeb6b2fa4dae4c30f2f3f9",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/ntlflowlyzer/models/candidate-3e5a9a3ecdb2e082.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/ntlflowlyzer/model_records/candidate-3e5a9a3ecdb2e082.json",
+        "model_record_sha256": "34c54b8d7e9ba23d78307fae0881f71773853a9a9e524c1ab93ab5ddb2c55027",
+        "model_semantic_sha256": "ea884b1760c3a067fc6f91424dcee586250624d60df9fe3576f90a4a19980702",
+        "model_sha256": "a6d112fd15b9780b8e6cd7fc65e66afe0f8682f75d3ca843e53b4ed5e65ac6e2",
+        "physical_model_id": "candidate-3e5a9a3ecdb2e082",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_rst_flood/ntlflowlyzer",
+      "semantic_result_sha256": "160eefd189d4040e3c0be32349bfc73518926a7e82558d0c47205a404ca88154",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_rst_flood/scapy.json",
+      "checkpoint_sha256": "52549c587a5085e040a0f6903740ef8d4297f90d88e4929ad3ee94e4f76c2204",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "3307a74f5acbd2f213d5351a83f8adbab90d6df1e5f382a459632394bd21ac79",
+        "model_semantic_sha256": "c273584b38c453709ce65b0440c0d4edac6cce2f5ce108720d665f70f4e2ee0b",
+        "model_sha256": "2da6e346cc8badc93336cf9358227d6020e8522aedcea5832104d401bcafc1c0",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_rst_flood/scapy",
+      "semantic_result_sha256": "8c98c2ebbd50d6024a11f27ee618dcab513bf7090e9f473f5d18e2ca59f30062",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_rst_flood/tshark.json",
+      "checkpoint_sha256": "3460ae046b22781f4b48139a75e2728ae3642f49d5f886a040dd5ff76354af92",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_rst_flood/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "710395ea99f1f8b8b1f9ec1729aa154fd5e855da366d385e152409044b9b5ee2",
+        "model_semantic_sha256": "c273584b38c453709ce65b0440c0d4edac6cce2f5ce108720d665f70f4e2ee0b",
+        "model_sha256": "2da6e346cc8badc93336cf9358227d6020e8522aedcea5832104d401bcafc1c0",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_rst_flood/tshark",
+      "semantic_result_sha256": "9e04f0646ee28fc4e3240a900b1abae47474c0cad7f0f520f92adb7754d1b6db",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 9,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_syn_flood/ntlflowlyzer.json",
+      "checkpoint_sha256": "0f372e337365c59c51973244b407f5827db640c08ee8c583c7b23a44f392a5ed",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-bf07a9d2dd2acb21",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "bwd_bytes_rate",
+          "bwd_cov_header_bytes",
+          "bwd_init_win_bytes",
+          "bwd_max_header_bytes",
+          "bwd_mean_header_bytes"
+        ],
+        "feature_set_sha256": "bf07a9d2dd2acb2176b9ceb7aa9b54adbe825d1e7801c9993952eff51f83f9a2",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_syn_flood/ntlflowlyzer/models/candidate-bf07a9d2dd2acb21.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_syn_flood/ntlflowlyzer/model_records/candidate-bf07a9d2dd2acb21.json",
+        "model_record_sha256": "f92206b6c102c20120dad2eb56b72f9b7fac9c126fe5e114470d22b4fe4ce368",
+        "model_semantic_sha256": "c2bbf20c1764bec98085f94df11644d6b1232a9f49337110d0c2afd5d8d085f3",
+        "model_sha256": "46b739c5ac27343333a08ccece8626751241b164e8c155568b86e7b77a74a50b",
+        "physical_model_id": "candidate-bf07a9d2dd2acb21",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_syn_flood/ntlflowlyzer",
+      "semantic_result_sha256": "956146397b8ef130337ff9643ab0f1fa535b772fd46f5d03ab9714e8eff69a07",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_syn_flood/scapy.json",
+      "checkpoint_sha256": "be90c69bd48b6f25be086512afa8f71da2038979f0c3bf1e4c4cb6c0d9e00f9c",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.9599262353426855,
+          "macro_f1": 0.9725357178438458,
+          "mcc": 0.946529071590365,
+          "pr_auc": 0.9699446765070142
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_syn_flood/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_syn_flood/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "a70a70dfe3dbca25c3c72f979d2069c6fca4c502e01420e0c6db8a793f513c57",
+        "model_semantic_sha256": "bfa7db77851493d9cd9b7c73d4eae043972a39f7dae47a3317503be91a35a164",
+        "model_sha256": "b166f21f81a22cb8b8f7ce68f013c3e8bca737a5b3e1cc1e5724dc4097540520",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_syn_flood/scapy",
+      "semantic_result_sha256": "c75b3ad1dcdcd1e0249d68ede7f25bc2c84bff36a77b773c5955854cbca3b492",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_syn_flood/tshark.json",
+      "checkpoint_sha256": "75adc687953720d74e20cae11cdcfc985ff79188f34158ed2a2b8037c27d2f57",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.9599262353426855,
+          "macro_f1": 0.9725357178438458,
+          "mcc": 0.946529071590365,
+          "pr_auc": 0.9699446765070142
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_syn_flood/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_syn_flood/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "c16c8ec624b51c4f961d1db778ded85492d46e2cb42ae44cef91f82281f88774",
+        "model_semantic_sha256": "bfa7db77851493d9cd9b7c73d4eae043972a39f7dae47a3317503be91a35a164",
+        "model_sha256": "b166f21f81a22cb8b8f7ce68f013c3e8bca737a5b3e1cc1e5724dc4097540520",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_syn_flood/tshark",
+      "semantic_result_sha256": "273572c6feec19e1fc1a021062516a9d2965fa011fb634b3eace577ccdbd4d7c",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_udp_flood/scapy.json",
+      "checkpoint_sha256": "ff784da1a711c0a42dcb70f04702c3c57b0fd98eabe55d752d6fa19b40143544",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_udp_flood/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_udp_flood/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "90e8872c39040638c093f013262cb1f130e291c59b7837d03ad32d176f3667aa",
+        "model_semantic_sha256": "387a233566119c72de63c5159b8daf36bfd99d0eb99b72a7a5bb51147b5e0a86",
+        "model_sha256": "abbb9685546b408cecdbc76c136d7d405e3e287922e00e2e0f7313c932dd78d1",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_udp_flood/scapy",
+      "semantic_result_sha256": "4467644892cc09a42d3cf7f1569d69c4fa835248c97d27c73767b78336fd230c",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/dos_udp_flood/tshark.json",
+      "checkpoint_sha256": "1f1b38d5b5b2affab249f02f1084f1c75af9d5b5e9ee4ba66a1b0559efc51eda",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_udp_flood/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_udp_flood/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "46e1193dcf7144903f46df189d3512f6e696b0fc9a328b4ea4872ab3eaafdcff",
+        "model_semantic_sha256": "387a233566119c72de63c5159b8daf36bfd99d0eb99b72a7a5bb51147b5e0a86",
+        "model_sha256": "abbb9685546b408cecdbc76c136d7d405e3e287922e00e2e0f7313c932dd78d1",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "dos_udp_flood/tshark",
+      "semantic_result_sha256": "b75b6006c98c012751f1140788cc16148fc9cce8293b1deaea4d07c22b341585",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/iot_coap_get_flood/scapy.json",
+      "checkpoint_sha256": "294200f4b7209c172b9d4a89c193f421deae3429133bc153171a4f2943730cab",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "e4f99bb33f7c7159a725d2a834421369bfefb15d1419db971605bb89c695b38c",
+        "model_semantic_sha256": "4dbb63c63228f8064566beac824372bc13112157f8b93e024def4b80a1bd7b63",
+        "model_sha256": "20159380b2b24d787a0041ae8aa8d4cb0b21c3fcfef17eeea30ea8f5e00d20a8",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "iot_coap_get_flood/scapy",
+      "semantic_result_sha256": "9eb896d5ac16a063b520d332e771617b6d000a7b198b1299e3a077207343b56c",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/iot_coap_get_flood/tshark.json",
+      "checkpoint_sha256": "8481b112f428e3fc52a9bd5d8f530048c4e4d6a82f1a8bc0ce8260754051eaf2",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_coap_get_flood/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "fbc1fd8ce36818476ca33e5f7606b3499f43152d3a263046028d2d5ca686e32a",
+        "model_semantic_sha256": "4dbb63c63228f8064566beac824372bc13112157f8b93e024def4b80a1bd7b63",
+        "model_sha256": "20159380b2b24d787a0041ae8aa8d4cb0b21c3fcfef17eeea30ea8f5e00d20a8",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "iot_coap_get_flood/tshark",
+      "semantic_result_sha256": "a3f4de5fc1f620558478e18b67620a930c6f80c36c613078635cb17470030e69",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 9,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/iot_mqtt_bruteforce/ntlflowlyzer.json",
+      "checkpoint_sha256": "0763ba19ac80d63ac34f06b03785fb8504c7c33823a4634b8e52faa56641761a",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-dfd8a877d476feea",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "ack_flag_counts",
+          "ack_flag_percentage_in_total",
+          "bwd_ack_flag_counts",
+          "bwd_ack_flag_percentage_in_total",
+          "bwd_bytes_rate"
+        ],
+        "feature_set_sha256": "dfd8a877d476feea58567021ad3ad2dd974b4f03a8926b4be4bc38bed5261f50",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/ntlflowlyzer/models/candidate-dfd8a877d476feea.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/ntlflowlyzer/model_records/candidate-dfd8a877d476feea.json",
+        "model_record_sha256": "61094c99518ad34de93e55d4dd2402d63d0bb344e16e8bf9997ecdb96b4d6e30",
+        "model_semantic_sha256": "9956d95b16247b778c5c659bf123f2077d723a47b1e8b742725ec9074b15ce9c",
+        "model_sha256": "04a57b906e500cdfb86ff16eb53b0296e7c198af2867454ed243ec4eee2c1d3b",
+        "physical_model_id": "candidate-dfd8a877d476feea",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "iot_mqtt_bruteforce/ntlflowlyzer",
+      "semantic_result_sha256": "63c7f031dcf59fd97037ae581ed2636607f9992f856dd55c142b3b43ad27f539",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/iot_mqtt_bruteforce/scapy.json",
+      "checkpoint_sha256": "a486bc27d921e980d061b9cf9e202188465c031229f88e573686030b61b3b5cf",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.5603730890244841,
+          "macro_f1": 0.5540653963059644,
+          "mcc": 0.11316112659050685,
+          "pr_auc": 0.3633496754416119
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "7a256076bcbc4739dcbf8be3545180ff67da780ed2b304ffc9bbe91d800c3a27",
+        "model_semantic_sha256": "cda4bb538403d62288373a312f9e4fa66cc1a8b1ac4b450cea64c3d2c9872c4b",
+        "model_sha256": "f40951cb543b3c801f0a9a366e20bae92281303869c6a054e44abd162195c093",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "iot_mqtt_bruteforce/scapy",
+      "semantic_result_sha256": "72b04347c5b4a6b22825e9740007334bf84760fa7878a2b453332865d1fe981c",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/iot_mqtt_bruteforce/tshark.json",
+      "checkpoint_sha256": "4b3840b7d0d71f9f62d75433b00813676783f7dce11c9d7e3f1f71f370afa84d",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.5603730890244841,
+          "macro_f1": 0.5540653963059644,
+          "mcc": 0.11316112659050685,
+          "pr_auc": 0.3633496754416119
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_bruteforce/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "8ef4e1827a9d722c540a5d209e255a1649da6af6c0fca17a34b637777911820f",
+        "model_semantic_sha256": "cda4bb538403d62288373a312f9e4fa66cc1a8b1ac4b450cea64c3d2c9872c4b",
+        "model_sha256": "f40951cb543b3c801f0a9a366e20bae92281303869c6a054e44abd162195c093",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "iot_mqtt_bruteforce/tshark",
+      "semantic_result_sha256": "dd80cdeeaf45577c6423784dde5f0880689d4d6ee91dfcfc788d07f962122971",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 9,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/iot_mqtt_publisher/ntlflowlyzer.json",
+      "checkpoint_sha256": "c61c6f2becb7faede167dd51d35d390ef8879b9083e4821b479a2ebdea62b0f9",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-dfd8a877d476feea",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "ack_flag_counts",
+          "ack_flag_percentage_in_total",
+          "bwd_ack_flag_counts",
+          "bwd_ack_flag_percentage_in_total",
+          "bwd_bytes_rate"
+        ],
+        "feature_set_sha256": "dfd8a877d476feea58567021ad3ad2dd974b4f03a8926b4be4bc38bed5261f50",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/models/candidate-dfd8a877d476feea.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/model_records/candidate-dfd8a877d476feea.json",
+        "model_record_sha256": "4c2ab47ada11bebfe45a931f8ece42ba0f78154263e8d1237aa7a0ed3a41d769",
+        "model_semantic_sha256": "8e98c6040d2acfd0f6515a78bebe7160ae561f1c1c4beea026d7be4426686f75",
+        "model_sha256": "71f8028fa6630785f305acc387220fc53eb3dda36414cbd94fae2c3082ac9a80",
+        "physical_model_id": "candidate-dfd8a877d476feea",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "iot_mqtt_publisher/ntlflowlyzer",
+      "semantic_result_sha256": "d8048a67c845a5303b0e8e0588fe869f4f4c6b759d455d7f032f332819582106",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/iot_mqtt_publisher/scapy.json",
+      "checkpoint_sha256": "176a86ff9888ac6f7debbf2b6f7da063b4dbaf90ab792413e3435c417812a007",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.5597723898214366,
+          "macro_f1": 0.5535455528807259,
+          "mcc": 0.11206534689380705,
+          "pr_auc": 0.3628632023132255
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "10e9613ef53ec581f9eb14ad2870b3fbe3093132fd4d198c87eeabea0bb4afd7",
+        "model_semantic_sha256": "14aee845e8872078cf1a1b2021373ec0649e03c03735a6063303ffd1449f98d5",
+        "model_sha256": "baf6ea65ad5a3236aeeb7f9f2b2b0bfbecb691701c5371c68cce427096039a05",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "iot_mqtt_publisher/scapy",
+      "semantic_result_sha256": "df826264a67ee228bc5fa3ce04da840f9ac3bc358fadfead3b077005cbbbb55f",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/iot_mqtt_publisher/tshark.json",
+      "checkpoint_sha256": "ba32172b52102825ccfbbf9ff207d22d38c947474ea3ac683764257c9bdcc59d",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.5597723898214366,
+          "macro_f1": 0.5535455528807259,
+          "mcc": 0.11206534689380705,
+          "pr_auc": 0.3628632023132255
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "3d8128441fd87af3118e6569dd6b1f937837e08b48018a3864569f247fc8209c",
+        "model_semantic_sha256": "14aee845e8872078cf1a1b2021373ec0649e03c03735a6063303ffd1449f98d5",
+        "model_sha256": "baf6ea65ad5a3236aeeb7f9f2b2b0bfbecb691701c5371c68cce427096039a05",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "iot_mqtt_publisher/tshark",
+      "semantic_result_sha256": "a5e3a7e9737579d3357681506e098f0b353520b8b5c80424ad8811326a28dc14",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/iot_xrce_dds_udp_dos/scapy.json",
+      "checkpoint_sha256": "b8875a40c734cf3d481dc63a326f972a8c0c2a43f3b65e6ef90a98efab25a898",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.9999938804331792,
+          "macro_f1": 0.9999959202720743,
+          "mcc": 0.9999918405775722,
+          "pr_auc": 0.9999908206497689
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "b889a4656b0084b45f87e08afb992afcbef943ed74cc80ff12b01ae94201e52f",
+        "model_semantic_sha256": "d044f3cfbdabba497c5d5230ad9c059de73b64023d9004468c1a3904fabbd0ce",
+        "model_sha256": "37fb99c4d7d026192a4edfc300c8b2fad7ab56a220ce482a67d8e893f784a146",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "iot_xrce_dds_udp_dos/scapy",
+      "semantic_result_sha256": "4b56e2b97f2557f32e05b1593004ccffd7021e7be1e9985f685412d8164ad3bf",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/iot_xrce_dds_udp_dos/tshark.json",
+      "checkpoint_sha256": "842e48a5bea47fd2b0b853086e4e177f5b396073654ed864520e70339ee44298",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.9999938804331792,
+          "macro_f1": 0.9999959202720743,
+          "mcc": 0.9999918405775722,
+          "pr_auc": 0.9999908206497689
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "8ca8f989fa6d7c33cd0d4d25bdc81dbb49a3f24279fc5482cb425ce759ca4a2b",
+        "model_semantic_sha256": "7ace2d134900391461c852464ef3d7107ee40c716b67e16c47cbe7b1fa76fdfd",
+        "model_sha256": "f23b332ed36b3e29d85db96309c93c58de16bb2ce41483c9d451ff26dbf68126",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "iot_xrce_dds_udp_dos/tshark",
+      "semantic_result_sha256": "7e37e8f2d0875b4460cb5a5e3e3a0cb2335d76ca6fe0a8d6c028514f4537c224",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_ping_sweep/scapy.json",
+      "checkpoint_sha256": "d072c034d43640ebfe3988ed4d95fa713369f2ea878a22383efe80ed5f5d779f",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_ping_sweep/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_ping_sweep/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "87d2e66788d4868ff6472d331112aa898e8b6d1d467e733b6f528d9cfc47358d",
+        "model_semantic_sha256": "d8249ce2c8f576f5523d8193db1658bb1253a93ca14557d7ed9c17f3710f72c1",
+        "model_sha256": "28206a7825001c3e1ed513c89020bf31039ebbd6d56c20d40889b6c4cbe9193d",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_ping_sweep/scapy",
+      "semantic_result_sha256": "79f533a43c210f2688d57ed574ede58799abc6aec84bfbafce48bac480059e49",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_ping_sweep/tshark.json",
+      "checkpoint_sha256": "740dbfd7527cf9c7e21008cd304e448861471fdef6656c5f8396803a8e950b37",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_ping_sweep/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_ping_sweep/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "04e7b067dcd3f327b082b8eea01ed36695c8232a449f26a4ee9720d86f9135c3",
+        "model_semantic_sha256": "d8249ce2c8f576f5523d8193db1658bb1253a93ca14557d7ed9c17f3710f72c1",
+        "model_sha256": "28206a7825001c3e1ed513c89020bf31039ebbd6d56c20d40889b6c4cbe9193d",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_ping_sweep/tshark",
+      "semantic_result_sha256": "2ea7df2dcf896f63c7080bc3b86f9eb014a2751e4cc4f8d8e88b66edf495f38a",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 9,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_aggressive/ntlflowlyzer.json",
+      "checkpoint_sha256": "13257745573463e7325760859cef52a92fcbd1e330c8550cf5263710edd166b5",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.999538176989903,
+          "macro_f1": 0.9996920231507712,
+          "mcc": 0.9993842359281501,
+          "pr_auc": 0.9996953359053292
+        },
+        "candidate_id": "candidate-dfd8a877d476feea",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "ack_flag_counts",
+          "ack_flag_percentage_in_total",
+          "bwd_ack_flag_counts",
+          "bwd_ack_flag_percentage_in_total",
+          "bwd_bytes_rate"
+        ],
+        "feature_set_sha256": "dfd8a877d476feea58567021ad3ad2dd974b4f03a8926b4be4bc38bed5261f50",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/ntlflowlyzer/models/candidate-dfd8a877d476feea.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/ntlflowlyzer/model_records/candidate-dfd8a877d476feea.json",
+        "model_record_sha256": "88353ae3955cd709e07ce2b7ebec4c19ddd858812788723248fb6dcee2d4f769",
+        "model_semantic_sha256": "8b3e7d0f7dab596cb120b003efc275c030696e4c4e972bb04d67d573cfb85171",
+        "model_sha256": "b4893b406bd1486673ce8b6e3a0a8472f83012663ac1d2ff4bf1e9058d93c164",
+        "physical_model_id": "candidate-dfd8a877d476feea",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_aggressive/ntlflowlyzer",
+      "semantic_result_sha256": "ac4bae48fa035114d8752f2255c68508b893797817780891e05585b3f5bcdfb2",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_aggressive/scapy.json",
+      "checkpoint_sha256": "ff359c4e4ba540b43615da3a0daf3df29e266882eb1447cb6adf207ee79491e7",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.8880905734204779,
+          "macro_f1": 0.9190129027891922,
+          "mcc": 0.8498782976440777,
+          "pr_auc": 0.8594677079139874
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "41bc43d8b3fb95b03d87fbd8ddc8a9625a7a7e1f0340629c54df7bdd62da16ad",
+        "model_semantic_sha256": "62ce7685deb0fb7087a52d7ee0f023946b2eb26c23e2210e623a8b88844ea2a2",
+        "model_sha256": "dbce54fa6a5ff851f751036a92cbc6f428665c77b785554d5f3b79f1d4f4a547",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_aggressive/scapy",
+      "semantic_result_sha256": "8268d70c2ec3d9919543c6c4590701e17b6b5fdd389513b5cdb8293b2fbc1a55",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_aggressive/tshark.json",
+      "checkpoint_sha256": "a62b1fd67ebb0db3e826f1b49600461c4fcd536cc401031b67b754c56ea966ac",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.8880905734204779,
+          "macro_f1": 0.9190129027891922,
+          "mcc": 0.8498782976440777,
+          "pr_auc": 0.8594677079139874
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_aggressive/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "0b71b1139e3e0ab5badfe37a8d661c3830029f5f88306fd73bee36066d37dc58",
+        "model_semantic_sha256": "62ce7685deb0fb7087a52d7ee0f023946b2eb26c23e2210e623a8b88844ea2a2",
+        "model_sha256": "dbce54fa6a5ff851f751036a92cbc6f428665c77b785554d5f3b79f1d4f4a547",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_aggressive/tshark",
+      "semantic_result_sha256": "b500ae7f6712aa263969d881c3be3af3ed568b86c35e3563492b407f6cdd5da2",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 9,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_os/ntlflowlyzer.json",
+      "checkpoint_sha256": "4c0ad9a8892fba21e7ffd60af10749de6e74f7b8cca1c2a465120e2b1e089659",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-204547b6f532e83c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "ack_flag_counts",
+          "ack_flag_percentage_in_total",
+          "bwd_ack_flag_counts",
+          "bwd_ack_flag_percentage_in_total",
+          "bwd_fin_flag_counts"
+        ],
+        "feature_set_sha256": "204547b6f532e83c0c5775006abcead1e4702ab012496f2beb48f86f27892e34",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_os/ntlflowlyzer/models/candidate-204547b6f532e83c.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_os/ntlflowlyzer/model_records/candidate-204547b6f532e83c.json",
+        "model_record_sha256": "7309dfc2b25349d4090b17ddd012ee832c7ad0c4d81d66c3d220c1ebb583a4e2",
+        "model_semantic_sha256": "35e0161b74d5de03afd271f7b5b232f0cba8950d0f4995a85b63da0c57a0a88b",
+        "model_sha256": "886835a88cbfacfbc7de5b3d5a8cef5b65f910916c5e03adf76d4c601e84034c",
+        "physical_model_id": "candidate-204547b6f532e83c",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_os/ntlflowlyzer",
+      "semantic_result_sha256": "43b1984a8180973a3f592dac7e463c6308503c3a1671b67afbc1c184e7c58809",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_os/scapy.json",
+      "checkpoint_sha256": "1293bbb83ed92960fd1dd70f07e146fdbd83d4f74064d9d9bf334f9366584c9b",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.9116426083651875,
+          "macro_f1": 0.9371216257255354,
+          "mcc": 0.8817176052401106,
+          "pr_auc": 0.8918696697363503
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_os/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_os/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "8e602c97a051c2ce919803f6d652942c93607bb96d38f35ac7f7c8a3850de129",
+        "model_semantic_sha256": "deec7a70b2040e62a1adaf29a57242ffc8d3af9ac703e794a8da626036a8afba",
+        "model_sha256": "b95b925ec3d45c71218e8cdcff02ef563121459faeebc442fdb65bcea2ca0020",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_os/scapy",
+      "semantic_result_sha256": "6735a3bbca732e05fc8d74793127199edabb7231122113ee524d3ff6f95627b0",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_os/tshark.json",
+      "checkpoint_sha256": "78242ee4cf5dd73245604f5951521be28f5d6937e23459813c848fd217f15b5a",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.9116426083651875,
+          "macro_f1": 0.9371216257255354,
+          "mcc": 0.8817176052401106,
+          "pr_auc": 0.8918696697363503
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_os/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_os/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "9591216897a0e69e15c8f760d33cc31607b04f5ebf4f399cf262ddc8b800421f",
+        "model_semantic_sha256": "deec7a70b2040e62a1adaf29a57242ffc8d3af9ac703e794a8da626036a8afba",
+        "model_sha256": "b95b925ec3d45c71218e8cdcff02ef563121459faeebc442fdb65bcea2ca0020",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_os/tshark",
+      "semantic_result_sha256": "65493c30eef350bd8ae62bc2f0841d265d908daf58704078a3ba582e2ba22776",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 9,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_tcp/ntlflowlyzer.json",
+      "checkpoint_sha256": "0270dff56c2635d68e9af95175038a674aeee29b8a1bb6d885cec597dc87dab6",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-204547b6f532e83c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "ack_flag_counts",
+          "ack_flag_percentage_in_total",
+          "bwd_ack_flag_counts",
+          "bwd_ack_flag_percentage_in_total",
+          "bwd_fin_flag_counts"
+        ],
+        "feature_set_sha256": "204547b6f532e83c0c5775006abcead1e4702ab012496f2beb48f86f27892e34",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/models/candidate-204547b6f532e83c.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/ntlflowlyzer/model_records/candidate-204547b6f532e83c.json",
+        "model_record_sha256": "93d075ebedcf67d55060ab9cfe7b1571fb8fa2165be60a5e70fd63a38ada29a8",
+        "model_semantic_sha256": "0c7b07d25f73f4357390e1073dbe95efefaa858de17431eea00a99348c6a7402",
+        "model_sha256": "e584bd07eb0fcc02be79edc4859e8eec2fb83b2f0d6f0424a044aa18049ea64e",
+        "physical_model_id": "candidate-204547b6f532e83c",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_tcp/ntlflowlyzer",
+      "semantic_result_sha256": "555192fc289f70b55f00a1e291b2217a818ca802c7aeee242488fe6edae9f5dc",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_tcp/scapy.json",
+      "checkpoint_sha256": "b2cb884e06b3ad83430042556cfbca63536fec5683ab33b80ad0ff4ec480e0e4",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.8936336924583741,
+          "macro_f1": 0.8249858747501558,
+          "mcc": 0.6967921405068392,
+          "pr_auc": 0.8042295986218969
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "f9ff91e6bbb6d2f94a5d86c007aa62b5d85c5bc720f02c9ec24a2c5f8aabb973",
+        "model_semantic_sha256": "f53fc2abe39b1d0bb6dee41672bcc7b28576b4adeee1a7180387eb8c3306e175",
+        "model_sha256": "97e3f60050a5bd023f0a61ed986df64a06500053731304fd8463745d6f85eff1",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_tcp/scapy",
+      "semantic_result_sha256": "9e038e576f8d5cd669e63a89abf24bfe64643bb91b13db5ec59e0923e45db3b5",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_tcp/tshark.json",
+      "checkpoint_sha256": "84bc64ebb154ed8ccd508b06c100b8b87ea85676bcc1795046d218842ad82646",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.8936336924583741,
+          "macro_f1": 0.8249858747501558,
+          "mcc": 0.6967921405068392,
+          "pr_auc": 0.8042295986218969
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "9b40ec25cc6659aa12067f5b52fc165c6c039d79744c07ccac503553ac7f88fe",
+        "model_semantic_sha256": "f53fc2abe39b1d0bb6dee41672bcc7b28576b4adeee1a7180387eb8c3306e175",
+        "model_sha256": "97e3f60050a5bd023f0a61ed986df64a06500053731304fd8463745d6f85eff1",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_tcp/tshark",
+      "semantic_result_sha256": "4b495684a30e9df29f229494aaf20f8b1634e6211a33ecf50e5924532e694edd",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_udp/scapy.json",
+      "checkpoint_sha256": "d2d9406bfb6cf712054e7e575c2b1ab5c59faae6a0a25d64bfd4c445609f4738",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.6866463056164953,
+          "macro_f1": 0.724532450718051,
+          "mcc": 0.5556813130222121,
+          "pr_auc": 0.5845625430444489
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_udp/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_udp/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "13f322296b0cf3a8548fa56729cec20c4f237f784c211a14eb58d4e7918deefc",
+        "model_semantic_sha256": "9c0007434a849aad71dc914eb1e12ab840a91c13d732aba14b39a2c2b31ffaab",
+        "model_sha256": "0c009387e0804d6de84b61d9493fc440426a59a7e3ce1a9586b39cf34e6989b4",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_udp/scapy",
+      "semantic_result_sha256": "77c7f2c580972df740ff5f63bb70fec089b7b78df8273cd0887d19c852bf3983",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_udp/tshark.json",
+      "checkpoint_sha256": "7755b6ed514b8c6c205ea94046efd3234442827e005df583b513c93599fd9b90",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.6866463056164953,
+          "macro_f1": 0.724532450718051,
+          "mcc": 0.5556813130222121,
+          "pr_auc": 0.5845625430444489
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_udp/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_udp/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "6c07c8363422eee7380356ce8465e3c4d72f44ffcd67e78be06a1b40d8c21930",
+        "model_semantic_sha256": "df09557d7165a702f47663ec570926361a942bbeda65028733f3d10b55fafe36",
+        "model_sha256": "ccfe81818267fcd8b7cd63f7fbed0718eea6001e965afda370de7c838491697c",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_udp/tshark",
+      "semantic_result_sha256": "97f2b393b042842074aa64e0ecc0dd68fad745c16a2c2e6f73933d39b384a282",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 9,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_vuln/ntlflowlyzer.json",
+      "checkpoint_sha256": "8077a2a3d9ef0399d63741aef8e8a13c536c8b571ac7e6359bfafad5023adc7f",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-204547b6f532e83c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "ack_flag_counts",
+          "ack_flag_percentage_in_total",
+          "bwd_ack_flag_counts",
+          "bwd_ack_flag_percentage_in_total",
+          "bwd_fin_flag_counts"
+        ],
+        "feature_set_sha256": "204547b6f532e83c0c5775006abcead1e4702ab012496f2beb48f86f27892e34",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/ntlflowlyzer/models/candidate-204547b6f532e83c.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/ntlflowlyzer/model_records/candidate-204547b6f532e83c.json",
+        "model_record_sha256": "686194a0a6ad6ba70059a797f6e9c15d5ec417bc5fb2bbd71eaeb3a3773f435a",
+        "model_semantic_sha256": "d9fe65cc1084fe0b6cb2ffb1ec8143ef98e4655dd6c4b8e49efbf83a58e4c296",
+        "model_sha256": "0b549be8d0c51195454cdf8ce6eed195f47274724dde9d687d3069506f4400e4",
+        "physical_model_id": "candidate-204547b6f532e83c",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_vuln/ntlflowlyzer",
+      "semantic_result_sha256": "f0cbcbdb133433162ea314fe5bc9bbe60aab0b295b163e6db3e7c8e3170e0260",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_vuln/scapy.json",
+      "checkpoint_sha256": "e9eaa3bfd018fb9b8f06e2f558989319f025b18f878c73d7808ed3a9d4898c38",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.9716909575361821,
+          "macro_f1": 0.9807404030896212,
+          "mcc": 0.9622388118286732,
+          "pr_auc": 0.9650373443958885
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "0f6a9b322ed996de78c89a775795dc440ef24edb08c6f77476f7d95c28d5cd4b",
+        "model_semantic_sha256": "07609809a76f21d102c72013c264dbb7fff40a714fbfe4c7d0638fb39962069f",
+        "model_sha256": "f86198ced14a0eac0366966956251fb38eaa27868e040b98c03aa3c61f1123b6",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_vuln/scapy",
+      "semantic_result_sha256": "24d011e49fc9edb09a3d543fbf11e2afc134da2fc1541cd8c9edb06c627a6a04",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_port_scanner_vuln/tshark.json",
+      "checkpoint_sha256": "12d2c12e292bc25ad96cebe8c206d5bbaa76f5d1728d451f12eacf3020fc7d26",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.9716909575361821,
+          "macro_f1": 0.9807404030896212,
+          "mcc": 0.9622388118286732,
+          "pr_auc": 0.9650373443958885
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "e8a40082cb052e68b4fe3f5146f31e12f0336690a80ff72b4a56aa0f79cc88df",
+        "model_semantic_sha256": "07609809a76f21d102c72013c264dbb7fff40a714fbfe4c7d0638fb39962069f",
+        "model_sha256": "f86198ced14a0eac0366966956251fb38eaa27868e040b98c03aa3c61f1123b6",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_port_scanner_vuln/tshark",
+      "semantic_result_sha256": "fe3633c887683949111decf1ffb0b1ecdec33889ee33e193fc770af6de216e7e",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 9,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_smb_enum/ntlflowlyzer.json",
+      "checkpoint_sha256": "c7ea0176e3c6074c2af962068eca6f83a12d9b5231be1bec622fbc11e4a29b29",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.984375,
+          "macro_f1": 0.9894728184883625,
+          "mcc": 0.9791643818062105,
+          "pr_auc": 0.9874269396248115
+        },
+        "candidate_id": "candidate-dfd8a877d476feea",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "ack_flag_counts",
+          "ack_flag_percentage_in_total",
+          "bwd_ack_flag_counts",
+          "bwd_ack_flag_percentage_in_total",
+          "bwd_bytes_rate"
+        ],
+        "feature_set_sha256": "dfd8a877d476feea58567021ad3ad2dd974b4f03a8926b4be4bc38bed5261f50",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_smb_enum/ntlflowlyzer/models/candidate-dfd8a877d476feea.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_smb_enum/ntlflowlyzer/model_records/candidate-dfd8a877d476feea.json",
+        "model_record_sha256": "8cff653c0582dc873f40b3bdd7c196a7d88b2477a37bd06db372c8273f459cc2",
+        "model_semantic_sha256": "047f80b5a9c37b287566fa619fd0d47293a761989f6b7e7e52abd5ad59ea41b4",
+        "model_sha256": "69c2d22e36818d9059dc207f75ddb1fb831a68361a059c56153e6f5b9dfe6a9a",
+        "physical_model_id": "candidate-dfd8a877d476feea",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_smb_enum/ntlflowlyzer",
+      "semantic_result_sha256": "a15ae9e6221d7ec46f799a5c3d79727241a836f5a82441286ecd358c6832921f",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_smb_enum/scapy.json",
+      "checkpoint_sha256": "b226872443b492667a75c3977806f0d9061fc30fd4aa88133ebd5b85a7dc46a8",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.7587701853472278,
+          "macro_f1": 0.6957462425339975,
+          "mcc": 0.45179492751863903,
+          "pr_auc": 0.6194402042784274
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_smb_enum/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_smb_enum/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "0bc6d25fa340b35eee10232ade5fddfb4e26a3366a0bcf2c292bf27f9cab3d60",
+        "model_semantic_sha256": "bcf71cf49ebcd95421eaac8467af82a5b39d8ed9db410d2ddfd4f1f3a5bb66de",
+        "model_sha256": "e8e4c471edb08f4497ceb128f24121f1ac9131a67ec40d444d2e567ca380da42",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_smb_enum/scapy",
+      "semantic_result_sha256": "bd0a43b848045484bd4893ebb4bf8e068eb7d2e78ac93ef5b606f4e0c3d1e562",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_smb_enum/tshark.json",
+      "checkpoint_sha256": "6ee046ea818da9ead2b70711dadbe33714f4115e8f45f9030d52e9be1fb68e6d",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 0.7587701853472278,
+          "macro_f1": 0.6957462425339975,
+          "mcc": 0.45179492751863903,
+          "pr_auc": 0.6194402042784274
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_smb_enum/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_smb_enum/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "e03c3fd4e51ff830ca5a7ef12bcee7d31c638872d3667c8975eda8c5e86e9c54",
+        "model_semantic_sha256": "bcf71cf49ebcd95421eaac8467af82a5b39d8ed9db410d2ddfd4f1f3a5bb66de",
+        "model_sha256": "e8e4c471edb08f4497ceb128f24121f1ac9131a67ec40d444d2e567ca380da42",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_smb_enum/tshark",
+      "semantic_result_sha256": "f036ae55176d12c1cd82099ccc49b940743383a2e8868b967db1bb099fb07d59",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_snmp_scanner/scapy.json",
+      "checkpoint_sha256": "7ea6e44f73eb8e29d79b29c6ea925b525b8412bbde9e0bbe8804e48b767c4270",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-9de249b3ffa1885c",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame_len"
+        ],
+        "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/scapy/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/scapy/model_records/candidate-9de249b3ffa1885c.json",
+        "model_record_sha256": "d2fb9ea95c7722f676db6020f2b55028b68b657cc88b4497152159fc210c47e9",
+        "model_semantic_sha256": "3e1f4a67f98ad5e50bb928c8c5cadd5607788bd52747f2eaffc6dd4cc1b7bb48",
+        "model_sha256": "62d4b74f47a7a9deaa68739246dcf1cf493c20c7e3982178339ef9c59148c25a",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_snmp_scanner/scapy",
+      "semantic_result_sha256": "230839d5c96357b9da3bc1c6a812321ffeaa40a324eb95b6b64f459dfc8c3496",
+      "status": "completed"
+    },
+    {
+      "accepted_candidates": 1,
+      "checkpoint_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/validation_application/pairs/recon_snmp_scanner/tshark.json",
+      "checkpoint_sha256": "943c79e7bd54a73bc009930e5544f892bb26b7c06e82a0ec0533ee8feea0b58e",
+      "final_choice": {
+        "aggregate_metrics": {
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "mcc": 1.0,
+          "pr_auc": 1.0
+        },
+        "candidate_id": "candidate-bf89cee1e246ef94",
+        "choice_type": "reduced_candidate",
+        "feature_order": [
+          "frame.len"
+        ],
+        "feature_set_sha256": "bf89cee1e246ef941c72d49d2e35b5d45f888aad6a1dc18c5b25e670dc20d7de",
+        "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/tshark/models/full_reference.joblib",
+        "model_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/tshark/model_records/candidate-bf89cee1e246ef94.json",
+        "model_record_sha256": "688a2b41896679b4d1047f5f893d4066b0ce58a8645669659104b762bed2a820",
+        "model_semantic_sha256": "8fd7e4f66cbc376fd8449dbfdbc003ce0b51a81c3a52705cfd7acdf4d0c2a2b8",
+        "model_sha256": "b85bed7166f01c40c7a0704409fcf9c08a4790eb2c9e57fa0088f232cc8e5035",
+        "physical_model_id": "full_reference",
+        "selected_by_validation_performance_tie_break": false
+      },
+      "pair_identity": "recon_snmp_scanner/tshark",
+      "semantic_result_sha256": "47e5aaf9d9a80e39e1bf121ce03ed75b6aad297a55a947d06b484a695afaafa4",
+      "status": "completed"
+    }
+  ],
+  "prediction_execution": {
+    "deterministic_tree_probability_reduction": true,
+    "fitted_model_n_jobs": 4,
+    "inference_n_jobs": 1,
+    "model_refit": false
+  },
+  "run04_model_fit": false,
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "frozen",
+  "summary": {
+    "accepted_unique_candidates": 174,
+    "candidate_records": 174,
+    "candidate_status_counts": {
+      "accepted": 174
+    },
+    "final_choice_counts": {
+      "reduced_candidate": 59
+    },
+    "logical_validation_rows_across_pairs": 100590010,
+    "pair_status_counts": {
+      "completed": 59
+    },
+    "pairs": 59,
+    "propagated_aliases": 531
+  },
+  "validation_rows_used_for_fit": 0,
+  "validation_values_accessed": true
+}

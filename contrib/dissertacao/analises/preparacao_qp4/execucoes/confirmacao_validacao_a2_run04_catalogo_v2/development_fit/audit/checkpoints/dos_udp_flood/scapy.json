@@ -1,0 +1,61 @@
+{
+  "audited_at_utc": "2026-10-05T00:15:50+00:00",
+  "auditor_sha256": "d71844298ce845b4ae3e19853cab95b666cfacafb2b5b0fca8ca3b1eb265ce8d",
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "candidates": [
+    {
+      "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+      "logical_status": "alias_of_full_reference",
+      "model_id": "candidate-9de249b3ffa1885c",
+      "status": "approved"
+    }
+  ],
+  "development_only_fit": true,
+  "errors": [],
+  "file_fingerprints": [
+    {
+      "bytes": 5809,
+      "mtime_ns": 1791157567703259946,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_udp_flood/scapy/checkpoint.json"
+    },
+    {
+      "bytes": 1832,
+      "mtime_ns": 1791157567684259883,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_udp_flood/scapy/model_records/candidate-9de249b3ffa1885c.json"
+    },
+    {
+      "bytes": 1907,
+      "mtime_ns": 1791157567679259867,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_udp_flood/scapy/model_records/full_reference.json"
+    },
+    {
+      "bytes": 59290,
+      "mtime_ns": 1791157567675259853,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_udp_flood/scapy/models/full_reference.joblib"
+    },
+    {
+      "bytes": 14056,
+      "mtime_ns": 1791157548976197696,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_udp_flood/scapy/transformer.json"
+    }
+  ],
+  "fit_manifest_sha256": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+  "fitter_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "full_reference": {
+    "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+    "model_id": "full_reference",
+    "model_semantic_sha256": "387a233566119c72de63c5159b8daf36bfd99d0eb99b72a7a5bb51147b5e0a86",
+    "model_sha256": "abbb9685546b408cecdbc76c136d7d405e3e287922e00e2e0f7313c932dd78d1",
+    "status": "approved",
+    "training_matrix_sha256": "2c2e73f8141f2857746ee09bb5bf901f25e46018dcbc009fe16eba53d61a7b3b"
+  },
+  "pair_checkpoint_sha256": "143b20bef6fedb4d4b9a1da7daf44b9e1b21e2eaf07570929d01ea351324b898",
+  "pair_identity": "dos_udp_flood/scapy",
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "approved",
+  "transformer_sha256": "c47135f0abee2da4c2211ebade656fad0e31cb8e5b7bd142b8327c96554be7c2",
+  "validation_values_accessed": false
+}

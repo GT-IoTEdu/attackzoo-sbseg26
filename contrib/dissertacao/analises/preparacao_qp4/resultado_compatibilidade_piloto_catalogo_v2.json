@@ -1,0 +1,2439 @@
+{
+  "generated_at_utc": "2026-09-12T22:33:15+00:00",
+  "method": {
+    "inventory": "analises/preparacao_qp4/inventario_evidencias_elegibilidade_catalogo_v2.json",
+    "inventory_sha256": "ecb7f17c870e190cf7f4af5efb53c5cc672d6dea32e4cc330919638b322af946",
+    "mechanism": "analises/preparacao_qp4/verificar_compatibilidade_piloto_catalogo_v2.py",
+    "mechanism_sha256": "0aa6c7bfefe5c75bf52f97e6ea6d390f4ad9afb4835cb6e808076a1702df2bca",
+    "pilot_matrix": "analises/preparacao_qp4/matriz_elegibilidade_rotulagem_restritiva_v1.csv",
+    "pilot_matrix_sha256": "d06be18345205b51defc07b5687fe4553246ebe0a3766479e913e5b65035ad83",
+    "plan": "analises/preparacao_qp4/plano_matriz_elegibilidade_restritiva_catalogo_v2.json",
+    "plan_sha256": "86dbb31bb90fe279d283e7aab24b838926a4e99bed2b6d2dd2683f23c46bb7d8"
+  },
+  "pairs": [
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 10528,
+            "pilot": 10528
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "recon_port_scanner_aggressive/tshark",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": true,
+        "attack_id": "recon_port_scanner_aggressive",
+        "available_evidence": "timestamp; IP source/destination; TCP/UDP ports; IP protocol; TCP flags; target endpoint in hook",
+        "candidate_rule": "Within the active window, group multi-protocol probes directed to the target endpoint and require a multi-port scan pattern; freeze the aggregation threshold before execution.",
+        "decision": "eligible_after_aggregation",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 10528,
+            "path": "recon_port_scanner_aggressive/features/tshark-http-recon_port_scanner_aggressive-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "7cb758e69bf9298015b6ffe387ba01ccf43838141efec22b932f5e813a2f4c96"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 10344,
+            "path": "recon_port_scanner_aggressive/features/tshark-http-recon_port_scanner_aggressive-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "0c94f49a59a80a4a6e95a60bd58667c3fb2618b8879398a8553120379e8b3ee6"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 10573,
+            "path": "recon_port_scanner_aggressive/features/tshark-http-recon_port_scanner_aggressive-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "b03b191aa3d2c101418c5fb97aa77a5e80154f2f7a12e4b3b1495349913c771f"
+          }
+        ],
+        "enrichment_required": false,
+        "evidence_files": [
+          "docker/attackers/port-scanner-aggressive/entrypoint.sh",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report",
+          "recon_port_scanner_aggressive/features/tshark-http-recon_port_scanner_aggressive-L1-run01.csv",
+          "recon_port_scanner_aggressive/features/tshark-http-recon_port_scanner_aggressive-L1-run02.csv",
+          "recon_port_scanner_aggressive/features/tshark-http-recon_port_scanner_aggressive-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/port-scanner-aggressive/entrypoint.sh",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report"
+        ],
+        "extractor": "tshark",
+        "family_id": "reconnaissance_discovery",
+        "limitations": "Nmap probe identity at individual-frame level",
+        "missing_evidence": "Nmap probe identity at individual-frame level",
+        "reextraction_required": false,
+        "sample_unit": "captured_frame",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 10528,
+            "pilot": 10528
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "recon_port_scanner_aggressive/scapy",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": true,
+        "attack_id": "recon_port_scanner_aggressive",
+        "available_evidence": "timestamp; IP source/destination; L4; ports; TCP flags; target endpoint in hook",
+        "candidate_rule": "Within the active window, group multi-protocol probes directed to the target endpoint and require a multi-port scan pattern; freeze the aggregation threshold before execution.",
+        "decision": "eligible_after_aggregation",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 10528,
+            "path": "recon_port_scanner_aggressive/features/scapy-http-recon_port_scanner_aggressive-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "e2df4e7065b7564ddeb8061e3ca5b1f97cdc6e5e2c977177f0462c58c9dddccf"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 10344,
+            "path": "recon_port_scanner_aggressive/features/scapy-http-recon_port_scanner_aggressive-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "c2fb9a8d5a3e37f6103443b40e94698dbd433914b83827e116a4ac4f092ebdcb"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 10573,
+            "path": "recon_port_scanner_aggressive/features/scapy-http-recon_port_scanner_aggressive-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "c6361cbfcc093cb2464e592f4e96d06e3e78c83a30f0ebe543c405685bd8b864"
+          }
+        ],
+        "enrichment_required": false,
+        "evidence_files": [
+          "docker/attackers/port-scanner-aggressive/entrypoint.sh",
+          "meta.json",
+          "canonical Scapy CSV",
+          "pilot report",
+          "recon_port_scanner_aggressive/features/scapy-http-recon_port_scanner_aggressive-L1-run01.csv",
+          "recon_port_scanner_aggressive/features/scapy-http-recon_port_scanner_aggressive-L1-run02.csv",
+          "recon_port_scanner_aggressive/features/scapy-http-recon_port_scanner_aggressive-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/port-scanner-aggressive/entrypoint.sh",
+          "meta.json",
+          "canonical Scapy CSV",
+          "pilot report"
+        ],
+        "extractor": "scapy",
+        "family_id": "reconnaissance_discovery",
+        "limitations": "Nmap probe identity at individual-packet level",
+        "missing_evidence": "Nmap probe identity at individual-packet level",
+        "reextraction_required": false,
+        "sample_unit": "parsed_packet",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 2725,
+            "pilot": 0
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "ntl_transport_support_matches_frozen_matrix",
+          "detail": {
+            "inventory": "partial",
+            "pilot": "partial"
+          },
+          "ok": true
+        },
+        {
+          "check": "ntl_recovery_matches_transport_support",
+          "detail": {
+            "expected": 3,
+            "recovered_runs": 3
+          },
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "recon_port_scanner_aggressive/ntlflowlyzer",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": true,
+        "attack_id": "recon_port_scanner_aggressive",
+        "available_evidence": "TCP flow endpoints; ports; flag counts; duration; packet counts; NTL matrix marks the attack partial",
+        "candidate_rule": "Re-extract the TCP subset, group short flows to multiple destination ports at the target, and report explicitly that the UDP/ICMP components remain outside this track.",
+        "decision": "partial_protocol_after_reextraction_and_aggregation",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "partial_protocol_reextraction",
+            "column_count": 347,
+            "data_rows": 2725,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_l1_development/csvs/run01/ntlflowlyzer-http-recon_port_scanner_aggressive-L1-run01.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_l1_development/cases/run01/recon_port_scanner_aggressive.json",
+            "report_sha256": "6e43d5cea10782c6abf4de83c45e3d8a95eac224f217256b16ac7897c06a9657",
+            "run_id": "run01",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "7bbc8328aec94c58ee95517616518a9503a9b867e36506f912b2b189c24a0d26"
+          },
+          {
+            "artifact_kind": "partial_protocol_reextraction",
+            "column_count": 347,
+            "data_rows": 2722,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_l1_development/csvs/run02/ntlflowlyzer-http-recon_port_scanner_aggressive-L1-run02.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_l1_development/cases/run02/recon_port_scanner_aggressive.json",
+            "report_sha256": "cfa8cf8a4527b974cf150a98731487106626f96bca574d4474d14a9d5b606ef2",
+            "run_id": "run02",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "20bb7154adc7afe7ebb1a190f0d8e5e5041a6284efcd0f2aadee750be3451403"
+          },
+          {
+            "artifact_kind": "partial_protocol_reextraction",
+            "column_count": 347,
+            "data_rows": 2715,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_l1_development/csvs/run03/ntlflowlyzer-http-recon_port_scanner_aggressive-L1-run03.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_l1_development/cases/run03/recon_port_scanner_aggressive.json",
+            "report_sha256": "d2c59fa038f4b0e881ff8c5ad235f25a6b24d54ee41eac4515251d02bd221dc4",
+            "run_id": "run03",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "0520bc569dcd14517de9939d33446cfc737979d2694d5dd6edc82fba54bc7d7d"
+          }
+        ],
+        "enrichment_required": true,
+        "evidence_files": [
+          "docker/attackers/port-scanner-aggressive/entrypoint.sh",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_l1_development/csvs/run01/ntlflowlyzer-http-recon_port_scanner_aggressive-L1-run01.csv",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_l1_development/csvs/run02/ntlflowlyzer-http-recon_port_scanner_aggressive-L1-run02.csv",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_partial_l1_development/csvs/run03/ntlflowlyzer-http-recon_port_scanner_aggressive-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/port-scanner-aggressive/entrypoint.sh",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json"
+        ],
+        "extractor": "ntlflowlyzer",
+        "family_id": "reconnaissance_discovery",
+        "limitations": "UDP and ICMP components; no current re-extraction for partial cases",
+        "missing_evidence": "UDP and ICMP components; no current re-extraction for partial cases",
+        "reextraction_required": true,
+        "sample_unit": "flow_record",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "partial"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 22951,
+            "pilot": 22951
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "net_arp_spoof/tshark",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "net_arp_spoof",
+        "available_evidence": "timestamp and protocol display identify ARP frames",
+        "candidate_rule": "No restrictive label with the current CSV; enrich extraction with ARP opcode and sender/target address fields before reconsideration.",
+        "decision": "structurally_unavailable_current_schema",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 22951,
+            "path": "net_arp_spoof/features/tshark-http-net_arp_spoof-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "0628dee9e5fa1912b666e30dbf347cb4e562b74715404751677d59a76d3841e3"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 23456,
+            "path": "net_arp_spoof/features/tshark-http-net_arp_spoof-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "c90ed050e526d140bd462cb13b30e22606060656e8812422302887a61e8767c4"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 23529,
+            "path": "net_arp_spoof/features/tshark-http-net_arp_spoof-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "ab6307c68aeb89081fe5cbe8e7c4b9cc03e9dd1794ca5875ab55bad0899a4896"
+          }
+        ],
+        "enrichment_required": true,
+        "evidence_files": [
+          "docker/attackers/arp-spoof/entrypoint.sh",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report",
+          "net_arp_spoof/features/tshark-http-net_arp_spoof-L1-run01.csv",
+          "net_arp_spoof/features/tshark-http-net_arp_spoof-L1-run02.csv",
+          "net_arp_spoof/features/tshark-http-net_arp_spoof-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/arp-spoof/entrypoint.sh",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report"
+        ],
+        "extractor": "tshark",
+        "family_id": "network_interception_exploitation",
+        "limitations": "ARP opcode; sender/target protocol addresses; usable link-layer direction in the current schema",
+        "missing_evidence": "ARP opcode; sender/target protocol addresses; usable link-layer direction in the current schema",
+        "reextraction_required": false,
+        "sample_unit": "captured_frame",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 22951,
+            "pilot": 22951
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "net_arp_spoof/scapy",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "net_arp_spoof",
+        "available_evidence": "rows are preserved for quality reporting",
+        "candidate_rule": "No restrictive label with the current CSV; add explicit ARP parsing before reconsideration.",
+        "decision": "structurally_unavailable_current_schema",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 22951,
+            "path": "net_arp_spoof/features/scapy-http-net_arp_spoof-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "afd2b7376992f1de1e556ff7b42ccc101238f7ec9985e475f4e0790bfc523d78"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 23456,
+            "path": "net_arp_spoof/features/scapy-http-net_arp_spoof-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "d71aba444487b5d96fa40ea03b80ca78d53c8c797c24d2a7a02e10131008b0f0"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 23529,
+            "path": "net_arp_spoof/features/scapy-http-net_arp_spoof-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "b91229274d6147b2acbd095bbff6619d08094f87bab19699049f9636882d59a7"
+          }
+        ],
+        "enrichment_required": true,
+        "evidence_files": [
+          "docker/attackers/arp-spoof/entrypoint.sh",
+          "canonical Scapy CSV",
+          "resultado_auditoria_piloto_v1.json",
+          "net_arp_spoof/features/scapy-http-net_arp_spoof-L1-run01.csv",
+          "net_arp_spoof/features/scapy-http-net_arp_spoof-L1-run02.csv",
+          "net_arp_spoof/features/scapy-http-net_arp_spoof-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/arp-spoof/entrypoint.sh",
+          "canonical Scapy CSV",
+          "resultado_auditoria_piloto_v1.json"
+        ],
+        "extractor": "scapy",
+        "family_id": "network_interception_exploitation",
+        "limitations": "ARP is not represented in l4 and ARP-specific fields are absent",
+        "missing_evidence": "ARP is not represented in l4 and ARP-specific fields are absent",
+        "reextraction_required": false,
+        "sample_unit": "parsed_packet",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "none"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 0,
+            "pilot": 0
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "ntl_transport_support_matches_frozen_matrix",
+          "detail": {
+            "inventory": "none",
+            "pilot": "none"
+          },
+          "ok": true
+        },
+        {
+          "check": "ntl_recovery_matches_transport_support",
+          "detail": {
+            "expected": 0,
+            "recovered_runs": 0
+          },
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "net_arp_spoof/ntlflowlyzer",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "net_arp_spoof",
+        "available_evidence": "NTL eligibility matrix records the layer-2 attack",
+        "candidate_rule": "Remain structurally unavailable in the NTLFlowLyzer track; do not impute or substitute another extractor.",
+        "decision": "structurally_unavailable_current_schema",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "structural_absence_no_recovered_ntl_artifact",
+            "column_count": null,
+            "data_rows": 0,
+            "path": "net_arp_spoof/features/ntlflowlyzer-http-net_arp_spoof-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": null,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "artifact_kind": "structural_absence_no_recovered_ntl_artifact",
+            "column_count": null,
+            "data_rows": 0,
+            "path": "net_arp_spoof/features/ntlflowlyzer-http-net_arp_spoof-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": null,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "artifact_kind": "structural_absence_no_recovered_ntl_artifact",
+            "column_count": null,
+            "data_rows": 0,
+            "path": "net_arp_spoof/features/ntlflowlyzer-http-net_arp_spoof-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": null,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "enrichment_required": false,
+        "evidence_files": [
+          "docker/attackers/arp-spoof/entrypoint.sh",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json",
+          "net_arp_spoof/features/ntlflowlyzer-http-net_arp_spoof-L1-run01.csv",
+          "net_arp_spoof/features/ntlflowlyzer-http-net_arp_spoof-L1-run02.csv",
+          "net_arp_spoof/features/ntlflowlyzer-http-net_arp_spoof-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/arp-spoof/entrypoint.sh",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json"
+        ],
+        "extractor": "ntlflowlyzer",
+        "family_id": "network_interception_exploitation",
+        "limitations": "NTLFlowLyzer supports neither ARP nor a flow artifact for this case",
+        "missing_evidence": "NTLFlowLyzer supports neither ARP nor a flow artifact for this case",
+        "reextraction_required": false,
+        "sample_unit": "flow_record",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "none"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 1643,
+            "pilot": 1643
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "web_sql_injection/tshark",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "web_sql_injection",
+        "available_evidence": "timestamp; TCP/IP endpoints; port 8080; protocol display",
+        "candidate_rule": "Port-8080 traffic is only permissive evidence; add HTTP request fields and define a payload/URI predicate before restrictive labeling.",
+        "decision": "structurally_unavailable_current_schema",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 1643,
+            "path": "web_sql_injection/features/tshark-http-web_sql_injection-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "ff555aae562d026a388064489bc0a05972924743faee15e10f7a6fd05d9112b1"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 1664,
+            "path": "web_sql_injection/features/tshark-http-web_sql_injection-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "0539900dd89def99e5a48cd69e6d4052a495927fcc3844779a613ee341a67c67"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 1662,
+            "path": "web_sql_injection/features/tshark-http-web_sql_injection-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "d48c9e0271185c9cb7a8abe4ef4c9f1b809a9d8a4bfb34dbf0ecc65497299c56"
+          }
+        ],
+        "enrichment_required": true,
+        "evidence_files": [
+          "docker/attackers/sql-injection/entrypoint.sh",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report",
+          "web_sql_injection/features/tshark-http-web_sql_injection-L1-run01.csv",
+          "web_sql_injection/features/tshark-http-web_sql_injection-L1-run02.csv",
+          "web_sql_injection/features/tshark-http-web_sql_injection-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/sql-injection/entrypoint.sh",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report"
+        ],
+        "extractor": "tshark",
+        "family_id": "web_application_attacks",
+        "limitations": "HTTP method; URI/query; request body or another SQL-injection semantic marker",
+        "missing_evidence": "HTTP method; URI/query; request body or another SQL-injection semantic marker",
+        "reextraction_required": false,
+        "sample_unit": "captured_frame",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 1643,
+            "pilot": 1643
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "web_sql_injection/scapy",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "web_sql_injection",
+        "available_evidence": "timestamp; TCP/IP endpoints; port 8080; TCP flags",
+        "candidate_rule": "Port-8080 traffic is only permissive evidence; add HTTP request parsing or keep the pair unavailable.",
+        "decision": "structurally_unavailable_current_schema",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 1643,
+            "path": "web_sql_injection/features/scapy-http-web_sql_injection-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "752a1ed41e5dabdbbbde3d9d56c77c1a67d698f6341d390bf94ef8de38812deb"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 1664,
+            "path": "web_sql_injection/features/scapy-http-web_sql_injection-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "01d87a4b0b830dacd38ec874fa7c1de1f2054102050d0c083ae5ccffa8c4552c"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 1662,
+            "path": "web_sql_injection/features/scapy-http-web_sql_injection-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "0b4626f349e9e2fae45ff863123a51941e788388a32fb4aa0e5010bb51b8e566"
+          }
+        ],
+        "enrichment_required": true,
+        "evidence_files": [
+          "docker/attackers/sql-injection/entrypoint.sh",
+          "meta.json",
+          "canonical Scapy CSV",
+          "pilot report",
+          "web_sql_injection/features/scapy-http-web_sql_injection-L1-run01.csv",
+          "web_sql_injection/features/scapy-http-web_sql_injection-L1-run02.csv",
+          "web_sql_injection/features/scapy-http-web_sql_injection-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/sql-injection/entrypoint.sh",
+          "meta.json",
+          "canonical Scapy CSV",
+          "pilot report"
+        ],
+        "extractor": "scapy",
+        "family_id": "web_application_attacks",
+        "limitations": "HTTP parsing and SQL-injection semantic content",
+        "missing_evidence": "HTTP parsing and SQL-injection semantic content",
+        "reextraction_required": false,
+        "sample_unit": "parsed_packet",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 330,
+            "pilot": 330
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "ntl_transport_support_matches_frozen_matrix",
+          "detail": {
+            "inventory": "full",
+            "pilot": "full"
+          },
+          "ok": true
+        },
+        {
+          "check": "ntl_recovery_matches_transport_support",
+          "detail": {
+            "expected": 3,
+            "recovered_runs": 3
+          },
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "web_sql_injection/ntlflowlyzer",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "web_sql_injection",
+        "available_evidence": "TCP flow artifact; endpoints; port; direction; volume and timing statistics",
+        "candidate_rule": "A TCP/8080 flow does not prove SQL injection; keep unavailable unless application evidence is joined without leaking labels.",
+        "decision": "structurally_unavailable_current_schema",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "full_transport_reextraction",
+            "column_count": 347,
+            "data_rows": 330,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run01/ntlflowlyzer-http-web_sql_injection-L1-run01.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/cases/run01/web_sql_injection.json",
+            "report_sha256": "757ad94ae1f86f7f87d0fbd72f84a91d64d6b9d1245eb97c1ebc14d1557f61d8",
+            "run_id": "run01",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "19648d261618183ff7b20264defa97ce32b5185211cd5d79a0d754cb00053ce9"
+          },
+          {
+            "artifact_kind": "full_transport_reextraction",
+            "column_count": 347,
+            "data_rows": 332,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run02/ntlflowlyzer-http-web_sql_injection-L1-run02.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/cases/run02/web_sql_injection.json",
+            "report_sha256": "c39f70d8d2f4aba63ab0b8eac6de9592ab4101f46a108f819a0cc8129a48d02e",
+            "run_id": "run02",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "17ca9cace158b518c27b5a71fbda43e455d578647f8926d3826d4878bff62713"
+          },
+          {
+            "artifact_kind": "full_transport_reextraction",
+            "column_count": 347,
+            "data_rows": 328,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run03/ntlflowlyzer-http-web_sql_injection-L1-run03.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/cases/run03/web_sql_injection.json",
+            "report_sha256": "4268d760920bf918ce050fd0491e6422b6990302cc3fa056b6a3484af50223ba",
+            "run_id": "run03",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "156f79f3262c5c983a8bf141f9c105241dfe9d3a5c35a1bbe8b39dd23e6eeeea"
+          }
+        ],
+        "enrichment_required": true,
+        "evidence_files": [
+          "docker/attackers/sql-injection/entrypoint.sh",
+          "NTL run01 CSV",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run01/ntlflowlyzer-http-web_sql_injection-L1-run01.csv",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run02/ntlflowlyzer-http-web_sql_injection-L1-run02.csv",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run03/ntlflowlyzer-http-web_sql_injection-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/sql-injection/entrypoint.sh",
+          "NTL run01 CSV",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json"
+        ],
+        "extractor": "ntlflowlyzer",
+        "family_id": "web_application_attacks",
+        "limitations": "HTTP method; URI/query; request body or another SQL-injection semantic marker",
+        "missing_evidence": "HTTP method; URI/query; request body or another SQL-injection semantic marker",
+        "reextraction_required": false,
+        "sample_unit": "flow_record",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 1194,
+            "pilot": 1194
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "bf_ssh/tshark",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": true,
+        "attack_id": "bf_ssh",
+        "available_evidence": "timestamp; TCP endpoints; destination port 2222; SYN flags; Hydra with 100 generated passwords",
+        "candidate_rule": "Group repeated TCP connection attempts to port 2222 in the active window using distinct client ports/connection starts; freeze the count/window threshold before execution.",
+        "decision": "eligible_after_aggregation",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 1194,
+            "path": "bf_ssh/features/tshark-ssh-bf_ssh-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "c4e483ddd37607d5d59b875befdadba81a559fbaa25a2b9907c00b6816ab7355"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 1218,
+            "path": "bf_ssh/features/tshark-ssh-bf_ssh-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "3eb45b00f6e05ef4258f7e9d08a67cdd65f6fe9123ab7d51313581ce255debfe"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 1188,
+            "path": "bf_ssh/features/tshark-ssh-bf_ssh-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "791e849b8dc7809dc68f1ea63fc43186fd04e6a2cb37860c4f3f19801e77a98e"
+          }
+        ],
+        "enrichment_required": false,
+        "evidence_files": [
+          "docker/attackers/ssh-bruteforce/entrypoint.sh",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report",
+          "bf_ssh/features/tshark-ssh-bf_ssh-L1-run01.csv",
+          "bf_ssh/features/tshark-ssh-bf_ssh-L1-run02.csv",
+          "bf_ssh/features/tshark-ssh-bf_ssh-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/ssh-bruteforce/entrypoint.sh",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report"
+        ],
+        "extractor": "tshark",
+        "family_id": "remote_access_brute_force",
+        "limitations": "attack identity at an isolated packet",
+        "missing_evidence": "attack identity at an isolated packet",
+        "reextraction_required": false,
+        "sample_unit": "captured_frame",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 1194,
+            "pilot": 1194
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "bf_ssh/scapy",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": true,
+        "attack_id": "bf_ssh",
+        "available_evidence": "timestamp; TCP endpoints; destination port 2222; TCP flags; Hydra with 100 generated passwords",
+        "candidate_rule": "Group repeated TCP connection attempts to port 2222 in the active window using distinct client ports/connection starts; freeze the count/window threshold before execution.",
+        "decision": "eligible_after_aggregation",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 1194,
+            "path": "bf_ssh/features/scapy-ssh-bf_ssh-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "8da44c1b19ef83d0d9ae68ad3d65d369ae952ec79f53952b55f98142d5f9473f"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 1218,
+            "path": "bf_ssh/features/scapy-ssh-bf_ssh-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "f29eb47ed7c66a694399f80feeab1820da2911171970877c1248de79359d6ee3"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 1188,
+            "path": "bf_ssh/features/scapy-ssh-bf_ssh-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "bc267a3477ed16eb81af707bff94af486e72fd75e42b4131311359875b2fec5c"
+          }
+        ],
+        "enrichment_required": false,
+        "evidence_files": [
+          "docker/attackers/ssh-bruteforce/entrypoint.sh",
+          "meta.json",
+          "canonical Scapy CSV",
+          "pilot report",
+          "bf_ssh/features/scapy-ssh-bf_ssh-L1-run01.csv",
+          "bf_ssh/features/scapy-ssh-bf_ssh-L1-run02.csv",
+          "bf_ssh/features/scapy-ssh-bf_ssh-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/ssh-bruteforce/entrypoint.sh",
+          "meta.json",
+          "canonical Scapy CSV",
+          "pilot report"
+        ],
+        "extractor": "scapy",
+        "family_id": "remote_access_brute_force",
+        "limitations": "attack identity at an isolated packet",
+        "missing_evidence": "attack identity at an isolated packet",
+        "reextraction_required": false,
+        "sample_unit": "parsed_packet",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 190,
+            "pilot": 190
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "ntl_transport_support_matches_frozen_matrix",
+          "detail": {
+            "inventory": "full",
+            "pilot": "full"
+          },
+          "ok": true
+        },
+        {
+          "check": "ntl_recovery_matches_transport_support",
+          "detail": {
+            "expected": 3,
+            "recovered_runs": 3
+          },
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "bf_ssh/ntlflowlyzer",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": true,
+        "attack_id": "bf_ssh",
+        "available_evidence": "TCP flow artifact; endpoints; port 2222; duration; packet and flag counts; Hydra behavior",
+        "candidate_rule": "Group repeated client-initiated flows to port 2222; mark the initiating flow as attacker-generated while retaining bidirectional response measures in that flow.",
+        "decision": "eligible_after_aggregation",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "full_transport_reextraction",
+            "column_count": 347,
+            "data_rows": 190,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run01/ntlflowlyzer-ssh-bf_ssh-L1-run01.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/cases/run01/bf_ssh.json",
+            "report_sha256": "14a4acdc74a45376df8a0372e7635e9213a4b76dea466fc12094dc76d3a9665a",
+            "run_id": "run01",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "d3d560f913ef830c0a7d89bb0501cb1a5b95a5430aefe1252763435ca898f402"
+          },
+          {
+            "artifact_kind": "full_transport_reextraction",
+            "column_count": 347,
+            "data_rows": 188,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run02/ntlflowlyzer-ssh-bf_ssh-L1-run02.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/cases/run02/bf_ssh.json",
+            "report_sha256": "276e9230981824ebafd72f6dcf6ee9d931060c00dd3abe9d00f2886075ff830d",
+            "run_id": "run02",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "86aa50385c6a9b43c6e23555bf534b5aab4c0f1d43520584d50173e370b45628"
+          },
+          {
+            "artifact_kind": "full_transport_reextraction",
+            "column_count": 347,
+            "data_rows": 178,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run03/ntlflowlyzer-ssh-bf_ssh-L1-run03.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/cases/run03/bf_ssh.json",
+            "report_sha256": "d14c267373b0e3fbe24ab20cd6d566e750968711855f6a5dc1f93ecff237878a",
+            "run_id": "run03",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "124e2f625806dde8825c655622481281240b6fa4155da0344b6f0dc83e22ceb6"
+          }
+        ],
+        "enrichment_required": false,
+        "evidence_files": [
+          "docker/attackers/ssh-bruteforce/entrypoint.sh",
+          "NTL run01 CSV",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run01/ntlflowlyzer-ssh-bf_ssh-L1-run01.csv",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run02/ntlflowlyzer-ssh-bf_ssh-L1-run02.csv",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run03/ntlflowlyzer-ssh-bf_ssh-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/ssh-bruteforce/entrypoint.sh",
+          "NTL run01 CSV",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json"
+        ],
+        "extractor": "ntlflowlyzer",
+        "family_id": "remote_access_brute_force",
+        "limitations": "authentication outcome and username/password content are encrypted",
+        "missing_evidence": "authentication outcome and username/password content are encrypted",
+        "reextraction_required": false,
+        "sample_unit": "flow_record",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 5138,
+            "pilot": 5138
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "exf_dns_tunneling/tshark",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "exf_dns_tunneling",
+        "available_evidence": "timestamp; UDP; source/destination addresses; destination/source port 53; resolver allowlist in attack code",
+        "candidate_rule": "Traffic to a public resolver is not sufficient to prove tunneling; add dns.qry.name and DNS direction fields before restrictive labeling.",
+        "decision": "structurally_unavailable_current_schema",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 5138,
+            "path": "exf_dns_tunneling/features/tshark-http-exf_dns_tunneling-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "7d70645a2cd98fa2a83dd160aa1db07ad451f4272ce7c7548451fb462d22fb79"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 5145,
+            "path": "exf_dns_tunneling/features/tshark-http-exf_dns_tunneling-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "7d5353965440e940389f4c6c6e1f0290f9b0dec7f5ede32dd58367f4eef0ddaf"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 5144,
+            "path": "exf_dns_tunneling/features/tshark-http-exf_dns_tunneling-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "72c54b4b107a3ef94dc32772dcae1875a09b9e33d9db39234ad29520186d05e1"
+          }
+        ],
+        "enrichment_required": true,
+        "evidence_files": [
+          "docker/attackers/dns-tunneling/entrypoint.sh",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report",
+          "exf_dns_tunneling/features/tshark-http-exf_dns_tunneling-L1-run01.csv",
+          "exf_dns_tunneling/features/tshark-http-exf_dns_tunneling-L1-run02.csv",
+          "exf_dns_tunneling/features/tshark-http-exf_dns_tunneling-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/dns-tunneling/entrypoint.sh",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report"
+        ],
+        "extractor": "tshark",
+        "family_id": "exfiltration_tunneling",
+        "limitations": "DNS query name; response bit; encoded-subdomain length/entropy",
+        "missing_evidence": "DNS query name; response bit; encoded-subdomain length/entropy",
+        "reextraction_required": false,
+        "sample_unit": "captured_frame",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 5138,
+            "pilot": 5138
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "exf_dns_tunneling/scapy",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "exf_dns_tunneling",
+        "available_evidence": "timestamp; UDP endpoints and port 53; resolver allowlist in attack code",
+        "candidate_rule": "Traffic to a public resolver is not sufficient to prove tunneling; add DNS parsing or keep the pair unavailable.",
+        "decision": "structurally_unavailable_current_schema",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 5138,
+            "path": "exf_dns_tunneling/features/scapy-http-exf_dns_tunneling-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "64263b20ebdba9cf662cfc8c8335cc89b0013636fed223327e6d571c03406780"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 5145,
+            "path": "exf_dns_tunneling/features/scapy-http-exf_dns_tunneling-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "838542e2ba4be921a1836aaeca2316990fe0b949f47370538e1f1ac20dff525e"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 5144,
+            "path": "exf_dns_tunneling/features/scapy-http-exf_dns_tunneling-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "1389a8fe285ee9ee2a2f22110ff998e71b2448e653796f2e6af7983aec018348"
+          }
+        ],
+        "enrichment_required": true,
+        "evidence_files": [
+          "docker/attackers/dns-tunneling/entrypoint.sh",
+          "meta.json",
+          "canonical Scapy CSV",
+          "pilot report",
+          "exf_dns_tunneling/features/scapy-http-exf_dns_tunneling-L1-run01.csv",
+          "exf_dns_tunneling/features/scapy-http-exf_dns_tunneling-L1-run02.csv",
+          "exf_dns_tunneling/features/scapy-http-exf_dns_tunneling-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/dns-tunneling/entrypoint.sh",
+          "meta.json",
+          "canonical Scapy CSV",
+          "pilot report"
+        ],
+        "extractor": "scapy",
+        "family_id": "exfiltration_tunneling",
+        "limitations": "DNS parser; query name; response marker; encoded-subdomain evidence",
+        "missing_evidence": "DNS parser; query name; response marker; encoded-subdomain evidence",
+        "reextraction_required": false,
+        "sample_unit": "parsed_packet",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 0,
+            "pilot": 0
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "ntl_transport_support_matches_frozen_matrix",
+          "detail": {
+            "inventory": "none",
+            "pilot": "none"
+          },
+          "ok": true
+        },
+        {
+          "check": "ntl_recovery_matches_transport_support",
+          "detail": {
+            "expected": 0,
+            "recovered_runs": 0
+          },
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "exf_dns_tunneling/ntlflowlyzer",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "exf_dns_tunneling",
+        "available_evidence": "NTL eligibility matrix records UDP as the declared transport",
+        "candidate_rule": "Remain structurally unavailable in the NTLFlowLyzer track; do not impute or substitute another extractor.",
+        "decision": "structurally_unavailable_current_schema",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "structural_absence_no_recovered_ntl_artifact",
+            "column_count": null,
+            "data_rows": 0,
+            "path": "exf_dns_tunneling/features/ntlflowlyzer-http-exf_dns_tunneling-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": null,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "artifact_kind": "structural_absence_no_recovered_ntl_artifact",
+            "column_count": null,
+            "data_rows": 0,
+            "path": "exf_dns_tunneling/features/ntlflowlyzer-http-exf_dns_tunneling-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": null,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "artifact_kind": "structural_absence_no_recovered_ntl_artifact",
+            "column_count": null,
+            "data_rows": 0,
+            "path": "exf_dns_tunneling/features/ntlflowlyzer-http-exf_dns_tunneling-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": null,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "enrichment_required": false,
+        "evidence_files": [
+          "docker/attackers/dns-tunneling/entrypoint.sh",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json",
+          "exf_dns_tunneling/features/ntlflowlyzer-http-exf_dns_tunneling-L1-run01.csv",
+          "exf_dns_tunneling/features/ntlflowlyzer-http-exf_dns_tunneling-L1-run02.csv",
+          "exf_dns_tunneling/features/ntlflowlyzer-http-exf_dns_tunneling-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/dns-tunneling/entrypoint.sh",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json"
+        ],
+        "extractor": "ntlflowlyzer",
+        "family_id": "exfiltration_tunneling",
+        "limitations": "NTLFlowLyzer has no eligible UDP artifact; DNS query semantics are also absent",
+        "missing_evidence": "NTLFlowLyzer has no eligible UDP artifact; DNS query semantics are also absent",
+        "reextraction_required": false,
+        "sample_unit": "flow_record",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "none"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 3196,
+            "pilot": 3196
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "dos_syn_flood/tshark",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "dos_syn_flood",
+        "available_evidence": "timestamp; TCP/IP endpoints; port 8080; exact TCP flags; generator creates spoofed SYN-only packets",
+        "candidate_rule": "Attacker row: active window, TCP destination port 8080 and flags 0x0002; target response: source port 8080 and flags 0x0012.",
+        "decision": "eligible_direct",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 3196,
+            "path": "dos_syn_flood/features/tshark-http-dos_syn_flood-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "803977a9103478ee687214c13ab04e330eca1315a25b221113467a3a45d2f5f2"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 3531,
+            "path": "dos_syn_flood/features/tshark-http-dos_syn_flood-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "f38751fba7369fdc19bf0ef44ed3ee2b8927b7bc7c8650f5f636cd5fd66e987a"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 3575,
+            "path": "dos_syn_flood/features/tshark-http-dos_syn_flood-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "05f43e9ac03ef1cd8ace5894f37fc4e8c2bb2cca301217a1e833876fbda2fdf6"
+          }
+        ],
+        "enrichment_required": false,
+        "evidence_files": [
+          "docker/attackers/syn-flood/sf.py",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report",
+          "dos_syn_flood/features/tshark-http-dos_syn_flood-L1-run01.csv",
+          "dos_syn_flood/features/tshark-http-dos_syn_flood-L1-run02.csv",
+          "dos_syn_flood/features/tshark-http-dos_syn_flood-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/syn-flood/sf.py",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report"
+        ],
+        "extractor": "tshark",
+        "family_id": "denial_of_service_impact",
+        "limitations": "",
+        "missing_evidence": "",
+        "reextraction_required": false,
+        "sample_unit": "captured_frame",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 3196,
+            "pilot": 3196
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "dos_syn_flood/scapy",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "dos_syn_flood",
+        "available_evidence": "timestamp; TCP/IP endpoints; port 8080; symbolic TCP flags; generator creates spoofed SYN-only packets",
+        "candidate_rule": "Attacker row: active window, TCP destination port 8080 and flags S; target response: source port 8080 and flags SA.",
+        "decision": "eligible_direct",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 3196,
+            "path": "dos_syn_flood/features/scapy-http-dos_syn_flood-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "c8822ee6dc045874e47b930c5e14708c01a51ee2d6cf678cb84d08f8dacd55a9"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 3531,
+            "path": "dos_syn_flood/features/scapy-http-dos_syn_flood-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "af437c302e69ce11a01f4aa60b1d36f978e7c28ee2157a4d6348ac822563d5d9"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 3575,
+            "path": "dos_syn_flood/features/scapy-http-dos_syn_flood-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "ccc56082226679e250ca2a398d9f03d3b78e8c1ad1d456619eb8f8569d034bbe"
+          }
+        ],
+        "enrichment_required": false,
+        "evidence_files": [
+          "docker/attackers/syn-flood/sf.py",
+          "meta.json",
+          "canonical Scapy CSV",
+          "pilot report",
+          "dos_syn_flood/features/scapy-http-dos_syn_flood-L1-run01.csv",
+          "dos_syn_flood/features/scapy-http-dos_syn_flood-L1-run02.csv",
+          "dos_syn_flood/features/scapy-http-dos_syn_flood-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/syn-flood/sf.py",
+          "meta.json",
+          "canonical Scapy CSV",
+          "pilot report"
+        ],
+        "extractor": "scapy",
+        "family_id": "denial_of_service_impact",
+        "limitations": "",
+        "missing_evidence": "",
+        "reextraction_required": false,
+        "sample_unit": "parsed_packet",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 1555,
+            "pilot": 1555
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "ntl_transport_support_matches_frozen_matrix",
+          "detail": {
+            "inventory": "full",
+            "pilot": "full"
+          },
+          "ok": true
+        },
+        {
+          "check": "ntl_recovery_matches_transport_support",
+          "detail": {
+            "expected": 3,
+            "recovered_runs": 3
+          },
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "dos_syn_flood/ntlflowlyzer",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "dos_syn_flood",
+        "available_evidence": "TCP flow artifact; endpoints; port; forward/backward SYN and ACK counts; generator source code",
+        "candidate_rule": "Eligible flow: starts in the active window, is directed to port 8080, has forward SYN and no forward ACK; provenance follows the initiating side and responses remain measurements within the flow.",
+        "decision": "eligible_direct",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "full_transport_reextraction",
+            "column_count": 347,
+            "data_rows": 1555,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run01/ntlflowlyzer-http-dos_syn_flood-L1-run01.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/cases/run01/dos_syn_flood.json",
+            "report_sha256": "2479c17dd6561f79032420b0aa6a12dbb7ae19028fa0b2291c589c32c3a2e276",
+            "run_id": "run01",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "44acfbb2bcbaabb286d8427133f70198554c62eaf3dbc3112220ec4de8ab9d81"
+          },
+          {
+            "artifact_kind": "full_transport_reextraction",
+            "column_count": 347,
+            "data_rows": 1839,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run02/ntlflowlyzer-http-dos_syn_flood-L1-run02.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/cases/run02/dos_syn_flood.json",
+            "report_sha256": "dc59e9e3ea0636bdc8279531374d2df451c7379ebf8c627bddecca913de0673e",
+            "run_id": "run02",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "bcbb1e6159526f08f7c59302bbd1e12ed3421bd002bb619503594ed0cd489ef8"
+          },
+          {
+            "artifact_kind": "full_transport_reextraction",
+            "column_count": 347,
+            "data_rows": 1833,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run03/ntlflowlyzer-http-dos_syn_flood-L1-run03.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/cases/run03/dos_syn_flood.json",
+            "report_sha256": "4547943ecf061f6072314ee00d0767cedd969072635e4565716c7d37683b950a",
+            "run_id": "run03",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "48a8b96e5deb33714544aa1d5670f1f5939047eb449e6c8fbce11ca933123c8f"
+          }
+        ],
+        "enrichment_required": false,
+        "evidence_files": [
+          "docker/attackers/syn-flood/sf.py",
+          "NTL run01 CSV",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run01/ntlflowlyzer-http-dos_syn_flood-L1-run01.csv",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run02/ntlflowlyzer-http-dos_syn_flood-L1-run02.csv",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run03/ntlflowlyzer-http-dos_syn_flood-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/syn-flood/sf.py",
+          "NTL run01 CSV",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json"
+        ],
+        "extractor": "ntlflowlyzer",
+        "family_id": "denial_of_service_impact",
+        "limitations": "a response cannot become a separate row because the unit is a bidirectional flow",
+        "missing_evidence": "a response cannot become a separate row because the unit is a bidirectional flow",
+        "reextraction_required": false,
+        "sample_unit": "flow_record",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 3409,
+            "pilot": 3409
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "iot_mqtt_lwt_abuse/tshark",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "iot_mqtt_lwt_abuse",
+        "available_evidence": "timestamp; TCP/IP endpoints; port 1883; protocol display may identify MQTT",
+        "candidate_rule": "TCP/1883 or generic MQTT traffic is only permissive evidence; extract CONNECT/LWT fields before restrictive labeling.",
+        "decision": "structurally_unavailable_current_schema",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 3409,
+            "path": "iot_mqtt_lwt_abuse/features/tshark-mqtt-iot_mqtt_lwt_abuse-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "0cd25341551df53eab9258ac5947c555e1a5d11dc999b4bedf1355d366fdb586"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 3467,
+            "path": "iot_mqtt_lwt_abuse/features/tshark-mqtt-iot_mqtt_lwt_abuse-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "7177e5063cbe208dbd5cf9d7566de164228b71c50b377067bfcf8cfa1803210c"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 14,
+            "data_rows": 3474,
+            "path": "iot_mqtt_lwt_abuse/features/tshark-mqtt-iot_mqtt_lwt_abuse-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "c4d4083a680b6ddd150cbc2e3c58f8430b4b667df282abfd0bdebbac6dbe851b",
+            "sha256": "6b68a37798b4223351c194ba533677ff4b569f03a3d97e127a0e54c47450595b"
+          }
+        ],
+        "enrichment_required": true,
+        "evidence_files": [
+          "docker/attackers/mqtt-lwt-abuse/mqtt-lwt-abuse.py",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report",
+          "iot_mqtt_lwt_abuse/features/tshark-mqtt-iot_mqtt_lwt_abuse-L1-run01.csv",
+          "iot_mqtt_lwt_abuse/features/tshark-mqtt-iot_mqtt_lwt_abuse-L1-run02.csv",
+          "iot_mqtt_lwt_abuse/features/tshark-mqtt-iot_mqtt_lwt_abuse-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/mqtt-lwt-abuse/mqtt-lwt-abuse.py",
+          "meta.json",
+          "canonical TShark CSV",
+          "pilot report"
+        ],
+        "extractor": "tshark",
+        "family_id": "iot_protocol_attacks",
+        "limitations": "MQTT CONNECT type; Will Flag; Will QoS/retain; will topic/payload",
+        "missing_evidence": "MQTT CONNECT type; Will Flag; Will QoS/retain; will topic/payload",
+        "reextraction_required": false,
+        "sample_unit": "captured_frame",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 3409,
+            "pilot": 3409
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "iot_mqtt_lwt_abuse/scapy",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "iot_mqtt_lwt_abuse",
+        "available_evidence": "timestamp; TCP endpoints; port 1883; TCP flags",
+        "candidate_rule": "TCP/1883 traffic is only permissive evidence; add MQTT parsing or keep the pair unavailable.",
+        "decision": "structurally_unavailable_current_schema",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 3409,
+            "path": "iot_mqtt_lwt_abuse/features/scapy-mqtt-iot_mqtt_lwt_abuse-L1-run01.csv",
+            "run_id": "run01",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "c8d82f0bce104bdd11f96cc85a7075bc2989dc988543e83ba1a9d764ed9b080d"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 3467,
+            "path": "iot_mqtt_lwt_abuse/features/scapy-mqtt-iot_mqtt_lwt_abuse-L1-run02.csv",
+            "run_id": "run02",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "6c13ab5c33c84a28f304e03232901e9b3283c109d9f8913f38e650199aab2349"
+          },
+          {
+            "artifact_kind": "original_campaign_extractor_output",
+            "column_count": 12,
+            "data_rows": 3474,
+            "path": "iot_mqtt_lwt_abuse/features/scapy-mqtt-iot_mqtt_lwt_abuse-L1-run03.csv",
+            "run_id": "run03",
+            "schema_sha256": "fb3de67d9af5c465b86ad22212614af92abec933c69d3abae1392285c64a0a8b",
+            "sha256": "5630a5980e8b3d520c7cb58a10bcd9e60b400f49c41c9ff977e2df9ec70d1b50"
+          }
+        ],
+        "enrichment_required": true,
+        "evidence_files": [
+          "docker/attackers/mqtt-lwt-abuse/mqtt-lwt-abuse.py",
+          "meta.json",
+          "canonical Scapy CSV",
+          "pilot report",
+          "iot_mqtt_lwt_abuse/features/scapy-mqtt-iot_mqtt_lwt_abuse-L1-run01.csv",
+          "iot_mqtt_lwt_abuse/features/scapy-mqtt-iot_mqtt_lwt_abuse-L1-run02.csv",
+          "iot_mqtt_lwt_abuse/features/scapy-mqtt-iot_mqtt_lwt_abuse-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/mqtt-lwt-abuse/mqtt-lwt-abuse.py",
+          "meta.json",
+          "canonical Scapy CSV",
+          "pilot report"
+        ],
+        "extractor": "scapy",
+        "family_id": "iot_protocol_attacks",
+        "limitations": "MQTT decoding; CONNECT/LWT flags; will topic/payload",
+        "missing_evidence": "MQTT decoding; CONNECT/LWT flags; will topic/payload",
+        "reextraction_required": false,
+        "sample_unit": "parsed_packet",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    },
+    {
+      "checks": [
+        {
+          "check": "family_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "sample_unit_matches_inventory",
+          "ok": true
+        },
+        {
+          "check": "three_development_runs_present",
+          "ok": true
+        },
+        {
+          "check": "source_scope_development_only",
+          "ok": true
+        },
+        {
+          "check": "source_hashes_recorded",
+          "ok": true
+        },
+        {
+          "check": "source_rows_recorded",
+          "ok": true
+        },
+        {
+          "check": "run01_row_count_compatible",
+          "detail": {
+            "inventory": 408,
+            "pilot": 408
+          },
+          "ok": true
+        },
+        {
+          "check": "aggregation_flag_matches_decision",
+          "ok": true
+        },
+        {
+          "check": "ntl_transport_support_matches_frozen_matrix",
+          "detail": {
+            "inventory": "full",
+            "pilot": "full"
+          },
+          "ok": true
+        },
+        {
+          "check": "ntl_recovery_matches_transport_support",
+          "detail": {
+            "expected": 3,
+            "recovered_runs": 3
+          },
+          "ok": true
+        },
+        {
+          "check": "v1_decision_supported_by_v2_domain",
+          "ok": true
+        }
+      ],
+      "identity": "iot_mqtt_lwt_abuse/ntlflowlyzer",
+      "status": "compatible",
+      "v2_seed": {
+        "aggregation_required": false,
+        "attack_id": "iot_mqtt_lwt_abuse",
+        "available_evidence": "TCP flow artifact; endpoints; port 1883; timing and volume statistics",
+        "candidate_rule": "A TCP/1883 flow does not prove LWT abuse; keep unavailable unless MQTT semantic evidence is joined without leaking labels.",
+        "decision": "structurally_unavailable_current_schema",
+        "development_runs_checked": 3,
+        "development_sources": [
+          {
+            "artifact_kind": "full_transport_reextraction",
+            "column_count": 347,
+            "data_rows": 408,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run01/ntlflowlyzer-mqtt-iot_mqtt_lwt_abuse-L1-run01.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/cases/run01/iot_mqtt_lwt_abuse.json",
+            "report_sha256": "278a85c43b86821f54e6705a9b308efdf93d8f817462dbea9f27b843868033c5",
+            "run_id": "run01",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "c6f6e3146a04f33a1965c9e8b4019c8bd8ac04550aa79b565a513b54701a9a34"
+          },
+          {
+            "artifact_kind": "full_transport_reextraction",
+            "column_count": 347,
+            "data_rows": 415,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run02/ntlflowlyzer-mqtt-iot_mqtt_lwt_abuse-L1-run02.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/cases/run02/iot_mqtt_lwt_abuse.json",
+            "report_sha256": "ca9fd402920517ff0a38aa65eaafcbfa43cce33b0e2aa0b3a769e4afce781206",
+            "run_id": "run02",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "bbdbf42e6cb2759a3d12db1de5b2fd8029ba6083ac9c514b6f0ace2d1dc0a6d8"
+          },
+          {
+            "artifact_kind": "full_transport_reextraction",
+            "column_count": 347,
+            "data_rows": 415,
+            "part_count": 1,
+            "path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run03/ntlflowlyzer-mqtt-iot_mqtt_lwt_abuse-L1-run03.csv",
+            "report": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/cases/run03/iot_mqtt_lwt_abuse.json",
+            "report_sha256": "af103f4b0a3435e28bfad797e2d6f22c07e6d4de935af955bb99306c4674d4f8",
+            "run_id": "run03",
+            "schema_sha256": "02eb12ce553825f2f6cd6727abf997424dc317a9fabd2751d0d70ee8e7244a0c",
+            "sha256": "cb626e30f5ecb9d8e2c20f722e52f4e2fc6a216ee6cf7a1c17549cec095da637"
+          }
+        ],
+        "enrichment_required": true,
+        "evidence_files": [
+          "docker/attackers/mqtt-lwt-abuse/mqtt-lwt-abuse.py",
+          "NTL run01 CSV",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run01/ntlflowlyzer-mqtt-iot_mqtt_lwt_abuse-L1-run01.csv",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run02/ntlflowlyzer-mqtt-iot_mqtt_lwt_abuse-L1-run02.csv",
+          "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/csvs/run03/ntlflowlyzer-mqtt-iot_mqtt_lwt_abuse-L1-run03.csv"
+        ],
+        "evidence_files_v1": [
+          "docker/attackers/mqtt-lwt-abuse/mqtt-lwt-abuse.py",
+          "NTL run01 CSV",
+          "analises/ntlflowlyzer/matriz_elegibilidade.json"
+        ],
+        "extractor": "ntlflowlyzer",
+        "family_id": "iot_protocol_attacks",
+        "limitations": "MQTT CONNECT/LWT flags; will topic/payload",
+        "missing_evidence": "MQTT CONNECT/LWT flags; will topic/payload",
+        "reextraction_required": false,
+        "sample_unit": "flow_record",
+        "seed_provenance": "copied_from_frozen_pilot_v1_and_linked_to_catalog_v2_inventory",
+        "transport_support": "full"
+      }
+    }
+  ],
+  "result_id": "qp4_restrictive_eligibility_pilot_compatibility_catalog_v2",
+  "schema_version": 1,
+  "scope": {
+    "development_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "extractors": [
+      "tshark",
+      "scapy",
+      "ntlflowlyzer"
+    ],
+    "new_catalog_pairs_classified": 0,
+    "pilot_attacks": 7,
+    "pilot_pairs": 21
+  },
+  "status": "approved",
+  "summary": {
+    "checks": 203,
+    "checks_failed": 0,
+    "checks_passed": 203,
+    "compatible_pairs": 21,
+    "decision_counts": {
+      "eligible_after_aggregation": 5,
+      "eligible_direct": 3,
+      "partial_protocol_after_reextraction_and_aggregation": 1,
+      "structurally_unavailable_current_schema": 12
+    },
+    "failures": [],
+    "incompatible_pairs": 0
+  },
+  "test_protection": {
+    "allowed_observational_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "protected_artifacts_opened": 0,
+    "protected_test_run_accessed": false,
+    "validation_run_accessed": false
+  }
+}

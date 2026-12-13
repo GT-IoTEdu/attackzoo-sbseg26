@@ -1,0 +1,37 @@
+{
+  "alias_of_model_id": "full_reference",
+  "completed_at_utc": "2026-10-04T23:49:37+00:00",
+  "development_only_fit": true,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "feature_order": [
+    "frame_len"
+  ],
+  "feature_set_sha256": "9de249b3ffa1885c69ed61a7ece93e3fb5400d269bc01b915efdc3684a395534",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "model_id": "candidate-9de249b3ffa1885c",
+  "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_snmp_scanner/scapy/models/full_reference.joblib",
+  "model_semantic_sha256": "3e1f4a67f98ad5e50bb928c8c5cadd5607788bd52747f2eaffc6dd4cc1b7bb48",
+  "model_sha256": "62d4b74f47a7a9deaa68739246dcf1cf493c20c7e3982178339ef9c59148c25a",
+  "origin_aliases": [
+    "mrmr:top10",
+    "mrmr:top20",
+    "mrmr:top5",
+    "mutual_information:top10",
+    "mutual_information:top20",
+    "mutual_information:top5",
+    "random_forest_permutation_importance:top10",
+    "random_forest_permutation_importance:top20",
+    "random_forest_permutation_importance:top5"
+  ],
+  "pair_identity": "recon_snmp_scanner/scapy",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "alias_of_full_reference",
+  "test_accessed": false,
+  "training_matrix_sha256": "36c083efd07b83d3e30b6a6bd78cdfa653b200a56f8eb67af86aaf5bc3b2570c",
+  "transformer_sha256": "1e47b281ca5ce88ad93062b4c77b6dd48f15c834e954602a532f465fc19974dc",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

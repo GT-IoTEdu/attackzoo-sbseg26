@@ -1,0 +1,212 @@
+{
+  "audited_at_utc": "2026-10-05T00:02:56+00:00",
+  "auditor_sha256": "d71844298ce845b4ae3e19853cab95b666cfacafb2b5b0fca8ca3b1eb265ce8d",
+  "candidate_status_counts": {
+    "completed": 9
+  },
+  "candidates": [
+    {
+      "feature_set_sha256": "4d569abb9fbaa0609203a1721001f946fc609b483f648d94a9cf475121a362d9",
+      "model_id": "candidate-4d569abb9fbaa060",
+      "model_semantic_sha256": "6f7e5678dbbc440f10edc649122415473819d21eb4e2d9b2642c23d5ff596812",
+      "model_sha256": "89975315211346b702f47385fddf8d213864d94b9809162d99da3ffac1058b5d",
+      "status": "approved",
+      "training_matrix_sha256": "74e528690446fff428482f5cae715bb6ee5e46802beddd6faa3e73445985da59"
+    },
+    {
+      "feature_set_sha256": "721768eaef571b4c03a5fda257e44031de1aceb59ab58b17273679e6e6b2c17b",
+      "model_id": "candidate-721768eaef571b4c",
+      "model_semantic_sha256": "94f0dcc4097bc5ffaa87a397f1bbfc942467c277dabec0378998e0369a2a80ba",
+      "model_sha256": "ae87b45b5d29ef06de21b1d39d4b049d0e5104d874e982ffd4d534b7b8f6cb02",
+      "status": "approved",
+      "training_matrix_sha256": "9e771e19e0c405a1f952e8b286b5e520c918539d9d198b0adea6f142219b3852"
+    },
+    {
+      "feature_set_sha256": "736428c60c1846ca3f9ef2e9120bc5ca9d0bc59772ff52295e4e21c13ff9ee2c",
+      "model_id": "candidate-736428c60c1846ca",
+      "model_semantic_sha256": "4ab12aac45043a6d7ab9a7db5a207a76b25baa85b683956d131258ded103c7d1",
+      "model_sha256": "06e98f22a3b88d475143a200740f992739329f16678edea5e2b80ce8cf61bb87",
+      "status": "approved",
+      "training_matrix_sha256": "0713496c459be0bcd64593ca9f3df554c720b40b8c8b86e0fbbcd06ddfdafff3"
+    },
+    {
+      "feature_set_sha256": "82325141f3af1ce35adf315e5ba6563d1932e7f66e17585d2a104662d3dbd265",
+      "model_id": "candidate-82325141f3af1ce3",
+      "model_semantic_sha256": "390ad8853875fdf7f7b113aa6bb91c0e366611885abe84f82c6f9727c6e549c9",
+      "model_sha256": "5ed6b4fa6d5c6b5513bd1ada5ecfb124ac4d037470bcff9d82a8ae28d92e1e54",
+      "status": "approved",
+      "training_matrix_sha256": "6b5b413d484618b5a52130be9bcee8a7cdc7a39249476903260d68235fce19f7"
+    },
+    {
+      "feature_set_sha256": "9e490b62506ab458e791e82133656dcfa2ab7614ebb8f3f18005b25ca2b45000",
+      "model_id": "candidate-9e490b62506ab458",
+      "model_semantic_sha256": "29abcc8e7fb3def74c46ce5e948d96f034ed3a1df255d655275cd1000a8aadb5",
+      "model_sha256": "07eddbe830d286e0720035576ebc0007c6671d8b9f539ef42d18c24a4ba30673",
+      "status": "approved",
+      "training_matrix_sha256": "3d1fded1dcc08de28f886d0c3c4b30d1c659526cb251bfa4e3365685e08344f7"
+    },
+    {
+      "feature_set_sha256": "a55d3444d5547ed700a92252b510bb29b20fa9f1c84d96e346bb4354bcfa7c4f",
+      "model_id": "candidate-a55d3444d5547ed7",
+      "model_semantic_sha256": "ac0aa129a08488d4786d705ee09e43992e6a2f0d508584d76499947b2199a30d",
+      "model_sha256": "8f6bac3a5e61c9f3ec561c79e23d0318039e39ea1c7f0e92dcc1dce9e4c2b84e",
+      "status": "approved",
+      "training_matrix_sha256": "7db83c0aa63e379161dcf17c009a1439e308bc7294d55300bb559f5bcfa8547b"
+    },
+    {
+      "feature_set_sha256": "aa4d3b7845b676177f488935b2da7bb5a8eabfe82cc212a3f602dac2b6071e5a",
+      "model_id": "candidate-aa4d3b7845b67617",
+      "model_semantic_sha256": "0a391f884925631dfe1b0a5da66918d8ffc7cfd0f3c815f024b0a190792e07d8",
+      "model_sha256": "5778ce9b354a64a88741a0bdd9073b017f1d6f194c05c88f37b2dae1d976ec92",
+      "status": "approved",
+      "training_matrix_sha256": "3b999f909cff911aa1c70c70a6a88984ee9963a49252257f3c05e2902caae0ae"
+    },
+    {
+      "feature_set_sha256": "c145d1ec4280de8bf28b29b6df756821e8fcc0248b67584d17469e3bdb72613c",
+      "model_id": "candidate-c145d1ec4280de8b",
+      "model_semantic_sha256": "da3f35f9d155d932a1aa412912ae8c81c6dc1d64076a0892a52edc0a3eaa69c4",
+      "model_sha256": "de81803465c348101fe9ed53ed81af84bcb1b761cbba1bb796a6b23238b32f2c",
+      "status": "approved",
+      "training_matrix_sha256": "07f0395bc3bbac1fdd435e7317b7bd3384ff37a1e10b851575bb9150bc343b61"
+    },
+    {
+      "feature_set_sha256": "f9f1fc12f1bc5de831e10350440993e4b4b73585cf2f8c70cb9dc344c8357d79",
+      "model_id": "candidate-f9f1fc12f1bc5de8",
+      "model_semantic_sha256": "d2b6b1b6d839b25905d9db0fbca819098740516e47dc180ff82d90b5d9ea16c1",
+      "model_sha256": "4366ad780d71c191cb0644d1af2d10ac7067e3487c152641a4fed07494f46484",
+      "status": "approved",
+      "training_matrix_sha256": "ba1280b0a02df83fec30472feef41e265f8ffc03c6a8e41c98cd43747d07edc0"
+    }
+  ],
+  "development_only_fit": true,
+  "errors": [],
+  "file_fingerprints": [
+    {
+      "bytes": 13717,
+      "mtime_ns": 1791156776079637094,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/checkpoint.json"
+    },
+    {
+      "bytes": 2585,
+      "mtime_ns": 1791156765481602236,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/model_records/candidate-4d569abb9fbaa060.json"
+    },
+    {
+      "bytes": 2260,
+      "mtime_ns": 1791156766907606927,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/model_records/candidate-721768eaef571b4c.json"
+    },
+    {
+      "bytes": 2550,
+      "mtime_ns": 1791156768321611578,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/model_records/candidate-736428c60c1846ca.json"
+    },
+    {
+      "bytes": 2131,
+      "mtime_ns": 1791156769696616100,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/model_records/candidate-82325141f3af1ce3.json"
+    },
+    {
+      "bytes": 2103,
+      "mtime_ns": 1791156770878619988,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/model_records/candidate-9e490b62506ab458.json"
+    },
+    {
+      "bytes": 2577,
+      "mtime_ns": 1791156772100624007,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/model_records/candidate-a55d3444d5547ed7.json"
+    },
+    {
+      "bytes": 2108,
+      "mtime_ns": 1791156773355628135,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/model_records/candidate-aa4d3b7845b67617.json"
+    },
+    {
+      "bytes": 2295,
+      "mtime_ns": 1791156774634632342,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/model_records/candidate-c145d1ec4280de8b.json"
+    },
+    {
+      "bytes": 2243,
+      "mtime_ns": 1791156776070637065,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/model_records/candidate-f9f1fc12f1bc5de8.json"
+    },
+    {
+      "bytes": 10392,
+      "mtime_ns": 1791156764324598430,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/model_records/full_reference.json"
+    },
+    {
+      "bytes": 54933,
+      "mtime_ns": 1791156765459602164,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/models/candidate-4d569abb9fbaa060.joblib"
+    },
+    {
+      "bytes": 27031,
+      "mtime_ns": 1791156766903606914,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/models/candidate-721768eaef571b4c.joblib"
+    },
+    {
+      "bytes": 33983,
+      "mtime_ns": 1791156768316611561,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/models/candidate-736428c60c1846ca.joblib"
+    },
+    {
+      "bytes": 60135,
+      "mtime_ns": 1791156769692616087,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/models/candidate-82325141f3af1ce3.joblib"
+    },
+    {
+      "bytes": 25995,
+      "mtime_ns": 1791156770873619972,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/models/candidate-9e490b62506ab458.joblib"
+    },
+    {
+      "bytes": 21147,
+      "mtime_ns": 1791156772096623994,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/models/candidate-a55d3444d5547ed7.joblib"
+    },
+    {
+      "bytes": 47014,
+      "mtime_ns": 1791156773351628122,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/models/candidate-aa4d3b7845b67617.joblib"
+    },
+    {
+      "bytes": 52700,
+      "mtime_ns": 1791156774630632329,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/models/candidate-c145d1ec4280de8b.joblib"
+    },
+    {
+      "bytes": 30867,
+      "mtime_ns": 1791156776051637002,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/models/candidate-f9f1fc12f1bc5de8.joblib"
+    },
+    {
+      "bytes": 36808,
+      "mtime_ns": 1791156764321598421,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/models/full_reference.joblib"
+    },
+    {
+      "bytes": 357052,
+      "mtime_ns": 1791156762958593937,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/bf_telnet/ntlflowlyzer/transformer.json"
+    }
+  ],
+  "fit_manifest_sha256": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+  "fitter_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "full_reference": {
+    "feature_set_sha256": "521ec913b978074b60ace960469d0cc73409eaf702e004419921aa62aaeb9b1a",
+    "model_id": "full_reference",
+    "model_semantic_sha256": "7855e08bd4f8aa90037b4c3d0f6901501eab92336e0d1d43337fb02f3c5ea24f",
+    "model_sha256": "0fbc7a2acc8f96132082e47abff8c3f375bd4993d3bbaa7bd42fb0078b3ab6bd",
+    "status": "approved",
+    "training_matrix_sha256": "acd0db92151ae6ffbc5a7c10fb31e877a2f73cbd9c5cd3310d8e4e5f489be52f"
+  },
+  "pair_checkpoint_sha256": "c15b70598a186c5aada9d6b31d7d933be84c266c794518d7a8c0664bf1e6732b",
+  "pair_identity": "bf_telnet/ntlflowlyzer",
+  "run05_accessed": false,
+  "schema_version": 1,
+  "status": "approved",
+  "transformer_sha256": "f7cefae733cc0430cf6142b7867c630a4382f2e49edc8f1cc2cc49ccf687bdb2",
+  "validation_values_accessed": false
+}

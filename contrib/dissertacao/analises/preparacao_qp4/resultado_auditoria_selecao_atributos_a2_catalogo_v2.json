@@ -1,0 +1,25 @@
+{
+  "audited_at_utc": "2026-09-28T19:17:08+00:00",
+  "auditor": {
+    "path": "analises/preparacao_qp4/auditar_selecao_atributos_a2_catalogo_v2.py",
+    "sha256": "3b52e5012addc323fcc2d14186d29db75ee596d3c5946eac2753aafa75d0f4cb"
+  },
+  "checks": {
+    "cell_method_checkpoints": 1701,
+    "method_agreement_pairs": 63,
+    "pair_method_checkpoints": 189,
+    "total_checkpoints": 1890
+  },
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "errors": [],
+  "plan_audit_sha256": "7ac4194e8ddacc26d12da1274e5d3173be69ed01cd59189c3ec2cc5a8366df5f",
+  "plan_sha256": "0ff4ee58cc913504c037cef950424a89cd7edce33b1cd3d5764da0525f27cdc7",
+  "preprocessing_audit_sha256": "dbed02b363bf78bfb8861706834e9cfbd5a302b67814569b7a3033a84fe56b3e",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "selector_sha256": "f52d26935a3990875febc478369eea398db795cc95c204e41b4aeb30f3fa154f",
+  "status": "approved",
+  "test_accessed": false,
+  "validation_accessed": false
+}

@@ -1,0 +1,162 @@
+{
+  "audit_id": "qp4_restrictive_eligibility_exfiltration_tunneling_v2_audit",
+  "audited_at_utc": "2026-09-12T23:09:54+00:00",
+  "checks": [
+    {
+      "check": "source_plan_sha256",
+      "ok": true
+    },
+    {
+      "check": "source_inventory_sha256",
+      "ok": true
+    },
+    {
+      "check": "source_pilot_compatibility_sha256",
+      "ok": true
+    },
+    {
+      "check": "review_status",
+      "ok": true
+    },
+    {
+      "check": "development_scope",
+      "ok": true
+    },
+    {
+      "check": "family_cardinality",
+      "ok": true
+    },
+    {
+      "check": "new_review_cardinality",
+      "ok": true
+    },
+    {
+      "check": "protected_splits_untouched",
+      "ok": true
+    },
+    {
+      "check": "inventory_family_cardinality",
+      "ok": true
+    },
+    {
+      "check": "review_ids_partition_family",
+      "ok": true
+    },
+    {
+      "check": "review_ids_unique",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel_three_extractors",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/tshark_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/tshark_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/tshark_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/tshark_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/tshark_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/scapy_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/scapy_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/scapy_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/scapy_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/scapy_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/ntlflowlyzer_fields_complete",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/ntlflowlyzer_decision_domain",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/ntlflowlyzer_transport_domain",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/ntlflowlyzer_aggregation_consistent",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/ntlflowlyzer_reextraction_consistent",
+      "ok": true
+    },
+    {
+      "check": "exf_icmp_tunnel/ntlflowlyzer_ntl_transport_consistent",
+      "ok": true
+    },
+    {
+      "check": "inherited_pilot_pairs_approved",
+      "ok": true
+    },
+    {
+      "check": "inherited_decisions_match",
+      "detail": {
+        "observed": {
+          "ntlflowlyzer": "structurally_unavailable_current_schema",
+          "scapy": "structurally_unavailable_current_schema",
+          "tshark": "structurally_unavailable_current_schema"
+        }
+      },
+      "ok": true
+    }
+  ],
+  "mechanism": "analises/preparacao_qp4/auditar_revisao_familia_elegibilidade_v2.py",
+  "mechanism_sha256": "c78da708de851d86b65dd08ed25e321d43a61695f936968399c71926d56d025c",
+  "review": "analises/preparacao_qp4/revisao_elegibilidade_exfiltration_tunneling_v2.json",
+  "review_sha256": "bf2ab5b685abde26c3d18b2b76af3ad7f3f8a99ff21cab3fba5ab608cbffd778",
+  "schema_version": 1,
+  "status": "approved",
+  "summary": {
+    "checks_failed": 0,
+    "checks_passed": 30,
+    "checks_total": 30,
+    "decision_counts": {
+      "structurally_unavailable_current_schema": 6
+    },
+    "failures": [],
+    "family_attacks": 2,
+    "family_pairs": 6,
+    "inherited_pairs": 3,
+    "new_pairs_reviewed": 3
+  },
+  "test_protection": {
+    "allowed_observational_runs": [
+      "run01",
+      "run02",
+      "run03"
+    ],
+    "protected_artifacts_opened": 0,
+    "protected_test_run_accessed": false,
+    "validation_run_accessed": false
+  }
+}

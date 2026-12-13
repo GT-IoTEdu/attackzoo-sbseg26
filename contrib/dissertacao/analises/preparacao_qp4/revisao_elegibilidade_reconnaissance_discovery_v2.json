@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "review_id": "qp4_restrictive_eligibility_reconnaissance_discovery_v2",
+  "status": "reviewed",
+  "reviewed_on": "2026-09-12",
+  "family_id": "reconnaissance_discovery",
+  "scope": {
+    "family_attacks": 9,
+    "family_pairs": 27,
+    "inherited_pilot_attacks": ["recon_port_scanner_aggressive"],
+    "inherited_pilot_pairs": 3,
+    "newly_reviewed_attacks": 8,
+    "newly_reviewed_pairs": 24,
+    "level": "L1",
+    "development_runs": ["run01", "run02", "run03"]
+  },
+  "sources": {
+    "plan": {
+      "path": "analises/preparacao_qp4/plano_matriz_elegibilidade_restritiva_catalogo_v2.json",
+      "sha256": "86dbb31bb90fe279d283e7aab24b838926a4e99bed2b6d2dd2683f23c46bb7d8"
+    },
+    "inventory": {
+      "path": "analises/preparacao_qp4/inventario_evidencias_elegibilidade_catalogo_v2.json",
+      "sha256": "ecb7f17c870e190cf7f4af5efb53c5cc672d6dea32e4cc330919638b322af946"
+    },
+    "pilot_compatibility": {
+      "path": "analises/preparacao_qp4/resultado_compatibilidade_piloto_catalogo_v2.json",
+      "sha256": "4b9b56b701e27dd894cdfac2b9f3cab0783443e8d01eda645c09b4e76eb971df"
+    }
+  },
+  "method": {
+    "review_unit": "all_three_extractors_for_one_attack",
+    "decision_order": [
+      "generator semantics",
+      "declared and observed development protocols",
+      "current extractor fields",
+      "direction and aggregation feasibility",
+      "explicit structural limitations"
+    ],
+    "thresholds_selected": false,
+    "enrichment_performed": false,
+    "reextraction_performed": false,
+    "classifier_results_used": false,
+    "ids_results_used": false
+  },
+  "inherited_pilot_pairs": {
+    "source": "pilot_compatibility pairs whose attack_id is recon_port_scanner_aggressive",
+    "expected_decisions": {
+      "tshark": "eligible_after_aggregation",
+      "scapy": "eligible_after_aggregation",
+      "ntlflowlyzer": "partial_protocol_after_reextraction_and_aggregation"
+    }
+  },
+  "reviews": [
+    {
+      "attack_id": "recon_arp_scan",
+      "generator_semantics": "arp-scan probes a /16 network with ARP requests.",
+      "development_observation": "ARP was observed in all three runs, but the current packet schemas do not preserve ARP opcode and protocol addresses.",
+      "extractors": {
+        "tshark": {
+          "sample_unit": "captured_frame",
+          "transport_support": "full",
+          "available_evidence": "timestamp, displayed ARP protocol and Ethernet endpoints",
+          "missing_evidence": "ARP opcode, sender/target protocol addresses and a reliable attacker-side link-layer identity",
+          "decision": "structurally_unavailable_current_schema",
+          "aggregation_required": false,
+          "reextraction_required": false,
+          "enrichment_required": true,
+          "candidate_rule": "No restrictive rule with the current CSV; add ARP opcode and sender/target protocol address fields.",
+          "limitations": "An ARP frame or burst alone does not identify host discovery."
+        },
+        "scapy": {
+          "sample_unit": "parsed_packet",
+          "transport_support": "none",
+          "available_evidence": "packet rows are preserved for quality reporting",
+          "missing_evidence": "ARP is absent from l4 and no ARP-specific field is extracted",
+          "decision": "structurally_unavailable_current_schema",
+          "aggregation_required": false,
+          "reextraction_required": false,
+          "enrichment_required": true,
+          "candidate_rule": "No restrictive rule with the current CSV; add explicit ARP parsing.",
+          "limitations": "The current representation cannot select ARP requests."
+        },
+        "ntlflowlyzer": {
+          "sample_unit": "flow_record",
+          "transport_support": "none",
+          "available_evidence": "frozen transport matrix records a layer-2 ARP attack",
+          "missing_evidence": "NTLFlowLyzer does not represent ARP",
+          "decision": "structurally_unavailable_current_schema",
+          "aggregation_required": false,
+          "reextraction_required": false,
+          "enrichment_required": false,
+          "candidate_rule": "Remain unavailable; do not substitute another extractor.",
+          "limitations": "Structural layer-2 absence."
+        }
+      }
+    },
+    {
+      "attack_id": "recon_ping_sweep",
+      "generator_semantics": "fping probes the /16 target by ICMP Echo.",
+      "development_observation": "Exactly 44 ICMP phase rows were observed in each development run.",
+      "extractors": {
+        "tshark": {
+          "sample_unit": "captured_frame", "transport_support": "full",
+          "available_evidence": "timestamp, IPv4 endpoints and IP protocol ICMP",
+          "missing_evidence": "ICMP type/code; sweep identity exists only across destinations",
+          "decision": "eligible_after_aggregation", "aggregation_required": true,
+          "reextraction_required": false, "enrichment_required": false,
+          "candidate_rule": "Group outbound ICMP frames by source and require multiple distinct destination IPs in a frozen window.",
+          "limitations": "The rule represents sweep behavior, not an fping fingerprint."
+        },
+        "scapy": {
+          "sample_unit": "parsed_packet", "transport_support": "full",
+          "available_evidence": "timestamp, IPv4 endpoints and l4=ICMP",
+          "missing_evidence": "ICMP type/code; sweep identity exists only across destinations",
+          "decision": "eligible_after_aggregation", "aggregation_required": true,
+          "reextraction_required": false, "enrichment_required": false,
+          "candidate_rule": "Group outbound ICMP packets by source and require multiple distinct destination IPs in a frozen window.",
+          "limitations": "The rule represents sweep behavior, not an fping fingerprint."
+        },
+        "ntlflowlyzer": {
+          "sample_unit": "flow_record", "transport_support": "none",
+          "available_evidence": "frozen transport matrix identifies ICMP",
+          "missing_evidence": "NTLFlowLyzer produces no ICMP flow representation",
+          "decision": "structurally_unavailable_current_schema", "aggregation_required": false,
+          "reextraction_required": false, "enrichment_required": false,
+          "candidate_rule": "Remain unavailable; do not impute ICMP flows.",
+          "limitations": "Structural protocol absence."
+        }
+      }
+    },
+    {
+      "attack_id": "recon_port_scanner_os",
+      "generator_semantics": "Nmap -A/-O combines multi-port TCP probing with UDP/ICMP auxiliary probes.",
+      "development_observation": "TCP, UDP and ICMP were observed in all three runs.",
+      "extractors": {
+        "tshark": {
+          "sample_unit": "captured_frame", "transport_support": "full",
+          "available_evidence": "timestamp, target direction, IP protocol, TCP/UDP ports and TCP flags",
+          "missing_evidence": "Nmap/OS-probe identity at frame level",
+          "decision": "eligible_after_aggregation", "aggregation_required": true,
+          "reextraction_required": false, "enrichment_required": false,
+          "candidate_rule": "Aggregate target-directed probes and require frozen multi-port or multi-protocol diversity.",
+          "limitations": "Identifies OS-scan behavior, not the Nmap implementation."
+        },
+        "scapy": {
+          "sample_unit": "parsed_packet", "transport_support": "full",
+          "available_evidence": "timestamp, target direction, l4, ports and TCP flags",
+          "missing_evidence": "Nmap/OS-probe identity at packet level",
+          "decision": "eligible_after_aggregation", "aggregation_required": true,
+          "reextraction_required": false, "enrichment_required": false,
+          "candidate_rule": "Aggregate target-directed probes and require frozen multi-port or multi-protocol diversity.",
+          "limitations": "Identifies OS-scan behavior, not the Nmap implementation."
+        },
+        "ntlflowlyzer": {
+          "sample_unit": "flow_record", "transport_support": "partial",
+          "available_evidence": "TCP flow fields can represent the multi-port TCP subset",
+          "missing_evidence": "UDP and ICMP components and a current partial reextraction",
+          "decision": "partial_protocol_after_reextraction_and_aggregation", "aggregation_required": true,
+          "reextraction_required": true, "enrichment_required": false,
+          "candidate_rule": "Reextract TCP, aggregate target-directed flows over distinct ports and report partial coverage.",
+          "limitations": "UDP and ICMP remain outside the NTL track."
+        }
+      }
+    },
+    {
+      "attack_id": "recon_port_scanner_tcp",
+      "generator_semantics": "Nmap -sT opens TCP connections across target ports.",
+      "development_observation": "TCP was observed in all runs and complete NTL reextractions exist.",
+      "extractors": {
+        "tshark": {
+          "sample_unit": "captured_frame", "transport_support": "full",
+          "available_evidence": "target direction, TCP ports and SYN flags",
+          "missing_evidence": "scan identity at frame level",
+          "decision": "eligible_after_aggregation", "aggregation_required": true, "reextraction_required": false, "enrichment_required": false,
+          "candidate_rule": "Aggregate TCP connection starts to multiple destination ports in a frozen window.",
+          "limitations": "Threshold must separate ordinary connection attempts."
+        },
+        "scapy": {
+          "sample_unit": "parsed_packet", "transport_support": "full",
+          "available_evidence": "target direction, TCP ports and SYN flags",
+          "missing_evidence": "scan identity at packet level",
+          "decision": "eligible_after_aggregation", "aggregation_required": true, "reextraction_required": false, "enrichment_required": false,
+          "candidate_rule": "Aggregate TCP connection starts to multiple destination ports in a frozen window.",
+          "limitations": "Threshold must separate ordinary connection attempts."
+        },
+        "ntlflowlyzer": {
+          "sample_unit": "flow_record", "transport_support": "full",
+          "available_evidence": "target direction, ports, TCP flags and three recovered flow artifacts",
+          "missing_evidence": "scan identity at individual-flow level",
+          "decision": "eligible_after_aggregation", "aggregation_required": true, "reextraction_required": false, "enrichment_required": false,
+          "candidate_rule": "Aggregate client-initiated TCP flows over distinct destination ports in a frozen window.",
+          "limitations": "Threshold must separate ordinary connection attempts."
+        }
+      }
+    },
+    {
+      "attack_id": "recon_port_scanner_udp",
+      "generator_semantics": "Nmap -sU probes multiple UDP destination ports.",
+      "development_observation": "UDP and associated ICMP responses were observed in all runs.",
+      "extractors": {
+        "tshark": {
+          "sample_unit": "captured_frame", "transport_support": "full", "available_evidence": "target direction, UDP ports and IP protocols", "missing_evidence": "scan identity at frame level", "decision": "eligible_after_aggregation", "aggregation_required": true, "reextraction_required": false, "enrichment_required": false, "candidate_rule": "Aggregate target-directed UDP probes over multiple destination ports in a frozen window.", "limitations": "ICMP errors may be reported separately from initiating probes."
+        },
+        "scapy": {
+          "sample_unit": "parsed_packet", "transport_support": "full", "available_evidence": "target direction, UDP ports and l4", "missing_evidence": "scan identity at packet level", "decision": "eligible_after_aggregation", "aggregation_required": true, "reextraction_required": false, "enrichment_required": false, "candidate_rule": "Aggregate target-directed UDP probes over multiple destination ports in a frozen window.", "limitations": "ICMP errors may be reported separately from initiating probes."
+        },
+        "ntlflowlyzer": {
+          "sample_unit": "flow_record", "transport_support": "none", "available_evidence": "frozen transport matrix identifies UDP", "missing_evidence": "NTLFlowLyzer has no UDP flow artifact", "decision": "structurally_unavailable_current_schema", "aggregation_required": false, "reextraction_required": false, "enrichment_required": false, "candidate_rule": "Remain unavailable; do not impute UDP flows.", "limitations": "Structural protocol absence."
+        }
+      }
+    },
+    {
+      "attack_id": "recon_port_scanner_vuln",
+      "generator_semantics": "Nmap -Pn --script vuln performs TCP service and vulnerability probing.",
+      "development_observation": "TCP and multiple application protocols were observed in all runs; complete NTL artifacts exist.",
+      "extractors": {
+        "tshark": {
+          "sample_unit": "captured_frame", "transport_support": "full", "available_evidence": "target direction, ports, protocols and TCP flags", "missing_evidence": "NSE vulnerability-script identity", "decision": "eligible_after_aggregation", "aggregation_required": true, "reextraction_required": false, "enrichment_required": false, "candidate_rule": "Aggregate target-directed TCP connection starts across ports and protocol responses in a frozen window.", "limitations": "Represents vulnerability-scanning behavior, not a specific NSE script."
+        },
+        "scapy": {
+          "sample_unit": "parsed_packet", "transport_support": "full", "available_evidence": "target direction, ports and TCP flags", "missing_evidence": "application/NSE semantics", "decision": "eligible_after_aggregation", "aggregation_required": true, "reextraction_required": false, "enrichment_required": false, "candidate_rule": "Aggregate target-directed TCP connection starts across multiple ports in a frozen window.", "limitations": "Represents multi-port scanning, not a specific vulnerability probe."
+        },
+        "ntlflowlyzer": {
+          "sample_unit": "flow_record", "transport_support": "full", "available_evidence": "target direction, ports, flags and three recovered artifacts", "missing_evidence": "application/NSE semantics", "decision": "eligible_after_aggregation", "aggregation_required": true, "reextraction_required": false, "enrichment_required": false, "candidate_rule": "Aggregate client-initiated TCP flows across destination ports in a frozen window.", "limitations": "Represents multi-port scanning, not a specific vulnerability probe."
+        }
+      }
+    },
+    {
+      "attack_id": "recon_smb_enum",
+      "generator_semantics": "enum4linux-ng combines SMB/RPC enumeration over TCP with auxiliary NetBIOS traffic over UDP.",
+      "development_observation": "SMB2, SAMR, LSARPC, DCERPC, SRVSVC and NBNS appeared consistently in all runs.",
+      "extractors": {
+        "tshark": {
+          "sample_unit": "captured_frame", "transport_support": "full", "available_evidence": "target direction, TCP/UDP ports and displayed SMB/RPC/NBNS protocols", "missing_evidence": "SMB/RPC operation fields at individual-frame level", "decision": "eligible_after_aggregation", "aggregation_required": true, "reextraction_required": false, "enrichment_required": false, "candidate_rule": "Aggregate target-directed SMB/RPC/NBNS protocol diversity and connection activity in a frozen window.", "limitations": "Must distinguish enumeration bursts from ordinary SMB administration."
+        },
+        "scapy": {
+          "sample_unit": "parsed_packet", "transport_support": "full", "available_evidence": "target direction, TCP/UDP ports and TCP flags", "missing_evidence": "SMB, RPC and NetBIOS application fields", "decision": "eligible_after_aggregation", "aggregation_required": true, "reextraction_required": false, "enrichment_required": false, "candidate_rule": "Aggregate connection starts and traffic across the SMB/NetBIOS endpoint set in a frozen window.", "limitations": "Port-level behavior cannot identify individual enumeration operations."
+        },
+        "ntlflowlyzer": {
+          "sample_unit": "flow_record", "transport_support": "partial", "available_evidence": "TCP flow fields can represent the SMB/RPC subset", "missing_evidence": "UDP NetBIOS component, application semantics and a current partial reextraction", "decision": "partial_protocol_after_reextraction_and_aggregation", "aggregation_required": true, "reextraction_required": true, "enrichment_required": false, "candidate_rule": "Reextract TCP and aggregate client-initiated flows to SMB/RPC ports; report UDP as omitted.", "limitations": "NetBIOS UDP and operation semantics remain outside this track."
+        }
+      }
+    },
+    {
+      "attack_id": "recon_snmp_scanner",
+      "generator_semantics": "onesixtyone sends repeated SNMP requests while testing a community-string list.",
+      "development_observation": "Exactly 240 SNMP-displayed frames were observed in each run.",
+      "extractors": {
+        "tshark": {
+          "sample_unit": "captured_frame", "transport_support": "full", "available_evidence": "target direction, UDP/161 and displayed SNMP protocol", "missing_evidence": "SNMP community and request fields", "decision": "eligible_after_aggregation", "aggregation_required": true, "reextraction_required": false, "enrichment_required": false, "candidate_rule": "Aggregate repeated target-directed SNMP requests in a frozen window.", "limitations": "The rule identifies a request burst, not the tested community strings."
+        },
+        "scapy": {
+          "sample_unit": "parsed_packet", "transport_support": "full", "available_evidence": "target direction and UDP/161", "missing_evidence": "SNMP parsing and community/request fields", "decision": "eligible_after_aggregation", "aggregation_required": true, "reextraction_required": false, "enrichment_required": false, "candidate_rule": "Aggregate repeated target-directed UDP/161 packets in a frozen window.", "limitations": "The rule identifies a request burst, not SNMP request semantics."
+        },
+        "ntlflowlyzer": {
+          "sample_unit": "flow_record", "transport_support": "none", "available_evidence": "frozen transport matrix identifies UDP/SNMP", "missing_evidence": "NTLFlowLyzer has no UDP flow artifact", "decision": "structurally_unavailable_current_schema", "aggregation_required": false, "reextraction_required": false, "enrichment_required": false, "candidate_rule": "Remain unavailable; do not impute UDP flows.", "limitations": "Structural protocol absence."
+        }
+      }
+    }
+  ],
+  "test_protection": {
+    "allowed_observational_runs": ["run01", "run02", "run03"],
+    "validation_run_accessed": false,
+    "protected_test_run_accessed": false,
+    "protected_artifacts_opened": 0
+  }
+}

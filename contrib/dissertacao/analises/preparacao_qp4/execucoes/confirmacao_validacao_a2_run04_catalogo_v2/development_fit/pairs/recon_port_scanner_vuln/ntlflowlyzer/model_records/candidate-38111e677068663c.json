@@ -1,0 +1,52 @@
+{
+  "class_rows": {
+    "attack": 9155,
+    "benign": 210
+  },
+  "completed_at_utc": "2026-10-04T23:49:07+00:00",
+  "development_only_fit": true,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "estimators": 300,
+  "feature_order": [
+    "ack_flag_counts",
+    "bwd_fin_flag_counts",
+    "bwd_packets_IAT_min",
+    "median_bwd_packets_delta_time",
+    "median_packets_delta_time"
+  ],
+  "feature_set_sha256": "38111e677068663c18782729f793729fc49927b0e02f6b2a284c9eaf0a13b5d5",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "model_bytes": 138002,
+  "model_id": "candidate-38111e677068663c",
+  "model_parameters": {
+    "bootstrap": true,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "n_estimators": 300,
+    "n_jobs": 4,
+    "random_state": 20260901
+  },
+  "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_vuln/ntlflowlyzer/models/candidate-38111e677068663c.joblib",
+  "model_semantic_sha256": "4f6162530ef7399002b3ddbd5f5b385045f136fad0c75302e456ef1b8aa2c2ca",
+  "model_sha256": "d8cdd33ebc2f3ea433201851ceec28e7b095edd32017120cf6b9be017493cbe6",
+  "origin_aliases": [
+    "mrmr:top5"
+  ],
+  "pair_identity": "recon_port_scanner_vuln/ntlflowlyzer",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "sample_weight_sum": 9365.000000000002,
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "training_matrix_sha256": "366689c2d14ccc33360a11f84f91d3b6cb0f8faa482fc21ee7095ea33b6c6288",
+  "training_rows": 9365,
+  "transformer_sha256": "a403d2bcda8769ec6f9a111cc87498aaa8542dede5c1e1eaa50df87792ffc22b",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "matrix_id": "qp4_restrictive_label_eligibility_pilot_v1",
+  "status": "frozen_before_restrictive_pilot",
+  "frozen_on": "2026-09-08",
+  "decision_basis": "attack definitions, recorded metadata, extractor schemas and quality evidence; no classifier metric, ranking, run04 or run05 was used",
+  "scope": {
+    "selection_id": "qp4_preparation_pilot_run01_v1",
+    "attacks": 7,
+    "extractors": [
+      "tshark",
+      "scapy",
+      "ntlflowlyzer"
+    ],
+    "expected_pairs": 21
+  },
+  "matrix": {
+    "path": "analises/preparacao_qp4/matriz_elegibilidade_rotulagem_restritiva_v1.csv",
+    "sha256": "d06be18345205b51defc07b5687fe4553246ebe0a3766479e913e5b65035ad83"
+  },
+  "decision_counts": {
+    "eligible_direct": 3,
+    "eligible_after_aggregation": 5,
+    "partial_protocol_after_reextraction_and_aggregation": 1,
+    "structurally_unavailable_current_schema": 12
+  },
+  "evidence": [
+    {
+      "path": "analises/dicionarios_atributos/esquemas_atributos.json",
+      "sha256": "a97a8b2d374852de18ed5d043479a931ea1753e2d40b082ff95cfa0aff3a8c54"
+    },
+    {
+      "path": "analises/ntlflowlyzer/matriz_elegibilidade.json",
+      "sha256": "835db632206929fcdc19902ddf69eb2abab1cb8967f57e7c89df5cbccbee39f2"
+    },
+    {
+      "path": "analises/preparacao_qp4/resultado_auditoria_piloto_v1.json",
+      "sha256": "73e43ed529382074244aba830d73eea4ec98c1030e0a0091ca762896748525a1"
+    },
+    {
+      "path": "analises/preparacao_qp4/amostra_piloto_run01_v1.json",
+      "sha256": "bc19819852475453f5bd05483a6076eebfd078eb93bdeb2520a600cc0436aa49"
+    },
+    {
+      "path": "protocolo/taxonomia_ataques.csv",
+      "sha256": "d6259297e84a6dcbfecd388599625121fa53e61879afd2c035c8539e2b3d96fe"
+    }
+  ],
+  "attackzoo_revision": "793f5d888901762831fe6e06696b96786e5211ab",
+  "test_protection": {
+    "run04_used": false,
+    "run05_used": false
+  }
+}

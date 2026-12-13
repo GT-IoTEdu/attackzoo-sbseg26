@@ -29,7 +29,7 @@ import coletar_fp_infra as fp  # noqa: E402
 
 PRE_REG = ROOT / "protocolo" / "criterio_dhcp_zeek8_b3a.md"
 PORTE = HERE / "b7-network-dhcp-zeek8.zeek"
-DITI = ROOT / "artefatos" / "diti_cluster" / "execucoes"
+CLUSTER_UFRGS = ROOT / "artefatos" / "cluster_ufrgs" / "execucoes"
 EXP = ROOT.parent / "attackzoo-sbseg26" / "experiments"
 OUT_CSV = HERE / "resultados_b3a.csv"
 OUT_MD = HERE / "RESULTADO_B3A.md"
@@ -43,10 +43,10 @@ def sha(p: Path) -> str:
 def ataques() -> list[tuple[str, Path]]:
     out = []
     for r in range(1, 6):
-        out.append((f"f2-docker-r{r}", DITI / "braco_docker_l2" / "diti-l2-go-go-dhcp" / f"r{r}" / "alvo-dhcp" /
+        out.append((f"f2-docker-r{r}", CLUSTER_UFRGS / "braco_docker_l2" / "ufrgs-l2-go-go-dhcp" / f"r{r}" / "alvo-dhcp" /
                     "alvo-dhcp-0_capture" / "alvo-dhcp.pcap"))
     for r in range(1, 6):
-        out.append((f"f2-cluster-r{r}", DITI / "braco_diti_l2" / "diti-l2-go-go-dhcp" / "mesmo-no" / f"r{r}" /
+        out.append((f"f2-cluster-r{r}", CLUSTER_UFRGS / "braco_ufrgs_l2" / "ufrgs-l2-go-go-dhcp" / "mesmo-no" / f"r{r}" /
                     "alvo-dhcp" / "alvo-dhcp-0_capture" / "alvo-dhcp.pcap"))
     return out
 

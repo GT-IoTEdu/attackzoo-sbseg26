@@ -1,0 +1,52 @@
+{
+  "class_rows": {
+    "attack": 589624,
+    "benign": 210
+  },
+  "completed_at_utc": "2026-10-04T23:39:58+00:00",
+  "development_only_fit": true,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "estimators": 300,
+  "feature_order": [
+    "cov_fwd_packets_delta_time",
+    "fwd_packets_IAT_median",
+    "fwd_packets_count",
+    "median_packets_delta_time",
+    "packet_IAT_min"
+  ],
+  "feature_set_sha256": "60ffdd27c3edb6af7f9dc347bf3427fb7ca6056be38236b422d78419c3ab1647",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "model_bytes": 73082,
+  "model_id": "candidate-60ffdd27c3edb6af",
+  "model_parameters": {
+    "bootstrap": true,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "n_estimators": 300,
+    "n_jobs": 4,
+    "random_state": 20260901
+  },
+  "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/dos_psh_flood/ntlflowlyzer/models/candidate-60ffdd27c3edb6af.joblib",
+  "model_semantic_sha256": "fd2a6b7719985ed57de70e6d53c2bf30c42e9c87947ce62b862410a67697c36b",
+  "model_sha256": "691fb515add06bd192ad05086faa8f1622309400d90f34a0c7cdd5da1c1dfa73",
+  "origin_aliases": [
+    "mrmr:top5"
+  ],
+  "pair_identity": "dos_psh_flood/ntlflowlyzer",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "sample_weight_sum": 589834.0000000001,
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "training_matrix_sha256": "e0090539ae07eba48ba620a74e9c76fcd57318ecf45f42cb29f258fcd8fdd632",
+  "training_rows": 589834,
+  "transformer_sha256": "70068be46e6d4318bcde62e90d494a2302bfaadb8daca0f950538dd76dfc0402",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

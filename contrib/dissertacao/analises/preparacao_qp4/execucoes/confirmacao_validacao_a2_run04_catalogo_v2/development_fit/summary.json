@@ -1,0 +1,20 @@
+{
+  "completed_logical_model_records": 233,
+  "completed_pairs": 59,
+  "current_model": null,
+  "current_pair": null,
+  "error": null,
+  "manifest_sha256": "a2924f106ce82dd359d690f446a67e4d57e10d99481790bccd80639e40be26db",
+  "model_status_counts": {
+    "alias_of_full_reference": 44,
+    "completed": 189
+  },
+  "phase": "finished",
+  "planned_logical_model_records": 233,
+  "planned_pairs": 59,
+  "schema_version": 1,
+  "status": "completed",
+  "test_accessed": false,
+  "updated_at_utc": "2026-10-04T23:49:39+00:00",
+  "validation_accessed": false
+}

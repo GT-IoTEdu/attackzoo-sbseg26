@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "review_id": "qp4_restrictive_eligibility_exfiltration_tunneling_v2",
+  "status": "reviewed",
+  "reviewed_on": "2026-09-12",
+  "family_id": "exfiltration_tunneling",
+  "scope": {
+    "family_attacks": 2,
+    "family_pairs": 6,
+    "inherited_pilot_attacks": ["exf_dns_tunneling"],
+    "inherited_pilot_pairs": 3,
+    "newly_reviewed_attacks": 1,
+    "newly_reviewed_pairs": 3,
+    "level": "L1",
+    "development_runs": ["run01", "run02", "run03"]
+  },
+  "sources": {
+    "plan": {"path": "analises/preparacao_qp4/plano_matriz_elegibilidade_restritiva_catalogo_v2.json", "sha256": "86dbb31bb90fe279d283e7aab24b838926a4e99bed2b6d2dd2683f23c46bb7d8"},
+    "inventory": {"path": "analises/preparacao_qp4/inventario_evidencias_elegibilidade_catalogo_v2.json", "sha256": "ecb7f17c870e190cf7f4af5efb53c5cc672d6dea32e4cc330919638b322af946"},
+    "pilot_compatibility": {"path": "analises/preparacao_qp4/resultado_compatibilidade_piloto_catalogo_v2.json", "sha256": "4b9b56b701e27dd894cdfac2b9f3cab0783443e8d01eda645c09b4e76eb971df"}
+  },
+  "method": {
+    "review_unit": "all_three_extractors_for_one_attack",
+    "decision_order": ["generator semantics", "declared and observed development protocols", "current extractor fields", "capture-filter coverage", "explicit structural limitations"],
+    "thresholds_selected": false,
+    "enrichment_performed": false,
+    "reextraction_performed": false,
+    "classifier_results_used": false,
+    "ids_results_used": false
+  },
+  "inherited_pilot_pairs": {
+    "source": "pilot_compatibility pairs whose attack_id is exf_dns_tunneling",
+    "expected_decisions": {
+      "tshark": "structurally_unavailable_current_schema",
+      "scapy": "structurally_unavailable_current_schema",
+      "ntlflowlyzer": "structurally_unavailable_current_schema"
+    }
+  },
+  "reviews": [
+    {
+      "attack_id": "exf_icmp_tunnel",
+      "generator_semantics": "ptunnel-ng creates an outer ICMP tunnel while 100 randomized SSH attempts provide inner TCP traffic.",
+      "development_observation": "The campaign BPF was fixed to port 2222, so all three PCAPs retain only local SSH/TCP traffic: 2,942, 3,003 and 2,977 active-window rows and zero ICMP rows.",
+      "extractors": {
+        "tshark": {
+          "sample_unit": "captured_frame",
+          "transport_support": "full",
+          "available_evidence": "timestamp, IPv4/L4 fields and captured SSH/TCP activity",
+          "missing_evidence": "the outer ICMP tunnel, ICMP type/code, tunnel identifier, payload and tunnel direction",
+          "decision": "structurally_unavailable_current_schema",
+          "aggregation_required": false,
+          "reextraction_required": false,
+          "enrichment_required": true,
+          "candidate_rule": "No restrictive rule for the existing campaign; a future capture must include ICMP and extract tunnel-specific ICMP fields.",
+          "limitations": "Captured TCP/2222 is inner activity and cannot be relabeled as evidence of the omitted tunnel."
+        },
+        "scapy": {
+          "sample_unit": "parsed_packet",
+          "transport_support": "full",
+          "available_evidence": "timestamp, IPv4/L4 fields and captured SSH/TCP activity",
+          "missing_evidence": "the outer ICMP tunnel, ICMP type/code, identifier, payload and tunnel direction",
+          "decision": "structurally_unavailable_current_schema",
+          "aggregation_required": false,
+          "reextraction_required": false,
+          "enrichment_required": true,
+          "candidate_rule": "No restrictive rule for the existing campaign; recapture ICMP and add tunnel-oriented ICMP parsing.",
+          "limitations": "Captured TCP/2222 does not prove ICMP encapsulation."
+        },
+        "ntlflowlyzer": {
+          "sample_unit": "flow_record",
+          "transport_support": "none",
+          "available_evidence": "the frozen transport matrix records ICMP as the outer protocol and documents the BPF exception",
+          "missing_evidence": "NTLFlowLyzer does not represent ICMP and the PCAP contains no outer ICMP packets",
+          "decision": "structurally_unavailable_current_schema",
+          "aggregation_required": false,
+          "reextraction_required": false,
+          "enrichment_required": false,
+          "candidate_rule": "Remain unavailable; do not reinterpret the captured SSH flows as tunnel flows.",
+          "limitations": "Structural protocol absence compounded by capture-filter exclusion."
+        }
+      }
+    }
+  ],
+  "test_protection": {
+    "allowed_observational_runs": ["run01", "run02", "run03"],
+    "validation_run_accessed": false,
+    "protected_test_run_accessed": false,
+    "protected_artifacts_opened": 0
+  }
+}

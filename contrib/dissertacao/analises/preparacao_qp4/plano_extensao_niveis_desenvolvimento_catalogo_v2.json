@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "plan_id": "qp4_restrictive_development_level_extension_catalog_v2",
+  "status": "frozen_before_source_inventory",
+  "frozen_on": "2026-09-13",
+  "objective": "Extend the 63 frozen restrictive rules from L1 to L2 and L3 in development before A2 feature selection, without recalibration or access to validation/test.",
+  "normative_inputs": [
+    {
+      "path": "analises/preparacao_qp4/regras_parametros_restritivos_catalogo_v2.json",
+      "sha256": "1e5cf3f0a19a8dcab50d93deedcc35eeb3e93029602deed931d0c2b8723188df",
+      "role": "63 frozen rules and parameters"
+    },
+    {
+      "path": "analises/preparacao_qp4/inventario_fontes_regras_parametros_catalogo_v2.json",
+      "sha256": "70c85bfc932fff3ff2a50d7b361b7448638bfc04b74f8b12799058c98db4229a",
+      "role": "canonical materializable pair identities and matched benign services"
+    },
+    {
+      "path": "analises/preparacao_qp4/plano_materializacao_restritiva_catalogo_v2.json",
+      "sha256": "7c50db65cebc36754d28772d4d2d2bbe79e0ac09d709bc034ab7ce7786939db4",
+      "role": "frozen row-attribution and feature contract"
+    },
+    {
+      "path": "analises/preparacao_qp4/resultado_auditoria_materializacao_restritiva_catalogo_v2.json",
+      "sha256": "0e2316510724834431e488447ac8606bcb6010ea63fc96344b6adc7b83d61211",
+      "role": "approved L1 materialization gate"
+    },
+    {
+      "path": "protocolo/configuracao_analitica_v1.json",
+      "sha256": "f5cf164c78f2d839e3026d223e5ee2da2717e5b54f89400fc97a1e65293d79e9",
+      "role": "frozen QP4 stability and split contract"
+    }
+  ],
+  "scope": {
+    "levels": ["L2", "L3"],
+    "runs": ["run01", "run02", "run03"],
+    "materializable_pairs": 63,
+    "attack_tasks": 378,
+    "packet_extractor_tasks": 288,
+    "ntlflowlyzer_tasks": 90,
+    "existing_benign_tasks_reused": 189,
+    "new_benign_materializations": 0
+  },
+  "source_inventory": {
+    "meta_resolution": "For each frozen attack identity, resolve only attack/attack/{L2,L3}/{run01,run02,run03}/meta.json.",
+    "feature_resolution": "Use the basename recorded in meta.features[extractor].output under the canonical campaign attack/features directory; stale absolute prefixes are never followed.",
+    "pcap_resolution": "Resolve the relative meta.pcap path against the frozen AttackZoo checkout.",
+    "integrity": "Record SHA-256, byte size and schema hash for every physical input; hash checkpoints are reusable only with identical path, size and mtime.",
+    "preflight_observation": {
+      "tshark_ready_files": 144,
+      "tshark_bytes": 12358377967,
+      "scapy_ready_files": 144,
+      "scapy_bytes": 9138109676,
+      "ntlflowlyzer_nonempty_original_files": 0,
+      "ntlflowlyzer_empty_original_files": 90,
+      "ntlflowlyzer_source_pcap_bytes": 3443375049
+    }
+  },
+  "ntlflowlyzer_reextraction": {
+    "required_cases": 90,
+    "full_declared_transport_pairs": 12,
+    "tcp_subset_only_pairs": [
+      "recon_port_scanner_aggressive/ntlflowlyzer",
+      "recon_port_scanner_os/ntlflowlyzer",
+      "recon_smb_enum/ntlflowlyzer"
+    ],
+    "packet_filter": "ipv4_tcp_only",
+    "source_linktype": "DLT_LINUX_SLL2",
+    "conversion_policy": "Use the already audited temporary SLL2-to-Ethernet conversion; never modify source PCAPs.",
+    "output_directory": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l2_l3_catalog_v2_development",
+    "no_cross_protocol_imputation": true
+  },
+  "materialization": {
+    "rule_policy": "Apply the frozen L1 rule and threshold byte-for-byte in meaning. Do not change a window, threshold, component, endpoint or signature after observing L2/L3.",
+    "failure_policy": "If a frozen rule yields no positive row, record no_positive_under_frozen_rule for that task; do not recalibrate.",
+    "output_directory": "analises/preparacao_qp4/execucoes/materializacao_restritiva_catalogo_v2_development_levels",
+    "reuse_l1_benign_directory": "analises/preparacao_qp4/execucoes/materializacao_restritiva_catalogo_v2_development",
+    "atomic_parquet": true,
+    "checkpoint_per_task": true,
+    "exclusive_lock": true
+  },
+  "execution_order": [
+    "Build and audit the exact L2/L3 source inventory.",
+    "Reextract and audit the 90 NTLFlowLyzer IPv4/TCP cases in a persistent terminal.",
+    "Materialize and audit the 378 L2/L3 attack tasks in a persistent terminal.",
+    "Only then create and run the A2 feature-selection plan across L1-L3 development."
+  ],
+  "guardrails": {
+    "max_reextraction_output_gib": 200,
+    "max_materialization_output_gib": 200,
+    "min_free_gib": 1024,
+    "max_load1": 30,
+    "min_available_memory_gib": 8,
+    "max_used_memory_percent": 85,
+    "max_process_rss_gib": 4
+  },
+  "test_protection": {
+    "allowed_levels": ["L2", "L3"],
+    "allowed_runs": ["run01", "run02", "run03"],
+    "validation_run04_accessed": false,
+    "protected_test_run05_accessed": false,
+    "interface_exposes_run_selector": false
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "attack_id": "recon_port_scanner_tcp",
+  "candidate_record_paths": [
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/scapy/model_records/candidate-9de249b3ffa1885c.json"
+  ],
+  "candidate_record_sha256": {
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/scapy/model_records/candidate-9de249b3ffa1885c.json": "f9ff91e6bbb6d2f94a5d86c007aa62b5d85c5bc720f02c9ec24a2c5f8aabb973"
+  },
+  "candidate_records": 1,
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "class_rows": {
+    "attack": 36756,
+    "benign": 2100
+  },
+  "completed_at_utc": "2026-10-04T23:48:54+00:00",
+  "development_only_fit": true,
+  "distinct_fitted_models": 1,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "extractor": "scapy",
+  "family_id": "reconnaissance_discovery",
+  "file_fingerprints": [
+    {
+      "bytes": 1850,
+      "mtime_ns": 1791157734900815389,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/scapy/model_records/candidate-9de249b3ffa1885c.json"
+    },
+    {
+      "bytes": 1923,
+      "mtime_ns": 1791157734898815382,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/scapy/model_records/full_reference.json"
+    },
+    {
+      "bytes": 115792,
+      "mtime_ns": 1791157734894815369,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/scapy/models/full_reference.joblib"
+    },
+    {
+      "bytes": 14843,
+      "mtime_ns": 1791157733499810737,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/scapy/transformer.json"
+    }
+  ],
+  "full_reference_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/scapy/model_records/full_reference.json",
+  "full_reference_record_sha256": "ee5d3531c4d4a7d405cd1cbc072e20449edb6aab515192343b38b0e9382d2051",
+  "matched_benign_service": "http",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "pair_identity": "recon_port_scanner_tcp/scapy",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "rows": 38856,
+  "sample_order": [
+    "attack/scapy/recon_port_scanner_tcp/L1/run01",
+    "attack/scapy/recon_port_scanner_tcp/L1/run02",
+    "attack/scapy/recon_port_scanner_tcp/L1/run03",
+    "attack/scapy/recon_port_scanner_tcp/L2/run01",
+    "attack/scapy/recon_port_scanner_tcp/L2/run02",
+    "attack/scapy/recon_port_scanner_tcp/L2/run03",
+    "attack/scapy/recon_port_scanner_tcp/L3/run01",
+    "attack/scapy/recon_port_scanner_tcp/L3/run02",
+    "attack/scapy/recon_port_scanner_tcp/L3/run03",
+    "benign/scapy/http/low/run01",
+    "benign/scapy/http/low/run02",
+    "benign/scapy/http/low/run03",
+    "benign/scapy/http/medium/run01",
+    "benign/scapy/http/medium/run02",
+    "benign/scapy/http/medium/run03",
+    "benign/scapy/http/high/run01",
+    "benign/scapy/http/high/run02",
+    "benign/scapy/http/high/run03"
+  ],
+  "sample_sha256_by_artifact": {
+    "attack/scapy/recon_port_scanner_tcp/L1/run01": "13ff2579ff1210535266d7767c94c45eede585e58149fdf3cf4ed7fe73c11c6b",
+    "attack/scapy/recon_port_scanner_tcp/L1/run02": "fd0a118a910a97a054b9610076d7da855604d006147a712fe17b7416daca21d6",
+    "attack/scapy/recon_port_scanner_tcp/L1/run03": "3e946b1178dcde9f2ac47cde98a49e70279fd346a6b2865a115e46e16cc994e0",
+    "attack/scapy/recon_port_scanner_tcp/L2/run01": "1052ba1fd1dd02c9e6d42fec9af802b253e404b19368a99269c42763c538dd73",
+    "attack/scapy/recon_port_scanner_tcp/L2/run02": "ff424c267dd6abeadc82c8196aac2dd330f3bf68446d7aa68fc9350e23f4d35c",
+    "attack/scapy/recon_port_scanner_tcp/L2/run03": "6e393356b6b7badb676d1724424dc5d16039a1ce189798a8669208f828288d84",
+    "attack/scapy/recon_port_scanner_tcp/L3/run01": "b95e6c378e99e026c810449d850d5c945840790a054482bcec68daea32c3902c",
+    "attack/scapy/recon_port_scanner_tcp/L3/run02": "1499b8104ed9b09f61aa61cd0592fd74cb381285d04bcc909fd3a0ac6f511616",
+    "attack/scapy/recon_port_scanner_tcp/L3/run03": "1e3cbba096198c2adf3916d9df8b1379a302e43541f3af9a360ec0522bfec26e",
+    "benign/scapy/http/high/run01": "201f472495190876a9858ec5da1b6cf0add722114d01d239e926a69daef6645f",
+    "benign/scapy/http/high/run02": "201f472495190876a9858ec5da1b6cf0add722114d01d239e926a69daef6645f",
+    "benign/scapy/http/high/run03": "201f472495190876a9858ec5da1b6cf0add722114d01d239e926a69daef6645f",
+    "benign/scapy/http/low/run01": "323817f5cd97a0ffd73401748a1288b8b18a8baf740cc2888320b720fd6378cb",
+    "benign/scapy/http/low/run02": "323817f5cd97a0ffd73401748a1288b8b18a8baf740cc2888320b720fd6378cb",
+    "benign/scapy/http/low/run03": "323817f5cd97a0ffd73401748a1288b8b18a8baf740cc2888320b720fd6378cb",
+    "benign/scapy/http/medium/run01": "ed334eb4177095e22f0a5494c0ebf4e9668f80bdc81420ae93bb1c367a078f16",
+    "benign/scapy/http/medium/run02": "ed334eb4177095e22f0a5494c0ebf4e9668f80bdc81420ae93bb1c367a078f16",
+    "benign/scapy/http/medium/run03": "ed334eb4177095e22f0a5494c0ebf4e9668f80bdc81420ae93bb1c367a078f16"
+  },
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "transformer_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/recon_port_scanner_tcp/scapy/transformer.json",
+  "transformer_sha256": "55f27be86a5b6ff18f2861f8e95bd51f270a0e2aacf233d72e8f91e76371f7dc",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

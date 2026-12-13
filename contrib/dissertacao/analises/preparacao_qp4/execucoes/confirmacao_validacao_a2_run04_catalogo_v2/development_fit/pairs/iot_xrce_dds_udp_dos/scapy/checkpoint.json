@@ -1,0 +1,101 @@
+{
+  "attack_id": "iot_xrce_dds_udp_dos",
+  "candidate_record_paths": [
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/model_records/candidate-9de249b3ffa1885c.json"
+  ],
+  "candidate_record_sha256": {
+    "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/model_records/candidate-9de249b3ffa1885c.json": "b889a4656b0084b45f87e08afb992afcbef943ed74cc80ff12b01ae94201e52f"
+  },
+  "candidate_records": 1,
+  "candidate_status_counts": {
+    "alias_of_full_reference": 1
+  },
+  "class_rows": {
+    "attack": 900000,
+    "benign": 126
+  },
+  "completed_at_utc": "2026-10-04T23:47:33+00:00",
+  "development_only_fit": true,
+  "distinct_fitted_models": 1,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "extractor": "scapy",
+  "family_id": "iot_protocol_attacks",
+  "file_fingerprints": [
+    {
+      "bytes": 1846,
+      "mtime_ns": 1791157653578545305,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/model_records/candidate-9de249b3ffa1885c.json"
+    },
+    {
+      "bytes": 1920,
+      "mtime_ns": 1791157653572545285,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/model_records/full_reference.json"
+    },
+    {
+      "bytes": 78517,
+      "mtime_ns": 1791157653537545169,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/models/full_reference.joblib"
+    },
+    {
+      "bytes": 14718,
+      "mtime_ns": 1791157632745476093,
+      "path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/transformer.json"
+    }
+  ],
+  "full_reference_record_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/model_records/full_reference.json",
+  "full_reference_record_sha256": "7334008d25ae3965736105f6cc92170a2270f86b8f33ee0ced5832c4c2b35707",
+  "matched_benign_service": "xrce-dds",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "pair_identity": "iot_xrce_dds_udp_dos/scapy",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "rows": 900126,
+  "sample_order": [
+    "attack/scapy/iot_xrce_dds_udp_dos/L1/run01",
+    "attack/scapy/iot_xrce_dds_udp_dos/L1/run02",
+    "attack/scapy/iot_xrce_dds_udp_dos/L1/run03",
+    "attack/scapy/iot_xrce_dds_udp_dos/L2/run01",
+    "attack/scapy/iot_xrce_dds_udp_dos/L2/run02",
+    "attack/scapy/iot_xrce_dds_udp_dos/L2/run03",
+    "attack/scapy/iot_xrce_dds_udp_dos/L3/run01",
+    "attack/scapy/iot_xrce_dds_udp_dos/L3/run02",
+    "attack/scapy/iot_xrce_dds_udp_dos/L3/run03",
+    "benign/scapy/xrce-dds/low/run01",
+    "benign/scapy/xrce-dds/low/run02",
+    "benign/scapy/xrce-dds/low/run03",
+    "benign/scapy/xrce-dds/medium/run01",
+    "benign/scapy/xrce-dds/medium/run02",
+    "benign/scapy/xrce-dds/medium/run03",
+    "benign/scapy/xrce-dds/high/run01",
+    "benign/scapy/xrce-dds/high/run02",
+    "benign/scapy/xrce-dds/high/run03"
+  ],
+  "sample_sha256_by_artifact": {
+    "attack/scapy/iot_xrce_dds_udp_dos/L1/run01": "9a6e992d4e3294cf99e4f5c84ad9cd26510e438e6a91eb78ea5f4b37e6f933bc",
+    "attack/scapy/iot_xrce_dds_udp_dos/L1/run02": "0ed6a41cdeaa0140bca35787f7595229e71587f3a998bbd3403615f2d35e9460",
+    "attack/scapy/iot_xrce_dds_udp_dos/L1/run03": "7b3d9c8d34bcd31570ea6cad2f55cd90807ecea2d027b8ed4cca935f24645db9",
+    "attack/scapy/iot_xrce_dds_udp_dos/L2/run01": "8b42b941ee9e3c6695bd25b0305659d8a466e10f22b3d2a9251e07e38b15aa2c",
+    "attack/scapy/iot_xrce_dds_udp_dos/L2/run02": "e42c3aaa54061d921e8fa6579d4042ea22b06c27ad174c2b83d8a553d06a98a1",
+    "attack/scapy/iot_xrce_dds_udp_dos/L2/run03": "6e6ee1c1cd16ec284aa5fdcdab07edd68fcf6a9582824deab8c496fb01ef40eb",
+    "attack/scapy/iot_xrce_dds_udp_dos/L3/run01": "caae802f5228118b109dabb93e6198dd0c0497219f5cdef6a4b311d2fd1212cb",
+    "attack/scapy/iot_xrce_dds_udp_dos/L3/run02": "08eafba6449e13cfb5e6b4f1b868e69984f6255fc474fb68d285c66a96df898b",
+    "attack/scapy/iot_xrce_dds_udp_dos/L3/run03": "77269b7175a3621a5297b39c364bea3cb59c8a324a2808c6dece6cf106a6e3ea",
+    "benign/scapy/xrce-dds/high/run01": "c3fcec67c8cb64adec63705a9f98ab5ced4dae02769ee065668b26382339fb30",
+    "benign/scapy/xrce-dds/high/run02": "c3fcec67c8cb64adec63705a9f98ab5ced4dae02769ee065668b26382339fb30",
+    "benign/scapy/xrce-dds/high/run03": "c3fcec67c8cb64adec63705a9f98ab5ced4dae02769ee065668b26382339fb30",
+    "benign/scapy/xrce-dds/low/run01": "fe0963d885a8d72ecf21050bac10d1c11e4893e28f7ee7b1bafadf6079735974",
+    "benign/scapy/xrce-dds/low/run02": "fe0963d885a8d72ecf21050bac10d1c11e4893e28f7ee7b1bafadf6079735974",
+    "benign/scapy/xrce-dds/low/run03": "fe0963d885a8d72ecf21050bac10d1c11e4893e28f7ee7b1bafadf6079735974",
+    "benign/scapy/xrce-dds/medium/run01": "587bbba074031564132f733cdcabad6fabc21abf6b7756044ba47e76b2993442",
+    "benign/scapy/xrce-dds/medium/run02": "587bbba074031564132f733cdcabad6fabc21abf6b7756044ba47e76b2993442",
+    "benign/scapy/xrce-dds/medium/run03": "587bbba074031564132f733cdcabad6fabc21abf6b7756044ba47e76b2993442"
+  },
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "transformer_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_xrce_dds_udp_dos/scapy/transformer.json",
+  "transformer_sha256": "2159b5da861c9a00a90b8780e6487ae5e98d899ffea87462d1754f78023141f0",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

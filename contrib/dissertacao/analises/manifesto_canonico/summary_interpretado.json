@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-09-01",
+  "campaign_id": "all_5runs_4levels",
+  "protocol_id": "dissertacao-qp4-qp5-v1.0",
+  "overall_status": "corpus_integrity_pass_with_expected_ntlflowlyzer_limitation",
+  "source_audit": {
+    "manifest_path": "analises/manifesto_canonico/manifest.csv",
+    "manifest_sha256": "8f41d5d98c49e3a5c0ff5ffc0ab4dd4c7062f5fee9a7f6e9358a19a1ff3daa1a",
+    "summary_path": "analises/manifesto_canonico/summary.json",
+    "summary_sha256": "b93b7cb1e92de62748035d52f3c45b299566c331b45e1b4c0a0771b5acd3f60a",
+    "content_mode": "full",
+    "files_inspected": 7200,
+    "bytes_inspected": 491815957049
+  },
+  "matrix": {
+    "attacks": 60,
+    "levels": 4,
+    "runs": 5,
+    "cases": 1200,
+    "duplicates": 0,
+    "missing_cases": 0,
+    "split_counts": {
+      "development": 720,
+      "validation": 240,
+      "final_test": 240
+    },
+    "level_counts": {
+      "L0": 300,
+      "L1": 300,
+      "L2": 300,
+      "L3": 300
+    }
+  },
+  "artifacts": {
+    "meta": {
+      "present": 1200,
+      "nonempty": 1200,
+      "unique_sha256": 1200,
+      "bytes": 438792826
+    },
+    "pcap": {
+      "present": 1200,
+      "nonempty": 1200,
+      "unique_sha256": 1200,
+      "bytes": 165178524845
+    },
+    "tshark": {
+      "present": 1200,
+      "nonempty": 1200,
+      "unique_sha256": 1200,
+      "schema_variants": 1,
+      "columns": 14,
+      "data_rows": 636600466,
+      "bytes": 52226802537
+    },
+    "scapy": {
+      "present": 1200,
+      "nonempty": 1200,
+      "unique_sha256": 1200,
+      "schema_variants": 1,
+      "columns": 12,
+      "data_rows": 636600466,
+      "bytes": 38134550708
+    },
+    "dataset": {
+      "present": 1200,
+      "nonempty": 1200,
+      "unique_sha256": 1200,
+      "schema_variants": 1,
+      "columns": 34,
+      "data_rows": 1273200932,
+      "bytes": 235837286133
+    },
+    "ntlflowlyzer_original": {
+      "present": 1200,
+      "empty": 1200,
+      "reported_failure": 1200,
+      "analytical_status": "excluded_expected_parser_incompatibility"
+    }
+  },
+  "unexpected_issue_counts": {},
+  "expected_issue_counts": {
+    "empty_ntlflowlyzer": 1200,
+    "reported_failure_ntlflowlyzer": 1200
+  },
+  "ntlflowlyzer_repaired_qualification": {
+    "scope": "23_eligible_attacks_x_L1_x_run01_to_run03",
+    "cases": 69,
+    "valid_cases": 69,
+    "packets": 24764678,
+    "flows": 7721746,
+    "csv_files": 75,
+    "csv_bytes": 10644377112,
+    "schema_columns": 347,
+    "full_corpus_replacement": false,
+    "summary_path": "analises/ntlflowlyzer/execucoes/ntlflowlyzer_l1_development/summary.json",
+    "summary_sha256": "0f366f33a178475d46ad24205c61a8ee2be23d2928cd7dacf0b81f6a9d66e950"
+  },
+  "decision": {
+    "corpus_can_advance_to_t02": true,
+    "original_ntlflowlyzer_outputs_must_not_be_used": true,
+    "tshark_scapy_and_datasets_have_no_integrity_exclusion": true,
+    "repaired_ntlflowlyzer_scope_must_be_reported_explicitly": true
+  }
+}

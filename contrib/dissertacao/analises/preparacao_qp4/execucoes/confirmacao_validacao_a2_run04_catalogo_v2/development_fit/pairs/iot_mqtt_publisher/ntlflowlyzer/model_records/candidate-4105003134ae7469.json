@@ -1,0 +1,52 @@
+{
+  "class_rows": {
+    "attack": 9330,
+    "benign": 215
+  },
+  "completed_at_utc": "2026-10-04T23:46:56+00:00",
+  "development_only_fit": true,
+  "environment_sha256": "a6ab3174ad3377a4918bce603f2c7f93c60237bb309dee3c9aa6f49ed3e1ca91",
+  "estimators": 300,
+  "feature_order": [
+    "ack_flag_counts",
+    "bytes_rate",
+    "median_bwd_packets_delta_len",
+    "min_fwd_packets_delta_time",
+    "mode_bwd_packets_delta_time"
+  ],
+  "feature_set_sha256": "4105003134ae7469e51241f6d918f9b99d34fe520bfd5ba1be9ea66813abf1f1",
+  "mechanism_sha256": "e0ea50738d8054592feeff4bbd04792c9099508fed430c77d5a9e18a9e909f2d",
+  "model_bytes": 29998,
+  "model_id": "candidate-4105003134ae7469",
+  "model_parameters": {
+    "bootstrap": true,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "n_estimators": 300,
+    "n_jobs": 4,
+    "random_state": 20260901
+  },
+  "model_path": "analises/preparacao_qp4/execucoes/confirmacao_validacao_a2_run04_catalogo_v2/development_fit/pairs/iot_mqtt_publisher/ntlflowlyzer/models/candidate-4105003134ae7469.joblib",
+  "model_semantic_sha256": "2e9386ca8d5f171f6119d59cc97bc6f7233ae2cac3574e1cc7fabe1124c46658",
+  "model_sha256": "79eeb3b8f4d936662955bb9f6bd0c91883fd77066da9aca692626e6123e03be9",
+  "origin_aliases": [
+    "mrmr:top5"
+  ],
+  "pair_identity": "iot_mqtt_publisher/ntlflowlyzer",
+  "plan_sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9",
+  "preprocessing_manifest_sha256": "8cbf08dfe42bb4668300aac1366f05791e9bd90299b5157a6738e8b6fa4785a5",
+  "sample_weight_sum": 9545.0,
+  "schema_version": 1,
+  "selection_manifest_sha256": "cfc95e446f86a181d7a05b5b0409cdd7b0d7e78ac83911c3d8633bd5a72579ca",
+  "status": "completed",
+  "test_accessed": false,
+  "training_matrix_sha256": "d1dc858902dde063b653326854d275e3450b8a5f6e87effaaceac5eb019b027c",
+  "training_rows": 9545,
+  "transformer_sha256": "7f0d62d1baaca019d3a9d26a25435abe272ca233c17b7b830753b18888bdfbf2",
+  "validation_accessed": false,
+  "validation_rows_used_for_fit": 0
+}

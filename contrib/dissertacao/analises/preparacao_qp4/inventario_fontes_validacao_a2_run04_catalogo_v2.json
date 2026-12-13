@@ -1,0 +1,1687 @@
+{
+  "generated_at_utc": "2026-09-28T22:43:05+00:00",
+  "inventory_id": "qp4_a2_run04_validation_source_metadata_catalog_v2",
+  "mechanism": {
+    "path": "analises/preparacao_qp4/inventariar_fontes_validacao_a2_run04_catalogo_v2.py",
+    "sha256": "88ee01447b70d9d7b850f59960f1a2e62ee611515c66a841f7c4bceba5e914c1"
+  },
+  "plan": {
+    "path": "analises/preparacao_qp4/plano_confirmacao_validacao_a2_run04_catalogo_v2.json",
+    "sha256": "6138b6b2b10fc7717de5fc90f59d804b588181e7bff942a90ad771043ecda0b9"
+  },
+  "schema_version": 1,
+  "source_policy": {
+    "allowed_fields": [
+      "identity",
+      "path",
+      "exists",
+      "bytes",
+      "sha256"
+    ],
+    "attack_ntlflowlyzer_source": "pcap_for_frozen_reextraction",
+    "feature_values_scanned": false,
+    "other_sources": "extractor_csv",
+    "schemas_scanned": false,
+    "source_bytes_read_only_for_sha256": true
+  },
+  "sources": [
+    {
+      "bytes": 170108,
+      "exists": true,
+      "identity": "attack/bf_ssh/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/bf_ssh/L1/run04/ssh-bf_ssh-L1-run04.pcap",
+      "sha256": "b4752169355e006a35bceeec49c71fb9bbc7e45b81e6ddea2872d2235d7eedb3"
+    },
+    {
+      "bytes": 170473,
+      "exists": true,
+      "identity": "attack/bf_ssh/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/bf_ssh/L2/run04/ssh-bf_ssh-L2-run04.pcap",
+      "sha256": "4f3f114ed0a2cec2ea137ebe600f9ea6ef41ca3d529795c1c17eeda75e406c79"
+    },
+    {
+      "bytes": 177089,
+      "exists": true,
+      "identity": "attack/bf_ssh/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/bf_ssh/L3/run04/ssh-bf_ssh-L3-run04.pcap",
+      "sha256": "f340170a90f2dfa1a66759584e3d9cb542e3e43aa342627897b0dde540336f75"
+    },
+    {
+      "bytes": 84861,
+      "exists": true,
+      "identity": "attack/bf_ssh/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/features/scapy-ssh-bf_ssh-L1-run04.csv",
+      "sha256": "57d0cc92d031598e87cafa5865738b7886fc489992c5be50c3fd851d09dcd18c"
+    },
+    {
+      "bytes": 85012,
+      "exists": true,
+      "identity": "attack/bf_ssh/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/features/scapy-ssh-bf_ssh-L2-run04.csv",
+      "sha256": "88b0f091311b27b1a5ca4930417f8d659952a08be3d85e7a9af8214b2d9c23ab"
+    },
+    {
+      "bytes": 87419,
+      "exists": true,
+      "identity": "attack/bf_ssh/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/features/scapy-ssh-bf_ssh-L3-run04.csv",
+      "sha256": "31008b52c07007e72f054cd6bab9e44511b891a351685bcdf0cc12216b05669f"
+    },
+    {
+      "bytes": 120389,
+      "exists": true,
+      "identity": "attack/bf_ssh/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/features/tshark-ssh-bf_ssh-L1-run04.csv",
+      "sha256": "a7f971d0a657b4842abf319999aed28c95128c7d566f685ba0da6f00d4ce1e10"
+    },
+    {
+      "bytes": 120584,
+      "exists": true,
+      "identity": "attack/bf_ssh/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/features/tshark-ssh-bf_ssh-L2-run04.csv",
+      "sha256": "26215a59b796515bcae55d970bc0c835391742d50b44e3e6dd0d8dd5d66445fa"
+    },
+    {
+      "bytes": 124003,
+      "exists": true,
+      "identity": "attack/bf_ssh/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_ssh/features/tshark-ssh-bf_ssh-L3-run04.csv",
+      "sha256": "55c16f8e8bb80089cf9986b3ebc178c9694f7be06964e1f0d4a1ea6dfb16f72d"
+    },
+    {
+      "bytes": 259903,
+      "exists": true,
+      "identity": "attack/bf_telnet/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_telnet/bf_telnet/L1/run04/telnet-bf_telnet-L1-run04.pcap",
+      "sha256": "3ea1f6d995fcc8744ce823019b82d379d9c59fdfddc06e04c7d156819546ba2e"
+    },
+    {
+      "bytes": 251829,
+      "exists": true,
+      "identity": "attack/bf_telnet/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_telnet/bf_telnet/L2/run04/telnet-bf_telnet-L2-run04.pcap",
+      "sha256": "c36b775a51f99ab59dcfd678fe97a0f7e824d676c43f3c19f991ca74e23bb326"
+    },
+    {
+      "bytes": 260363,
+      "exists": true,
+      "identity": "attack/bf_telnet/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_telnet/bf_telnet/L3/run04/telnet-bf_telnet-L3-run04.pcap",
+      "sha256": "08f6c8ec4a1ca738d7e3d585ba9d0afe6203f448cd9b16b74660b458b3bc2424"
+    },
+    {
+      "bytes": 189592,
+      "exists": true,
+      "identity": "attack/bf_telnet/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_telnet/features/scapy-telnet-bf_telnet-L1-run04.csv",
+      "sha256": "1ceff83c3471dbebb452dd4f26ed5dafa06d5b23618c206ca2623042d02d36d1"
+    },
+    {
+      "bytes": 183830,
+      "exists": true,
+      "identity": "attack/bf_telnet/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_telnet/features/scapy-telnet-bf_telnet-L2-run04.csv",
+      "sha256": "f0927d534eb5eb77be2e800e57940816b425c2b8a0251ec60adbef89b8771c11"
+    },
+    {
+      "bytes": 189882,
+      "exists": true,
+      "identity": "attack/bf_telnet/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_telnet/features/scapy-telnet-bf_telnet-L3-run04.csv",
+      "sha256": "5ce913b6d0b8c1ae127e23d8cdfa959598b3d5b3a4322f7e76f1686357e5d890"
+    },
+    {
+      "bytes": 268790,
+      "exists": true,
+      "identity": "attack/bf_telnet/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_telnet/features/tshark-telnet-bf_telnet-L1-run04.csv",
+      "sha256": "9d273c10b04318cdfe20a1b661d74cce128badb61aacdd23b22e5e4202ace8cf"
+    },
+    {
+      "bytes": 260639,
+      "exists": true,
+      "identity": "attack/bf_telnet/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_telnet/features/tshark-telnet-bf_telnet-L2-run04.csv",
+      "sha256": "06d496adc5ace5b0de6f20283d6a6966d94e65030b4b5b83b6402bf280bc69d9"
+    },
+    {
+      "bytes": 269190,
+      "exists": true,
+      "identity": "attack/bf_telnet/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/bf_telnet/features/tshark-telnet-bf_telnet-L3-run04.csv",
+      "sha256": "029795601cf1320b30e588eb8971451fa6a37dd6b5e9effec38b67455860f7e0"
+    },
+    {
+      "bytes": 186530227,
+      "exists": true,
+      "identity": "attack/dos_fin_flood/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_fin_flood/dos_fin_flood/L1/run04/http-dos_fin_flood-L1-run04.pcap",
+      "sha256": "047e9ab4922960e1fd0b245f014bba13bcfa1dc205fc4c08f3900898db327fff"
+    },
+    {
+      "bytes": 190343983,
+      "exists": true,
+      "identity": "attack/dos_fin_flood/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_fin_flood/dos_fin_flood/L2/run04/http-dos_fin_flood-L2-run04.pcap",
+      "sha256": "5bf98a94fa20f82a031476a4d577853b53778e24371dd26fa78fbfc8b20b8d96"
+    },
+    {
+      "bytes": 174139011,
+      "exists": true,
+      "identity": "attack/dos_fin_flood/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_fin_flood/dos_fin_flood/L3/run04/http-dos_fin_flood-L3-run04.pcap",
+      "sha256": "37b54b0f2c8d5b0d0d07912f96499f7dc35b492ecaeb27d1d4d2e4d6e3e90cb3"
+    },
+    {
+      "bytes": 172514184,
+      "exists": true,
+      "identity": "attack/dos_fin_flood/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_fin_flood/features/scapy-http-dos_fin_flood-L1-run04.csv",
+      "sha256": "22b3e7de3f610e25e74ebea60baca12a5ed80fbfa9b162d6a25bce5fdd8e7d43"
+    },
+    {
+      "bytes": 176064849,
+      "exists": true,
+      "identity": "attack/dos_fin_flood/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_fin_flood/features/scapy-http-dos_fin_flood-L2-run04.csv",
+      "sha256": "65bae72996e5099facc666fb87af5e887bbf2214a121e0208a431a86be0875a9"
+    },
+    {
+      "bytes": 160969261,
+      "exists": true,
+      "identity": "attack/dos_fin_flood/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_fin_flood/features/scapy-http-dos_fin_flood-L3-run04.csv",
+      "sha256": "7ced7d2a5d2b4e93dc378fe2249e62a5810bfe18c07253432d8b0688f42001eb"
+    },
+    {
+      "bytes": 243601440,
+      "exists": true,
+      "identity": "attack/dos_fin_flood/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_fin_flood/features/tshark-http-dos_fin_flood-L1-run04.csv",
+      "sha256": "5bcfa45c561a9af8acffbdf4708fd268643865f44467e4f3cb8f785cad83dc94"
+    },
+    {
+      "bytes": 248607356,
+      "exists": true,
+      "identity": "attack/dos_fin_flood/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_fin_flood/features/tshark-http-dos_fin_flood-L2-run04.csv",
+      "sha256": "49c0a8500a36c3aeea8a47f9c5345ffdc2c46e5d4597d2a70b260c4b52ffa27f"
+    },
+    {
+      "bytes": 227328123,
+      "exists": true,
+      "identity": "attack/dos_fin_flood/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_fin_flood/features/tshark-http-dos_fin_flood-L3-run04.csv",
+      "sha256": "fcac5ada8e7a1b4211baab6cd806b7c815a20d9c8570b190083c80d3df743f6e"
+    },
+    {
+      "bytes": 612383,
+      "exists": true,
+      "identity": "attack/dos_http_simple/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_simple/dos_http_simple/L1/run04/http-dos_http_simple-L1-run04.pcap",
+      "sha256": "07b86c0ca77a737bb29c7e72339f876b2996a2838b22a66f140499fc3d810682"
+    },
+    {
+      "bytes": 614420,
+      "exists": true,
+      "identity": "attack/dos_http_simple/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_simple/dos_http_simple/L2/run04/http-dos_http_simple-L2-run04.pcap",
+      "sha256": "008c74d8a05272162563430992629ece332a4d97f03b691506b3fa697a90f74d"
+    },
+    {
+      "bytes": 618257,
+      "exists": true,
+      "identity": "attack/dos_http_simple/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_simple/dos_http_simple/L3/run04/http-dos_http_simple-L3-run04.pcap",
+      "sha256": "24af4d4759b7bd775ac5f47e8801fcfdd9d800505d1c1645548ffd4942b3c1b8"
+    },
+    {
+      "bytes": 233340,
+      "exists": true,
+      "identity": "attack/dos_http_simple/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_simple/features/scapy-http-dos_http_simple-L1-run04.csv",
+      "sha256": "c5a36d924696df29be927d4077e7a87417f985eac3744ee91cd25849a6fd99e1"
+    },
+    {
+      "bytes": 234370,
+      "exists": true,
+      "identity": "attack/dos_http_simple/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_simple/features/scapy-http-dos_http_simple-L2-run04.csv",
+      "sha256": "f5d6eb98c9581425f63ae915fa402a5b39063b17be2a19fa1e7b62c90b9d3b78"
+    },
+    {
+      "bytes": 235402,
+      "exists": true,
+      "identity": "attack/dos_http_simple/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_simple/features/scapy-http-dos_http_simple-L3-run04.csv",
+      "sha256": "9321bf169478ad029fd34e5c6bc62449aeabd527e023f71172562784c7a90d1f"
+    },
+    {
+      "bytes": 331259,
+      "exists": true,
+      "identity": "attack/dos_http_simple/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_simple/features/tshark-http-dos_http_simple-L1-run04.csv",
+      "sha256": "ed995e766be773122791ccc243dfd5dfb17af3f7a09e05af640594902f76096f"
+    },
+    {
+      "bytes": 332720,
+      "exists": true,
+      "identity": "attack/dos_http_simple/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_simple/features/tshark-http-dos_http_simple-L2-run04.csv",
+      "sha256": "1c995ce727d720f66099168a5838bc28d3e81ef6322fd73923d0949ac09aa9fd"
+    },
+    {
+      "bytes": 334182,
+      "exists": true,
+      "identity": "attack/dos_http_simple/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_simple/features/tshark-http-dos_http_simple-L3-run04.csv",
+      "sha256": "b8f5275172be469fb7bf3555f4574b8b5e47eb4f72e32461269de42dc205c827"
+    },
+    {
+      "bytes": 507170,
+      "exists": true,
+      "identity": "attack/dos_http_slowloris/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_slowloris/dos_http_slowloris/L1/run04/http-dos_http_slowloris-L1-run04.pcap",
+      "sha256": "1cdc1b582a8b58dafef4b16c9203239c79778080c1e432099da454f6091dd85b"
+    },
+    {
+      "bytes": 502034,
+      "exists": true,
+      "identity": "attack/dos_http_slowloris/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_slowloris/dos_http_slowloris/L2/run04/http-dos_http_slowloris-L2-run04.pcap",
+      "sha256": "4bcddd48f0e27dbbe27255db46f0d79bc9b66a05e945a4472c0a5a42f3016d91"
+    },
+    {
+      "bytes": 506800,
+      "exists": true,
+      "identity": "attack/dos_http_slowloris/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_slowloris/dos_http_slowloris/L3/run04/http-dos_http_slowloris-L3-run04.pcap",
+      "sha256": "17c8129156ade1127337ab1f00db4e6a16db72c6adebd0f620468bf370faf81f"
+    },
+    {
+      "bytes": 224544,
+      "exists": true,
+      "identity": "attack/dos_http_slowloris/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_slowloris/features/scapy-http-dos_http_slowloris-L1-run04.csv",
+      "sha256": "be0810adaea172805549df60f656945b02950300f3d5e092e14c7717a2794bdd"
+    },
+    {
+      "bytes": 222617,
+      "exists": true,
+      "identity": "attack/dos_http_slowloris/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_slowloris/features/scapy-http-dos_http_slowloris-L2-run04.csv",
+      "sha256": "ca8ce717520a13b80cc10d5256d740e56e24ed7c0a0a5b0c69bfeceab8fb68dd"
+    },
+    {
+      "bytes": 224268,
+      "exists": true,
+      "identity": "attack/dos_http_slowloris/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_slowloris/features/scapy-http-dos_http_slowloris-L3-run04.csv",
+      "sha256": "93f91170a1bd32d23bd9fea25e13dda2b6c7a4e78b400becbc41ca7ec8255244"
+    },
+    {
+      "bytes": 318494,
+      "exists": true,
+      "identity": "attack/dos_http_slowloris/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_slowloris/features/tshark-http-dos_http_slowloris-L1-run04.csv",
+      "sha256": "a51b22772a3a6d9b2487cd7e3facd70707cff0286749477b9a3bf8fecb2a18b6"
+    },
+    {
+      "bytes": 315765,
+      "exists": true,
+      "identity": "attack/dos_http_slowloris/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_slowloris/features/tshark-http-dos_http_slowloris-L2-run04.csv",
+      "sha256": "f6fbccb0b56b3a019f9c3f0aba1096ef557807e2de3c802b93f313cb60ca0b52"
+    },
+    {
+      "bytes": 318104,
+      "exists": true,
+      "identity": "attack/dos_http_slowloris/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_http_slowloris/features/tshark-http-dos_http_slowloris-L3-run04.csv",
+      "sha256": "3f52da206ad15b777e0235105f9006a7c2e1a435699078994177c0401d6aa78c"
+    },
+    {
+      "bytes": 321367091,
+      "exists": true,
+      "identity": "attack/dos_icmp_flood/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_icmp_flood/features/scapy-http-dos_icmp_flood-L1-run04.csv",
+      "sha256": "b3c87ea73fcaea62acaeace541e1a561eaa25a5c7755f74fca857367b759c5ce"
+    },
+    {
+      "bytes": 313556359,
+      "exists": true,
+      "identity": "attack/dos_icmp_flood/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_icmp_flood/features/scapy-http-dos_icmp_flood-L2-run04.csv",
+      "sha256": "d35a36de85185c2aac62a73928bedf55077a7949833e7b93ee54b3b2f65db741"
+    },
+    {
+      "bytes": 305309243,
+      "exists": true,
+      "identity": "attack/dos_icmp_flood/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_icmp_flood/features/scapy-http-dos_icmp_flood-L3-run04.csv",
+      "sha256": "05ad4cadd7c6d497d02de1b4cb5e1d610bfa55785d4c76db84bfa08132243db8"
+    },
+    {
+      "bytes": 433995297,
+      "exists": true,
+      "identity": "attack/dos_icmp_flood/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_icmp_flood/features/tshark-http-dos_icmp_flood-L1-run04.csv",
+      "sha256": "994dd1d47c9ff2f001b129223fe495de815695c42a865ebf52245cd2d56cbae1"
+    },
+    {
+      "bytes": 423456558,
+      "exists": true,
+      "identity": "attack/dos_icmp_flood/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_icmp_flood/features/tshark-http-dos_icmp_flood-L2-run04.csv",
+      "sha256": "2e0a70ffe61d974e99c8f1deee51db1efe2559b2130b309048c9cceee1f1b329"
+    },
+    {
+      "bytes": 412329002,
+      "exists": true,
+      "identity": "attack/dos_icmp_flood/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_icmp_flood/features/tshark-http-dos_icmp_flood-L3-run04.csv",
+      "sha256": "8d315cb4b1e0dc28a41b1a774382dca95b028c57b98c84b942163d38c4df6286"
+    },
+    {
+      "bytes": 175542834,
+      "exists": true,
+      "identity": "attack/dos_psh_flood/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_psh_flood/dos_psh_flood/L1/run04/http-dos_psh_flood-L1-run04.pcap",
+      "sha256": "f5c2fadeb657b0fe299734756401ce5bcee7e2f16f28d37c05e85eebe9c2bc80"
+    },
+    {
+      "bytes": 189612635,
+      "exists": true,
+      "identity": "attack/dos_psh_flood/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_psh_flood/dos_psh_flood/L2/run04/http-dos_psh_flood-L2-run04.pcap",
+      "sha256": "1592e57f1f5304401926785028f935d4ef60ea58e4d197dbecd985cb4845e043"
+    },
+    {
+      "bytes": 144815601,
+      "exists": true,
+      "identity": "attack/dos_psh_flood/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_psh_flood/dos_psh_flood/L3/run04/http-dos_psh_flood-L3-run04.pcap",
+      "sha256": "f61b745c18c7efa6eabf0e4120b0ef4264d459f080b03eeb6ff019b9f719452c"
+    },
+    {
+      "bytes": 162272073,
+      "exists": true,
+      "identity": "attack/dos_psh_flood/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_psh_flood/features/scapy-http-dos_psh_flood-L1-run04.csv",
+      "sha256": "5e2c04a12214ac84b3871d9abda5e8c05defd4853c30965bc48b58ac0f30462e"
+    },
+    {
+      "bytes": 175390071,
+      "exists": true,
+      "identity": "attack/dos_psh_flood/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_psh_flood/features/scapy-http-dos_psh_flood-L2-run04.csv",
+      "sha256": "78b425b63abf3afda40f734d8bb013fd9b7d8f25b84505d1e0ce00e610898c95"
+    },
+    {
+      "bytes": 133645116,
+      "exists": true,
+      "identity": "attack/dos_psh_flood/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_psh_flood/features/scapy-http-dos_psh_flood-L3-run04.csv",
+      "sha256": "d3f370844ee059dc1a5bad9863621d22d049eeefd784f964981de052bac3af5d"
+    },
+    {
+      "bytes": 229167121,
+      "exists": true,
+      "identity": "attack/dos_psh_flood/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_psh_flood/features/tshark-http-dos_psh_flood-L1-run04.csv",
+      "sha256": "bf77a1769d7c44bdd905e3d4ecdc9c0a17cdd23f5a87eae54c052054bbf9284b"
+    },
+    {
+      "bytes": 247653511,
+      "exists": true,
+      "identity": "attack/dos_psh_flood/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_psh_flood/features/tshark-http-dos_psh_flood-L2-run04.csv",
+      "sha256": "e68158620e2d35c1c5b54b08fa318a8b408de946a3d520d2fb1ff6a78c7fb5ac"
+    },
+    {
+      "bytes": 188817177,
+      "exists": true,
+      "identity": "attack/dos_psh_flood/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_psh_flood/features/tshark-http-dos_psh_flood-L3-run04.csv",
+      "sha256": "85efee5fc82a952e28d9df0067352ac152b64f8162c18e93114d57056a6d3972"
+    },
+    {
+      "bytes": 187575623,
+      "exists": true,
+      "identity": "attack/dos_rst_flood/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_rst_flood/dos_rst_flood/L1/run04/http-dos_rst_flood-L1-run04.pcap",
+      "sha256": "3393b90124a3d849b5aee76b1f169c475c68e8ed473990ddb4d0c3cff7e02fcf"
+    },
+    {
+      "bytes": 187342607,
+      "exists": true,
+      "identity": "attack/dos_rst_flood/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_rst_flood/dos_rst_flood/L2/run04/http-dos_rst_flood-L2-run04.pcap",
+      "sha256": "f9f5cbcce985f4ccedfbb6d1b707a31d79edeb87320055cfb6bd974b5006a689"
+    },
+    {
+      "bytes": 183495563,
+      "exists": true,
+      "identity": "attack/dos_rst_flood/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_rst_flood/dos_rst_flood/L3/run04/http-dos_rst_flood-L3-run04.pcap",
+      "sha256": "d1fa2793448e32bfc1c885de7bca8c12cdee551a9f9ca62d888dc790401e56f8"
+    },
+    {
+      "bytes": 173490917,
+      "exists": true,
+      "identity": "attack/dos_rst_flood/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_rst_flood/features/scapy-http-dos_rst_flood-L1-run04.csv",
+      "sha256": "e2def89e26e1cf0ff07ce2d1e449db1e818948e7100754530f3aadc05200d1bf"
+    },
+    {
+      "bytes": 173273716,
+      "exists": true,
+      "identity": "attack/dos_rst_flood/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_rst_flood/features/scapy-http-dos_rst_flood-L2-run04.csv",
+      "sha256": "87bd978f2287714d67a9cd4b9c7092ae2c5b2179acd4d4b3397f0be2ee96b665"
+    },
+    {
+      "bytes": 169691146,
+      "exists": true,
+      "identity": "attack/dos_rst_flood/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_rst_flood/features/scapy-http-dos_rst_flood-L3-run04.csv",
+      "sha256": "c55fd01ee050d464646b0bb9c6616fd345a2d7d8bc8d66842a820b75dad5d79a"
+    },
+    {
+      "bytes": 244977620,
+      "exists": true,
+      "identity": "attack/dos_rst_flood/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_rst_flood/features/tshark-http-dos_rst_flood-L1-run04.csv",
+      "sha256": "6ccce357fea66a0db65bad91a75763ae816c52073dd961582b172f6e89de3d7d"
+    },
+    {
+      "bytes": 244671505,
+      "exists": true,
+      "identity": "attack/dos_rst_flood/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_rst_flood/features/tshark-http-dos_rst_flood-L2-run04.csv",
+      "sha256": "53ab3919fe4a2d3eceeb5f1d11cb61a0e9ce13f4a176f9afd5e92706d004c325"
+    },
+    {
+      "bytes": 239620983,
+      "exists": true,
+      "identity": "attack/dos_rst_flood/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_rst_flood/features/tshark-http-dos_rst_flood-L3-run04.csv",
+      "sha256": "557a36147333f3354e52a78b9f94cd9e151a036c1564e4ea88d6b3b8e737a043"
+    },
+    {
+      "bytes": 500638,
+      "exists": true,
+      "identity": "attack/dos_syn_flood/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_syn_flood/dos_syn_flood/L1/run04/http-dos_syn_flood-L1-run04.pcap",
+      "sha256": "63358519bba5ab7807b329df785faede007e038ff82e464cee4cbf0789c5e179"
+    },
+    {
+      "bytes": 507223,
+      "exists": true,
+      "identity": "attack/dos_syn_flood/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_syn_flood/dos_syn_flood/L2/run04/http-dos_syn_flood-L2-run04.pcap",
+      "sha256": "bd153dc0fe88850b418714032b813473dfc5919f2c8d306477dd07ed8a12cdad"
+    },
+    {
+      "bytes": 506191,
+      "exists": true,
+      "identity": "attack/dos_syn_flood/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_syn_flood/dos_syn_flood/L3/run04/http-dos_syn_flood-L3-run04.pcap",
+      "sha256": "3ca17f8e420e58935d5b0679f51d1d97010bd17505ae36ffb702c920fa9651f1"
+    },
+    {
+      "bytes": 249979,
+      "exists": true,
+      "identity": "attack/dos_syn_flood/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_syn_flood/features/scapy-http-dos_syn_flood-L1-run04.csv",
+      "sha256": "b3917001406d33a93cc7d920a3e3e7c4a9814d09e87495d04b3d705d3cbf7faa"
+    },
+    {
+      "bytes": 253539,
+      "exists": true,
+      "identity": "attack/dos_syn_flood/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_syn_flood/features/scapy-http-dos_syn_flood-L2-run04.csv",
+      "sha256": "65df237f81da139319d33cae9f357acb72a8301e8ab650dac938f7e7ec5986cd"
+    },
+    {
+      "bytes": 252591,
+      "exists": true,
+      "identity": "attack/dos_syn_flood/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_syn_flood/features/scapy-http-dos_syn_flood-L3-run04.csv",
+      "sha256": "ac6fd17a80c0540bd59db0cc30669212f8a8f6a287b21949fefb6c046d0ee772"
+    },
+    {
+      "bytes": 352429,
+      "exists": true,
+      "identity": "attack/dos_syn_flood/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_syn_flood/features/tshark-http-dos_syn_flood-L1-run04.csv",
+      "sha256": "ba99c3118318dea10ab35acccf45d40b15b9c516fb090a559151050e37650e93"
+    },
+    {
+      "bytes": 357369,
+      "exists": true,
+      "identity": "attack/dos_syn_flood/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_syn_flood/features/tshark-http-dos_syn_flood-L2-run04.csv",
+      "sha256": "90a8dcd6225d4e5a697705cecd2f80281912a960433934230cd7ae43e1bffd1d"
+    },
+    {
+      "bytes": 356055,
+      "exists": true,
+      "identity": "attack/dos_syn_flood/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_syn_flood/features/tshark-http-dos_syn_flood-L3-run04.csv",
+      "sha256": "a11d88fd2f5fc668118789d45b617a5aadae412ec4aa2dcbfb190c18c5498ed2"
+    },
+    {
+      "bytes": 119296056,
+      "exists": true,
+      "identity": "attack/dos_udp_flood/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_udp_flood/features/scapy-http-dos_udp_flood-L1-run04.csv",
+      "sha256": "4698a96e1c85cf1cec21fae6fe20bc419d71831586cb3ed50993fad547a90af6"
+    },
+    {
+      "bytes": 114635496,
+      "exists": true,
+      "identity": "attack/dos_udp_flood/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_udp_flood/features/scapy-http-dos_udp_flood-L2-run04.csv",
+      "sha256": "505f5276e84002d066b8992a6cd6abcc4267d72063ff4241d302e8e08703b2db"
+    },
+    {
+      "bytes": 120096623,
+      "exists": true,
+      "identity": "attack/dos_udp_flood/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_udp_flood/features/scapy-http-dos_udp_flood-L3-run04.csv",
+      "sha256": "62c6b2d65d2fc6a757e635381d59c9ab49dc66135affddd9776c08df66868874"
+    },
+    {
+      "bytes": 156703947,
+      "exists": true,
+      "identity": "attack/dos_udp_flood/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_udp_flood/features/tshark-http-dos_udp_flood-L1-run04.csv",
+      "sha256": "ad03627746c92137f1f4bb2fa622455dfc8c41aa27758edd80db7710503111bf"
+    },
+    {
+      "bytes": 150596160,
+      "exists": true,
+      "identity": "attack/dos_udp_flood/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_udp_flood/features/tshark-http-dos_udp_flood-L2-run04.csv",
+      "sha256": "243e8e63d5166e47d271d3923f0626fff370bd81471283ca7acb9394824cb87c"
+    },
+    {
+      "bytes": 157755513,
+      "exists": true,
+      "identity": "attack/dos_udp_flood/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/dos_udp_flood/features/tshark-http-dos_udp_flood-L3-run04.csv",
+      "sha256": "2309603eb4345e49e84c92d0a45fa665b5ce935c23747180cedccd54ddaa5c71"
+    },
+    {
+      "bytes": 866334,
+      "exists": true,
+      "identity": "attack/iot_coap_get_flood/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_coap_get_flood/features/scapy-coap-iot_coap_get_flood-L1-run04.csv",
+      "sha256": "e6e5932b17dfd5c9a3092fd44dde8891ddf364887adc9121de0f2a440d5922cc"
+    },
+    {
+      "bytes": 866334,
+      "exists": true,
+      "identity": "attack/iot_coap_get_flood/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_coap_get_flood/features/scapy-coap-iot_coap_get_flood-L2-run04.csv",
+      "sha256": "1a2eda22ebffe2bf815b9d1762811413222b2d5ab4f9d32098326aa65bf64cc5"
+    },
+    {
+      "bytes": 866334,
+      "exists": true,
+      "identity": "attack/iot_coap_get_flood/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_coap_get_flood/features/scapy-coap-iot_coap_get_flood-L3-run04.csv",
+      "sha256": "9387e3bc2c1b9e3f942121684bc59a9b97ad015e439372d6f62d2ec68df2c618"
+    },
+    {
+      "bytes": 1153288,
+      "exists": true,
+      "identity": "attack/iot_coap_get_flood/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_coap_get_flood/features/tshark-coap-iot_coap_get_flood-L1-run04.csv",
+      "sha256": "aedbad96407ca6addcbc10e12fa737012e3f035a3989843a2c37d06e30da3a52"
+    },
+    {
+      "bytes": 1153288,
+      "exists": true,
+      "identity": "attack/iot_coap_get_flood/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_coap_get_flood/features/tshark-coap-iot_coap_get_flood-L2-run04.csv",
+      "sha256": "16b330a1587753977d0b492c349bdfed610047f9c34f407b24a33b6450ba94bc"
+    },
+    {
+      "bytes": 1153288,
+      "exists": true,
+      "identity": "attack/iot_coap_get_flood/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_coap_get_flood/features/tshark-coap-iot_coap_get_flood-L3-run04.csv",
+      "sha256": "42448f0d61315d2b375bd037cf3897aeeb1a517abaa4741f714145f0db3ac09e"
+    },
+    {
+      "bytes": 923465,
+      "exists": true,
+      "identity": "attack/iot_mqtt_bruteforce/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_bruteforce/iot_mqtt_bruteforce/L1/run04/mqtt-iot_mqtt_bruteforce-L1-run04.pcap",
+      "sha256": "231c4e63bcf9a52e960a37db67a378da174d1eacca08c767b2ea42d764cedc86"
+    },
+    {
+      "bytes": 923289,
+      "exists": true,
+      "identity": "attack/iot_mqtt_bruteforce/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_bruteforce/iot_mqtt_bruteforce/L2/run04/mqtt-iot_mqtt_bruteforce-L2-run04.pcap",
+      "sha256": "e9997732353a249a733cd109d4392e209f5281e28031a3b6fe30aee003c995d4"
+    },
+    {
+      "bytes": 920508,
+      "exists": true,
+      "identity": "attack/iot_mqtt_bruteforce/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_bruteforce/iot_mqtt_bruteforce/L3/run04/mqtt-iot_mqtt_bruteforce-L3-run04.pcap",
+      "sha256": "518d64897bc6bb9b8d15eb2d490775d3056984b4d56fbead5ea07aa30614247d"
+    },
+    {
+      "bytes": 693773,
+      "exists": true,
+      "identity": "attack/iot_mqtt_bruteforce/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_bruteforce/features/scapy-mqtt-iot_mqtt_bruteforce-L1-run04.csv",
+      "sha256": "48a963861027dfae53148f66e7945dfb2e8bb8c9284fc59580895ff654fe5765"
+    },
+    {
+      "bytes": 693637,
+      "exists": true,
+      "identity": "attack/iot_mqtt_bruteforce/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_bruteforce/features/scapy-mqtt-iot_mqtt_bruteforce-L2-run04.csv",
+      "sha256": "14ad68172e65752eea1557537b3b7e953fd5d7eb93ddf5b831b9e9cd0e775b55"
+    },
+    {
+      "bytes": 691542,
+      "exists": true,
+      "identity": "attack/iot_mqtt_bruteforce/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_bruteforce/features/scapy-mqtt-iot_mqtt_bruteforce-L3-run04.csv",
+      "sha256": "bea7adce70f6b456c22a64eeba7117f75886a410f5312b02380587ec49ae2d82"
+    },
+    {
+      "bytes": 978473,
+      "exists": true,
+      "identity": "attack/iot_mqtt_bruteforce/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_bruteforce/features/tshark-mqtt-iot_mqtt_bruteforce-L1-run04.csv",
+      "sha256": "2a033ab8057e5a108a9fe02e44a3df361ac1ab4a00ee82b918006ca7e361439e"
+    },
+    {
+      "bytes": 978279,
+      "exists": true,
+      "identity": "attack/iot_mqtt_bruteforce/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_bruteforce/features/tshark-mqtt-iot_mqtt_bruteforce-L2-run04.csv",
+      "sha256": "124c017cf6d03120c98ae3fdab43b9a30f5dec78df4e1b24cf124b20495c4ad0"
+    },
+    {
+      "bytes": 975325,
+      "exists": true,
+      "identity": "attack/iot_mqtt_bruteforce/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_bruteforce/features/tshark-mqtt-iot_mqtt_bruteforce-L3-run04.csv",
+      "sha256": "c10f27d0cb8d0ad9d2826a21b73b66c14bedffec52f1f7ffebd76df39031e2f9"
+    },
+    {
+      "bytes": 2994179,
+      "exists": true,
+      "identity": "attack/iot_mqtt_publisher/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_publisher/iot_mqtt_publisher/L1/run04/mqtt-iot_mqtt_publisher-L1-run04.pcap",
+      "sha256": "3487c545946321c67cbf69f7693ccd021765d994f60e2247bdae577a157dacaf"
+    },
+    {
+      "bytes": 2992771,
+      "exists": true,
+      "identity": "attack/iot_mqtt_publisher/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_publisher/iot_mqtt_publisher/L2/run04/mqtt-iot_mqtt_publisher-L2-run04.pcap",
+      "sha256": "876ad483873cbf32967e0a74530e4877194711e65f5d04c744d48c3846a56aee"
+    },
+    {
+      "bytes": 2990166,
+      "exists": true,
+      "identity": "attack/iot_mqtt_publisher/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_publisher/iot_mqtt_publisher/L3/run04/mqtt-iot_mqtt_publisher-L3-run04.pcap",
+      "sha256": "2d04bbaf1d5e0be49e3428b2f1539a0357e3994375ee8af7a7590cf13618b7b4"
+    },
+    {
+      "bytes": 2286149,
+      "exists": true,
+      "identity": "attack/iot_mqtt_publisher/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_publisher/features/scapy-mqtt-iot_mqtt_publisher-L1-run04.csv",
+      "sha256": "ae495ce3ff8b705f49734a73311f16341fdfd96bfba01e9d0128cd02da94d5b1"
+    },
+    {
+      "bytes": 2285045,
+      "exists": true,
+      "identity": "attack/iot_mqtt_publisher/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_publisher/features/scapy-mqtt-iot_mqtt_publisher-L2-run04.csv",
+      "sha256": "5ccbf34436975c3922ed4204748cfe0ba79f9cd85e47d8e0cd1c993518cc5ede"
+    },
+    {
+      "bytes": 2283058,
+      "exists": true,
+      "identity": "attack/iot_mqtt_publisher/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_publisher/features/scapy-mqtt-iot_mqtt_publisher-L3-run04.csv",
+      "sha256": "54456b259e159a12c190f0f0520c74031bee5f107ab16b732482abb9ed58af1b"
+    },
+    {
+      "bytes": 3214860,
+      "exists": true,
+      "identity": "attack/iot_mqtt_publisher/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_publisher/features/tshark-mqtt-iot_mqtt_publisher-L1-run04.csv",
+      "sha256": "2012d81ba23b042a159ef188776c677c2febeca6bd93824faedeb9f8f57b0abf"
+    },
+    {
+      "bytes": 3213292,
+      "exists": true,
+      "identity": "attack/iot_mqtt_publisher/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_publisher/features/tshark-mqtt-iot_mqtt_publisher-L2-run04.csv",
+      "sha256": "337fdb01b845abe0f136f6b309b9f7042238e79313cfd58b1945fb18de454576"
+    },
+    {
+      "bytes": 3210504,
+      "exists": true,
+      "identity": "attack/iot_mqtt_publisher/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_mqtt_publisher/features/tshark-mqtt-iot_mqtt_publisher-L3-run04.csv",
+      "sha256": "0b0a8d031d92167c6c79579c07b3afea46349da3aab23bb394ad9b2918d1a9e8"
+    },
+    {
+      "bytes": 382930730,
+      "exists": true,
+      "identity": "attack/iot_xrce_dds_udp_dos/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_xrce_dds_udp_dos/features/scapy-xrce-iot_xrce_dds_udp_dos-L1-run04.csv",
+      "sha256": "383ef22bd0bd9eb39c645f0fa3a37a861eed36c3cea8f5a209ee5fdff94440f1"
+    },
+    {
+      "bytes": 380321349,
+      "exists": true,
+      "identity": "attack/iot_xrce_dds_udp_dos/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_xrce_dds_udp_dos/features/scapy-xrce-iot_xrce_dds_udp_dos-L2-run04.csv",
+      "sha256": "8d26c9d738ad9ad6cb7da681746654b2754cd92d2d2202a287afe922aa163b64"
+    },
+    {
+      "bytes": 399643689,
+      "exists": true,
+      "identity": "attack/iot_xrce_dds_udp_dos/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_xrce_dds_udp_dos/features/scapy-xrce-iot_xrce_dds_udp_dos-L3-run04.csv",
+      "sha256": "aa5ed2e2a1df02c5dabea26d7666f2e91e827667f380ee6326b940a78b772e82"
+    },
+    {
+      "bytes": 499743491,
+      "exists": true,
+      "identity": "attack/iot_xrce_dds_udp_dos/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_xrce_dds_udp_dos/features/tshark-xrce-iot_xrce_dds_udp_dos-L1-run04.csv",
+      "sha256": "15b994cbcb6838b98db62c583d751936b4d0f56cb8eff75d1d2dcbeb52ef9212"
+    },
+    {
+      "bytes": 496340875,
+      "exists": true,
+      "identity": "attack/iot_xrce_dds_udp_dos/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_xrce_dds_udp_dos/features/tshark-xrce-iot_xrce_dds_udp_dos-L2-run04.csv",
+      "sha256": "47ca04b3d75480ee85b9e5d2cbfef74936c935f1df1fb71b570f7a8931f3bf76"
+    },
+    {
+      "bytes": 521540471,
+      "exists": true,
+      "identity": "attack/iot_xrce_dds_udp_dos/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/iot_xrce_dds_udp_dos/features/tshark-xrce-iot_xrce_dds_udp_dos-L3-run04.csv",
+      "sha256": "08a15b22e218104ffbcc70e567537124eed7aac42277f3408c14ee63445ff58c"
+    },
+    {
+      "bytes": 3293116,
+      "exists": true,
+      "identity": "attack/recon_ping_sweep/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_ping_sweep/features/scapy-http-recon_ping_sweep-L1-run04.csv",
+      "sha256": "2b5030d9ed36d79813bb7d354d1b7c0a3b1911501a19a1c414c50c13f3ca7e49"
+    },
+    {
+      "bytes": 3268471,
+      "exists": true,
+      "identity": "attack/recon_ping_sweep/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_ping_sweep/features/scapy-http-recon_ping_sweep-L2-run04.csv",
+      "sha256": "4940abb3ba5e43ccffc5da05ad404dfb521a4122e0dca97c5d9e8e3b34342444"
+    },
+    {
+      "bytes": 3228919,
+      "exists": true,
+      "identity": "attack/recon_ping_sweep/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_ping_sweep/features/scapy-http-recon_ping_sweep-L3-run04.csv",
+      "sha256": "26b69c3d62c5a423e202f0c7aa7a68c974527552d9928aeda03ffa81ad96bb28"
+    },
+    {
+      "bytes": 4506150,
+      "exists": true,
+      "identity": "attack/recon_ping_sweep/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_ping_sweep/features/tshark-http-recon_ping_sweep-L1-run04.csv",
+      "sha256": "6d7af5bcb3f966c76e529abbfe4c893cc98324c234fa023f1d66795330b0cf22"
+    },
+    {
+      "bytes": 4469869,
+      "exists": true,
+      "identity": "attack/recon_ping_sweep/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_ping_sweep/features/tshark-http-recon_ping_sweep-L2-run04.csv",
+      "sha256": "7bd0f7161b09f9e707026425cfb7e186447586193484f99410cd5a0ec449470d"
+    },
+    {
+      "bytes": 4415760,
+      "exists": true,
+      "identity": "attack/recon_ping_sweep/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_ping_sweep/features/tshark-http-recon_ping_sweep-L3-run04.csv",
+      "sha256": "26f6136f2bc5dde902f4033646c268e22055c710d6e2cf4591d0333c1d4afc34"
+    },
+    {
+      "bytes": 1668507,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_aggressive/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/recon_port_scanner_aggressive/L1/run04/http-recon_port_scanner_aggressive-L1-run04.pcap",
+      "sha256": "d31d3bae747528693507509f03db20db1215d0471a359f0771dc737d654d4621"
+    },
+    {
+      "bytes": 1744154,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_aggressive/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/recon_port_scanner_aggressive/L2/run04/http-recon_port_scanner_aggressive-L2-run04.pcap",
+      "sha256": "9b80dcbc4c8fc72e7f4faa337c9ec6c22d5eca6428de58dbdfd897648ae4a861"
+    },
+    {
+      "bytes": 1666787,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_aggressive/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/recon_port_scanner_aggressive/L3/run04/http-recon_port_scanner_aggressive-L3-run04.pcap",
+      "sha256": "7ae8c6ec732de81460e34dcbd0d116336bf934cf5e6b32843105b4f0314ad660"
+    },
+    {
+      "bytes": 722887,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_aggressive/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/features/scapy-http-recon_port_scanner_aggressive-L1-run04.csv",
+      "sha256": "0c648def9b1b9224d241d39536cb518a500fd539ebe40c39134a5f29a9c808ad"
+    },
+    {
+      "bytes": 743659,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_aggressive/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/features/scapy-http-recon_port_scanner_aggressive-L2-run04.csv",
+      "sha256": "eb18d49272f34552b33cc5f1426cbd7efacff273cc5622345a264fa87c3c6399"
+    },
+    {
+      "bytes": 721845,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_aggressive/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/features/scapy-http-recon_port_scanner_aggressive-L3-run04.csv",
+      "sha256": "58b11cf3481b33fac3233761c9d3092943331f5a449400c2a40cef0370b8d4e1"
+    },
+    {
+      "bytes": 1017599,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_aggressive/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/features/tshark-http-recon_port_scanner_aggressive-L1-run04.csv",
+      "sha256": "41f07ded28aa21b2e7b2d4f9d8dddeab1b4ddff0438ad9397066ebc96c8dc88f"
+    },
+    {
+      "bytes": 1046624,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_aggressive/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/features/tshark-http-recon_port_scanner_aggressive-L2-run04.csv",
+      "sha256": "6171c31ff4ecd577d29a1d7f14fce80d29644764e9db8dc58e9bb360ffb6dd79"
+    },
+    {
+      "bytes": 1016296,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_aggressive/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_aggressive/features/tshark-http-recon_port_scanner_aggressive-L3-run04.csv",
+      "sha256": "a23d365c2e694f9ecdf2d371b3ad6c3b470bbeb92c8ec98db4ed31f28cceeb87"
+    },
+    {
+      "bytes": 1884259,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_os/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_os/recon_port_scanner_os/L1/run04/http-recon_port_scanner_os-L1-run04.pcap",
+      "sha256": "4249e082a5f0de22b605dc89900600acb80c6e98dce017f4789a246bc5d3a05a"
+    },
+    {
+      "bytes": 2179905,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_os/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_os/recon_port_scanner_os/L2/run04/http-recon_port_scanner_os-L2-run04.pcap",
+      "sha256": "477e81e5e15591e1fa8a78e86cac8c35b352c45b60cc87b8ccfcaf4d77417cf9"
+    },
+    {
+      "bytes": 1875950,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_os/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_os/recon_port_scanner_os/L3/run04/http-recon_port_scanner_os-L3-run04.pcap",
+      "sha256": "a37f780c22a0f0ee52af65e3448c13e2f3650e91f68f5960523b115d36fd6037"
+    },
+    {
+      "bytes": 828061,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_os/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_os/features/scapy-http-recon_port_scanner_os-L1-run04.csv",
+      "sha256": "db7b8a2ec3645ce4e29f5cc846263018220fd264ef18ec7b69ed676bec608cdd"
+    },
+    {
+      "bytes": 854352,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_os/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_os/features/scapy-http-recon_port_scanner_os-L2-run04.csv",
+      "sha256": "2234062642b75f9be5da748c435bc1747c7f078401466988700ff2457198cb3d"
+    },
+    {
+      "bytes": 819513,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_os/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_os/features/scapy-http-recon_port_scanner_os-L3-run04.csv",
+      "sha256": "e0916af3647c6641a3a6216953aee23b4f8f0f8664ce7714aa058a884e7b2af2"
+    },
+    {
+      "bytes": 1163646,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_os/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_os/features/tshark-http-recon_port_scanner_os-L1-run04.csv",
+      "sha256": "358559d5e9f2c90c35cc02a65855cb7736518de65274be2f9caad6125fda02bb"
+    },
+    {
+      "bytes": 1203104,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_os/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_os/features/tshark-http-recon_port_scanner_os-L2-run04.csv",
+      "sha256": "ada37cd3b5a13221980e8f59a3a02da90e2eb2a7f976893552c2cc5af5688c39"
+    },
+    {
+      "bytes": 1152185,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_os/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_os/features/tshark-http-recon_port_scanner_os-L3-run04.csv",
+      "sha256": "dedbe4aaedaa1e3d022d8c18f162778e455ac5717d72246b42fcebe8432edae5"
+    },
+    {
+      "bytes": 1924140,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_tcp/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_tcp/recon_port_scanner_tcp/L1/run04/http-recon_port_scanner_tcp-L1-run04.pcap",
+      "sha256": "8bcd00cde344ce1af8b201fa1d0c369017d93108d073f9fa1114e785115969f3"
+    },
+    {
+      "bytes": 1569264,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_tcp/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_tcp/recon_port_scanner_tcp/L2/run04/http-recon_port_scanner_tcp-L2-run04.pcap",
+      "sha256": "6c973f41542454b5e1747e4f3264fd05369963a1489b71da8a033face0b68c92"
+    },
+    {
+      "bytes": 1586685,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_tcp/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_tcp/recon_port_scanner_tcp/L3/run04/http-recon_port_scanner_tcp-L3-run04.pcap",
+      "sha256": "3f6cdbc6a410e0ccf43b922714f71fc195dd5ff41a6720585131a145c44836a4"
+    },
+    {
+      "bytes": 683000,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_tcp/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_tcp/features/scapy-http-recon_port_scanner_tcp-L1-run04.csv",
+      "sha256": "08f8c444d276fd0620962a26be624937e7ca3f330572b243488ab182a754834f"
+    },
+    {
+      "bytes": 666266,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_tcp/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_tcp/features/scapy-http-recon_port_scanner_tcp-L2-run04.csv",
+      "sha256": "c06ba5d7796babea3bd5c93e1966d0013d0d2d189b2822dc3feca694bb470960"
+    },
+    {
+      "bytes": 671822,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_tcp/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_tcp/features/scapy-http-recon_port_scanner_tcp-L3-run04.csv",
+      "sha256": "b2d820fd82f23d40a7679c8543b33194803d595aeae3346eff94a21ddcefaf1c"
+    },
+    {
+      "bytes": 965648,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_tcp/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_tcp/features/tshark-http-recon_port_scanner_tcp-L1-run04.csv",
+      "sha256": "b289f8b8635205dd137fdbb00d0cfea2f5c16aa24616312af9ae0679a4f8ac1f"
+    },
+    {
+      "bytes": 937952,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_tcp/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_tcp/features/tshark-http-recon_port_scanner_tcp-L2-run04.csv",
+      "sha256": "eea5d4bda649eca488241fcd9cc912507ad655ccf7f6efec5a2dc490b8a2f51e"
+    },
+    {
+      "bytes": 945756,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_tcp/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_tcp/features/tshark-http-recon_port_scanner_tcp-L3-run04.csv",
+      "sha256": "98ae8d9566c50783c25e4e4cf360663eb62ec28f9c3a8bf6dd9a2acaa5783412"
+    },
+    {
+      "bytes": 424119,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_udp/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_udp/features/scapy-http-recon_port_scanner_udp-L1-run04.csv",
+      "sha256": "48172afa0b0d1fefefff79c3d4b043fc0eaa815abf944dc84025b99f8f786cc8"
+    },
+    {
+      "bytes": 454042,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_udp/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_udp/features/scapy-http-recon_port_scanner_udp-L2-run04.csv",
+      "sha256": "018ac036de1e37162bc4e4de4f087419c06c978c9a18943acb4f70201f7d5f0f"
+    },
+    {
+      "bytes": 406563,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_udp/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_udp/features/scapy-http-recon_port_scanner_udp-L3-run04.csv",
+      "sha256": "92d9c6567c340eaf2d461db941b5df5aa9fedc75f819ed928afae832240e3330"
+    },
+    {
+      "bytes": 597609,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_udp/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_udp/features/tshark-http-recon_port_scanner_udp-L1-run04.csv",
+      "sha256": "694cb39abfaf31620bfc1bf212f0c1771b484649e06e3ed56ea0fa668c843256"
+    },
+    {
+      "bytes": 639905,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_udp/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_udp/features/tshark-http-recon_port_scanner_udp-L2-run04.csv",
+      "sha256": "0e9916bdf22818de240f086f26678d78ccdade1b449b52f8dd0d594e6a3d159c"
+    },
+    {
+      "bytes": 573608,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_udp/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_udp/features/tshark-http-recon_port_scanner_udp-L3-run04.csv",
+      "sha256": "2470aea7e42c7853376d470c87fae5feadbc49c6d049d2c302c23820418742ac"
+    },
+    {
+      "bytes": 4728945,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_vuln/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_vuln/recon_port_scanner_vuln/L1/run04/http-recon_port_scanner_vuln-L1-run04.pcap",
+      "sha256": "79ed4d71c654a76c0f4c8ad2e14929c700a8482cfd8708437bfc8d861387a3cb"
+    },
+    {
+      "bytes": 208375868,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_vuln/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_vuln/recon_port_scanner_vuln/L2/run04/http-recon_port_scanner_vuln-L2-run04.pcap",
+      "sha256": "ff7a01c1ecad72b163dd56cf30ef359934c01a5ee7718387eef0e8e0b84af1a7"
+    },
+    {
+      "bytes": 4787434,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_vuln/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_vuln/recon_port_scanner_vuln/L3/run04/http-recon_port_scanner_vuln-L3-run04.pcap",
+      "sha256": "235b3331ce8fbe6b2786757f3e9db73c7db5d39fc137de74aecd9d6447dcbfd4"
+    },
+    {
+      "bytes": 1119243,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_vuln/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_vuln/features/scapy-http-recon_port_scanner_vuln-L1-run04.csv",
+      "sha256": "06d577321bd8b50ed988826b5631a2782930c0f978fed849506990db97f1175e"
+    },
+    {
+      "bytes": 1757509,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_vuln/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_vuln/features/scapy-http-recon_port_scanner_vuln-L2-run04.csv",
+      "sha256": "4d71ceaa1a0bf62cb9892980100184abe713bddb509077543ae107410f586de1"
+    },
+    {
+      "bytes": 1122514,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_vuln/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_vuln/features/scapy-http-recon_port_scanner_vuln-L3-run04.csv",
+      "sha256": "ec92c9cbdb0975cb7100265f92801f77f4d7d9bf4007f131d45496fb2ee6d8fc"
+    },
+    {
+      "bytes": 1571982,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_vuln/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_vuln/features/tshark-http-recon_port_scanner_vuln-L1-run04.csv",
+      "sha256": "88d8a3679c78dfa8af2300179b30b93f9024d70d194c2527ac2d15de070f2abb"
+    },
+    {
+      "bytes": 2792311,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_vuln/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_vuln/features/tshark-http-recon_port_scanner_vuln-L2-run04.csv",
+      "sha256": "c59b0eba51c5fda30337d24dba40e2368258cf0ed439aec86b53aac8c1018965"
+    },
+    {
+      "bytes": 1576974,
+      "exists": true,
+      "identity": "attack/recon_port_scanner_vuln/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_port_scanner_vuln/features/tshark-http-recon_port_scanner_vuln-L3-run04.csv",
+      "sha256": "40fe9e49dd7423b35e846de0bbb543e96760f8b23ac405d2e9374c2e425d174e"
+    },
+    {
+      "bytes": 1174431,
+      "exists": true,
+      "identity": "attack/recon_smb_enum/ntlflowlyzer/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_smb_enum/recon_smb_enum/L1/run04/smb-recon_smb_enum-L1-run04.pcap",
+      "sha256": "778567c9b64a49e84b50f39ea9bfea24ca49e42b604c37507fd8b9f6e4cfa691"
+    },
+    {
+      "bytes": 866361,
+      "exists": true,
+      "identity": "attack/recon_smb_enum/ntlflowlyzer/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_smb_enum/recon_smb_enum/L2/run04/smb-recon_smb_enum-L2-run04.pcap",
+      "sha256": "6f8adde36cc5a9b4772b4813c2cb3a174fb76075935d96cf6b22c590abc7ad20"
+    },
+    {
+      "bytes": 864841,
+      "exists": true,
+      "identity": "attack/recon_smb_enum/ntlflowlyzer/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_smb_enum/recon_smb_enum/L3/run04/smb-recon_smb_enum-L3-run04.pcap",
+      "sha256": "ac813cc9cd698315747b571a5b6126d4e4eff6ff176c455c307c3ad73b599886"
+    },
+    {
+      "bytes": 411073,
+      "exists": true,
+      "identity": "attack/recon_smb_enum/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_smb_enum/features/scapy-smb-recon_smb_enum-L1-run04.csv",
+      "sha256": "c582c708856fc7ce7e21d407712a43476b0f8fb9f0773145b115ddbaaae47a13"
+    },
+    {
+      "bytes": 405105,
+      "exists": true,
+      "identity": "attack/recon_smb_enum/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_smb_enum/features/scapy-smb-recon_smb_enum-L2-run04.csv",
+      "sha256": "a380a85378d58b8de8348584a82a05148a1bc1b9aaaf0312438c04544147345e"
+    },
+    {
+      "bytes": 402893,
+      "exists": true,
+      "identity": "attack/recon_smb_enum/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_smb_enum/features/scapy-smb-recon_smb_enum-L3-run04.csv",
+      "sha256": "36f743b099a17fd915578294bc5cf341931e32cde2eb8c3ff3a07130e265f16c"
+    },
+    {
+      "bytes": 583463,
+      "exists": true,
+      "identity": "attack/recon_smb_enum/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_smb_enum/features/tshark-smb-recon_smb_enum-L1-run04.csv",
+      "sha256": "ee9dad47a8b7cf454128342f465c3de6598464048b8f5b572709dd13d07a7ffd"
+    },
+    {
+      "bytes": 569236,
+      "exists": true,
+      "identity": "attack/recon_smb_enum/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_smb_enum/features/tshark-smb-recon_smb_enum-L2-run04.csv",
+      "sha256": "88ec2fbbab7f4aec8175257fe90088fa8df1f86f4bb586f3c185969de61b99fe"
+    },
+    {
+      "bytes": 566275,
+      "exists": true,
+      "identity": "attack/recon_smb_enum/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_smb_enum/features/tshark-smb-recon_smb_enum-L3-run04.csv",
+      "sha256": "729fab8851becb3eb535915aecd3ac9ad3a544d55ec502dad1471b574d956579"
+    },
+    {
+      "bytes": 398900,
+      "exists": true,
+      "identity": "attack/recon_snmp_scanner/scapy/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_snmp_scanner/features/scapy-http-recon_snmp_scanner-L1-run04.csv",
+      "sha256": "9096ee4e7ff338286357f311ec48346e726e564222f398ff9a69cd1f7ee74e2b"
+    },
+    {
+      "bytes": 405124,
+      "exists": true,
+      "identity": "attack/recon_snmp_scanner/scapy/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_snmp_scanner/features/scapy-http-recon_snmp_scanner-L2-run04.csv",
+      "sha256": "1c2bb2fd61478ece37af773e47c0d41f68fcc5f50c0d39b202a1769f0f194a71"
+    },
+    {
+      "bytes": 401225,
+      "exists": true,
+      "identity": "attack/recon_snmp_scanner/scapy/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_snmp_scanner/features/scapy-http-recon_snmp_scanner-L3-run04.csv",
+      "sha256": "181f3553a1c1c943329d82434455b20f1c6dd63304b0788a0f5f233d7c751d8b"
+    },
+    {
+      "bytes": 563315,
+      "exists": true,
+      "identity": "attack/recon_snmp_scanner/tshark/L1/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_snmp_scanner/features/tshark-http-recon_snmp_scanner-L1-run04.csv",
+      "sha256": "b8957eab7ac311b4acae5b068bfb602257083d27844900743505ce42a1a4ba17"
+    },
+    {
+      "bytes": 571700,
+      "exists": true,
+      "identity": "attack/recon_snmp_scanner/tshark/L2/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_snmp_scanner/features/tshark-http-recon_snmp_scanner-L2-run04.csv",
+      "sha256": "a34759cd411d03238f319c9878ead6919568e863563360061ba92830a5f5148b"
+    },
+    {
+      "bytes": 566248,
+      "exists": true,
+      "identity": "attack/recon_snmp_scanner/tshark/L3/run04",
+      "path": "../attackzoo-sbseg26/experiments/all_5runs_4levels/recon_snmp_scanner/features/tshark-http-recon_snmp_scanner-L3-run04.csv",
+      "sha256": "9aed1ca0f1f4ab953100ebe80f2c66d3b07fdb718c7968dd407fd39a6e0f0e4e"
+    },
+    {
+      "bytes": 5653,
+      "exists": true,
+      "identity": "benign/coap/scapy/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/coap/high/run04.csv",
+      "sha256": "31f2b6280c14cdb464763775724ba6d95687e3be2678fb5dba48d2ffed411df5"
+    },
+    {
+      "bytes": 1483,
+      "exists": true,
+      "identity": "benign/coap/scapy/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/coap/low/run04.csv",
+      "sha256": "503e3786a5a6687e3865c60f701cfcd970054255ebff6f4c9368244e2ea57102"
+    },
+    {
+      "bytes": 2873,
+      "exists": true,
+      "identity": "benign/coap/scapy/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/coap/medium/run04.csv",
+      "sha256": "96b7ba287fc447bc323faf38bdd0787f1a5c3c58d38897de3c4bcaea9070a7a0"
+    },
+    {
+      "bytes": 7545,
+      "exists": true,
+      "identity": "benign/coap/tshark/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/coap/high/run04.csv",
+      "sha256": "182bde3e05978311cae2e2545247a5acffff42bfd8c777d828ab304d28cc658d"
+    },
+    {
+      "bytes": 1995,
+      "exists": true,
+      "identity": "benign/coap/tshark/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/coap/low/run04.csv",
+      "sha256": "5fbafa33c6b561334fbe3ab399681b7edfe1102cad8e4637aa15e5d40964310d"
+    },
+    {
+      "bytes": 3845,
+      "exists": true,
+      "identity": "benign/coap/tshark/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/coap/medium/run04.csv",
+      "sha256": "5d136696ecc5c5d5ac2c544d878bd2ca948ebb65a39bc7d77b16067cd58f56ea"
+    },
+    {
+      "bytes": 91851,
+      "exists": true,
+      "identity": "benign/http/ntlflowlyzer/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/http/high/run04.csv",
+      "sha256": "e8d40ea52bdcd4c1cb3898011e665c7b31015684ce36c99da26ed545ba09d79e"
+    },
+    {
+      "bytes": 29223,
+      "exists": true,
+      "identity": "benign/http/ntlflowlyzer/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/http/low/run04.csv",
+      "sha256": "c4e059890299467369b00fff2f154256a75a065154f870e64d87cf67ca81d18a"
+    },
+    {
+      "bytes": 50059,
+      "exists": true,
+      "identity": "benign/http/ntlflowlyzer/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/http/medium/run04.csv",
+      "sha256": "69c9e39f98b16d5362518f69d93371d8ddb34bc991baad23176502fa22184115"
+    },
+    {
+      "bytes": 27474,
+      "exists": true,
+      "identity": "benign/http/scapy/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/http/high/run04.csv",
+      "sha256": "5c3e44beba2d8e7687f871b863224bd380a119e9b1ef788ba72937be9a3bdde9"
+    },
+    {
+      "bytes": 6864,
+      "exists": true,
+      "identity": "benign/http/scapy/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/http/low/run04.csv",
+      "sha256": "87d7904022c1d51e6866aa1ec18fbbc43e65dd9f66754e7339a29c99ba4a4f14"
+    },
+    {
+      "bytes": 13734,
+      "exists": true,
+      "identity": "benign/http/scapy/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/http/medium/run04.csv",
+      "sha256": "100c280f890c1c7944e2f68e0281eac16fc91d92d96648b157be9176f87473af"
+    },
+    {
+      "bytes": 38966,
+      "exists": true,
+      "identity": "benign/http/tshark/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/http/high/run04.csv",
+      "sha256": "f39527cec171c3aa855f2b3cfd0e1cdb59ddbc70b6bf1c40d6ac31f74a419785"
+    },
+    {
+      "bytes": 9776,
+      "exists": true,
+      "identity": "benign/http/tshark/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/http/low/run04.csv",
+      "sha256": "2798f7bb4fd9a0b804d3559ef26b3f6c3563b3b6e38a0d8b8f04f6e95ef07569"
+    },
+    {
+      "bytes": 19506,
+      "exists": true,
+      "identity": "benign/http/tshark/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/http/medium/run04.csv",
+      "sha256": "666f8097626d02329f97bbd10a559afd31213897c3ee3b72532451a2327021a7"
+    },
+    {
+      "bytes": 98203,
+      "exists": true,
+      "identity": "benign/mqtt/ntlflowlyzer/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/mqtt/high/run04.csv",
+      "sha256": "766125f23233829fd9c0155bcf614a5bb963431f22a6833953317d47a0e30744"
+    },
+    {
+      "bytes": 30641,
+      "exists": true,
+      "identity": "benign/mqtt/ntlflowlyzer/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/mqtt/low/run04.csv",
+      "sha256": "1a51247ec9b5c3e98b8b2be7f9c06379f609e5514fe95231b480802ea6aae42c"
+    },
+    {
+      "bytes": 52502,
+      "exists": true,
+      "identity": "benign/mqtt/ntlflowlyzer/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/mqtt/medium/run04.csv",
+      "sha256": "7d084ec97b4ea9625a5e415dd62e6e8804dc77bec5ee6d5ea2f8e8f39bb2da10"
+    },
+    {
+      "bytes": 30194,
+      "exists": true,
+      "identity": "benign/mqtt/scapy/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/mqtt/high/run04.csv",
+      "sha256": "073c2d904c67a7bb489fcadf521f8cc6d05ae38073caca488e8c3811f3283b61"
+    },
+    {
+      "bytes": 7754,
+      "exists": true,
+      "identity": "benign/mqtt/scapy/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/mqtt/low/run04.csv",
+      "sha256": "3cb3efcdc89bd7ce9af892371177347df6a61b8f915b5c510fd3c47269062548"
+    },
+    {
+      "bytes": 14954,
+      "exists": true,
+      "identity": "benign/mqtt/scapy/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/mqtt/medium/run04.csv",
+      "sha256": "58b9da91e7f96b31a6d285ce8622382f52ef6efc703fc6993dba0ab03bdf9000"
+    },
+    {
+      "bytes": 42498,
+      "exists": true,
+      "identity": "benign/mqtt/tshark/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/mqtt/high/run04.csv",
+      "sha256": "e6a017de62c9326aeeec1b5da4e33263d66baefaf7bdef42cd628541eb00e391"
+    },
+    {
+      "bytes": 10956,
+      "exists": true,
+      "identity": "benign/mqtt/tshark/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/mqtt/low/run04.csv",
+      "sha256": "e9086f85e3764550ed9d8391e53d60cb17e316235b8baa888d58acf775ab737d"
+    },
+    {
+      "bytes": 21074,
+      "exists": true,
+      "identity": "benign/mqtt/tshark/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/mqtt/medium/run04.csv",
+      "sha256": "b3659759734f1c5ae348c331d2c8cb7d1e5cba579253d9cc9febb56f39469bbe"
+    },
+    {
+      "bytes": 94332,
+      "exists": true,
+      "identity": "benign/smb/ntlflowlyzer/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/smb/high/run04.csv",
+      "sha256": "4d4247f5f573c4eb5cf574ebc62215c926d08d3341416357b51c9fa14d778193"
+    },
+    {
+      "bytes": 29843,
+      "exists": true,
+      "identity": "benign/smb/ntlflowlyzer/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/smb/low/run04.csv",
+      "sha256": "21cdf171d6a9184289ad0a24d9519bbddf397c6c733b61ba2b65dd6c89e67932"
+    },
+    {
+      "bytes": 51288,
+      "exists": true,
+      "identity": "benign/smb/ntlflowlyzer/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/smb/medium/run04.csv",
+      "sha256": "960184ab12481c3da5276c5ab9d31e3e97ab3f014d2cc7468e1dd6e85e12aeab"
+    },
+    {
+      "bytes": 73355,
+      "exists": true,
+      "identity": "benign/smb/scapy/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/smb/high/run04.csv",
+      "sha256": "28f42abd0978bbfe2ee981bf24179f331b1ad9c1d9a5a4204ccf44ebc470440d"
+    },
+    {
+      "bytes": 18324,
+      "exists": true,
+      "identity": "benign/smb/scapy/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/smb/low/run04.csv",
+      "sha256": "2e2c9c379b33ea4b4583ce310cd05a1baa714f241a02e6616ad35603f1d690c2"
+    },
+    {
+      "bytes": 36654,
+      "exists": true,
+      "identity": "benign/smb/scapy/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/smb/medium/run04.csv",
+      "sha256": "6356fd83391ff935a8f1a344af8ae37ac321e1f847e1af4cf15dec219609431a"
+    },
+    {
+      "bytes": 103247,
+      "exists": true,
+      "identity": "benign/smb/tshark/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/smb/high/run04.csv",
+      "sha256": "d026618c911768d9bd6d39610d5a3a8cc93d527da47dec6a6ae297e19f42bbbb"
+    },
+    {
+      "bytes": 25836,
+      "exists": true,
+      "identity": "benign/smb/tshark/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/smb/low/run04.csv",
+      "sha256": "c4a5f13cf19734d77a2fff0b3947621f3ab299fd681593bfebf1ba8cfd60e4b8"
+    },
+    {
+      "bytes": 51626,
+      "exists": true,
+      "identity": "benign/smb/tshark/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/smb/medium/run04.csv",
+      "sha256": "e6c5924e592bc4a5e5816b357d8dec5e326f2313e8526adc88d0b6b5531160ce"
+    },
+    {
+      "bytes": 54355,
+      "exists": true,
+      "identity": "benign/ssh/ntlflowlyzer/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/ssh/high/run04.csv",
+      "sha256": "700e2d685609edb7f02e919116520c02521d8234bb236c5932cdaf439fe3accc"
+    },
+    {
+      "bytes": 24495,
+      "exists": true,
+      "identity": "benign/ssh/ntlflowlyzer/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/ssh/low/run04.csv",
+      "sha256": "720591a9b2aff6e9ade4db3f354ef96e517fce6e0630c2c827b07efc675cfdc8"
+    },
+    {
+      "bytes": 42198,
+      "exists": true,
+      "identity": "benign/ssh/ntlflowlyzer/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/ssh/medium/run04.csv",
+      "sha256": "e36f7725979047318f33d3c503e884d248b9151010abb4d3de31f6f9b5989dcd"
+    },
+    {
+      "bytes": 36102,
+      "exists": true,
+      "identity": "benign/ssh/scapy/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/ssh/high/run04.csv",
+      "sha256": "dfd3fd2875c4156abad5c46bc6c68cab7c9b02b961f282ef75b373ef4332e9ae"
+    },
+    {
+      "bytes": 12154,
+      "exists": true,
+      "identity": "benign/ssh/scapy/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/ssh/low/run04.csv",
+      "sha256": "d1a6b8458ac46d4ad01a6ce7e7f77d6332ba07de931b065324a8aed37d2782f1"
+    },
+    {
+      "bytes": 26982,
+      "exists": true,
+      "identity": "benign/ssh/scapy/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/ssh/medium/run04.csv",
+      "sha256": "58740b3dd5623648b640d27ba549ea38ade1b2a2f621bc2f8bd621378078a386"
+    },
+    {
+      "bytes": 51066,
+      "exists": true,
+      "identity": "benign/ssh/tshark/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/ssh/high/run04.csv",
+      "sha256": "91499f5b9b1b98a2f48c2946f8b118de45fd2891660e1238f23d5cd5afe1c371"
+    },
+    {
+      "bytes": 17286,
+      "exists": true,
+      "identity": "benign/ssh/tshark/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/ssh/low/run04.csv",
+      "sha256": "178d55613c923854507d3cea53ad93fc6819750b90122f890c5362bf71b883a6"
+    },
+    {
+      "bytes": 38136,
+      "exists": true,
+      "identity": "benign/ssh/tshark/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/ssh/medium/run04.csv",
+      "sha256": "4d68a8d778c1582e7d8df6771774eaeb9f24c7c1c0e690a4585ade77a7eb4ea3"
+    },
+    {
+      "bytes": 49683,
+      "exists": true,
+      "identity": "benign/telnet/ntlflowlyzer/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/telnet/high/run04.csv",
+      "sha256": "fe02a3594ca5f00ba00fd4abd5023afe70c60323d71b598bda00ea181d013a4b"
+    },
+    {
+      "bytes": 24854,
+      "exists": true,
+      "identity": "benign/telnet/ntlflowlyzer/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/telnet/low/run04.csv",
+      "sha256": "afcf07054d44365f5d09c2ea20f614c39c1d45a0e85fa6c05ae0237576052f25"
+    },
+    {
+      "bytes": 37196,
+      "exists": true,
+      "identity": "benign/telnet/ntlflowlyzer/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/ntlflowlyzer/telnet/medium/run04.csv",
+      "sha256": "2db0112ea7874a79dabe901dd2d935f99bb4992777f27704e0e89060597a3b0b"
+    },
+    {
+      "bytes": 13714,
+      "exists": true,
+      "identity": "benign/telnet/scapy/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/telnet/high/run04.csv",
+      "sha256": "a94de4887e587410cf72fa01df2d18965a72f12cd041fb92985f7fa78d5cd4bc"
+    },
+    {
+      "bytes": 5501,
+      "exists": true,
+      "identity": "benign/telnet/scapy/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/telnet/low/run04.csv",
+      "sha256": "37f0593af335cebbbef0fe2af8904d8cfeb32c7066f34c6416cbdad1074eac73"
+    },
+    {
+      "bytes": 9598,
+      "exists": true,
+      "identity": "benign/telnet/scapy/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/telnet/medium/run04.csv",
+      "sha256": "2eb34e163eeefa753af2040253a5840934349f34942cabb6bc3ccb4d2df41c22"
+    },
+    {
+      "bytes": 19526,
+      "exists": true,
+      "identity": "benign/telnet/tshark/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/telnet/high/run04.csv",
+      "sha256": "444f9dca16aad5d283101bda749689dba1b12fe31dd48277420f48dd1bde6f1e"
+    },
+    {
+      "bytes": 7857,
+      "exists": true,
+      "identity": "benign/telnet/tshark/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/telnet/low/run04.csv",
+      "sha256": "32013f6432a5febd3b3006a318584159c428049ce46770b39db6f6a11ba0b3dc"
+    },
+    {
+      "bytes": 13682,
+      "exists": true,
+      "identity": "benign/telnet/tshark/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/telnet/medium/run04.csv",
+      "sha256": "01168838a2f45329746679667cc40ce94b4c7973cf0ace587f540609f3cdfa29"
+    },
+    {
+      "bytes": 1473,
+      "exists": true,
+      "identity": "benign/xrce-dds/scapy/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/xrce-dds/high/run04.csv",
+      "sha256": "e7f5090dd383ad1d8b8b5ce4e4263047403855d5c9f3d728ef40af1b4a3bfd18"
+    },
+    {
+      "bytes": 646,
+      "exists": true,
+      "identity": "benign/xrce-dds/scapy/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/xrce-dds/low/run04.csv",
+      "sha256": "2e0b1439f56952000947e3a5b8cbd7c8a27d0782c0108fe2cd82890686c17118"
+    },
+    {
+      "bytes": 1059,
+      "exists": true,
+      "identity": "benign/xrce-dds/scapy/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/scapy/xrce-dds/medium/run04.csv",
+      "sha256": "6a20fe525bb1de65cd645f23ac640065b2e5cde13bb772db5a745406402ff816"
+    },
+    {
+      "bytes": 1965,
+      "exists": true,
+      "identity": "benign/xrce-dds/tshark/high/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/xrce-dds/high/run04.csv",
+      "sha256": "9d83c0c1288fc95a254924d418cd3ec4f7f5594b269b847735701d2f9791386d"
+    },
+    {
+      "bytes": 874,
+      "exists": true,
+      "identity": "benign/xrce-dds/tshark/low/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/xrce-dds/low/run04.csv",
+      "sha256": "22c421ca82b6a5bd5843244b85898eacaa904da1fbf3ea61703b07a545026f70"
+    },
+    {
+      "bytes": 1419,
+      "exists": true,
+      "identity": "benign/xrce-dds/tshark/medium/run04",
+      "path": "../attackzoo-sbseg26/experiments/benign_campaign_v1/features_v1/tshark/xrce-dds/medium/run04.csv",
+      "sha256": "94dfd696d0247f4ad6033d7918cb6186228c22d46577aeb72e37b84be33b24b6"
+    }
+  ],
+  "split_protection": {
+    "excluded_pair_paths_constructed": false,
+    "run04_feature_values_parsed": false,
+    "run04_schemas_parsed": false,
+    "run04_source_bytes_read_for_sha256": true,
+    "run05_accessed": false,
+    "run05_paths_constructed": false,
+    "validation_run": "run04"
+  },
+  "status": "complete",
+  "summary": {
+    "attack_sources": 177,
+    "benign_sources": 57,
+    "bytes": 11290092399,
+    "empty_sources": 0,
+    "hashes_reused_this_run": 0,
+    "missing_sources": 0,
+    "present_sources": 234,
+    "sources": 234
+  }
+}
