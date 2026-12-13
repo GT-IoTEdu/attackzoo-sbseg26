@@ -57,7 +57,7 @@ com assinaturas de S0. A perda reduziu a parcela de S0 que dispara no CoAP a 5% 
 varredura web a 5% (0,71–0,88), mas nunca a zero. Como no A6, a detecção por assinatura sobrevive enquanto chega
 qualquer parcela do tráfego do ataque.
 
-**Fidelidade de captura: 17 de 18 faixas confirmadas, uma refutada.**
+**Fidelidade de captura: 15 de 16 faixas confirmadas, uma refutada; a ordem monotônica da H4 também se confirmou.**
 - *Inundações sem resposta (H2):* ICMP 0,995 (P1) e 0,936 (P5), perto de 1 − p; SYN 1,012 e 0,988, acima de
   1 − p, pelas retransmissões de SYN/ACK, como previsto. *Jitter* e MTU: 1,00–1,02.
 - *Varredura web (H4):* 0,868 (P1) e 0,558 (P5), queda monotônica, dentro das faixas. *Jitter* 1,04 e MTU 1,01.
