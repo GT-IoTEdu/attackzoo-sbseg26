@@ -1,0 +1,43 @@
+{
+ "opcoes": {
+  "mtu": 1450,
+  "subnet": "172.20.0.0/16",
+  "ip_range": null,
+  "gateway": null,
+  "sem_pull": true
+ },
+ "ipam": {
+  "Driver": "default",
+  "Options": {},
+  "Config": [
+   {
+    "Subnet": "172.20.0.0/16",
+    "Gateway": "172.20.0.1"
+   }
+  ]
+ },
+ "mtu_eth0": {
+  "alvo-smb-0": "1450",
+  "atk-smb-0": "1450",
+  "alvo-osscan-0": "1450",
+  "atk-osscan-0": "1450",
+  "alvo-sqli-0": "1450",
+  "atk-sqli-0": "1450",
+  "alvo-dirb-0": "1450",
+  "atk-dirb-0": "1450",
+  "alvo-telnet-0": "1450",
+  "atk-telnet-0": "1450"
+ },
+ "ips": {
+  "alvo-smb": "172.20.0.2",
+  "atk-smb": "172.20.0.3",
+  "alvo-osscan": "172.20.0.4",
+  "atk-osscan": "172.20.0.5",
+  "alvo-sqli": "172.20.0.6",
+  "atk-sqli": "172.20.0.7",
+  "alvo-dirb": "172.20.0.8",
+  "atk-dirb": "172.20.0.9",
+  "alvo-telnet": "172.20.0.10",
+  "atk-telnet": "172.20.0.11"
+ }
+}

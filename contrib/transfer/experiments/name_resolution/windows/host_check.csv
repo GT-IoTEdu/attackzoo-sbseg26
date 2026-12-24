@@ -1,0 +1,11 @@
+janela,braco,requisicoes,com_host,host_modal,comprimento_host,fracao_esperada,passou
+estrat__docker-end-nolookup__a7-piloto-go-go_r1__recon_web_simple_scanner.pcap,docker-end-nolookup,22020,22014,10.50.7.136,11,1.0,True
+estrat__docker-end-nolookup__a7-piloto-go-go_r2__recon_web_simple_scanner.pcap,docker-end-nolookup,22020,22014,10.50.7.136,11,1.0,True
+estrat__docker-end-nolookup__a7-piloto-go-go_r3__recon_web_simple_scanner.pcap,docker-end-nolookup,22020,22014,10.50.7.136,11,1.0,True
+estrat__docker-end-nolookup__a7-piloto-go-go_r4__recon_web_simple_scanner.pcap,docker-end-nolookup,22020,22014,10.50.7.136,11,1.0,True
+estrat__docker-end-nolookup__a7-piloto-go-go_r5__recon_web_simple_scanner.pcap,docker-end-nolookup,22020,22014,10.50.7.136,11,1.0,True
+estrat__docker-end-s3__a7-piloto-go-go_r1__recon_web_simple_scanner.pcap,docker-end-s3,22020,22014,ms500069-alvo-web-0-server.ms500069-net,39,1.0,True
+estrat__docker-end-s3__a7-piloto-go-go_r2__recon_web_simple_scanner.pcap,docker-end-s3,22020,22014,ms534590-alvo-web-0-server.ms534590-net,39,1.0,True
+estrat__docker-end-s3__a7-piloto-go-go_r3__recon_web_simple_scanner.pcap,docker-end-s3,22020,22014,ms545711-alvo-web-0-server.ms545711-net,39,1.0,True
+estrat__docker-end-s3__a7-piloto-go-go_r4__recon_web_simple_scanner.pcap,docker-end-s3,22020,22014,ms578932-alvo-web-0-server.ms578932-net,39,1.0,True
+estrat__docker-end-s3__a7-piloto-go-go_r5__recon_web_simple_scanner.pcap,docker-end-s3,22020,22014,ms590054-alvo-web-0-server.ms590054-net,39,1.0,True

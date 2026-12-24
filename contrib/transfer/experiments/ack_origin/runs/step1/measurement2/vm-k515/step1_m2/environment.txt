@@ -1,0 +1,1 @@
+host=vm-k515 kernel=5.15.0-203-generic inicio=2026-12-21 00:31:36 +0000

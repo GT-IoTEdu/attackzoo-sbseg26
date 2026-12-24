@@ -1,0 +1,1 @@
+host=iotedu-vm kernel=6.8.0-147-generic inicio=2026-12-20 20:42:12 -0300

@@ -1,0 +1,47 @@
+{
+ "opcoes": {
+  "mtu": 1450,
+  "subnet": "172.20.0.0/16",
+  "ip_range": null,
+  "gateway": null,
+  "sem_pull": true
+ },
+ "ipam": {
+  "Driver": "default",
+  "Options": {},
+  "Config": [
+   {
+    "Subnet": "172.20.0.0/16",
+    "Gateway": "172.20.0.1"
+   }
+  ]
+ },
+ "mtu_eth0": {
+  "alvo-syn-0": "1450",
+  "atk-syn-0": "1450",
+  "alvo-coap-0": "1450",
+  "atk-coap-0": "1450",
+  "alvo-pscan-0": "1450",
+  "atk-pscan-0": "1450",
+  "alvo-web-0": "1450",
+  "atk-web-0": "1450",
+  "alvo-ssh-0": "1450",
+  "atk-ssh-0": "1450",
+  "alvo-icmp-0": "1450",
+  "atk-icmp-0": "1450"
+ },
+ "ips": {
+  "alvo-syn": "172.20.0.2",
+  "atk-syn": "172.20.0.3",
+  "alvo-coap": "172.20.0.4",
+  "atk-coap": "172.20.0.5",
+  "alvo-pscan": "172.20.0.6",
+  "atk-pscan": "172.20.0.7",
+  "alvo-web": "172.20.0.8",
+  "atk-web": "172.20.0.9",
+  "alvo-ssh": "172.20.0.10",
+  "atk-ssh": "172.20.0.11",
+  "alvo-icmp": "172.20.0.12",
+  "atk-icmp": "172.20.0.13"
+ }
+}

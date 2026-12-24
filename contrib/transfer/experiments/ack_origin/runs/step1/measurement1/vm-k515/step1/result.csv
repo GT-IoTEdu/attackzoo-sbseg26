@@ -1,0 +1,10 @@
+condicao,rep,servidor_pronto,duracao_s,estado,dados_cli,dados_srv,ack_puro_cli,ack_puro_srv
+padrao,1,True,17.8,5.15.0-203-generic | mtu 1500 | 172.18.0.0/16 dev eth0 proto kernel scope link src 172.18.0.3  | tcp_backlog_ack_defer=ausente | tcp_pingpong_thresh=ausente,22026,22026,998,982
+quickack,1,True,17.8,5.15.0-203-generic | mtu 1500 | 172.18.0.0/16 dev eth0 proto kernel scope link src 172.18.0.3 quickack 1  | tcp_backlog_ack_defer=ausente | tcp_pingpong_thresh=ausente,22026,22026,23008,982
+mtu1450,1,True,17.8,5.15.0-203-generic | mtu 1450 | 172.19.0.0/16 dev eth0 proto kernel scope link src 172.19.0.3  | tcp_backlog_ack_defer=ausente | tcp_pingpong_thresh=ausente,22026,22026,1000,982
+padrao,2,True,17.9,5.15.0-203-generic | mtu 1500 | 172.18.0.0/16 dev eth0 proto kernel scope link src 172.18.0.3  | tcp_backlog_ack_defer=ausente | tcp_pingpong_thresh=ausente,22026,22026,999,980
+quickack,2,True,17.8,5.15.0-203-generic | mtu 1500 | 172.18.0.0/16 dev eth0 proto kernel scope link src 172.18.0.3 quickack 1  | tcp_backlog_ack_defer=ausente | tcp_pingpong_thresh=ausente,22026,22026,23008,981
+mtu1450,2,True,17.8,5.15.0-203-generic | mtu 1450 | 172.19.0.0/16 dev eth0 proto kernel scope link src 172.19.0.3  | tcp_backlog_ack_defer=ausente | tcp_pingpong_thresh=ausente,22026,22026,1002,981
+padrao,3,True,17.8,5.15.0-203-generic | mtu 1500 | 172.18.0.0/16 dev eth0 proto kernel scope link src 172.18.0.3  | tcp_backlog_ack_defer=ausente | tcp_pingpong_thresh=ausente,22026,22026,997,982
+quickack,3,True,17.8,5.15.0-203-generic | mtu 1500 | 172.18.0.0/16 dev eth0 proto kernel scope link src 172.18.0.3 quickack 1  | tcp_backlog_ack_defer=ausente | tcp_pingpong_thresh=ausente,22026,22026,23008,980
+mtu1450,3,True,17.8,5.15.0-203-generic | mtu 1450 | 172.19.0.0/16 dev eth0 proto kernel scope link src 172.19.0.3  | tcp_backlog_ack_defer=ausente | tcp_pingpong_thresh=ausente,22026,22026,1000,982

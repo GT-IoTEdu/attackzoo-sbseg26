@@ -1,0 +1,1 @@
+host=vm-k54 kernel=5.4.0-216-generic inicio=2026-12-21 00:27:02 +0000

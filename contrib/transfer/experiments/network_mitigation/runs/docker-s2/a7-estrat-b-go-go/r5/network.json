@@ -1,0 +1,43 @@
+{
+ "opcoes": {
+  "mtu": null,
+  "subnet": "172.20.0.0/16",
+  "ip_range": null,
+  "gateway": null,
+  "sem_pull": true
+ },
+ "ipam": {
+  "Driver": "default",
+  "Options": {},
+  "Config": [
+   {
+    "Subnet": "172.20.0.0/16",
+    "Gateway": "172.20.0.1"
+   }
+  ]
+ },
+ "mtu_eth0": {
+  "alvo-udp-0": "1500",
+  "atk-udp-0": "1500",
+  "alvo-slowl-0": "1500",
+  "atk-slowl-0": "1500",
+  "alvo-fin-0": "1500",
+  "atk-fin-0": "1500",
+  "alvo-mqttbf-0": "1500",
+  "atk-mqttbf-0": "1500",
+  "alvo-mqttpub-0": "1500",
+  "atk-mqttpub-0": "1500"
+ },
+ "ips": {
+  "alvo-udp": "172.20.0.2",
+  "atk-udp": "172.20.0.3",
+  "alvo-slowl": "172.20.0.4",
+  "atk-slowl": "172.20.0.5",
+  "alvo-fin": "172.20.0.6",
+  "atk-fin": "172.20.0.7",
+  "alvo-mqttbf": "172.20.0.8",
+  "atk-mqttbf": "172.20.0.9",
+  "alvo-mqttpub": "172.20.0.10",
+  "atk-mqttpub": "172.20.0.11"
+ }
+}

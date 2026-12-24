@@ -1,0 +1,1 @@
+host=vm-k68 kernel=6.8.0-147-generic inicio=2026-12-21 00:35:53 +0000

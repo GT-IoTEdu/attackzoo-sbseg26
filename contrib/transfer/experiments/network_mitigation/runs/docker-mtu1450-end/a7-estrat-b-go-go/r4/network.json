@@ -1,0 +1,43 @@
+{
+ "opcoes": {
+  "mtu": 1450,
+  "subnet": "10.50.7.128/25",
+  "ip_range": null,
+  "gateway": null,
+  "sem_pull": true
+ },
+ "ipam": {
+  "Driver": "default",
+  "Options": {},
+  "Config": [
+   {
+    "Subnet": "10.50.7.128/25",
+    "Gateway": "10.50.7.129"
+   }
+  ]
+ },
+ "mtu_eth0": {
+  "alvo-udp-0": "1450",
+  "atk-udp-0": "1450",
+  "alvo-slowl-0": "1450",
+  "atk-slowl-0": "1450",
+  "alvo-fin-0": "1450",
+  "atk-fin-0": "1450",
+  "alvo-mqttbf-0": "1450",
+  "atk-mqttbf-0": "1450",
+  "alvo-mqttpub-0": "1450",
+  "atk-mqttpub-0": "1450"
+ },
+ "ips": {
+  "alvo-udp": "10.50.7.130",
+  "atk-udp": "10.50.7.131",
+  "alvo-slowl": "10.50.7.132",
+  "atk-slowl": "10.50.7.133",
+  "alvo-fin": "10.50.7.134",
+  "atk-fin": "10.50.7.135",
+  "alvo-mqttbf": "10.50.7.136",
+  "atk-mqttbf": "10.50.7.137",
+  "alvo-mqttpub": "10.50.7.138",
+  "atk-mqttpub": "10.50.7.139"
+ }
+}
